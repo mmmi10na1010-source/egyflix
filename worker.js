@@ -177,6 +177,24 @@ export default {
     const url = new URL(request.url);
     const origin = url.origin;
 
+    if (url.pathname === '/sw.js') {
+      const swBody = [
+        'self.options = {',
+        '    "domain": "5gvci.com",',
+        '    "zoneId": 12414183',
+        '}',
+        'self.lary = ""',
+        "importScripts('https://5gvci.com/act/files/service-worker.min.js?r=sw')",
+      ].join('\n');
+      return new Response(swBody, {
+        headers: {
+          'content-type': 'application/javascript; charset=utf-8',
+          'service-worker-allowed': '/',
+          'cache-control': 'public, max-age=3600',
+        },
+      });
+    }
+
     if (url.pathname === '/robots.txt') {
       const body = [
         'User-agent: *',

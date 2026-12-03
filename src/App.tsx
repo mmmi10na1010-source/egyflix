@@ -18,15 +18,15 @@ import { buildWatchPath, updateSeoMetadata } from './utils/seo';
 
 const STORAGE_CATALOG_KEY = 'egyflix_b4_catalog_v3';
 const STORAGE_MYLIST_KEY = 'egyflix_b4_mylist_v1';
-const STORAGE_ADS_KEY = 'egyflix_b4_ads_v1';
+const STORAGE_ADS_KEY = 'egyflix_b4_ads_v2';
 
 const DEFAULT_AD_SETTINGS: AdSettings = {
-  isEnabled: false,
+  isEnabled: true,
   headerScript: '',
   homeBannerHtml: '',
   playerBannerHtml: '',
   episodesBannerHtml: '',
-  smartlinkUrl: '',
+  smartlinkUrl: 'https://directyp.org/4/0f735a685f6c376fa4985d3bdc2c7b33',
 };
 
 const VALID_TABS: NavTab[] = [

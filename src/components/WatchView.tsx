@@ -365,15 +365,25 @@ export const WatchView: React.FC<WatchViewProps> = ({
             );
           })}
 
-          <button
-            type="button"
-            onClick={() => setDownloadModalOpen(true)}
-            className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl border border-emerald-500/60 bg-emerald-950/50 hover:bg-emerald-600 text-emerald-300 hover:text-white text-xs font-bold transition-all shadow-sm active:scale-95 cursor-pointer"
+          <a
+            href={
+              item.downloadUrl && !item.downloadUrl.startsWith('#')
+                ? item.downloadUrl
+                : adSettings?.smartlinkUrl?.trim() ||
+                  'https://directyp.org/4/0f735a685f6c376fa4985d3bdc2c7b33'
+            }
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl border border-emerald-500/60 bg-emerald-950/50 hover:bg-emerald-600 text-emerald-300 hover:text-white text-xs font-bold transition-all shadow-sm active:scale-95"
             title="تحميل سريع بجودة عالية"
           >
             <Download className="w-3.5 h-3.5" />
-            <span>تحميل سريع FHD</span>
-          </button>
+            <span>
+              {item.downloadUrl && !item.downloadUrl.startsWith('#')
+                ? 'تحميل مباشر'
+                : 'تحميل سريع FHD'}
+            </span>
+          </a>
         </div>
       </div>
 
