@@ -14,6 +14,7 @@ import {
   Play,
   Plus,
   Share2,
+  ShieldCheck,
   Star,
   Subtitles,
   Volume2,
@@ -29,11 +30,12 @@ import { PromoBanner } from './PromoBanner';
 interface WatchViewProps {
   item: MediaItem;
   allItems: MediaItem[];
+  initialSeasonNumber?: number | null;
   initialEpisodeNumber: number | null;
   autoplay: boolean;
   onBackHome: () => void;
   onSelectCategory: (tab: NavTab) => void;
-  onSelectEpisode: (item: MediaItem, epNum: number) => void;
+  onSelectEpisode: (item: MediaItem, epNum: number, seasonNum?: number) => void;
   onPlayItem: (item: MediaItem) => void;
   onOpenDetails: (item: MediaItem) => void;
   onIncrementViews: (id: string) => void;
@@ -44,6 +46,7 @@ interface WatchViewProps {
 export const WatchView: React.FC<WatchViewProps> = ({
   item,
   allItems,
+  initialSeasonNumber = null,
   initialEpisodeNumber,
   autoplay,
   onBackHome,
@@ -58,19 +61,41 @@ export const WatchView: React.FC<WatchViewProps> = ({
   const isSeries = item.type === 'series';
   const seasons = item.seasons || [];
 
-  const [selectedSeasonIdx, setSelectedSeasonIdx] = useState(0);
+  const resolveSeasonIdx = (sNum: number | null | undefined) => {
+    if (!seasons.length) return 0;
+    if (typeof sNum === 'number') {
+      const idx = seasons.findIndex((s) => s.seasonNumber === sNum);
+      if (idx >= 0) return idx;
+    }
+    return 0;
+  };
+
+  const [selectedSeasonIdx, setSelectedSeasonIdx] = useState(() =>
+    resolveSeasonIdx(initialSeasonNumber)
+  );
   const currentSeason = seasons[selectedSeasonIdx] || seasons[0];
 
+  const activeRouteSeason = useMemo(() => {
+    if (!isSeries || !seasons.length) return null;
+    if (typeof initialSeasonNumber === 'number') {
+      return (
+        seasons.find((s) => s.seasonNumber === initialSeasonNumber) ||
+        seasons[0]
+      );
+    }
+    return seasons[selectedSeasonIdx] || seasons[0];
+  }, [isSeries, seasons, initialSeasonNumber, selectedSeasonIdx]);
+
   const activeEpisode = useMemo(() => {
-    if (!isSeries || !currentSeason) return null;
+    if (!isSeries || !activeRouteSeason) return null;
     if (initialEpisodeNumber !== null) {
-      const found = currentSeason.episodes.find(
+      const found = activeRouteSeason.episodes.find(
         (e) => e.episodeNumber === initialEpisodeNumber
       );
       if (found) return found;
     }
-    return currentSeason.episodes[0] || null;
-  }, [isSeries, currentSeason, initialEpisodeNumber]);
+    return activeRouteSeason.episodes[0] || null;
+  }, [isSeries, activeRouteSeason, initialEpisodeNumber]);
 
   const servers: StreamServer[] = useMemo(() => {
     if (isSeries && activeEpisode?.servers?.length) return activeEpisode.servers;
@@ -84,6 +109,7 @@ export const WatchView: React.FC<WatchViewProps> = ({
   const [serverIdx, setServerIdx] = useState(0);
   const [hasStarted, setHasStarted] = useState(autoplay);
   const [theaterMode, setTheaterMode] = useState(false);
+  const [popupShield, setPopupShield] = useState(true);
   const [copied, setCopied] = useState(false);
   const [downloadModalOpen, setDownloadModalOpen] = useState(false);
 
@@ -96,6 +122,10 @@ export const WatchView: React.FC<WatchViewProps> = ({
 
   const playerContainerRef = useRef<HTMLDivElement>(null);
   const countedRef = useRef<string | null>(null);
+
+  useEffect(() => {
+    setSelectedSeasonIdx(resolveSeasonIdx(initialSeasonNumber));
+  }, [item.id, initialSeasonNumber]);
 
   useEffect(() => {
     setHasStarted(autoplay);
@@ -159,7 +189,15 @@ export const WatchView: React.FC<WatchViewProps> = ({
   const categoryMeta =
     CATEGORIES.find((c) => c.id === item.categoryId) || CATEGORIES[0];
 
-  const allEpisodesSorted = useMemo(() => {
+  const activeEpisodesSorted = useMemo(() => {
+    const seasonRef = activeRouteSeason || currentSeason;
+    if (!seasonRef) return [];
+    return [...seasonRef.episodes].sort(
+      (a, b) => a.episodeNumber - b.episodeNumber
+    );
+  }, [activeRouteSeason, currentSeason]);
+
+  const gridEpisodesSorted = useMemo(() => {
     if (!currentSeason) return [];
     return [...currentSeason.episodes].sort(
       (a, b) => a.episodeNumber - b.episodeNumber
@@ -167,12 +205,12 @@ export const WatchView: React.FC<WatchViewProps> = ({
   }, [currentSeason]);
 
   const currentEpIndex = activeEpisode
-    ? allEpisodesSorted.findIndex((e) => e.id === activeEpisode.id)
+    ? activeEpisodesSorted.findIndex((e) => e.id === activeEpisode.id)
     : -1;
-  const prevEp = currentEpIndex > 0 ? allEpisodesSorted[currentEpIndex - 1] : null;
+  const prevEp = currentEpIndex > 0 ? activeEpisodesSorted[currentEpIndex - 1] : null;
   const nextEp =
-    currentEpIndex >= 0 && currentEpIndex < allEpisodesSorted.length - 1
-      ? allEpisodesSorted[currentEpIndex + 1]
+    currentEpIndex >= 0 && currentEpIndex < activeEpisodesSorted.length - 1
+      ? activeEpisodesSorted[currentEpIndex + 1]
       : null;
 
   const similarItems = useMemo(
@@ -224,6 +262,14 @@ export const WatchView: React.FC<WatchViewProps> = ({
           <span className="text-white font-bold">{item.title}</span>
           {isSeries && activeEpisode && (
             <>
+              {seasons.length > 1 && activeRouteSeason && (
+                <>
+                  <ChevronLeft className="w-3.5 h-3.5 text-zinc-600" />
+                  <span className="text-zinc-300 font-semibold">
+                    {activeRouteSeason.title}
+                  </span>
+                </>
+              )}
               <ChevronLeft className="w-3.5 h-3.5 text-zinc-600" />
               <span className="text-rose-300 font-bold">
                 الحلقة {activeEpisode.episodeNumber}
@@ -248,6 +294,11 @@ export const WatchView: React.FC<WatchViewProps> = ({
           <span className="px-2.5 py-0.5 rounded-md bg-gradient-to-r from-[#b91c1c] to-[#881337] text-white font-black">
             {isSeries ? 'مسلسل أجنبي' : 'فيلم أجنبي'}
           </span>
+          {isSeries && seasons.length > 1 && activeRouteSeason && (
+            <span className="px-2.5 py-0.5 rounded-md bg-[#1f1017] border border-[#881337]/70 text-rose-200 font-black">
+              {activeRouteSeason.title}
+            </span>
+          )}
           {isSeries && activeEpisode && (
             <span className="px-2.5 py-0.5 rounded-md bg-white text-[#881337] font-black font-mono">
               الحلقة {activeEpisode.episodeNumber}
@@ -260,7 +311,9 @@ export const WatchView: React.FC<WatchViewProps> = ({
 
         <h1 className="text-2xl sm:text-3xl font-black text-white leading-snug">
           {isSeries && activeEpisode
-            ? `مشاهدة مسلسل ${item.title} الحلقة ${activeEpisode.episodeNumber} مترجمة HD`
+            ? `مشاهدة مسلسل ${item.title} ${
+                seasons.length > 1 && activeRouteSeason ? `${activeRouteSeason.title} ` : ''
+              }الحلقة ${activeEpisode.episodeNumber} مترجمة HD`
             : `مشاهدة فيلم ${item.title} مترجم كامل HD`}
         </h1>
       </div>
@@ -272,15 +325,21 @@ export const WatchView: React.FC<WatchViewProps> = ({
             <div className="flex items-center gap-2">
               <span className="w-2 h-2 rounded-full bg-[#dc2626]" />
               <span className="text-xs sm:text-sm font-bold text-zinc-200">
-                سيرفرات المشاهدة:
+                سيرفرات المشاهدة (بدون إعلانات مزعجة):
               </span>
             </div>
 
             <div className="flex flex-wrap items-center gap-2">
-              {prevEp && (
+              {prevEp && activeRouteSeason && (
                 <button
                   type="button"
-                  onClick={() => onSelectEpisode(item, prevEp.episodeNumber)}
+                  onClick={() =>
+                    onSelectEpisode(
+                      item,
+                      prevEp.episodeNumber,
+                      activeRouteSeason.seasonNumber
+                    )
+                  }
                   className="flex items-center gap-1 px-3 py-1.5 rounded-xl bg-[#161620] hover:bg-zinc-800 border border-zinc-700 text-xs font-bold text-white transition-all cursor-pointer"
                 >
                   <ChevronRight className="w-3.5 h-3.5" />
@@ -288,16 +347,38 @@ export const WatchView: React.FC<WatchViewProps> = ({
                 </button>
               )}
 
-              {nextEp && (
+              {nextEp && activeRouteSeason && (
                 <button
                   type="button"
-                  onClick={() => onSelectEpisode(item, nextEp.episodeNumber)}
+                  onClick={() =>
+                    onSelectEpisode(
+                      item,
+                      nextEp.episodeNumber,
+                      activeRouteSeason.seasonNumber
+                    )
+                  }
                   className="flex items-center gap-1 px-3 py-1.5 rounded-xl bg-gradient-to-r from-[#b91c1c] to-[#881337] hover:from-[#dc2626] hover:to-[#9F1239] text-white text-xs font-bold shadow-sm transition-all cursor-pointer"
                 >
                   <span>الحلقة التالية</span>
                   <ChevronLeft className="w-3.5 h-3.5" />
                 </button>
               )}
+
+              <button
+                type="button"
+                onClick={() => setPopupShield((v) => !v)}
+                className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl border text-xs font-bold transition-colors cursor-pointer ${
+                  popupShield
+                    ? 'bg-emerald-950/60 border-emerald-700/70 text-emerald-300'
+                    : 'bg-[#161620] border-zinc-700 text-zinc-400 hover:text-white'
+                }`}
+                title="منع النوافذ المنبثقة وإعلانات التحويل داخل المشغل"
+              >
+                <ShieldCheck className="w-3.5 h-3.5" />
+                <span className="hidden sm:inline">
+                  {popupShield ? 'حماية النوافذ مفعلة' : 'حماية النوافذ متوقفة'}
+                </span>
+              </button>
 
               <button
                 type="button"
@@ -340,7 +421,7 @@ export const WatchView: React.FC<WatchViewProps> = ({
                       : 'bg-[#161620] border-zinc-700 text-zinc-300 hover:text-white hover:border-[#9F1239]'
                   }`}
                 >
-                  {`سيرفر ${idx + 1}`}
+                  {srv.name || `سيرفر ${idx + 1}`}
                 </button>
               );
             })}
@@ -403,9 +484,17 @@ export const WatchView: React.FC<WatchViewProps> = ({
             </div>
           ) : activeServer.type === 'embed' && activeServer.url ? (
             <iframe
+              key={activeServer.url}
               src={activeServer.url}
               title={item.title}
               allowFullScreen
+              referrerPolicy="no-referrer"
+              allow="autoplay; fullscreen; picture-in-picture; encrypted-media"
+              sandbox={
+                popupShield && !activeServer.url.includes('vidmoly')
+                  ? 'allow-scripts allow-same-origin allow-presentation allow-forms'
+                  : undefined
+              }
               className="w-full h-full border-0 bg-black"
             />
           ) : activeServer.type === 'video' && activeServer.url ? (
@@ -589,13 +678,21 @@ export const WatchView: React.FC<WatchViewProps> = ({
           </div>
 
           <div className="grid grid-cols-3 sm:grid-cols-5 md:grid-cols-7 lg:grid-cols-8 gap-2.5">
-            {allEpisodesSorted.map((ep) => {
-              const isCurrent = activeEpisode?.id === ep.id;
+            {gridEpisodesSorted.map((ep) => {
+              const isCurrent =
+                activeEpisode?.episodeNumber === ep.episodeNumber &&
+                activeRouteSeason?.seasonNumber === currentSeason?.seasonNumber;
               return (
                 <button
                   key={ep.id}
                   type="button"
-                  onClick={() => onSelectEpisode(item, ep.episodeNumber)}
+                  onClick={() =>
+                    onSelectEpisode(
+                      item,
+                      ep.episodeNumber,
+                      currentSeason?.seasonNumber
+                    )
+                  }
                   className={`py-2.5 px-3 rounded-xl text-xs font-bold border transition-all cursor-pointer tabular-nums ${
                     isCurrent
                       ? 'bg-gradient-to-r from-[#b91c1c] to-[#881337] border-rose-400/70 text-white shadow-md'
@@ -613,7 +710,7 @@ export const WatchView: React.FC<WatchViewProps> = ({
       {/* Media Details Panel */}
       <section className="bg-[#0e0e14] border border-zinc-800/80 rounded-2xl p-5 sm:p-7 grid grid-cols-1 md:grid-cols-[200px_1fr] gap-6 items-start">
         <div className="aspect-[2/3] w-44 sm:w-48 mx-auto md:w-full rounded-xl overflow-hidden border border-zinc-800">
-          <PosterArtwork item={item} alt={item.title} />
+          <PosterArtwork item={item} alt={item.title} eager />
         </div>
 
         <div className="space-y-4">

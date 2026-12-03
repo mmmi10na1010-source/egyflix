@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Film } from 'lucide-react';
 import { MediaItem } from '../types/media';
 
@@ -6,26 +6,42 @@ interface PosterArtworkProps {
   item: MediaItem;
   className?: string;
   alt?: string;
+  eager?: boolean;
 }
 
 export const PosterArtwork: React.FC<PosterArtworkProps> = ({
   item,
   className = '',
   alt,
+  eager = false,
 }) => {
   const [imgError, setImgError] = useState(false);
+  const [loaded, setLoaded] = useState(false);
+
+  useEffect(() => {
+    setImgError(false);
+    setLoaded(false);
+  }, [item.posterUrl]);
 
   if (item.posterUrl && !imgError) {
     return (
-      <img
-        src={item.posterUrl}
-        alt={alt || item.title}
-        loading="lazy"
-        decoding="async"
-        referrerPolicy="no-referrer"
-        onError={() => setImgError(true)}
-        className={`w-full h-full object-cover object-[center_18%] ${className}`}
-      />
+      <div className="relative w-full h-full bg-[#12121a] overflow-hidden">
+        {!loaded && (
+          <div className="absolute inset-0 bg-gradient-to-br from-[#1a1a25] via-[#12121a] to-[#0b0b10] animate-pulse" />
+        )}
+        <img
+          src={item.posterUrl}
+          alt={alt || item.title}
+          loading={eager ? 'eager' : 'lazy'}
+          decoding="async"
+          referrerPolicy="no-referrer"
+          onLoad={() => setLoaded(true)}
+          onError={() => setImgError(true)}
+          className={`w-full h-full object-cover object-[center_14%] transition-opacity duration-300 ${
+            loaded ? 'opacity-100' : 'opacity-0'
+          } ${className}`}
+        />
+      </div>
     );
   }
 
@@ -38,7 +54,6 @@ export const PosterArtwork: React.FC<PosterArtworkProps> = ({
         background: `radial-gradient(circle at 50% 24%, ${accent}44 0%, ${bgFrom} 48%, ${bgTo} 100%)`,
       }}
     >
-      {/* Subtle theatrical SVG motif */}
       <svg
         viewBox="0 0 240 360"
         aria-hidden="true"
@@ -89,13 +104,11 @@ export const PosterArtwork: React.FC<PosterArtworkProps> = ({
         )}
       </svg>
 
-      {/* Top subtle theatrical marker */}
       <div className="relative z-10 flex items-center justify-between text-[10px] font-bold text-zinc-300/80">
         <span className="font-mono">{item.year}</span>
         <Film className="w-3.5 h-3.5 text-rose-300/70" />
       </div>
 
-      {/* Bottom theatrical title composition */}
       <div className="relative z-10 space-y-1 text-center my-auto px-1">
         <p className="text-[10px] tracking-widest uppercase font-egyflix-logo text-rose-300/80 line-clamp-1">
           {item.originalTitle}

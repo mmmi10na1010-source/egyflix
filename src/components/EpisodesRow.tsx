@@ -5,7 +5,7 @@ import { PosterArtwork } from './PosterArtwork';
 
 interface EpisodesRowProps {
   items: MediaItem[];
-  onPlayEpisode: (item: MediaItem, episodeNumber: number) => void;
+  onPlayEpisode: (item: MediaItem, episodeNumber: number, seasonNumber?: number) => void;
   onOpenDetails: (item: MediaItem) => void;
 }
 
@@ -17,17 +17,25 @@ export const EpisodesRow: React.FC<EpisodesRowProps> = ({
   const scrollRef = useRef<HTMLDivElement>(null);
 
   const latestEpisodes = useMemo(() => {
-    const list: { item: MediaItem; episodeNumber: number }[] = [];
+    const list: { item: MediaItem; seasonNumber: number; episodeNumber: number }[] = [];
     items.forEach((item) => {
       if (item.type === 'series' && item.seasons && item.seasons.length > 0) {
-        const allEps = item.seasons.flatMap((s) => s.episodes);
-        const sorted = [...allEps].sort((a, b) => b.episodeNumber - a.episodeNumber);
+        const latestSeason = [...item.seasons].sort(
+          (a, b) => b.seasonNumber - a.seasonNumber
+        )[0];
+        const sorted = [...latestSeason.episodes].sort(
+          (a, b) => b.episodeNumber - a.episodeNumber
+        );
         sorted.slice(0, 2).forEach((ep) => {
-          list.push({ item, episodeNumber: ep.episodeNumber });
+          list.push({
+            item,
+            seasonNumber: latestSeason.seasonNumber,
+            episodeNumber: ep.episodeNumber,
+          });
         });
       }
     });
-    return list.slice(0, 14);
+    return list.slice(0, 16);
   }, [items]);
 
   const scrollByDir = (dir: 'left' | 'right') => {
@@ -52,7 +60,7 @@ export const EpisodesRow: React.FC<EpisodesRowProps> = ({
               أحدث الحلقات المضافة اليوم
             </h2>
             <p className="text-xs text-zinc-400 mt-0.5">
-              تصفح وشاهد أحدث حلقات المسلسلات المترجمة فور صدورها بجودة 1080p FHD
+              تصفح وشاهد أحدث حلقات المسلسلات الأجنبية المترجمة فور صدورها بجودة 1080p FHD و 4K
             </p>
           </div>
         </div>
@@ -81,27 +89,26 @@ export const EpisodesRow: React.FC<EpisodesRowProps> = ({
         ref={scrollRef}
         className="flex gap-3.5 overflow-x-auto px-4 md:px-8 pb-3 pt-1 no-scrollbar scroll-smooth"
       >
-        {latestEpisodes.map(({ item, episodeNumber }) => (
+        {latestEpisodes.map(({ item, seasonNumber, episodeNumber }) => (
           <div
-            key={`${item.id}-ep-${episodeNumber}`}
+            key={`${item.id}-s${seasonNumber}-ep-${episodeNumber}`}
             className="flex-none w-36 sm:w-44 md:w-48 group/card flex flex-col rounded-2xl overflow-hidden bg-[#101016] border border-zinc-800/90 hover:border-[#9B111E]/90 transition-all duration-300 hover:shadow-xl hover:-translate-y-0.5"
           >
             <div
-              onClick={() => onPlayEpisode(item, episodeNumber)}
+              onClick={() => onPlayEpisode(item, episodeNumber, seasonNumber)}
               className="relative aspect-[2/3] w-full overflow-hidden cursor-pointer bg-[#12121a]"
             >
               <PosterArtwork
                 item={item}
-                alt={`مسلسل ${item.title} الحلقة ${episodeNumber}`}
+                alt={`مسلسل ${item.title} الموسم ${seasonNumber} الحلقة ${episodeNumber}`}
                 className="transform group-hover/card:scale-105 transition-transform duration-500 ease-out"
               />
               <div className="absolute inset-x-0 top-0 h-16 bg-gradient-to-b from-[#060608]/80 to-transparent pointer-events-none" />
               <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#101016] via-[#101016]/80 to-transparent pointer-events-none" />
 
-              {/* Signature Split Episode Number Badge from B3 */}
               <div className="absolute top-2.5 right-2.5 z-10 flex items-center shadow-md rounded-md overflow-hidden border border-[#881337]">
                 <span className="bg-[#881337] text-white text-[10px] font-black px-1.5 py-0.5">
-                  الحلقة
+                  {(item.seasons?.length || 0) > 1 ? `م${seasonNumber} · ح` : 'الحلقة'}
                 </span>
                 <span className="bg-white text-[#881337] text-xs font-black font-mono tabular-nums px-1.5 py-0.5">
                   {episodeNumber}
@@ -124,7 +131,9 @@ export const EpisodesRow: React.FC<EpisodesRowProps> = ({
               </h3>
               <div className="flex items-center justify-between text-[11px] text-zinc-400 mt-1">
                 <span className="text-rose-300 font-semibold">
-                  الحلقة {episodeNumber}
+                  {(item.seasons?.length || 0) > 1
+                    ? `م${seasonNumber} — الحلقة ${episodeNumber}`
+                    : `الحلقة ${episodeNumber}`}
                 </span>
                 <span className="font-mono text-[10px] text-zinc-500">
                   {item.quality}

@@ -53,6 +53,7 @@ export interface MediaItem {
   categoryId: CategoryId;
   title: string;
   originalTitle: string;
+  keywords?: string[];
   year: number;
   rating: number;
   quality: string;

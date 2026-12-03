@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Bookmark, Film } from 'lucide-react';
 import { AdminModal } from './components/AdminModal';
 import { CategoryRow } from './components/CategoryRow';
@@ -14,16 +14,99 @@ import { TrendingRow } from './components/TrendingRow';
 import { WatchView } from './components/WatchView';
 import { CATEGORIES, INITIAL_CATALOG } from './data/catalog';
 import { MediaItem, NavTab } from './types/media';
+import { buildWatchPath, updateSeoMetadata } from './utils/seo';
 
-const STORAGE_CATALOG_KEY = 'egyflix_b4_catalog_v2';
+const STORAGE_CATALOG_KEY = 'egyflix_b4_catalog_v3';
 const STORAGE_MYLIST_KEY = 'egyflix_b4_mylist_v1';
+
+const VALID_TABS: NavTab[] = [
+  'home',
+  'action',
+  'drama',
+  'scifi',
+  'movies',
+  'series',
+  'mylist',
+];
 
 interface ViewRoute {
   mode: 'home' | 'watch';
   tab: NavTab;
   itemId: string | null;
+  seasonNumber: number | null;
   episodeNumber: number | null;
   autoplay: boolean;
+}
+
+function normalizeSearchText(str: string): string {
+  return str
+    .toLowerCase()
+    .replace(/[\u064B-\u065F\u0670]/g, '')
+    .replace(/[أإآ]/g, 'ا')
+    .replace(/ة/g, 'ه')
+    .replace(/ى/g, 'ي')
+    .replace(/[^\p{L}\p{N}\s]/gu, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function parseRouteFromLocation(): { route: ViewRoute; search: string } {
+  if (typeof window === 'undefined') {
+    return {
+      route: {
+        mode: 'home',
+        tab: 'home',
+        itemId: null,
+        seasonNumber: null,
+        episodeNumber: null,
+        autoplay: false,
+      },
+      search: '',
+    };
+  }
+
+  const pathname = window.location.pathname || '/';
+  const params = new URLSearchParams(window.location.search);
+  const search = params.get('search') || '';
+  const tabParam = params.get('tab') as NavTab | null;
+  const tab: NavTab =
+    tabParam && VALID_TABS.includes(tabParam) ? tabParam : 'home';
+
+  const watchMatch = pathname.match(
+    /^\/watch\/([^/]+)(?:\/(?:(play)|s\/(\d+)\/ep\/(\d+)|ep\/(\d+)))?\/?$/
+  );
+
+  if (watchMatch) {
+    const itemId = decodeURIComponent(watchMatch[1]);
+    const isPlay = Boolean(watchMatch[2]);
+    const seasonNum = watchMatch[3] ? Number(watchMatch[3]) : null;
+    const epNumStr = watchMatch[4] || watchMatch[5];
+    const epNum = epNumStr ? Number(epNumStr) : null;
+
+    return {
+      route: {
+        mode: 'watch',
+        tab: 'home',
+        itemId,
+        seasonNumber: seasonNum,
+        episodeNumber: epNum,
+        autoplay: isPlay || epNum !== null,
+      },
+      search: '',
+    };
+  }
+
+  return {
+    route: {
+      mode: 'home',
+      tab,
+      itemId: null,
+      seasonNumber: null,
+      episodeNumber: null,
+      autoplay: false,
+    },
+    search,
+  };
 }
 
 export default function App() {
@@ -57,17 +140,22 @@ export default function App() {
     () => sessionStorage.getItem('egyflix_b4_admin') === 'true'
   );
 
-  const [route, setRoute] = useState<ViewRoute>({
-    mode: 'home',
-    tab: 'home',
-    itemId: null,
-    episodeNumber: null,
-    autoplay: false,
-  });
-
-  const [searchQuery, setSearchQuery] = useState('');
+  const initialParsed = useMemo(() => parseRouteFromLocation(), []);
+  const [route, setRoute] = useState<ViewRoute>(initialParsed.route);
+  const [searchQuery, setSearchQuery] = useState(initialParsed.search);
   const [adminOpen, setAdminOpen] = useState(false);
   const [splashOpen, setSplashOpen] = useState(false);
+
+  useEffect(() => {
+    const onPopState = () => {
+      const next = parseRouteFromLocation();
+      setRoute(next.route);
+      setSearchQuery(next.search);
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    };
+    window.addEventListener('popstate', onPopState);
+    return () => window.removeEventListener('popstate', onPopState);
+  }, []);
 
   useEffect(() => {
     try {
@@ -85,20 +173,33 @@ export default function App() {
     }
   }, [myList]);
 
-  const isSavedInList = (id: string) => myList.includes(id);
+  const isSavedInList = useCallback(
+    (id: string) => myList.includes(id),
+    [myList]
+  );
 
-  const toggleMyList = (id: string) => {
+  const toggleMyList = useCallback((id: string) => {
     setMyList((prev) =>
       prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id]
     );
-  };
+  }, []);
 
-  const incrementViews = (id: string) => {
+  const incrementViews = useCallback((id: string) => {
     setItems((prev) =>
       prev.map((item) =>
         item.id === id ? { ...item, views: (item.views || 0) + 1 } : item
       )
     );
+  }, []);
+
+  const pushUrl = (url: string, replace = false) => {
+    if (typeof window === 'undefined') return;
+    if (window.location.pathname + window.location.search === url) return;
+    if (replace) {
+      window.history.replaceState(null, '', url);
+    } else {
+      window.history.pushState(null, '', url);
+    }
   };
 
   const navigateTab = (tab: NavTab) => {
@@ -107,27 +208,46 @@ export default function App() {
       mode: 'home',
       tab,
       itemId: null,
+      seasonNumber: null,
       episodeNumber: null,
       autoplay: false,
     });
+    pushUrl(tab === 'home' ? '/' : `/?tab=${tab}`);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   const openWatch = (
     item: MediaItem,
     autoplay = false,
-    episodeNum: number | null = null
+    episodeNum: number | null = null,
+    seasonNum: number | null = null
   ) => {
-    let ep = episodeNum;
-    if (ep === null && autoplay && item.type === 'series') {
-      const firstEp = item.seasons?.[0]?.episodes?.[0]?.episodeNumber;
-      ep = typeof firstEp === 'number' ? firstEp : 1;
+    let resolvedSeason = seasonNum;
+    let resolvedEp = episodeNum;
+
+    if (item.type === 'series') {
+      const targetSeason =
+        (typeof resolvedSeason === 'number'
+          ? item.seasons?.find((s) => s.seasonNumber === resolvedSeason)
+          : undefined) || item.seasons?.[0];
+      if (targetSeason) {
+        resolvedSeason = targetSeason.seasonNumber;
+        if (resolvedEp === null && autoplay) {
+          const firstEp = targetSeason.episodes?.[0]?.episodeNumber;
+          resolvedEp = typeof firstEp === 'number' ? firstEp : 1;
+        }
+      }
     }
+
+    const nextPath = buildWatchPath(item, autoplay, resolvedSeason, resolvedEp);
+    pushUrl(nextPath);
+
     setRoute((prev) => ({
       ...prev,
       mode: 'watch',
       itemId: item.id,
-      episodeNumber: ep,
+      seasonNumber: resolvedSeason,
+      episodeNumber: resolvedEp,
       autoplay,
     }));
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -141,19 +261,55 @@ export default function App() {
     [route.mode, route.itemId, items]
   );
 
+  useEffect(() => {
+    updateSeoMetadata({
+      mode: route.mode,
+      tab: route.tab,
+      searchQuery,
+      item: activeWatchItem,
+      seasonNumber: route.seasonNumber,
+      episodeNumber: route.episodeNumber,
+      autoplay: route.autoplay,
+    });
+  }, [
+    route.mode,
+    route.tab,
+    route.seasonNumber,
+    route.episodeNumber,
+    route.autoplay,
+    searchQuery,
+    activeWatchItem,
+  ]);
+
   const filteredItems = useMemo(() => {
     let list = [...items];
 
     if (searchQuery.trim()) {
-      const q = searchQuery.trim().toLowerCase();
-      list = list.filter(
-        (i) =>
-          i.title.toLowerCase().includes(q) ||
-          i.originalTitle.toLowerCase().includes(q) ||
-          i.genres.some((g) => g.toLowerCase().includes(q)) ||
-          i.cast.some((c) => c.toLowerCase().includes(q)) ||
-          String(i.year).includes(q)
-      );
+      const rawQ = searchQuery.trim().toLowerCase();
+      const normQ = normalizeSearchText(searchQuery);
+      const tokens = normQ.split(' ').filter(Boolean);
+
+      list = list.filter((i) => {
+        const haystack = normalizeSearchText(
+          [
+            i.title,
+            i.originalTitle,
+            ...(i.keywords || []),
+            ...i.genres,
+            ...i.cast,
+            i.synopsis,
+            String(i.year),
+          ].join(' ')
+        );
+        if (haystack.includes(normQ)) return true;
+        if (
+          i.title.toLowerCase().includes(rawQ) ||
+          i.originalTitle.toLowerCase().includes(rawQ)
+        ) {
+          return true;
+        }
+        return tokens.length > 0 && tokens.every((t) => haystack.includes(t));
+      });
     } else if (route.tab === 'action') {
       list = list.filter((i) => i.categoryId === 'foreign_action');
     } else if (route.tab === 'drama') {
@@ -196,18 +352,32 @@ export default function App() {
     setIsAdmin(false);
   };
 
+  const handleSearchChange = (q: string) => {
+    setSearchQuery(q);
+    if (route.mode === 'watch' && q.trim()) {
+      setRoute((prev) => ({
+        ...prev,
+        mode: 'home',
+        itemId: null,
+        seasonNumber: null,
+        episodeNumber: null,
+        autoplay: false,
+      }));
+    }
+    if (q.trim()) {
+      pushUrl(`/?search=${encodeURIComponent(q.trim())}`, true);
+    } else if (route.mode === 'home') {
+      pushUrl(route.tab === 'home' ? '/' : `/?tab=${route.tab}`, true);
+    }
+  };
+
   return (
     <div className="min-h-screen flex flex-col bg-[#060608] text-zinc-100">
       <Navbar
         activeTab={route.mode === 'home' ? route.tab : 'home'}
         onSelectTab={navigateTab}
         searchQuery={searchQuery}
-        onSearchChange={(q) => {
-          setSearchQuery(q);
-          if (route.mode === 'watch' && q.trim()) {
-            setRoute((prev) => ({ ...prev, mode: 'home' }));
-          }
-        }}
+        onSearchChange={handleSearchChange}
         myListCount={myList.length}
         isAdmin={isAdmin}
         onOpenAdmin={() => setAdminOpen(true)}
@@ -219,11 +389,14 @@ export default function App() {
           <WatchView
             item={activeWatchItem}
             allItems={items}
+            initialSeasonNumber={route.seasonNumber}
             initialEpisodeNumber={route.episodeNumber}
             autoplay={route.autoplay}
             onBackHome={() => navigateTab('home')}
             onSelectCategory={navigateTab}
-            onSelectEpisode={(item, epNum) => openWatch(item, true, epNum)}
+            onSelectEpisode={(item, epNum, seasonNum) =>
+              openWatch(item, true, epNum, seasonNum ?? null)
+            }
             onPlayItem={(item) => openWatch(item, true)}
             onOpenDetails={(item) => openWatch(item, false)}
             onIncrementViews={incrementViews}
@@ -267,7 +440,7 @@ export default function App() {
                 ) : (
                   <>
                     <Film className="w-12 h-12 text-zinc-600 mx-auto" />
-                    <p className="text-base">لا توجد أعمال في هذا التصنيف حالياً.</p>
+                    <p className="text-base">لا توجد أعمال مطابقة لبحثك حالياً.</p>
                   </>
                 )}
               </div>
@@ -328,7 +501,9 @@ export default function App() {
 
                 <EpisodesRow
                   items={items}
-                  onPlayEpisode={(item, epNum) => openWatch(item, true, epNum)}
+                  onPlayEpisode={(item, epNum, seasonNum) =>
+                    openWatch(item, true, epNum, seasonNum ?? null)
+                  }
                   onOpenDetails={(item) => openWatch(item, false)}
                 />
 
