@@ -696,6 +696,641 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "updatedAt": "2026-12-03"
   },
   {
+    "id": "ballerina-2025",
+    "type": "movie",
+    "categoryId": "foreign_action",
+    "title": "باليرينا: من عالم جون ويك (Ballerina)",
+    "originalTitle": "From the World of John Wick: Ballerina",
+    "keywords": [
+      "باليرينا",
+      "بلارينا",
+      "جون ويك",
+      "Ballerina",
+      "John Wick",
+      "Ana de Armas"
+    ],
+    "year": 2025,
+    "rating": 7.6,
+    "quality": "4K UHD",
+    "duration": "2س 05د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أكشن",
+      "إثارة",
+      "جريمة"
+    ],
+    "synopsis": "إيف ماكارو، راقصة باليه وقاتلة مأجورة تدرّبت في تقاليد منظمة روسكا روما، تنطلق في رحلة انتقام دموية في عالم جون ويك السري بعد مقتل والدها.",
+    "cast": [
+      "آنا دي أرماس",
+      "كيانو ريفز",
+      "إيان ماكشين",
+      "نورمان ريدوس"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/59e026f60-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/59e026f60-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": true,
+    "isExclusive": true,
+    "views": 341200,
+    "servers": [
+      {
+        "id": "ballerina-2025-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-vwcy424gmso0.html",
+        "type": "embed"
+      },
+      {
+        "id": "ballerina-2025-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-rxzdkrn17pz7.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "mobland",
+    "type": "series",
+    "categoryId": "foreign_action",
+    "title": "أرض العصابات (MobLand)",
+    "originalTitle": "MobLand",
+    "keywords": [
+      "موب لاند",
+      "توم هاردي",
+      "بيرس بروسنان",
+      "MobLand"
+    ],
+    "year": 2025,
+    "rating": 8.4,
+    "quality": "1080p FHD",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "جريمة",
+      "دراما",
+      "أكشن"
+    ],
+    "synopsis": "صراع دموي على النفوذ والسلطة بين عائلتين إجراميتين في لندن حيث يتولى الوسيط هاري دا سوزا حل أخطر الأزمات بأي ثمن.",
+    "cast": [
+      "توم هاردي",
+      "بيرس بروسنان",
+      "هيلين ميرين"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/1dd7d5284-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/1dd7d5284-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": true,
+    "isExclusive": true,
+    "views": 322000,
+    "seasons": [
+      {
+        "id": "mobland-s1",
+        "seasonNumber": 1,
+        "title": "الموسم الأول",
+        "episodes": [
+          {
+            "id": "mobland-s1-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 1 من الموسم الأول من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "mobland-s1-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-6foacqbi3ouh.html",
+                "type": "embed"
+              },
+              {
+                "id": "mobland-s1-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-03r3k4tpwj8y.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "mobland-s1-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 2 من الموسم الأول من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "mobland-s1-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-zbfe2ahr3b3c.html",
+                "type": "embed"
+              },
+              {
+                "id": "mobland-s1-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-syn8h8dre0xr.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "mobland-s1-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 3 من الموسم الأول من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "mobland-s1-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-euytvrkgandm.html",
+                "type": "embed"
+              },
+              {
+                "id": "mobland-s1-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-gd7u9n9tq0wj.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "mobland-s1-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 4 من الموسم الأول من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "mobland-s1-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-2y2uk4hvn17w.html",
+                "type": "embed"
+              },
+              {
+                "id": "mobland-s1-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-y8709krt1m82.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "mobland-s1-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 5 من الموسم الأول من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "mobland-s1-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-228li6y4l50a.html",
+                "type": "embed"
+              },
+              {
+                "id": "mobland-s1-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-wgu2jgocrs89.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "mobland-s1-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 6 من الموسم الأول من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "mobland-s1-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-mn9kt6b39u0k.html",
+                "type": "embed"
+              },
+              {
+                "id": "mobland-s1-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://filemoon.sx/e/kfgm8z92cdxn",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "mobland-s1-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 7 من الموسم الأول من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "mobland-s1-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-hclyo4m2js67.html",
+                "type": "embed"
+              },
+              {
+                "id": "mobland-s1-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-5fbsyfs72hyg.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "mobland-s1-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 8 من الموسم الأول من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "mobland-s1-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-ocmqej1gw8z2.html",
+                "type": "embed"
+              },
+              {
+                "id": "mobland-s1-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-ekcyk9z5mq26.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "mobland-s1-ep-9",
+            "episodeNumber": 9,
+            "title": "الحلقة 9",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 9 من الموسم الأول من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "mobland-s1-e9-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-ypg1mibs57dh.html",
+                "type": "embed"
+              },
+              {
+                "id": "mobland-s1-e9-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-kf1dom19yosp.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "mobland-s1-ep-10",
+            "episodeNumber": 10,
+            "title": "الحلقة 10",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 10 من الموسم الأول من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "mobland-s1-e10-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-noya0dqldf3w.html",
+                "type": "embed"
+              },
+              {
+                "id": "mobland-s1-e10-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-uhxc0zniljqi.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mobland-s2",
+        "seasonNumber": 2,
+        "title": "الموسم الثاني",
+        "episodes": [
+          {
+            "id": "mobland-s2-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 1 من الموسم الثاني من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "mobland-s2-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-egh4tnamy4ff.html",
+                "type": "embed"
+              },
+              {
+                "id": "mobland-s2-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-rqzi9o41kmcs.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "mobland-s2-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 2 من الموسم الثاني من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "mobland-s2-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-h2jrwxd0f0uu.html",
+                "type": "embed"
+              },
+              {
+                "id": "mobland-s2-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-h8z25yfp6epq.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "mobland-s2-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 3 من الموسم الثاني من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "mobland-s2-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-m6de46cpblqb.html",
+                "type": "embed"
+              },
+              {
+                "id": "mobland-s2-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-qxw60mxvm5h8.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "mobland-s2-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 4 من الموسم الثاني من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "mobland-s2-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-ha7mp387im1u.html",
+                "type": "embed"
+              },
+              {
+                "id": "mobland-s2-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-yh8vmr7ryv2h.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "mobland-s2-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 5 من الموسم الثاني من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "mobland-s2-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-xhn8wy9t1q60.html",
+                "type": "embed"
+              },
+              {
+                "id": "mobland-s2-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-m3fvkr7ydp73.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "mobland-s2-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 6 من الموسم الثاني من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "mobland-s2-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-2j5o001hcesy.html",
+                "type": "embed"
+              },
+              {
+                "id": "mobland-s2-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-qspqkq1dfaqd.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "mobland-s2-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 7 من الموسم الثاني من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "mobland-s2-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-1e98850eljju.html",
+                "type": "embed"
+              },
+              {
+                "id": "mobland-s2-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-5ra2kygad8ot.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "mobland-s2-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 8 من الموسم الثاني من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "mobland-s2-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-u0ud4uw62zvl.html",
+                "type": "embed"
+              },
+              {
+                "id": "mobland-s2-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-zr6a3rs6z3sx.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "mobland-s2-ep-9",
+            "episodeNumber": 9,
+            "title": "الحلقة 9",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 9 من الموسم الثاني من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "mobland-s2-e9-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-befl23g20fy3.html",
+                "type": "embed"
+              },
+              {
+                "id": "mobland-s2-e9-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-xmv102sllqmg.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "mobland-s2-ep-10",
+            "episodeNumber": 10,
+            "title": "الحلقة 10",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 10 من الموسم الثاني من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "mobland-s2-e10-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-6uiekscnd0a4.html",
+                "type": "embed"
+              },
+              {
+                "id": "mobland-s2-e10-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-0kf6vtljuv7o.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "the-odyssey-2026",
+    "type": "movie",
+    "categoryId": "foreign_scifi",
+    "title": "الأوديسة (The Odyssey)",
+    "originalTitle": "The Odyssey",
+    "keywords": [
+      "الأوديسة",
+      "كريستوفر نولان",
+      "The Odyssey",
+      "Christopher Nolan"
+    ],
+    "year": 2026,
+    "rating": 8.6,
+    "quality": "4K UHD",
+    "duration": "2س 45د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "ملحمي",
+      "مغامرة",
+      "فانتازيا",
+      "أكشن"
+    ],
+    "synopsis": "ملحمة سينمائية ضخمة للمخرج كريستوفر نولان تروي رحلة أوديسيوس المحفوفة بالمخاطر للعودة إلى وطنه إيثاكا بعد حرب طروادة.",
+    "cast": [
+      "مات ديمون",
+      "توم هولاند",
+      "آن هاثاواي",
+      "زندايا"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/a245f24f3-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/a245f24f3-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#091826",
+      "bgTo": "#09090d",
+      "accent": "#0ea5e9",
+      "motif": "cyber"
+    },
+    "isFeatured": true,
+    "isExclusive": true,
+    "views": 355400,
+    "servers": [
+      {
+        "id": "the-odyssey-2026-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://ok.ru/videoembed/16517814684277",
+        "type": "embed"
+      },
+      {
+        "id": "the-odyssey-2026-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vipserver.liiivideo.com/embed-3shyv988dgtt.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
     "id": "dune-part-two",
     "type": "movie",
     "categoryId": "foreign_movies",
@@ -1316,6 +1951,8714 @@ export const INITIAL_CATALOG: MediaItem[] = [
                 "name": "سيرفر 2 (مباشر)",
                 "quality": "4K UHD",
                 "url": "https://filemoon.sx/e/bh7wfl00ckk0",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "zootopia-2-2025",
+    "type": "movie",
+    "categoryId": "foreign_movies",
+    "title": "زوتوبيا 2 (Zootopia 2)",
+    "originalTitle": "Zootopia 2",
+    "keywords": [
+      "زوتوبيا 2",
+      "زوتوبيا",
+      "كرتون",
+      "Zootopia 2",
+      "ديزني"
+    ],
+    "year": 2025,
+    "rating": 8.0,
+    "quality": "4K UHD",
+    "duration": "1س 48د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أنيميشن",
+      "كرتون",
+      "كوميديا",
+      "مغامرة"
+    ],
+    "synopsis": "تعود المحققة جودي هوبس والثعلب نيك وايلد في قضية غامضة جديدة تقلب مدينة الحيوانات زوتوبيا رأساً على عقب.",
+    "cast": [
+      "جينيفر غودوين",
+      "جيسون بيتمان",
+      "كي هوي كوان"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/ff51f15a0-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/ff51f15a0-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1c0f0a",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": true,
+    "isExclusive": true,
+    "views": 341200,
+    "servers": [
+      {
+        "id": "zootopia-2-2025-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-b0yfq0qgy408.html",
+        "type": "embed"
+      },
+      {
+        "id": "zootopia-2-2025-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-nrhto6bwyepo.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "a-working-man-2025",
+    "type": "movie",
+    "categoryId": "foreign_action",
+    "title": "رجل عامل (A Working Man)",
+    "originalTitle": "A Working Man",
+    "keywords": [
+      "رجل عامل",
+      "جيسون ستاثام",
+      "A Working Man",
+      "Jason Statham"
+    ],
+    "year": 2025,
+    "rating": 7.2,
+    "quality": "4K UHD",
+    "duration": "1س 56د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أكشن",
+      "إثارة",
+      "جريمة"
+    ],
+    "synopsis": "يترك ليفون كيد ماضيه في العمليات العسكرية الخاصة ليعمل في البناء، لكنه يعود لاستخدام مهاراته القتالية لإنقاذ ابنة رئيسه من شبكة خطف خطيرة.",
+    "cast": [
+      "جيسون ستاثام",
+      "ديفيد هاربر",
+      "مايكل بينيا",
+      "جيسون فليمينغ"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/d882ba130-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/d882ba130-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": true,
+    "views": 341200,
+    "servers": [
+      {
+        "id": "a-working-man-2025-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-8abdz5gdb1ch.html",
+        "type": "embed"
+      },
+      {
+        "id": "a-working-man-2025-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://filemoon.sx/e/d08yoc3l88t4",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "the-day-of-the-jackal",
+    "type": "series",
+    "categoryId": "foreign_action",
+    "title": "يوم ابن آوى (The Day of the Jackal)",
+    "originalTitle": "The Day of the Jackal",
+    "keywords": [
+      "يوم ابن آوى",
+      "ذا جاكال",
+      "إيدي ريدماين",
+      "Day of the Jackal"
+    ],
+    "year": 2024,
+    "rating": 8.2,
+    "quality": "1080p FHD",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "إثارة",
+      "أكشن",
+      "غموض",
+      "جريمة"
+    ],
+    "synopsis": "قاتل مأجور بارع ومتخفٍ ينفذ عمليات اغتيال مستحيلة مقابل مبالغ طائلة بينما تطارده ضابطة استخبارات بريطانية عنيدة عبر أوروبا.",
+    "cast": [
+      "إيدي ريدماين",
+      "لاشانا لينش",
+      "أورسولا كوربيرو"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/dfef159fb-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/dfef159fb-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 281000,
+    "seasons": [
+      {
+        "id": "the-day-of-the-jackal-s1",
+        "seasonNumber": 1,
+        "title": "الموسم الأول",
+        "episodes": [
+          {
+            "id": "the-day-of-the-jackal-s1-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 1 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "the-day-of-the-jackal-s1-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-5v8c1m7kum6i.html",
+                "type": "embed"
+              },
+              {
+                "id": "the-day-of-the-jackal-s1-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-wwx0hia48yjm.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "the-day-of-the-jackal-s1-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 2 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "the-day-of-the-jackal-s1-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-7218ufysx31j.html",
+                "type": "embed"
+              },
+              {
+                "id": "the-day-of-the-jackal-s1-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-rdwycbp8xg4a.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "the-day-of-the-jackal-s1-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 3 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "the-day-of-the-jackal-s1-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-iudi77yvy5bn.html",
+                "type": "embed"
+              },
+              {
+                "id": "the-day-of-the-jackal-s1-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-z2j7la9p1kwn.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "the-day-of-the-jackal-s1-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 4 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "the-day-of-the-jackal-s1-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-07uiqu6331v9.html",
+                "type": "embed"
+              },
+              {
+                "id": "the-day-of-the-jackal-s1-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-wqx5dj23mp6v.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "the-day-of-the-jackal-s1-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 5 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "the-day-of-the-jackal-s1-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-ok7umnei96qv.html",
+                "type": "embed"
+              },
+              {
+                "id": "the-day-of-the-jackal-s1-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-wlazadh72ezm.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "the-day-of-the-jackal-s1-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 6 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "the-day-of-the-jackal-s1-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-myfjbsejh6mr.html",
+                "type": "embed"
+              },
+              {
+                "id": "the-day-of-the-jackal-s1-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-lwclnth3an5c.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "the-day-of-the-jackal-s1-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 7 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "the-day-of-the-jackal-s1-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-dcato9x72p6w.html",
+                "type": "embed"
+              },
+              {
+                "id": "the-day-of-the-jackal-s1-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-3x89o5dtfprm.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "the-day-of-the-jackal-s1-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 8 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "the-day-of-the-jackal-s1-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-3fxpp5q1z43b.html",
+                "type": "embed"
+              },
+              {
+                "id": "the-day-of-the-jackal-s1-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-b2b9kut0kev5.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "the-day-of-the-jackal-s1-ep-9",
+            "episodeNumber": 9,
+            "title": "الحلقة 9",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 9 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "the-day-of-the-jackal-s1-e9-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-q9vdcot29ygt.html",
+                "type": "embed"
+              },
+              {
+                "id": "the-day-of-the-jackal-s1-e9-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-kebagm03heqv.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "the-day-of-the-jackal-s1-ep-10",
+            "episodeNumber": 10,
+            "title": "الحلقة 10",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 10 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "the-day-of-the-jackal-s1-e10-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-cdiugax63npx.html",
+                "type": "embed"
+              },
+              {
+                "id": "the-day-of-the-jackal-s1-e10-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-t30594kle96c.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "the-amateur-2025",
+    "type": "movie",
+    "categoryId": "foreign_action",
+    "title": "الهاوي (The Amateur)",
+    "originalTitle": "The Amateur",
+    "keywords": [
+      "الهاوي",
+      "رامي مالك",
+      "The Amateur",
+      "Rami Malek"
+    ],
+    "year": 2025,
+    "rating": 7.3,
+    "quality": "4K UHD",
+    "duration": "2س 03د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "غموض",
+      "إثارة",
+      "أكشن",
+      "جاسوسية"
+    ],
+    "synopsis": "محلل شفرات عبقري في وكالة الاستخبارات الأمريكية تنقلب حياته بعد مقتل زوجته في هجوم إرهابي، فيقرر مطاردة المسؤولين بنفسه عبر أوروبا.",
+    "cast": [
+      "رامي مالك",
+      "لورانس فيشبورن",
+      "ريتشل بروسناهان",
+      "جون بيرنثال"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/a80c04550-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/a80c04550-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": true,
+    "views": 341200,
+    "servers": [
+      {
+        "id": "the-amateur-2025-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-ckfiko7j7l09.html",
+        "type": "embed"
+      },
+      {
+        "id": "the-amateur-2025-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-rkfglpdl59jw.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "silo",
+    "type": "series",
+    "categoryId": "foreign_scifi",
+    "title": "الصومعة (Silo)",
+    "originalTitle": "Silo",
+    "keywords": [
+      "سايلو",
+      "الصومعة",
+      "ريبيكا فيرغسون",
+      "Silo"
+    ],
+    "year": 2025,
+    "rating": 8.2,
+    "quality": "1080p FHD",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "خيال علمي",
+      "غموض",
+      "دراما"
+    ],
+    "synopsis": "في مستقبل بائس، يعيش عشرة آلاف شخص في صومعة عملاقة تحت الأرض تحكمها قوانين صارمة، حتى تبدأ مهندسة في كشف أسرار العالم الخارجي.",
+    "cast": [
+      "ريبيكا فيرغسون",
+      "تيم روبنز",
+      "كومون"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/6da35a3e6-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/6da35a3e6-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#091826",
+      "bgTo": "#09090d",
+      "accent": "#0ea5e9",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": true,
+    "views": 363000,
+    "seasons": [
+      {
+        "id": "silo-s1",
+        "seasonNumber": 1,
+        "title": "الموسم الأول",
+        "episodes": [
+          {
+            "id": "silo-s1-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 1 من الموسم الأول من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "silo-s1-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-lqnpzjegldqw.html",
+                "type": "embed"
+              },
+              {
+                "id": "silo-s1-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-lja9miznn4oe.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "silo-s1-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 2 من الموسم الأول من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "silo-s1-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-oylu55pp0cfm.html",
+                "type": "embed"
+              },
+              {
+                "id": "silo-s1-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-75azv2839m9k.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "silo-s1-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 3 من الموسم الأول من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "silo-s1-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-kiyy3wa7492i.html",
+                "type": "embed"
+              },
+              {
+                "id": "silo-s1-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-8jpszc5s9wik.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "silo-s1-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 4 من الموسم الأول من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "silo-s1-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-pgrtzi4llpbe.html",
+                "type": "embed"
+              },
+              {
+                "id": "silo-s1-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-3zbizkb1j346.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "silo-s1-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 5 من الموسم الأول من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "silo-s1-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-b0s1kk89i7ze.html",
+                "type": "embed"
+              },
+              {
+                "id": "silo-s1-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-gyddp4x0q0o2.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "silo-s1-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 6 من الموسم الأول من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "silo-s1-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-epl98rmlhezx.html",
+                "type": "embed"
+              },
+              {
+                "id": "silo-s1-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-spe04d3g4xpy.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "silo-s1-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 7 من الموسم الأول من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "silo-s1-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-w1ffjk4ddmaz.html",
+                "type": "embed"
+              },
+              {
+                "id": "silo-s1-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-f0z3m14fjh1x.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "silo-s1-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 8 من الموسم الأول من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "silo-s1-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-xzy3pf4o2z9s.html",
+                "type": "embed"
+              },
+              {
+                "id": "silo-s1-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-ebpesaacjsi2.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "silo-s1-ep-9",
+            "episodeNumber": 9,
+            "title": "الحلقة 9",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 9 من الموسم الأول من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "silo-s1-e9-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-9urvv8pt5pfq.html",
+                "type": "embed"
+              },
+              {
+                "id": "silo-s1-e9-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-11j3un0h9j4s.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "silo-s1-ep-10",
+            "episodeNumber": 10,
+            "title": "الحلقة 10",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 10 من الموسم الأول من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "silo-s1-e10-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-bbnv2q3or0il.html",
+                "type": "embed"
+              },
+              {
+                "id": "silo-s1-e10-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-e8djc3ngepif.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "silo-s2",
+        "seasonNumber": 2,
+        "title": "الموسم الثاني",
+        "episodes": [
+          {
+            "id": "silo-s2-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 1 من الموسم الثاني من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "silo-s2-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-3i853mtqi1u4.html",
+                "type": "embed"
+              },
+              {
+                "id": "silo-s2-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-5fpnj74vbtlh.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "silo-s2-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 2 من الموسم الثاني من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "silo-s2-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-ofo4ny421hmt.html",
+                "type": "embed"
+              },
+              {
+                "id": "silo-s2-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-5j540c7prf0j.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "silo-s2-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 3 من الموسم الثاني من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "silo-s2-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-ybhc8rotgyx8.html",
+                "type": "embed"
+              },
+              {
+                "id": "silo-s2-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-146ldhba95wm.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "silo-s2-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 4 من الموسم الثاني من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "silo-s2-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-4wbya5mnb5eq.html",
+                "type": "embed"
+              },
+              {
+                "id": "silo-s2-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-prrb48iu0ice.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "silo-s2-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 5 من الموسم الثاني من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "silo-s2-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-f1qldgucr80r.html",
+                "type": "embed"
+              },
+              {
+                "id": "silo-s2-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-lml1bwd2n3cg.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "silo-s2-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 6 من الموسم الثاني من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "silo-s2-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-zucv3556pffi.html",
+                "type": "embed"
+              },
+              {
+                "id": "silo-s2-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-27x3ber4cmbb.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "silo-s2-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 7 من الموسم الثاني من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "silo-s2-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-r1hbnjvocg13.html",
+                "type": "embed"
+              },
+              {
+                "id": "silo-s2-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-mdbs5pnqkozj.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "silo-s2-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 8 من الموسم الثاني من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "silo-s2-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-0ifqnsjr34ni.html",
+                "type": "embed"
+              },
+              {
+                "id": "silo-s2-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-qhw80ynhhhg4.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "silo-s2-ep-9",
+            "episodeNumber": 9,
+            "title": "الحلقة 9",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 9 من الموسم الثاني من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "silo-s2-e9-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-dqirpxlfp33m.html",
+                "type": "embed"
+              },
+              {
+                "id": "silo-s2-e9-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-o2uqu0uhu6n7.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "silo-s2-ep-10",
+            "episodeNumber": 10,
+            "title": "الحلقة 10",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 10 من الموسم الثاني من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "silo-s2-e10-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-3qrlknd6h760.html",
+                "type": "embed"
+              },
+              {
+                "id": "silo-s2-e10-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-uy9bl31d94qn.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "silo-s3",
+        "seasonNumber": 3,
+        "title": "الموسم الثالث",
+        "episodes": [
+          {
+            "id": "silo-s3-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 1 من الموسم الثالث من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "silo-s3-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-f8uimynbvi3v.html",
+                "type": "embed"
+              },
+              {
+                "id": "silo-s3-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-43mno59ydgn4.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "silo-s3-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 2 من الموسم الثالث من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "silo-s3-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-dcr6io6eqttm.html",
+                "type": "embed"
+              },
+              {
+                "id": "silo-s3-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-diw014zu1h6z.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "silo-s3-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 3 من الموسم الثالث من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "silo-s3-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-4bo0lsylyf6t.html",
+                "type": "embed"
+              },
+              {
+                "id": "silo-s3-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-ypcwuigf5yys.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "silo-s3-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 4 من الموسم الثالث من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "silo-s3-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-t2d0obvszxub.html",
+                "type": "embed"
+              },
+              {
+                "id": "silo-s3-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-8k22z4itgmz6.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "silo-s3-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 5 من الموسم الثالث من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "silo-s3-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-jnap3bam98k8.html",
+                "type": "embed"
+              },
+              {
+                "id": "silo-s3-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-3v4xahg000tv.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "silo-s3-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 6 من الموسم الثالث من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "silo-s3-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-lk0faudr722v.html",
+                "type": "embed"
+              },
+              {
+                "id": "silo-s3-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-i4chddnul1v8.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "silo-s3-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 7 من الموسم الثالث من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "silo-s3-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-6efykemkhcpl.html",
+                "type": "embed"
+              },
+              {
+                "id": "silo-s3-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-n8mp8j96eqjy.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "silo-s3-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 8 من الموسم الثالث من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "silo-s3-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-0sbflv7pna0g.html",
+                "type": "embed"
+              },
+              {
+                "id": "silo-s3-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-7zbat74yiyqz.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "silo-s3-ep-9",
+            "episodeNumber": 9,
+            "title": "الحلقة 9",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 9 من الموسم الثالث من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "silo-s3-e9-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-wope49ich0ab.html",
+                "type": "embed"
+              },
+              {
+                "id": "silo-s3-e9-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-9d2dunvdz6yr.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "silo-s3-ep-10",
+            "episodeNumber": 10,
+            "title": "الحلقة 10",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 10 من الموسم الثالث من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "silo-s3-e10-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-kenqkyuvshqs.html",
+                "type": "embed"
+              },
+              {
+                "id": "silo-s3-e10-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-o9yb8qer2yuj.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "the-wild-robot-2024",
+    "type": "movie",
+    "categoryId": "foreign_scifi",
+    "title": "الروبوت البري (The Wild Robot)",
+    "originalTitle": "The Wild Robot",
+    "keywords": [
+      "الروبوت البري",
+      "كرتون",
+      "انميشن",
+      "The Wild Robot",
+      "كرتون مترجم"
+    ],
+    "year": 2024,
+    "rating": 8.4,
+    "quality": "1080p FHD",
+    "duration": "1س 42د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أنيميشن",
+      "كرتون",
+      "مغامرة",
+      "خيال علمي"
+    ],
+    "synopsis": "روبوت ذكي يتحطم على جزيرة برية غير مأهولة ويتعلم التكيف مع البيئة القاسية وبناء علاقات مؤثرة مع الحيوانات وتبني فرخ أوز يتيم.",
+    "cast": [
+      "لوبيتا نيونغو",
+      "بيدرو باسكال",
+      "كيت كونور"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/8a248eff5-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/8a248eff5-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#091826",
+      "bgTo": "#09090d",
+      "accent": "#0ea5e9",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 327000,
+    "servers": [
+      {
+        "id": "the-wild-robot-2024-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-m02bzbue73ck.html",
+        "type": "embed"
+      },
+      {
+        "id": "the-wild-robot-2024-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidmoly.net/embed-3g8vqyj535et.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "arcane",
+    "type": "series",
+    "categoryId": "foreign_scifi",
+    "title": "أركين (Arcane)",
+    "originalTitle": "Arcane",
+    "keywords": [
+      "أركين",
+      "كرتون",
+      "انميشن",
+      "Arcane",
+      "League of Legends"
+    ],
+    "year": 2024,
+    "rating": 9.0,
+    "quality": "1080p FHD",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أنيميشن",
+      "كرتون",
+      "أكشن",
+      "فانتازيا"
+    ],
+    "synopsis": "وسط الصراع المحتدم بين مدينتي بيلتوفر وزون، تجد الشقيقتان فاي وباودر نفسيهما على طرفي نقيض في حرب سحرية وتقنية مدمرة.",
+    "cast": [
+      "هايلي ستاينفيلد",
+      "إيلا بورنيل",
+      "كيفن أليخاندرو"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/345e141ec-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/345e141ec-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#091826",
+      "bgTo": "#09090d",
+      "accent": "#0ea5e9",
+      "motif": "cyber"
+    },
+    "isFeatured": true,
+    "isExclusive": false,
+    "views": 276900,
+    "seasons": [
+      {
+        "id": "arcane-s2",
+        "seasonNumber": 2,
+        "title": "الموسم الثاني",
+        "episodes": [
+          {
+            "id": "arcane-s2-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 1 من الموسم الثاني من أركين (Arcane) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "arcane-s2-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-zs2ff4g1swq9.html",
+                "type": "embed"
+              },
+              {
+                "id": "arcane-s2-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-svasf5x49uzn.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "arcane-s2-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 2 من الموسم الثاني من أركين (Arcane) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "arcane-s2-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-cn1emuzyxwdn.html",
+                "type": "embed"
+              },
+              {
+                "id": "arcane-s2-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-351m70od4nfe.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "arcane-s2-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 3 من الموسم الثاني من أركين (Arcane) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "arcane-s2-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-32zvh4rn4my4.html",
+                "type": "embed"
+              },
+              {
+                "id": "arcane-s2-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-ml6viessx0b3.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "arcane-s2-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 4 من الموسم الثاني من أركين (Arcane) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "arcane-s2-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://ok.ru/videoembed/8818643045041",
+                "type": "embed"
+              },
+              {
+                "id": "arcane-s2-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vipserver.liiivideo.com/embed-hkohh60kl7nm.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "arcane-s2-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 5 من الموسم الثاني من أركين (Arcane) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "arcane-s2-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://ok.ru/videoembed/8818642979505",
+                "type": "embed"
+              },
+              {
+                "id": "arcane-s2-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vipserver.liiivideo.com/embed-98uy1a7nk5er.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "arcane-s2-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 6 من الموسم الثاني من أركين (Arcane) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "arcane-s2-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://ok.ru/videoembed/8818643110577",
+                "type": "embed"
+              },
+              {
+                "id": "arcane-s2-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vipserver.liiivideo.com/embed-rzfb5tktradp.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "arcane-s2-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 7 من الموسم الثاني من أركين (Arcane) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "arcane-s2-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://ok.ru/videoembed/8981539261105",
+                "type": "embed"
+              },
+              {
+                "id": "arcane-s2-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vipserver.liiivideo.com/embed-o9e697jmj3k8.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "arcane-s2-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 8 من الموسم الثاني من أركين (Arcane) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "arcane-s2-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://ok.ru/videoembed/8981539326641",
+                "type": "embed"
+              },
+              {
+                "id": "arcane-s2-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vipserver.liiivideo.com/embed-xw0fj4sygvz5.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "arcane-s2-ep-9",
+            "episodeNumber": 9,
+            "title": "الحلقة 9",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 9 من الموسم الثاني من أركين (Arcane) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "arcane-s2-e9-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://ok.ru/videoembed/8981539392177",
+                "type": "embed"
+              },
+              {
+                "id": "arcane-s2-e9-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vipserver.liiivideo.com/embed-rjzkh0i6hnj4.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "john-wick-4",
+    "type": "movie",
+    "categoryId": "foreign_action",
+    "title": "جون ويك: الفصل الرابع (John Wick: Chapter 4)",
+    "originalTitle": "John Wick: Chapter 4",
+    "keywords": [
+      "جون ويك 4",
+      "جون ويك",
+      "John Wick 4",
+      "John Wick"
+    ],
+    "year": 2023,
+    "rating": 8.2,
+    "quality": "1080p FHD",
+    "duration": "2س 49د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أكشن",
+      "جريمة",
+      "إثارة"
+    ],
+    "synopsis": "يكتشف جون ويك طريقاً لهزيمة المجلس الأعلى، لكن قبل أن ينال حريته يتعين عليه مواجهة عدو جديد يتحالف مع قوى عالمية تقلب الحلفاء القدامى إلى أعداء.",
+    "cast": [
+      "كيانو ريفز",
+      "دوني ين",
+      "بيل سكارسغارد",
+      "لورانس فيشبورن"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/66b5d32e8-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/66b5d32e8-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 312800,
+    "servers": [
+      {
+        "id": "john-wick-4-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-pneg0dg2e8tt.html",
+        "type": "embed"
+      },
+      {
+        "id": "john-wick-4-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-digbtqlq99wg.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "john-wick-3",
+    "type": "movie",
+    "categoryId": "foreign_action",
+    "title": "جون ويك: الفصل الثالث - بارابيلوم (John Wick 3)",
+    "originalTitle": "John Wick: Chapter 3 - Parabellum",
+    "keywords": [
+      "جون ويك 3",
+      "جون ويك",
+      "بارابيلوم",
+      "John Wick 3",
+      "Parabellum"
+    ],
+    "year": 2019,
+    "rating": 7.9,
+    "quality": "1080p FHD",
+    "duration": "2س 11د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أكشن",
+      "جريمة",
+      "إثارة"
+    ],
+    "synopsis": "يصبح جون ويك مطارداً في شوارع نيويورك بعد وضع مكافأة ضخمة على رأسه إثر خرقه لقواعد فندق كونتيننتال.",
+    "cast": [
+      "كيانو ريفز",
+      "هالي بيري",
+      "إيان ماكشين",
+      "مارك داكاسكوس"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/284697aab-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/284697aab-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 256000,
+    "servers": [
+      {
+        "id": "john-wick-3-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-vj13th33e1al.html",
+        "type": "embed"
+      },
+      {
+        "id": "john-wick-3-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-p5qc0u8hpc98.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "john-wick-2",
+    "type": "movie",
+    "categoryId": "foreign_action",
+    "title": "جون ويك: الفصل الثاني (John Wick: Chapter 2)",
+    "originalTitle": "John Wick: Chapter 2",
+    "keywords": [
+      "جون ويك 2",
+      "جون ويك",
+      "John Wick 2"
+    ],
+    "year": 2017,
+    "rating": 7.8,
+    "quality": "1080p FHD",
+    "duration": "2س 02د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أكشن",
+      "جريمة",
+      "إثارة"
+    ],
+    "synopsis": "بعد عودته إلى عالم الجريمة، يُجبر جون ويك على السفر إلى روما لسداد دين دم قديم في مواجهة نقابة قتلة دولية لا ترحم.",
+    "cast": [
+      "كيانو ريفز",
+      "ريكاردو سكامارشيو",
+      "روبي روز",
+      "إيان ماكشين"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/74be80ab5-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/74be80ab5-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 227600,
+    "servers": [
+      {
+        "id": "john-wick-2-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-6r1jwqxn14wf.html",
+        "type": "embed"
+      },
+      {
+        "id": "john-wick-2-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-8jjv5vxv60c3.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "john-wick-1",
+    "type": "movie",
+    "categoryId": "foreign_action",
+    "title": "جون ويك (John Wick)",
+    "originalTitle": "John Wick",
+    "keywords": [
+      "جون ويك 1",
+      "جون ويك",
+      "John Wick"
+    ],
+    "year": 2014,
+    "rating": 8.1,
+    "quality": "1080p FHD",
+    "duration": "1س 41د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أكشن",
+      "جريمة",
+      "إثارة"
+    ],
+    "synopsis": "قاتل مأجور متقاعد يعود من عزلته للانتقام بلا هوادة من عصابة سرقت كل ما تبقى له من حياة زوجته الراحلة.",
+    "cast": [
+      "كيانو ريفز",
+      "مايكل نيكفيست",
+      "ألفي ألين",
+      "ويليم دافو"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/b4cbd3c7d-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/b4cbd3c7d-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 185000,
+    "servers": [
+      {
+        "id": "john-wick-1-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-dw8bh4u13zar.html",
+        "type": "embed"
+      },
+      {
+        "id": "john-wick-1-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-f2bom14jqai9.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "the-accountant-2-2025",
+    "type": "movie",
+    "categoryId": "foreign_action",
+    "title": "المحاسب 2 (The Accountant 2)",
+    "originalTitle": "The Accountant 2",
+    "keywords": [
+      "المحاسب 2",
+      "بن أفليك",
+      "The Accountant 2",
+      "Ben Affleck"
+    ],
+    "year": 2025,
+    "rating": 7.5,
+    "quality": "4K UHD",
+    "duration": "2س 12د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أكشن",
+      "غموض",
+      "جريمة"
+    ],
+    "synopsis": "عندما يُغتال شخص قريب من وكيلة الخزانة، تتحد مجدداً مع المحاسب العبقري كريستيان وولف وشقيقه القاتل لحل لغز مؤامرة دامية.",
+    "cast": [
+      "بن أفليك",
+      "جون بيرنثال",
+      "سينثيا أداي روبنسون",
+      "جي كي سيمونز"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/ff3dfde3c-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/ff3dfde3c-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": true,
+    "views": 341200,
+    "servers": [
+      {
+        "id": "the-accountant-2-2025-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-e9w8gdahutd9.html",
+        "type": "embed"
+      },
+      {
+        "id": "the-accountant-2-2025-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-bwa0ihqegz1p.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "havoc-2025",
+    "type": "movie",
+    "categoryId": "foreign_action",
+    "title": "فوضى عارمة (Havoc)",
+    "originalTitle": "Havoc",
+    "keywords": [
+      "هافوك",
+      "فوضى",
+      "توم هاردي",
+      "Havoc",
+      "Tom Hardy"
+    ],
+    "year": 2025,
+    "rating": 7.2,
+    "quality": "4K UHD",
+    "duration": "1س 47د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أكشن",
+      "جريمة",
+      "غموض"
+    ],
+    "synopsis": "بعد فشل صفقة مخدرات كبرى، يشق محقق مصاب بالكدمات طريقه عبر عالم الجريمة السفلي الفاسد لإنقاذ نجل سياسي بارز وكشف شبكة فساد المدينة.",
+    "cast": [
+      "توم هاردي",
+      "فورست ويتيكر",
+      "تيموثي أوليفانت",
+      "جيسي مي لي"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/fd332b91d-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/fd332b91d-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": true,
+    "views": 341200,
+    "servers": [
+      {
+        "id": "havoc-2025-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-0yskqatv2ulx.html",
+        "type": "embed"
+      },
+      {
+        "id": "havoc-2025-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-j9139v25y9x1.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "novocaine-2025",
+    "type": "movie",
+    "categoryId": "foreign_action",
+    "title": "نوفوكائين (Novocaine)",
+    "originalTitle": "Novocaine",
+    "keywords": [
+      "نوفوكائين",
+      "جاك كويد",
+      "Novocaine"
+    ],
+    "year": 2025,
+    "rating": 7.1,
+    "quality": "4K UHD",
+    "duration": "1س 50د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أكشن",
+      "إثارة",
+      "كوميديا"
+    ],
+    "synopsis": "موظف بنك لطيف لا يشعر بالألم الجسدي إطلاقاً يجد نفسه مجبراً على خوض مطاردة جنونية لإنقاذ حبيبته بعد اختطافها في عملية سطو.",
+    "cast": [
+      "جاك كويد",
+      "أمبر ميدثاندر",
+      "راي نيكلسون",
+      "جاكوب باتالون"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/0f9350b36-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/0f9350b36-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": true,
+    "views": 341200,
+    "servers": [
+      {
+        "id": "novocaine-2025-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-a2qgko0zdg21.html",
+        "type": "embed"
+      },
+      {
+        "id": "novocaine-2025-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-pfxdtbru5g1h.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "mickey-17-2025",
+    "type": "movie",
+    "categoryId": "foreign_scifi",
+    "title": "ميكي 17 (Mickey 17)",
+    "originalTitle": "Mickey 17",
+    "keywords": [
+      "ميكي 17",
+      "روبرت باتينسون",
+      "Mickey 17"
+    ],
+    "year": 2025,
+    "rating": 7.4,
+    "quality": "4K UHD",
+    "duration": "2س 17د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "خيال علمي",
+      "مغامرة",
+      "غموض"
+    ],
+    "synopsis": "في بعثة فضائية لاستعمار كوكب جليدي، يُرسل عامل مستنسخ للمهام القاتلة، لكن النسخة السابعة عشرة ترفض أن يتم استبدالها بالنسخة الثامنة عشرة.",
+    "cast": [
+      "روبرت باتينسون",
+      "نعومي آكي",
+      "ستيفن يون",
+      "مارك رافالو"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/c250b881c-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/c250b881c-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#091826",
+      "bgTo": "#09090d",
+      "accent": "#0ea5e9",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": true,
+    "views": 341200,
+    "servers": [
+      {
+        "id": "mickey-17-2025-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-mnkc2r6sb2c8.html",
+        "type": "embed"
+      },
+      {
+        "id": "mickey-17-2025-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-pzvy2ljvi3lt.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "the-gorge-2025",
+    "type": "movie",
+    "categoryId": "foreign_scifi",
+    "title": "الوادي (The Gorge)",
+    "originalTitle": "The Gorge",
+    "keywords": [
+      "الوادي",
+      "أنيا تايلور جوي",
+      "The Gorge"
+    ],
+    "year": 2025,
+    "rating": 7.3,
+    "quality": "4K UHD",
+    "duration": "2س 07د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أكشن",
+      "خيال علمي",
+      "غموض"
+    ],
+    "synopsis": "عميلان من النخبة يُعيّنان لحراسة برجين متقابلين على جانبي وادٍ سحيق غامض، قبل أن يكتشفا السر المرعب المختبئ في الأعماق.",
+    "cast": [
+      "مايلز تيلر",
+      "أنيا تايلور جوي",
+      "سيغورني ويفر"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/ea285f0b6-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/ea285f0b6-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#091826",
+      "bgTo": "#09090d",
+      "accent": "#0ea5e9",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": true,
+    "views": 341200,
+    "servers": [
+      {
+        "id": "the-gorge-2025-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-mvyiujrlwjen.html",
+        "type": "embed"
+      },
+      {
+        "id": "the-gorge-2025-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-n5hmz562dr1t.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "f1-the-movie-2025",
+    "type": "movie",
+    "categoryId": "foreign_movies",
+    "title": "فورمولا 1: الفيلم (F1: The Movie)",
+    "originalTitle": "F1: The Movie",
+    "keywords": [
+      "فورمولا 1",
+      "براد بيت",
+      "F1",
+      "F1 The Movie"
+    ],
+    "year": 2025,
+    "rating": 7.8,
+    "quality": "4K UHD",
+    "duration": "2س 35د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أكشن",
+      "دراما",
+      "رياضة"
+    ],
+    "synopsis": "سائق فورمولا 1 مخضرم يعود من التقاعد إلى الحلبات لتدريب سائق شاب موهوب وإنقاذ فريق متعثر في سباقات السرعة القصوى.",
+    "cast": [
+      "براد بيت",
+      "دامسون إدريس",
+      "خافيير بارديم",
+      "كيري كوندون"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/9e64e340a-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/9e64e340a-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1c0f0a",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": true,
+    "views": 341200,
+    "servers": [
+      {
+        "id": "f1-the-movie-2025-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-jq4qrbymoue3.html",
+        "type": "embed"
+      },
+      {
+        "id": "f1-the-movie-2025-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidmoly.net/embed-dsij0s2mnn5c.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "sinners-2025",
+    "type": "movie",
+    "categoryId": "foreign_movies",
+    "title": "الخطاة (Sinners)",
+    "originalTitle": "Sinners",
+    "keywords": [
+      "الخطاة",
+      "مايكل بي جوردان",
+      "Sinners"
+    ],
+    "year": 2025,
+    "rating": 8.1,
+    "quality": "4K UHD",
+    "duration": "2س 17د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "غموض",
+      "إثارة",
+      "رعب",
+      "دراما"
+    ],
+    "synopsis": "شقيقان توأم يعودان إلى مسقط رأسهما في الجنوب لبدء حياة جديدة، ليكتشفا أن شراً خارقاً أقدم وأكثر ظلمة ينتظرهما هناك.",
+    "cast": [
+      "مايكل بي جوردان",
+      "هايلي ستاينفيلد",
+      "جاك أوكونيل",
+      "ديلروي ليندو"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/d9145faef-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/d9145faef-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1c0f0a",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": true,
+    "views": 341200,
+    "servers": [
+      {
+        "id": "sinners-2025-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-l23ep8l0swp2.html",
+        "type": "embed"
+      },
+      {
+        "id": "sinners-2025-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidmoly.net/embed-obgs73wse9f5.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "paradise-series",
+    "type": "series",
+    "categoryId": "foreign_drama",
+    "title": "الفردوس (Paradise)",
+    "originalTitle": "Paradise",
+    "keywords": [
+      "بارادايس",
+      "الفردوس",
+      "ستيرلنغ براون",
+      "Paradise"
+    ],
+    "year": 2025,
+    "rating": 8.0,
+    "quality": "1080p FHD",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "غموض",
+      "دراما",
+      "إثارة"
+    ],
+    "synopsis": "في مجتمع هادئ ومحصّن يضم نخبة الشخصيات، تهز جريمة قتل غامضة أركان المكان ليبدأ عميل أمني تحقيقاً يكشف حقيقة صادمة.",
+    "cast": [
+      "ستيرلنغ ك. براون",
+      "جيمس مارسدن",
+      "جوليان نيكلسون"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/fab51f851-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/fab51f851-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#121324",
+      "bgTo": "#09090d",
+      "accent": "#6366f1",
+      "motif": "crown"
+    },
+    "isFeatured": false,
+    "isExclusive": true,
+    "views": 305600,
+    "seasons": [
+      {
+        "id": "paradise-series-s1",
+        "seasonNumber": 1,
+        "title": "الموسم الأول",
+        "episodes": [
+          {
+            "id": "paradise-series-s1-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 1 من الموسم الأول من الفردوس (Paradise) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "paradise-series-s1-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-i3bve4eqs0a4.html",
+                "type": "embed"
+              },
+              {
+                "id": "paradise-series-s1-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-dxxdy51h82gw.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "paradise-series-s1-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 2 من الموسم الأول من الفردوس (Paradise) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "paradise-series-s1-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-3i6l0toe6t5h.html",
+                "type": "embed"
+              },
+              {
+                "id": "paradise-series-s1-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-r5k9xz2rppze.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "paradise-series-s1-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 3 من الموسم الأول من الفردوس (Paradise) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "paradise-series-s1-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-o8z5cdx0a0lh.html",
+                "type": "embed"
+              },
+              {
+                "id": "paradise-series-s1-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-o3470phj46d9.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "paradise-series-s1-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 4 من الموسم الأول من الفردوس (Paradise) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "paradise-series-s1-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-p4315zrt04gy.html",
+                "type": "embed"
+              },
+              {
+                "id": "paradise-series-s1-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-ae66wfzdvqq6.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "paradise-series-s1-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 5 من الموسم الأول من الفردوس (Paradise) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "paradise-series-s1-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-n38fuu1owrpt.html",
+                "type": "embed"
+              },
+              {
+                "id": "paradise-series-s1-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-gefgsk9zfru9.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "paradise-series-s1-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 6 من الموسم الأول من الفردوس (Paradise) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "paradise-series-s1-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-x9389u4i9m5n.html",
+                "type": "embed"
+              },
+              {
+                "id": "paradise-series-s1-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-hzee7zupsqc4.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "paradise-series-s1-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 7 من الموسم الأول من الفردوس (Paradise) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "paradise-series-s1-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-m7yyolsla614.html",
+                "type": "embed"
+              },
+              {
+                "id": "paradise-series-s1-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-c0mco6oz97hr.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "paradise-series-s1-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 8 من الموسم الأول من الفردوس (Paradise) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "paradise-series-s1-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-hhoki60lc245.html",
+                "type": "embed"
+              },
+              {
+                "id": "paradise-series-s1-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-a6ixuj5mb017.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "paradise-series-s2",
+        "seasonNumber": 2,
+        "title": "الموسم الثاني",
+        "episodes": [
+          {
+            "id": "paradise-series-s2-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 1 من الموسم الثاني من الفردوس (Paradise) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "paradise-series-s2-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-cok2pjhm7pel.html",
+                "type": "embed"
+              },
+              {
+                "id": "paradise-series-s2-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-xqybdg29zbnh.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "paradise-series-s2-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 2 من الموسم الثاني من الفردوس (Paradise) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "paradise-series-s2-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-jxkej01p74ly.html",
+                "type": "embed"
+              },
+              {
+                "id": "paradise-series-s2-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-2m25ni5l9pl6.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "paradise-series-s2-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 3 من الموسم الثاني من الفردوس (Paradise) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "paradise-series-s2-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-rpq30gcd37og.html",
+                "type": "embed"
+              },
+              {
+                "id": "paradise-series-s2-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-6isk7p6z9m8i.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "paradise-series-s2-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 4 من الموسم الثاني من الفردوس (Paradise) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "paradise-series-s2-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-25wx4eqk34jb.html",
+                "type": "embed"
+              },
+              {
+                "id": "paradise-series-s2-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-ijl9wqbmol2b.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "paradise-series-s2-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 5 من الموسم الثاني من الفردوس (Paradise) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "paradise-series-s2-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-j6f1yzmy46kz.html",
+                "type": "embed"
+              },
+              {
+                "id": "paradise-series-s2-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-5ltgnc0fwt89.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "paradise-series-s2-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 6 من الموسم الثاني من الفردوس (Paradise) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "paradise-series-s2-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-oxk7rzkzkpqk.html",
+                "type": "embed"
+              },
+              {
+                "id": "paradise-series-s2-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-qnjad7yzyszc.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "paradise-series-s2-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 7 من الموسم الثاني من الفردوس (Paradise) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "paradise-series-s2-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-zamw58e10niy.html",
+                "type": "embed"
+              },
+              {
+                "id": "paradise-series-s2-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-rwg6gz8klt7l.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "paradise-series-s2-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 8 من الموسم الثاني من الفردوس (Paradise) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "paradise-series-s2-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-mrtzyvzz7pbw.html",
+                "type": "embed"
+              },
+              {
+                "id": "paradise-series-s2-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-klr266whj9u5.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "tulsa-king",
+    "type": "series",
+    "categoryId": "foreign_action",
+    "title": "ملك تولسا (Tulsa King)",
+    "originalTitle": "Tulsa King",
+    "keywords": [
+      "تولسا كينج",
+      "ملك تولسا",
+      "سيلفستر ستالون",
+      "Tulsa King"
+    ],
+    "year": 2025,
+    "rating": 8.0,
+    "quality": "1080p FHD",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "جريمة",
+      "دراما",
+      "أكشن"
+    ],
+    "synopsis": "بعد خروجه من السجن إثر 25 عاماً، يُنفي زعيم مافيا من نيويورك إلى أوكلاهوما حيث يبني إمبراطورية إجرامية جديدة غير متوقعة.",
+    "cast": [
+      "سيلفستر ستالون",
+      "مارتن ستار",
+      "غاريت هيدلوند"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/67307009e-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/67307009e-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": true,
+    "views": 313800,
+    "seasons": [
+      {
+        "id": "tulsa-king-s3",
+        "seasonNumber": 3,
+        "title": "الموسم الثالث",
+        "episodes": [
+          {
+            "id": "tulsa-king-s3-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 1 من الموسم الثالث من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "tulsa-king-s3-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-u7jae9mafgyu.html",
+                "type": "embed"
+              },
+              {
+                "id": "tulsa-king-s3-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-j733d1ncuxs8.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "tulsa-king-s3-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 2 من الموسم الثالث من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "tulsa-king-s3-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-tcj1lymu8v7j.html",
+                "type": "embed"
+              },
+              {
+                "id": "tulsa-king-s3-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-5yen988e2v19.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "tulsa-king-s3-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 3 من الموسم الثالث من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "tulsa-king-s3-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-3bciiot1r006.html",
+                "type": "embed"
+              },
+              {
+                "id": "tulsa-king-s3-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-4xc4o41n2ibg.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "tulsa-king-s3-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 4 من الموسم الثالث من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "tulsa-king-s3-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-sc6v3r10surp.html",
+                "type": "embed"
+              },
+              {
+                "id": "tulsa-king-s3-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-3o8gb3k9sazv.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "tulsa-king-s3-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 5 من الموسم الثالث من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "tulsa-king-s3-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-8zdv0cf7vtkc.html",
+                "type": "embed"
+              },
+              {
+                "id": "tulsa-king-s3-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://filemoon.sx/e/5e8f6d4i55rp",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "tulsa-king-s3-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 6 من الموسم الثالث من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "tulsa-king-s3-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-t87pd11fzejs.html",
+                "type": "embed"
+              },
+              {
+                "id": "tulsa-king-s3-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-hnj2m5et37gz.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "tulsa-king-s3-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 7 من الموسم الثالث من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "tulsa-king-s3-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-1e2dgswznsw1.html",
+                "type": "embed"
+              },
+              {
+                "id": "tulsa-king-s3-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-jdfmihb6vjcx.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "tulsa-king-s3-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 8 من الموسم الثالث من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "tulsa-king-s3-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-qis2l31w5ubg.html",
+                "type": "embed"
+              },
+              {
+                "id": "tulsa-king-s3-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-mef0uymibkjw.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "tulsa-king-s3-ep-9",
+            "episodeNumber": 9,
+            "title": "الحلقة 9",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 9 من الموسم الثالث من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "tulsa-king-s3-e9-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-w9lwttg2di15.html",
+                "type": "embed"
+              },
+              {
+                "id": "tulsa-king-s3-e9-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-l4qo57fgmqi3.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "tulsa-king-s3-ep-10",
+            "episodeNumber": 10,
+            "title": "الحلقة 10",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 10 من الموسم الثالث من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "tulsa-king-s3-e10-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-y6xn5vedq9f2.html",
+                "type": "embed"
+              },
+              {
+                "id": "tulsa-king-s3-e10-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-jo1wt2l115wi.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tulsa-king-s4",
+        "seasonNumber": 4,
+        "title": "الموسم الرابع",
+        "episodes": [
+          {
+            "id": "tulsa-king-s4-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 1 من الموسم الرابع من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "tulsa-king-s4-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-sj4j1h7y5eop.html",
+                "type": "embed"
+              },
+              {
+                "id": "tulsa-king-s4-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-uwuqbdvkrdqn.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "tulsa-king-s4-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 2 من الموسم الرابع من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "tulsa-king-s4-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-hy96iakc6fv7.html",
+                "type": "embed"
+              },
+              {
+                "id": "tulsa-king-s4-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-kicxxy4lo4r7.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "tulsa-king-s4-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 3 من الموسم الرابع من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "tulsa-king-s4-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-kj2o6ui6jp6u.html",
+                "type": "embed"
+              },
+              {
+                "id": "tulsa-king-s4-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-f12bojr6bl5y.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "tulsa-king-s4-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 4 من الموسم الرابع من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "tulsa-king-s4-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-h5jbk7d6hg3l.html",
+                "type": "embed"
+              },
+              {
+                "id": "tulsa-king-s4-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-7npy2d6w1h98.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "tulsa-king-s4-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 5 من الموسم الرابع من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "tulsa-king-s4-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-sliqftlwfiyc.html",
+                "type": "embed"
+              },
+              {
+                "id": "tulsa-king-s4-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-uirka6zwm46v.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "tulsa-king-s4-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 6 من الموسم الرابع من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "tulsa-king-s4-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-yuurcpad1cfh.html",
+                "type": "embed"
+              },
+              {
+                "id": "tulsa-king-s4-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-5hg5myvy22ez.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "tulsa-king-s4-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 7 من الموسم الرابع من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "tulsa-king-s4-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-vrlot549djzn.html",
+                "type": "embed"
+              },
+              {
+                "id": "tulsa-king-s4-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/spic828q9ph6",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "tulsa-king-s4-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 8 من الموسم الرابع من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "tulsa-king-s4-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-vrlot549djzn.html",
+                "type": "embed"
+              },
+              {
+                "id": "tulsa-king-s4-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/spic828q9ph6",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "super-mario-galaxy-2026",
+    "type": "movie",
+    "categoryId": "foreign_movies",
+    "title": "فيلم سوبر ماريو جالاكسي (Super Mario Galaxy)",
+    "originalTitle": "The Super Mario Galaxy Movie",
+    "keywords": [
+      "سوبر ماريو",
+      "ماريو",
+      "كرتون",
+      "Super Mario"
+    ],
+    "year": 2026,
+    "rating": 7.8,
+    "quality": "4K UHD",
+    "duration": "1س 38د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أنيميشن",
+      "كرتون",
+      "مغامرة",
+      "فانتازيا"
+    ],
+    "synopsis": "ينطلق ماريو ولويجي والأميرة بيتش في مغامرة كونية عبر مجرات مدهشة لمواجهة تهديد باوزر الجديد.",
+    "cast": [
+      "كريس برات",
+      "أنيا تايلور جوي",
+      "جاك بلاك",
+      "تشارلي داي"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/815a0bfaa-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/815a0bfaa-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1c0f0a",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": true,
+    "views": 355400,
+    "servers": [
+      {
+        "id": "super-mario-galaxy-2026-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-inv3xlp3x0c5.html",
+        "type": "embed"
+      },
+      {
+        "id": "super-mario-galaxy-2026-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-jzmu82efbrzw.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "toy-story-5-2026",
+    "type": "movie",
+    "categoryId": "foreign_movies",
+    "title": "حكاية لعبة 5 (Toy Story 5)",
+    "originalTitle": "Toy Story 5",
+    "keywords": [
+      "حكاية لعبة 5",
+      "توي ستوري 5",
+      "كرتون",
+      "Toy Story 5"
+    ],
+    "year": 2026,
+    "rating": 7.9,
+    "quality": "4K UHD",
+    "duration": "1س 40د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أنيميشن",
+      "كرتون",
+      "مغامرة",
+      "كوميديا"
+    ],
+    "synopsis": "يعود وودي وباز يطير وبقية الألعاب في مواجهة تحدٍ جديد مع عالم التكنولوجيا والأجهزة الذكية التي تهدد وقت اللعب التقليدي.",
+    "cast": [
+      "توم هانكس",
+      "تيم ألين",
+      "جوان كوزاك"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/f60d4e26d-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/f60d4e26d-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1c0f0a",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": true,
+    "views": 355400,
+    "servers": [
+      {
+        "id": "toy-story-5-2026-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://ok.ru/videoembed/15898137070197",
+        "type": "embed"
+      },
+      {
+        "id": "toy-story-5-2026-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vipserver.liiivideo.com/embed-6rchn7r17wwi.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "a-minecraft-movie-2025",
+    "type": "movie",
+    "categoryId": "foreign_scifi",
+    "title": "فيلم ماينكرافت (A Minecraft Movie)",
+    "originalTitle": "A Minecraft Movie",
+    "keywords": [
+      "ماينكرافت",
+      "Minecraft",
+      "A Minecraft Movie"
+    ],
+    "year": 2025,
+    "rating": 7.1,
+    "quality": "4K UHD",
+    "duration": "1س 41د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مغامرة",
+      "فانتازيا",
+      "كوميديا",
+      "كرتون"
+    ],
+    "synopsis": "أربعة غرباء يُسحبون عبر بوابة غامضة إلى عالم المكعبات العجيب حيث يحتاجون لإتقان البناء والبقاء بمساعدة ستيف للعودة لديارهم.",
+    "cast": [
+      "جاك بلاك",
+      "جيسون موموا",
+      "إيما مايرز"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/0036aaf0d-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/0036aaf0d-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#091826",
+      "bgTo": "#09090d",
+      "accent": "#0ea5e9",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": true,
+    "views": 341200,
+    "servers": [
+      {
+        "id": "a-minecraft-movie-2025-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-czmt99x4rg5k.html",
+        "type": "embed"
+      },
+      {
+        "id": "a-minecraft-movie-2025-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-lxty3m2f1v5f.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "elio-2025",
+    "type": "movie",
+    "categoryId": "foreign_scifi",
+    "title": "إليو (Elio)",
+    "originalTitle": "Elio",
+    "keywords": [
+      "إليو",
+      "بيكسار",
+      "كرتون",
+      "Elio",
+      "Pixar"
+    ],
+    "year": 2025,
+    "rating": 7.4,
+    "quality": "4K UHD",
+    "duration": "1س 39د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أنيميشن",
+      "كرتون",
+      "خيال علمي",
+      "مغامرة"
+    ],
+    "synopsis": "طفل خيالي يُنقل بالخطأ عبر المجرة ليصبح سفيراً للأرض أمام تحالف كوني غريب من الكائنات الفضائية.",
+    "cast": [
+      "يوناس كيبريب",
+      "زوي سالدانا",
+      "براد غاريت"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/9f512084a-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/9f512084a-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#091826",
+      "bgTo": "#09090d",
+      "accent": "#0ea5e9",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": true,
+    "views": 341200,
+    "servers": [
+      {
+        "id": "elio-2025-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-2xu6txdmoxol.html",
+        "type": "embed"
+      },
+      {
+        "id": "elio-2025-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-uk0fjublvat5.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "nobody-2-2025",
+    "type": "movie",
+    "categoryId": "foreign_action",
+    "title": "لا أحد 2 (Nobody 2)",
+    "originalTitle": "Nobody 2",
+    "keywords": [
+      "لا أحد 2",
+      "بوب أودينكيرك",
+      "Nobody 2",
+      "Nobody"
+    ],
+    "year": 2025,
+    "rating": 7.3,
+    "quality": "4K UHD",
+    "duration": "1س 38د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أكشن",
+      "جريمة",
+      "إثارة"
+    ],
+    "synopsis": "يعود هاتش مانسيل في مغامرة قتالية جديدة عندما تتحول إجازته العائلية إلى مواجهة شرسة مع زعماء الجريمة والفساد.",
+    "cast": [
+      "بوب أودينكيرك",
+      "كوني نيلسن",
+      "شارون ستون",
+      "كريستوفر لويد"
+    ],
+    "posterUrl": "https://a.qfilm.tv/uploads/thumbs/41dd552a8-1.jpg",
+    "backdropUrl": "https://a.qfilm.tv/uploads/thumbs/41dd552a8-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": true,
+    "views": 341200,
+    "servers": [
+      {
+        "id": "nobody-2-2025-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-ip1mf9yj3psp.html",
+        "type": "embed"
+      },
+      {
+        "id": "nobody-2-2025-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidspeeds.org/embed-8a70chyckn1t.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "nobody-2021",
+    "type": "movie",
+    "categoryId": "foreign_action",
+    "title": "لا أحد (Nobody)",
+    "originalTitle": "Nobody",
+    "keywords": [
+      "لا أحد",
+      "بوب أودينكيرك",
+      "Nobody"
+    ],
+    "year": 2021,
+    "rating": 7.8,
+    "quality": "1080p FHD",
+    "duration": "1س 32د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أكشن",
+      "جريمة",
+      "إثارة"
+    ],
+    "synopsis": "رجل عادي يعيش حياة هادئة تنقلب رأسا على عقب بعد اقتحام منزله، ما يوقظ ماضيه الدموي كمنفذ عمليات خطير.",
+    "cast": [
+      "بوب أودينكيرك",
+      "أليكسي سيريبرياكوف",
+      "كوني نيلسن"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/a5e847463-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/a5e847463-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 284400,
+    "servers": [
+      {
+        "id": "nobody-2021-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-77vfxntyubaz.html",
+        "type": "embed"
+      },
+      {
+        "id": "nobody-2021-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-pix1s40co8kr.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "den-of-thieves-2-2025",
+    "type": "movie",
+    "categoryId": "foreign_action",
+    "title": "وكر اللصوص 2: بانثيرا (Den of Thieves 2)",
+    "originalTitle": "Den of Thieves 2: Pantera",
+    "keywords": [
+      "وكر اللصوص 2",
+      "جيرارد بتلر",
+      "Den of Thieves 2",
+      "Pantera"
+    ],
+    "year": 2025,
+    "rating": 7.1,
+    "quality": "4K UHD",
+    "duration": "2س 24د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أكشن",
+      "جريمة",
+      "غموض"
+    ],
+    "synopsis": "يتعقب المحقق نيك أوبراين اللص المحترف داني ويلسون في أوروبا أثناء تخطيطه لأكبر عملية سرقة ألماس في التاريخ.",
+    "cast": [
+      "جيرارد بتلر",
+      "أوشيا جاكسون جونيور",
+      "إيفين أحمد"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/0edfe363d-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/0edfe363d-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": true,
+    "views": 341200,
+    "servers": [
+      {
+        "id": "den-of-thieves-2-2025-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-hmu8qjbnsbul.html",
+        "type": "embed"
+      },
+      {
+        "id": "den-of-thieves-2-2025-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidmoly.net/embed-kdwst3z98twg.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "wake-up-dead-man-2025",
+    "type": "movie",
+    "categoryId": "foreign_movies",
+    "title": "استيقظ أيها الرجل الميت: لغز نايفز أوت (Wake Up Dead Man)",
+    "originalTitle": "Wake Up Dead Man: A Knives Out Mystery",
+    "keywords": [
+      "نايفز أوت 3",
+      "دانيال كريغ",
+      "Wake Up Dead Man",
+      "Knives Out 3"
+    ],
+    "year": 2025,
+    "rating": 7.9,
+    "quality": "4K UHD",
+    "duration": "2س 20د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "غموض",
+      "جريمة",
+      "دراما"
+    ],
+    "synopsis": "يعود المحقق الشهير بينوا بلانك لحل أخطر وأعقد جريمة قتل غامضة في مسيرته وسط شبكة من الأسرار والدوافع الخفية.",
+    "cast": [
+      "دانيال كريغ",
+      "جوش أوكونور",
+      "غلين كلوز",
+      "جيريمي رينر"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/58be4e1d1-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/58be4e1d1-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1c0f0a",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": true,
+    "views": 341200,
+    "servers": [
+      {
+        "id": "wake-up-dead-man-2025-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-hcoxsgkj1cei.html",
+        "type": "embed"
+      },
+      {
+        "id": "wake-up-dead-man-2025-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidmoly.net/embed-hzxkszjldwc9.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "knives-out-2019",
+    "type": "movie",
+    "categoryId": "foreign_movies",
+    "title": "أخرجوا السكاكين (Knives Out)",
+    "originalTitle": "Knives Out",
+    "keywords": [
+      "أخرجوا السكاكين",
+      "نايفز أوت",
+      "دانيال كريغ",
+      "Knives Out"
+    ],
+    "year": 2019,
+    "rating": 8.1,
+    "quality": "1080p FHD",
+    "duration": "2س 10د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "غموض",
+      "جريمة",
+      "دراما"
+    ],
+    "synopsis": "يحقق محقق بارع في الوفاة الغامضة لكاتب روايات بوليسية ثري داخل قصره المليء بأفراد عائلة كلٌّ منهم مشتبه به.",
+    "cast": [
+      "دانيال كريغ",
+      "آنا دي أرماس",
+      "كريس إيفانز",
+      "جيمي لي كرتيس"
+    ],
+    "posterUrl": "https://a.qfilm.tv/uploads/thumbs/46be1a0ff-1.jpg",
+    "backdropUrl": "https://a.qfilm.tv/uploads/thumbs/46be1a0ff-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1c0f0a",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 256000,
+    "servers": [
+      {
+        "id": "knives-out-2019-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-j38pgvxwh8j4.html",
+        "type": "embed"
+      },
+      {
+        "id": "knives-out-2019-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidmoly.biz/embed-637665a451nv.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "28-years-later-2025",
+    "type": "movie",
+    "categoryId": "foreign_scifi",
+    "title": "بعد 28 عاماً (28 Years Later)",
+    "originalTitle": "28 Years Later",
+    "keywords": [
+      "بعد 28 عاما",
+      "28 Years Later"
+    ],
+    "year": 2025,
+    "rating": 7.5,
+    "quality": "4K UHD",
+    "duration": "1س 55د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "رعب",
+      "خيال علمي",
+      "إثارة"
+    ],
+    "synopsis": "بعد قرابة ثلاثة عقود من تفشي فيروس الغضب، تخرج مجموعة من الناجين من جزيرتهم المعزولة لاكتشاف التحولات المرعبة في البر الرئيسي.",
+    "cast": [
+      "جودي كومر",
+      "آرون تايلور جونسون",
+      "رالف فاينز"
+    ],
+    "posterUrl": "https://a.qfilm.tv/uploads/thumbs/2741b0bfb-1.jpg",
+    "backdropUrl": "https://a.qfilm.tv/uploads/thumbs/2741b0bfb-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#091826",
+      "bgTo": "#09090d",
+      "accent": "#0ea5e9",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": true,
+    "views": 341200,
+    "servers": [
+      {
+        "id": "28-years-later-2025-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://ok.ru/videoembed/16495933852277",
+        "type": "embed"
+      },
+      {
+        "id": "28-years-later-2025-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-3n22lrmlepr2.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "flight-risk-2025",
+    "type": "movie",
+    "categoryId": "foreign_action",
+    "title": "رحلة محفوفة بالمخاطر (Flight Risk)",
+    "originalTitle": "Flight Risk",
+    "keywords": [
+      "رحلة محفوفة بالمخاطر",
+      "مارك والبيرغ",
+      "Flight Risk"
+    ],
+    "year": 2025,
+    "rating": 6.7,
+    "quality": "4K UHD",
+    "duration": "1س 31د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أكشن",
+      "إثارة",
+      "غموض"
+    ],
+    "synopsis": "مارشال جوية تنقل شاهداً خطيراً عبر براري ألاسكا في طائرة صغيرة، قبل أن تكتشف أن الطيار نفسه ليس كما يدعي.",
+    "cast": [
+      "مارك والبيرغ",
+      "ميشيل دوكري",
+      "توفر غريس"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/7d0d98235-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/7d0d98235-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": true,
+    "views": 341200,
+    "servers": [
+      {
+        "id": "flight-risk-2025-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-r1zyzw9emjbf.html",
+        "type": "embed"
+      },
+      {
+        "id": "flight-risk-2025-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-g2l55ooq9ujh.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "the-beekeeper-2024",
+    "type": "movie",
+    "categoryId": "foreign_action",
+    "title": "النحال (The Beekeeper)",
+    "originalTitle": "The Beekeeper",
+    "keywords": [
+      "النحال",
+      "بي كيبر",
+      "جيسون ستاثام",
+      "The Beekeeper"
+    ],
+    "year": 2024,
+    "rating": 7.3,
+    "quality": "1080p FHD",
+    "duration": "1س 45د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أكشن",
+      "إثارة",
+      "جريمة"
+    ],
+    "synopsis": "عميل سابق في منظمة سرية غامضة تدعى النحالين يشن حملة انتقام مدمرة بعد تعرض جارته المسنة لعملية احتيال إلكتروني قاتلة.",
+    "cast": [
+      "جيسون ستاثام",
+      "إيمي رافر لامبمان",
+      "جوش هوتشرسن",
+      "جيريمي أيرونز"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/f5530a59b-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/f5530a59b-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 327000,
+    "servers": [
+      {
+        "id": "the-beekeeper-2024-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-a0ztxrshdpqv.html",
+        "type": "embed"
+      },
+      {
+        "id": "the-beekeeper-2024-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-4gawysxftvql.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "carry-on-2024",
+    "type": "movie",
+    "categoryId": "foreign_action",
+    "title": "حقيبة سفر (Carry-On)",
+    "originalTitle": "Carry-On",
+    "keywords": [
+      "حقيبة سفر",
+      "كاري أون",
+      "Carry On",
+      "Carry-On"
+    ],
+    "year": 2024,
+    "rating": 7.1,
+    "quality": "1080p FHD",
+    "duration": "1س 59د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "إثارة",
+      "غموض",
+      "أكشن"
+    ],
+    "synopsis": "ضابط أمن مطار شاب يتعرض لابتزاز غامض ليلة عيد الميلاد لإجباره على تمرير حقيبة خطيرة عبر التفتيش على متن رحلة مزدحمة.",
+    "cast": [
+      "تارون إيجرتون",
+      "جيسون بيتمان",
+      "صوفيا كارسون"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/a1459a1db-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/a1459a1db-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 327000,
+    "servers": [
+      {
+        "id": "carry-on-2024-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-r09mn1jw59gx.html",
+        "type": "embed"
+      },
+      {
+        "id": "carry-on-2024-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidmoly.net/embed-e9uzrb3y0khi.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "red-one-2024",
+    "type": "movie",
+    "categoryId": "foreign_movies",
+    "title": "ريد وان (Red One)",
+    "originalTitle": "Red One",
+    "keywords": [
+      "ريد وان",
+      "ذا روك",
+      "كريس إيفانز",
+      "Red One"
+    ],
+    "year": 2024,
+    "rating": 6.8,
+    "quality": "1080p FHD",
+    "duration": "2س 03د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أكشن",
+      "مغامرة",
+      "كوميديا",
+      "فانتازيا"
+    ],
+    "synopsis": "بعد اختطاف شخصية رئيسية من القطب الشمالي، يتعاون رئيس أمن القطب مع أشهر صائد جوائز في العالم في مهمة إنقاذ حول الكوكب.",
+    "cast": [
+      "دواين جونسون",
+      "كريس إيفانز",
+      "لوسي ليو",
+      "جي كي سيمونز"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/28cc3ab8a-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/28cc3ab8a-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1c0f0a",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 327000,
+    "servers": [
+      {
+        "id": "red-one-2024-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-9pzvge7yamap.html",
+        "type": "embed"
+      },
+      {
+        "id": "red-one-2024-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidmoly.net/embed-vmbtgfcu39uc.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "the-fall-guy-2024",
+    "type": "movie",
+    "categoryId": "foreign_action",
+    "title": "كبش الفداء (The Fall Guy)",
+    "originalTitle": "The Fall Guy",
+    "keywords": [
+      "كبش الفداء",
+      "رايان غوسلينغ",
+      "The Fall Guy"
+    ],
+    "year": 2024,
+    "rating": 7.3,
+    "quality": "1080p FHD",
+    "duration": "2س 06د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أكشن",
+      "كوميديا",
+      "غموض"
+    ],
+    "synopsis": "ممثل مشاهد خطرة يجد نفسه متورطاً في البحث عن نجم سينمائي مفقود وكشف مؤامرة إجرامية حقيقية لإنقاذ فيلم حبيبته السابقة.",
+    "cast": [
+      "رايان غوسلينغ",
+      "إيميلي بلانت",
+      "آرون تايلور جونسون"
+    ],
+    "posterUrl": "https://a.qfilm.tv/uploads/thumbs/7d8c12d2f-1.jpg",
+    "backdropUrl": "https://a.qfilm.tv/uploads/thumbs/7d8c12d2f-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 327000,
+    "servers": [
+      {
+        "id": "the-fall-guy-2024-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-o31c387t31c5.html",
+        "type": "embed"
+      },
+      {
+        "id": "the-fall-guy-2024-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://filmey.cc/albaplayer/the-fall-guy-2024/",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "rebel-ridge-2024",
+    "type": "movie",
+    "categoryId": "foreign_action",
+    "title": "حافة التمرد (Rebel Ridge)",
+    "originalTitle": "Rebel Ridge",
+    "keywords": [
+      "حافة التمرد",
+      "ريبل ريدج",
+      "Rebel Ridge"
+    ],
+    "year": 2024,
+    "rating": 7.4,
+    "quality": "1080p FHD",
+    "duration": "2س 11د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أكشن",
+      "جريمة",
+      "غموض"
+    ],
+    "synopsis": "جندي بحرية سابق يواجه شبكة فساد محلية داخل جهاز الشرطة عندما تُصادر أموال كفالة ابن عمه بصورة غير قانونية.",
+    "cast": [
+      "آرون بيير",
+      "دون جونسون",
+      "آنا صوفيا روب"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/cc2764e94-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/cc2764e94-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 327000,
+    "servers": [
+      {
+        "id": "rebel-ridge-2024-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://ok.ru/videoembed/16545427950197",
+        "type": "embed"
+      },
+      {
+        "id": "rebel-ridge-2024-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vipserver.liiivideo.com/d/axx0ryn1vw0u.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "civil-war-2024",
+    "type": "movie",
+    "categoryId": "foreign_action",
+    "title": "الحرب الأهلية (Civil War)",
+    "originalTitle": "Civil War",
+    "keywords": [
+      "الحرب الأهلية",
+      "سيفل وور",
+      "Civil War"
+    ],
+    "year": 2024,
+    "rating": 7.3,
+    "quality": "1080p FHD",
+    "duration": "1س 49د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أكشن",
+      "دراما",
+      "إثارة"
+    ],
+    "synopsis": "رحلة محفوفة بالمخاطر لفريق من الصحفيين الحربيين عبر الولايات المتحدة في خضم صراع داخلي مدمر للوصول إلى العاصمة قبل سقوطها.",
+    "cast": [
+      "كيرستن دانست",
+      "واغنر مورا",
+      "كايلي سبيني"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/5dafd26bb-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/5dafd26bb-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 327000,
+    "servers": [
+      {
+        "id": "civil-war-2024-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-9961wpcpo4vp.html",
+        "type": "embed"
+      },
+      {
+        "id": "civil-war-2024-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidmoly.net/embed-wnj7opedm5tl.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "kraven-the-hunter-2024",
+    "type": "movie",
+    "categoryId": "foreign_action",
+    "title": "كرافن الصياد (Kraven the Hunter)",
+    "originalTitle": "Kraven the Hunter",
+    "keywords": [
+      "كرافن",
+      "كرافن الصياد",
+      "Kraven",
+      "Kraven the Hunter"
+    ],
+    "year": 2024,
+    "rating": 6.6,
+    "quality": "1080p FHD",
+    "duration": "2س 07د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أكشن",
+      "مغامرة",
+      "إثارة"
+    ],
+    "synopsis": "علاقة سيرجي كرافينوف المعقدة بوالده القاسي تدفعه إلى طريق الانتقام ليصبح أعظم وأخطر صياد في العالم.",
+    "cast": [
+      "آرون تايلور جونسون",
+      "راسل كرو",
+      "أريانا ديبوز"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/d38d52ce7-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/d38d52ce7-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 327000,
+    "servers": [
+      {
+        "id": "kraven-the-hunter-2024-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-fibzhq42ijqg.html",
+        "type": "embed"
+      },
+      {
+        "id": "kraven-the-hunter-2024-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "http://vidmoly.net/embed-hv96kfpbhzy6.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "godzilla-x-kong-2024",
+    "type": "movie",
+    "categoryId": "foreign_scifi",
+    "title": "غودزيلا ضد كونغ: الإمبراطورية الجديدة",
+    "originalTitle": "Godzilla x Kong: The New Empire",
+    "keywords": [
+      "غودزيلا",
+      "كونغ",
+      "Godzilla x Kong"
+    ],
+    "year": 2024,
+    "rating": 6.9,
+    "quality": "1080p FHD",
+    "duration": "1س 55د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أكشن",
+      "خيال علمي",
+      "مغامرة"
+    ],
+    "synopsis": "يتحد العملاقان غودزيلا وكونغ في مواجهة تهديد هائل مدفون في أعماق الأرض الجوفاء يهدد وجودهما وبقاء البشرية.",
+    "cast": [
+      "ريبيكا هول",
+      "بريان تايري هنري",
+      "دان ستيفنز"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/fb02347e4-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/fb02347e4-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#091826",
+      "bgTo": "#09090d",
+      "accent": "#0ea5e9",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 327000,
+    "servers": [
+      {
+        "id": "godzilla-x-kong-2024-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://www.ok.ru/videoembed/7155475810848",
+        "type": "embed"
+      },
+      {
+        "id": "godzilla-x-kong-2024-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vipserver.liiivideo.com/embed-byc4rofr3u3k.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "trap-2024",
+    "type": "movie",
+    "categoryId": "foreign_movies",
+    "title": "فخ (Trap)",
+    "originalTitle": "Trap",
+    "keywords": [
+      "فخ",
+      "تراب",
+      "Trap",
+      "M. Night Shyamalan"
+    ],
+    "year": 2024,
+    "rating": 6.7,
+    "quality": "1080p FHD",
+    "duration": "1س 45د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "غموض",
+      "إثارة",
+      "جريمة"
+    ],
+    "synopsis": "أب يصطحب ابنته لحضور حفل موسيقي ضخم ليكتشف أن المكان بأكمله كمين محكم نصبته الشرطة للإيقاع بقاتل متسلسل.",
+    "cast": [
+      "جوش هارتنيت",
+      "أرييل دونوغو",
+      "ساليكا شيامالان"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/ccc2c6479-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/ccc2c6479-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1c0f0a",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 327000,
+    "servers": [
+      {
+        "id": "trap-2024-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-5g3v87ed47zn.html",
+        "type": "embed"
+      },
+      {
+        "id": "trap-2024-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://filemoon.sx/e/cxbleo3avgma",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "equalizer-3-2023",
+    "type": "movie",
+    "categoryId": "foreign_action",
+    "title": "المعادل 3 (The Equalizer 3)",
+    "originalTitle": "The Equalizer 3",
+    "keywords": [
+      "المعادل 3",
+      "دنزل واشنطن",
+      "Equalizer 3",
+      "The Equalizer"
+    ],
+    "year": 2023,
+    "rating": 7.4,
+    "quality": "1080p FHD",
+    "duration": "1س 49د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أكشن",
+      "جريمة",
+      "إثارة"
+    ],
+    "synopsis": "يجد روبرت ماكول السلام في جنوب إيطاليا، لكنه يكتشف أن أصدقاءه الجدد يخضعون لسيطرة المافيا المحلية فيتولى حمايتهم بطريقته.",
+    "cast": [
+      "دنزل واشنطن",
+      "داكوتا فانينغ",
+      "أوجينيو ماستراندريا"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/844125214-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/844125214-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 312800,
+    "servers": [
+      {
+        "id": "equalizer-3-2023-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://www.ok.ru/videoembed/6325028588229",
+        "type": "embed"
+      },
+      {
+        "id": "equalizer-3-2023-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vipserver.liiivideo.com/embed-5bgiu5ktggp1.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "extraction-2-2023",
+    "type": "movie",
+    "categoryId": "foreign_action",
+    "title": "استخراج 2 (Extraction 2)",
+    "originalTitle": "Extraction 2",
+    "keywords": [
+      "استخراج 2",
+      "كريس هيمسورث",
+      "Extraction 2"
+    ],
+    "year": 2023,
+    "rating": 7.5,
+    "quality": "1080p FHD",
+    "duration": "2س 02د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أكشن",
+      "إثارة"
+    ],
+    "synopsis": "بعد نجاته من الموت بأعجوبة، يُكلَّف تايلر رايك بمهمة مستحيلة لاقتحام سجن شديد الحراسة وإنقاذ عائلة رجل عصابات قاسٍ.",
+    "cast": [
+      "كريس هيمسورث",
+      "غولشيفته فراهاني",
+      "آدم بيسا"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/ad37fc576-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/ad37fc576-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 312800,
+    "servers": [
+      {
+        "id": "extraction-2-2023-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://www.ok.ru/videoembed/5827728050773",
+        "type": "embed"
+      },
+      {
+        "id": "extraction-2-2023-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vipserver.liiivideo.com/embed-i7rei2lvh64l.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "top-gun-maverick-2022",
+    "type": "movie",
+    "categoryId": "foreign_action",
+    "title": "توب غان: مافريك (Top Gun: Maverick)",
+    "originalTitle": "Top Gun: Maverick",
+    "keywords": [
+      "توب غان",
+      "مافريك",
+      "توم كروز",
+      "Top Gun Maverick"
+    ],
+    "year": 2022,
+    "rating": 8.3,
+    "quality": "1080p FHD",
+    "duration": "2س 10د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أكشن",
+      "دراما",
+      "مغامرة"
+    ],
+    "synopsis": "بعد أكثر من ثلاثين عاماً في الخدمة، يعود الطيار الأسطوري مافريك لتدريب نخبة من خريجي توب غان لمهمة جوية شبه مستحيلة.",
+    "cast": [
+      "توم كروز",
+      "مايلز تيلر",
+      "جينيفر كونيلي",
+      "جون هام"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/def870267-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/def870267-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 298600,
+    "servers": [
+      {
+        "id": "top-gun-maverick-2022-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-o2smstqor24s.html",
+        "type": "embed"
+      },
+      {
+        "id": "top-gun-maverick-2022-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-31om6xe2e1sa.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "bullet-train-2022",
+    "type": "movie",
+    "categoryId": "foreign_action",
+    "title": "قطار سريع (Bullet Train)",
+    "originalTitle": "Bullet Train",
+    "keywords": [
+      "قطار سريع",
+      "بوليت ترين",
+      "براد بيت",
+      "Bullet Train"
+    ],
+    "year": 2022,
+    "rating": 7.4,
+    "quality": "1080p FHD",
+    "duration": "2س 07د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أكشن",
+      "غموض",
+      "كوميديا"
+    ],
+    "synopsis": "خمسة قتلة مأجورين يجدون أنفسهم على متن قطار فائق السرعة في اليابان ليكتشفوا أن مهماتهم المتشابكة تقودهم لصدام دموي.",
+    "cast": [
+      "براد بيت",
+      "جوي كينغ",
+      "آرون تايلور جونسون",
+      "بريان تايري هنري"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/172bd7d3f-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/172bd7d3f-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 298600,
+    "servers": [
+      {
+        "id": "bullet-train-2022-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://ok.ru/videoembed/16799472421493",
+        "type": "embed"
+      },
+      {
+        "id": "bullet-train-2022-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vipserver.liiivideo.com/embed-p7bu06lppm5k.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "oppenheimer-2023",
+    "type": "movie",
+    "categoryId": "foreign_drama",
+    "title": "أوبنهايمر (Oppenheimer)",
+    "originalTitle": "Oppenheimer",
+    "keywords": [
+      "أوبنهايمر",
+      "كريستوفر نولان",
+      "Oppenheimer"
+    ],
+    "year": 2023,
+    "rating": 8.5,
+    "quality": "1080p FHD",
+    "duration": "3س 00د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "دراما",
+      "تاريخي",
+      "سيرة ذاتية",
+      "غموض"
+    ],
+    "synopsis": "القصة الملحمية للعالم الفيزيائي روبرت أوبنهايمر ودوره المحوري في مشروع مانهاتن لتطوير السلاح النووي الذي غيّر مجرى التاريخ.",
+    "cast": [
+      "كيليان مورفي",
+      "إيميلي بلانت",
+      "مات ديمون",
+      "روبرت داوني جونيور"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/9010763ff-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/9010763ff-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#121324",
+      "bgTo": "#09090d",
+      "accent": "#6366f1",
+      "motif": "crown"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 312800,
+    "servers": [
+      {
+        "id": "oppenheimer-2023-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-wye7q93lejxw.html",
+        "type": "embed"
+      },
+      {
+        "id": "oppenheimer-2023-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-x64s42rfbt2p.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "mission-impossible-dead-reckoning",
+    "type": "movie",
+    "categoryId": "foreign_action",
+    "title": "المهمة المستحيلة: الحساب الميت",
+    "originalTitle": "Mission: Impossible - Dead Reckoning",
+    "keywords": [
+      "المهمة المستحيلة",
+      "توم كروز",
+      "Mission Impossible"
+    ],
+    "year": 2023,
+    "rating": 7.8,
+    "quality": "1080p FHD",
+    "duration": "2س 43د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أكشن",
+      "مغامرة",
+      "إثارة",
+      "جاسوسية"
+    ],
+    "synopsis": "إيثان هانت وفريقه ينطلقون في سباق مع الزمن لتعقب سلاح ذكاء اصطناعي مرعب قبل أن يقع في الأيدي الخطأ.",
+    "cast": [
+      "توم كروز",
+      "هايلي أتويل",
+      "ريبيكا فيرغسون",
+      "سايمون بيغ"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/f2d19683c-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/f2d19683c-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 312800,
+    "servers": [
+      {
+        "id": "mission-impossible-dead-reckoning-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-fidikrsztv3w.html",
+        "type": "embed"
+      },
+      {
+        "id": "mission-impossible-dead-reckoning-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-o83zeogpjhzl.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "minions-and-monsters-2026",
+    "type": "movie",
+    "categoryId": "foreign_movies",
+    "title": "المينيونز والوحوش (Minions & Monsters)",
+    "originalTitle": "Minions & Monsters",
+    "keywords": [
+      "المينيونز",
+      "مينيونز",
+      "كرتون",
+      "Minions"
+    ],
+    "year": 2026,
+    "rating": 7.4,
+    "quality": "4K UHD",
+    "duration": "1س 32د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أنيميشن",
+      "كرتون",
+      "كوميديا",
+      "مغامرة"
+    ],
+    "synopsis": "مغامرة كوميدية صاخبة للمينيونز في هوليوود بينما يستدعون وحوشاً حقيقية بالخطأ ويحاولون إنقاذ العالم بطريقتهم الفوضوية.",
+    "cast": [
+      "بيير كوفين"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/74fb0051a-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/74fb0051a-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1c0f0a",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": true,
+    "views": 355400,
+    "servers": [
+      {
+        "id": "minions-and-monsters-2026-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-oichquwrxsa3.html",
+        "type": "embed"
+      },
+      {
+        "id": "minions-and-monsters-2026-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-mpejw5n40yd1.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "lilo-and-stitch-2025",
+    "type": "movie",
+    "categoryId": "foreign_movies",
+    "title": "ليلو وستيتش (Lilo & Stitch)",
+    "originalTitle": "Lilo & Stitch",
+    "keywords": [
+      "ليلو وستيتش",
+      "ستيتش",
+      "كرتون",
+      "Lilo and Stitch"
+    ],
+    "year": 2025,
+    "rating": 7.3,
+    "quality": "4K UHD",
+    "duration": "1س 48د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مغامرة",
+      "كوميديا",
+      "فانتازيا",
+      "عائلي"
+    ],
+    "synopsis": "طفلة وحيدة في هاواي تتبنى كائناً فضائياً مشاغباً هارباً وتساعده على اكتشاف معنى العائلة الحقيقي.",
+    "cast": [
+      "مايا كياوها",
+      "كريس ساندرز",
+      "سيدني أغودونغ"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/d2f8e03e8-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/d2f8e03e8-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1c0f0a",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": true,
+    "views": 341200,
+    "servers": [
+      {
+        "id": "lilo-and-stitch-2025-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-m4iziuy8264o.html",
+        "type": "embed"
+      },
+      {
+        "id": "lilo-and-stitch-2025-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-vltemkzhoxbc.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "kung-fu-panda-4-2024",
+    "type": "movie",
+    "categoryId": "foreign_movies",
+    "title": "كونغ فو باندا 4 (Kung Fu Panda 4)",
+    "originalTitle": "Kung Fu Panda 4",
+    "keywords": [
+      "كونغ فو باندا 4",
+      "باندا",
+      "كرتون",
+      "Kung Fu Panda 4"
+    ],
+    "year": 2024,
+    "rating": 7.1,
+    "quality": "1080p FHD",
+    "duration": "1س 34د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أنيميشن",
+      "كرتون",
+      "أكشن",
+      "كوميديا"
+    ],
+    "synopsis": "ينطلق بو المحارب التنين في مغامرة جديدة للبحث عن خليفة له ومواجهة ساحرة غامضة تستطيع استدعاء قدرات الأشرار السابقين.",
+    "cast": [
+      "جاك بلاك",
+      "أوكوافينا",
+      "فيولا ديفيس",
+      "داستين هوفمان"
+    ],
+    "posterUrl": "https://a.qfilm.tv/uploads/thumbs/9ff3b0392-1.jpg",
+    "backdropUrl": "https://a.qfilm.tv/uploads/thumbs/9ff3b0392-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1c0f0a",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 327000,
+    "servers": [
+      {
+        "id": "kung-fu-panda-4-2024-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-v42gjykvp3xl.html",
+        "type": "embed"
+      },
+      {
+        "id": "kung-fu-panda-4-2024-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://filmey.cc/albaplayer/kung-fu-panda-4-2024/",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "spider-man-across-spider-verse-2023",
+    "type": "movie",
+    "categoryId": "foreign_scifi",
+    "title": "سبايدرمان: عبر عالم العنكبوت (Across the Spider-Verse)",
+    "originalTitle": "Spider-Man: Across the Spider-Verse",
+    "keywords": [
+      "سبايدرمان",
+      "عبر عالم العنكبوت",
+      "كرتون",
+      "Spider-Verse"
+    ],
+    "year": 2023,
+    "rating": 8.7,
+    "quality": "1080p FHD",
+    "duration": "2س 20د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أنيميشن",
+      "كرتون",
+      "أكشن",
+      "خيال علمي"
+    ],
+    "synopsis": "ينطلق مايلز موراليس عبر الأكوان المتعددة حيث يلتقي بفريق من حراس العنكبوت المكلفين بحماية وجود كل العوالم.",
+    "cast": [
+      "شاميك مور",
+      "هايلي ستاينفيلد",
+      "أوسكار إسحاق"
+    ],
+    "posterUrl": "https://a.qfilm.tv/uploads/thumbs/e23cdef4d-1.jpg",
+    "backdropUrl": "https://a.qfilm.tv/uploads/thumbs/e23cdef4d-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#091826",
+      "bgTo": "#09090d",
+      "accent": "#0ea5e9",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 312800,
+    "servers": [
+      {
+        "id": "spider-man-across-spider-verse-2023-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-sbrmx8qztrok.html",
+        "type": "embed"
+      },
+      {
+        "id": "spider-man-across-spider-verse-2023-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidspeeds.org/embed-l661gcr1e7h0.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "elemental-2023",
+    "type": "movie",
+    "categoryId": "foreign_movies",
+    "title": "مدينة العناصر (Elemental)",
+    "originalTitle": "Elemental",
+    "keywords": [
+      "مدينة العناصر",
+      "اليمنتال",
+      "كرتون",
+      "Elemental"
+    ],
+    "year": 2023,
+    "rating": 7.4,
+    "quality": "1080p FHD",
+    "duration": "1س 41د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أنيميشن",
+      "كرتون",
+      "كوميديا",
+      "فانتازيا"
+    ],
+    "synopsis": "في مدينة يعيش فيها سكان النار والماء والأرض والهواء معاً، تنشأ صداقة غير متوقعة بين شابة نارية وشاب مائي.",
+    "cast": [
+      "ليا لويس",
+      "مامودو أثي"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/c66b23ea5-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/c66b23ea5-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1c0f0a",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 312800,
+    "servers": [
+      {
+        "id": "elemental-2023-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-xhe0pqhu2b1s.html",
+        "type": "embed"
+      },
+      {
+        "id": "elemental-2023-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vkvideo.ru/video_ext.php?oid=746206514&id=456240617&hash=8553bbeb867ee211",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "the-gentlemen-series",
+    "type": "series",
+    "categoryId": "foreign_action",
+    "title": "السادة الأفاضل (The Gentlemen)",
+    "originalTitle": "The Gentlemen",
+    "keywords": [
+      "السادة الأفاضل",
+      "ذا جنتلمان",
+      "The Gentlemen"
+    ],
+    "year": 2024,
+    "rating": 8.1,
+    "quality": "1080p FHD",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أكشن",
+      "جريمة",
+      "كوميديا"
+    ],
+    "synopsis": "يرث إيدي هورنيمان ضيعة عائلته الأرستقراطية الضخمة ليكتشف أنها تخفي إمبراطورية سرية لتجارة غير مشروعة يديرها أخطر المجرمين.",
+    "cast": [
+      "ثيو جيمس",
+      "كايا سكوديلاريو",
+      "جيانكارلو إسبوزيتو"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/732e85e74-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/732e85e74-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 272800,
+    "seasons": [
+      {
+        "id": "the-gentlemen-series-s1",
+        "seasonNumber": 1,
+        "title": "الموسم الأول",
+        "episodes": [
+          {
+            "id": "the-gentlemen-series-s1-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 1 من الموسم الأول من السادة الأفاضل (The Gentlemen) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "the-gentlemen-series-s1-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-y36zjgp2gxye.html",
+                "type": "embed"
+              },
+              {
+                "id": "the-gentlemen-series-s1-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-qto9wulzb7h7.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "the-gentlemen-series-s1-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 2 من الموسم الأول من السادة الأفاضل (The Gentlemen) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "the-gentlemen-series-s1-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-juq2koutymc1.html",
+                "type": "embed"
+              },
+              {
+                "id": "the-gentlemen-series-s1-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-fpjtgj3yieva.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "the-gentlemen-series-s1-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 3 من الموسم الأول من السادة الأفاضل (The Gentlemen) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "the-gentlemen-series-s1-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-6w0qnkfmd9j5.html",
+                "type": "embed"
+              },
+              {
+                "id": "the-gentlemen-series-s1-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-0c0tm4uuem0h.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "the-gentlemen-series-s1-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 4 من الموسم الأول من السادة الأفاضل (The Gentlemen) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "the-gentlemen-series-s1-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-o64r488q9l64.html",
+                "type": "embed"
+              },
+              {
+                "id": "the-gentlemen-series-s1-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-3nwol6gujztl.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "the-gentlemen-series-s1-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 5 من الموسم الأول من السادة الأفاضل (The Gentlemen) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "the-gentlemen-series-s1-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-uhfaukzxrwa5.html",
+                "type": "embed"
+              },
+              {
+                "id": "the-gentlemen-series-s1-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-3dqs0a3hj3yx.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "the-gentlemen-series-s1-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 6 من الموسم الأول من السادة الأفاضل (The Gentlemen) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "the-gentlemen-series-s1-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-gcusco27f6k7.html",
+                "type": "embed"
+              },
+              {
+                "id": "the-gentlemen-series-s1-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-3mhf0qvr0xg2.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "the-gentlemen-series-s1-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 7 من الموسم الأول من السادة الأفاضل (The Gentlemen) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "the-gentlemen-series-s1-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-ffkxnlp9456c.html",
+                "type": "embed"
+              },
+              {
+                "id": "the-gentlemen-series-s1-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-v0hotjt4hh18.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "the-gentlemen-series-s1-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 8 من الموسم الأول من السادة الأفاضل (The Gentlemen) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "the-gentlemen-series-s1-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-tevbmt8aoem9.html",
+                "type": "embed"
+              },
+              {
+                "id": "the-gentlemen-series-s1-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-snp3q8r4thn9.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "cross-series",
+    "type": "series",
+    "categoryId": "foreign_action",
+    "title": "كروس (Cross)",
+    "originalTitle": "Cross",
+    "keywords": [
+      "كروس",
+      "أليكس كروس",
+      "Cross"
+    ],
+    "year": 2024,
+    "rating": 7.6,
+    "quality": "1080p FHD",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "جريمة",
+      "غموض",
+      "إثارة"
+    ],
+    "synopsis": "المحقق النفسي الشرعي أليكس كروس يلاحق أخطر القتلة المتسلسلين في واشنطن بذكائه الحاد وقدرته على فك شيفرات عقول المجرمين.",
+    "cast": [
+      "ألديس هودج",
+      "إشعيا مصطفى",
+      "خوانيتا جينينغز"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/035bebfd2-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/035bebfd2-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 305600,
+    "seasons": [
+      {
+        "id": "cross-series-s1",
+        "seasonNumber": 1,
+        "title": "الموسم الأول",
+        "episodes": [
+          {
+            "id": "cross-series-s1-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 1 من الموسم الأول من كروس (Cross) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "cross-series-s1-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-4pc1vwolp3y3.html",
+                "type": "embed"
+              },
+              {
+                "id": "cross-series-s1-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-p8m5sc3dzp4g.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "cross-series-s1-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 2 من الموسم الأول من كروس (Cross) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "cross-series-s1-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-kw9rhexxrnjz.html",
+                "type": "embed"
+              },
+              {
+                "id": "cross-series-s1-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-1hkrxj59aqlr.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "cross-series-s1-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 3 من الموسم الأول من كروس (Cross) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "cross-series-s1-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-5ek5q9xddnxi.html",
+                "type": "embed"
+              },
+              {
+                "id": "cross-series-s1-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-9pn4rivdum4h.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "cross-series-s1-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 4 من الموسم الأول من كروس (Cross) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "cross-series-s1-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-up6i8dsnvicv.html",
+                "type": "embed"
+              },
+              {
+                "id": "cross-series-s1-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-aapmct1n9zqg.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "cross-series-s1-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 5 من الموسم الأول من كروس (Cross) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "cross-series-s1-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-8dikn3frio0r.html",
+                "type": "embed"
+              },
+              {
+                "id": "cross-series-s1-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-hwtz4vucc6je.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "cross-series-s1-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 6 من الموسم الأول من كروس (Cross) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "cross-series-s1-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-nr61j7icwu0b.html",
+                "type": "embed"
+              },
+              {
+                "id": "cross-series-s1-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-pwa7zyzsna9r.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "cross-series-s1-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 7 من الموسم الأول من كروس (Cross) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "cross-series-s1-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-5bxy0g2nqksp.html",
+                "type": "embed"
+              },
+              {
+                "id": "cross-series-s1-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-ntwnzd8ugey8.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "cross-series-s1-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 8 من الموسم الأول من كروس (Cross) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "cross-series-s1-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-lq70kna0025c.html",
+                "type": "embed"
+              },
+              {
+                "id": "cross-series-s1-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-z61n7uycaxxx.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cross-series-s2",
+        "seasonNumber": 2,
+        "title": "الموسم الثاني",
+        "episodes": [
+          {
+            "id": "cross-series-s2-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 1 من الموسم الثاني من كروس (Cross) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "cross-series-s2-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-bk4g6tx33xe6.html",
+                "type": "embed"
+              },
+              {
+                "id": "cross-series-s2-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-cbvdzo9roazl.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "cross-series-s2-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 2 من الموسم الثاني من كروس (Cross) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "cross-series-s2-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-wl6il7gme989.html",
+                "type": "embed"
+              },
+              {
+                "id": "cross-series-s2-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-jk5dw42xx1sr.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "cross-series-s2-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 3 من الموسم الثاني من كروس (Cross) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "cross-series-s2-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-g5jakhgf9u2o.html",
+                "type": "embed"
+              },
+              {
+                "id": "cross-series-s2-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-43p2ur5b0n7z.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "cross-series-s2-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 4 من الموسم الثاني من كروس (Cross) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "cross-series-s2-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-rm1gcm9t5ji0.html",
+                "type": "embed"
+              },
+              {
+                "id": "cross-series-s2-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-ntvirrkeaab0.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "cross-series-s2-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 5 من الموسم الثاني من كروس (Cross) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "cross-series-s2-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-hmtjs2b74v9d.html",
+                "type": "embed"
+              },
+              {
+                "id": "cross-series-s2-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-mcm7yo9y0gkp.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "cross-series-s2-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 6 من الموسم الثاني من كروس (Cross) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "cross-series-s2-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-tuq4aqtfxufs.html",
+                "type": "embed"
+              },
+              {
+                "id": "cross-series-s2-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-ink4w5xacw7m.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "cross-series-s2-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 7 من الموسم الثاني من كروس (Cross) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "cross-series-s2-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-or86bm55ryi2.html",
+                "type": "embed"
+              },
+              {
+                "id": "cross-series-s2-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-90ese28t8me4.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "cross-series-s2-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 8 من الموسم الثاني من كروس (Cross) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "cross-series-s2-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-l2qe6wm899g8.html",
+                "type": "embed"
+              },
+              {
+                "id": "cross-series-s2-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-hmtaz6ihczlo.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "slow-horses",
+    "type": "series",
+    "categoryId": "foreign_drama",
+    "title": "الخيول البطيئة (Slow Horses)",
+    "originalTitle": "Slow Horses",
+    "keywords": [
+      "الخيول البطيئة",
+      "سلو هورسز",
+      "غاري أولدمان",
+      "Slow Horses"
+    ],
+    "year": 2025,
+    "rating": 8.3,
+    "quality": "1080p FHD",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "جاسوسية",
+      "غموض",
+      "دراما",
+      "إثارة"
+    ],
+    "synopsis": "فريق من عملاء الاستخبارات البريطانية المنبوذين يعملون تحت قيادة جاكسون لامب الساخر لحماية البلاد من أخطر المؤامرات.",
+    "cast": [
+      "غاري أولدمان",
+      "جاك لودين",
+      "كريستين سكوت توماس"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/25733afa1-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/25733afa1-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#121324",
+      "bgTo": "#09090d",
+      "accent": "#6366f1",
+      "motif": "crown"
+    },
+    "isFeatured": false,
+    "isExclusive": true,
+    "views": 289200,
+    "seasons": [
+      {
+        "id": "slow-horses-s5",
+        "seasonNumber": 5,
+        "title": "الموسم الخامس",
+        "episodes": [
+          {
+            "id": "slow-horses-s5-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 1 من الموسم الخامس من الخيول البطيئة (Slow Horses) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "slow-horses-s5-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-e8qnwf2mntd0.html",
+                "type": "embed"
+              },
+              {
+                "id": "slow-horses-s5-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-q8b9942vh40m.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "slow-horses-s5-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 2 من الموسم الخامس من الخيول البطيئة (Slow Horses) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "slow-horses-s5-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-mj3jfbjxxaco.html",
+                "type": "embed"
+              },
+              {
+                "id": "slow-horses-s5-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-od13fklaabz4.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "slow-horses-s5-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 3 من الموسم الخامس من الخيول البطيئة (Slow Horses) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "slow-horses-s5-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-j5f4d767s1n7.html",
+                "type": "embed"
+              },
+              {
+                "id": "slow-horses-s5-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-vq58pm88855v.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "slow-horses-s5-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 4 من الموسم الخامس من الخيول البطيئة (Slow Horses) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "slow-horses-s5-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-ap139sgnutta.html",
+                "type": "embed"
+              },
+              {
+                "id": "slow-horses-s5-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-dnbiouozrtv5.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "slow-horses-s5-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 5 من الموسم الخامس من الخيول البطيئة (Slow Horses) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "slow-horses-s5-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-fjjhvoqquu7t.html",
+                "type": "embed"
+              },
+              {
+                "id": "slow-horses-s5-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-c6m41grs71u5.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "slow-horses-s5-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 6 من الموسم الخامس من الخيول البطيئة (Slow Horses) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "slow-horses-s5-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-z717eil0un3k.html",
+                "type": "embed"
+              },
+              {
+                "id": "slow-horses-s5-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-pnze6y3jbvhx.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "slow-horses-s6",
+        "seasonNumber": 6,
+        "title": "الموسم السادس",
+        "episodes": [
+          {
+            "id": "slow-horses-s6-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 1 من الموسم السادس من الخيول البطيئة (Slow Horses) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "slow-horses-s6-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-juhdj6m1gmor.html",
+                "type": "embed"
+              },
+              {
+                "id": "slow-horses-s6-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-nbsp621cafz1.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "slow-horses-s6-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 2 من الموسم السادس من الخيول البطيئة (Slow Horses) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "slow-horses-s6-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-vwz9lq2i4e6l.html",
+                "type": "embed"
+              },
+              {
+                "id": "slow-horses-s6-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-icdloe09bf2f.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "slow-horses-s6-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 3 من الموسم السادس من الخيول البطيئة (Slow Horses) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "slow-horses-s6-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-um9pn05gq6m3.html",
+                "type": "embed"
+              },
+              {
+                "id": "slow-horses-s6-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-5nw7k5zha0lx.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "slow-horses-s6-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 4 من الموسم السادس من الخيول البطيئة (Slow Horses) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "slow-horses-s6-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-sp5ftbpejx4z.html",
+                "type": "embed"
+              },
+              {
+                "id": "slow-horses-s6-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-d9dsh8z2oxgg.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "slow-horses-s6-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 5 من الموسم السادس من الخيول البطيئة (Slow Horses) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "slow-horses-s6-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-ofqqcehs6in2.html",
+                "type": "embed"
+              },
+              {
+                "id": "slow-horses-s6-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-29lafipybqlp.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "slow-horses-s6-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 6 من الموسم السادس من الخيول البطيئة (Slow Horses) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "slow-horses-s6-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-7eza2287ghad.html",
+                "type": "embed"
+              },
+              {
+                "id": "slow-horses-s6-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-ieuqg016e0s5.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "andor",
+    "type": "series",
+    "categoryId": "foreign_scifi",
+    "title": "أندور (Andor)",
+    "originalTitle": "Andor",
+    "keywords": [
+      "أندور",
+      "حرب النجوم",
+      "Andor",
+      "Star Wars"
+    ],
+    "year": 2025,
+    "rating": 8.5,
+    "quality": "1080p FHD",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "خيال علمي",
+      "أكشن",
+      "مغامرة",
+      "دراما"
+    ],
+    "synopsis": "رحلة كاسيان أندور في تشكيل التمرد ضد الإمبراطورية المجرية وسط مؤامرات السياسة والتجسس والمواجهات الحاسمة.",
+    "cast": [
+      "دييغو لونا",
+      "ستيلان سكارسغارد",
+      "جينيفيف أورايلي"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/9c5cb0d8c-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/9c5cb0d8c-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#091826",
+      "bgTo": "#09090d",
+      "accent": "#0ea5e9",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": true,
+    "views": 289200,
+    "seasons": [
+      {
+        "id": "andor-s2",
+        "seasonNumber": 2,
+        "title": "الموسم الثاني",
+        "episodes": [
+          {
+            "id": "andor-s2-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 1 من الموسم الثاني من أندور (Andor) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "andor-s2-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-n5xttya9m192.html",
+                "type": "embed"
+              },
+              {
+                "id": "andor-s2-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-b7g1uv2o12x9.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "andor-s2-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 2 من الموسم الثاني من أندور (Andor) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "andor-s2-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-dfx0c3j8bicp.html",
+                "type": "embed"
+              },
+              {
+                "id": "andor-s2-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-ucf64tb0hdph.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "andor-s2-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 3 من الموسم الثاني من أندور (Andor) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "andor-s2-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-8ut1jlkq2cxp.html",
+                "type": "embed"
+              },
+              {
+                "id": "andor-s2-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-flsqjha6onj7.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "andor-s2-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 4 من الموسم الثاني من أندور (Andor) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "andor-s2-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-vu4wc5kzu10s.html",
+                "type": "embed"
+              },
+              {
+                "id": "andor-s2-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-awcjo4wyb1nn.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "andor-s2-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 5 من الموسم الثاني من أندور (Andor) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "andor-s2-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-ovqhvm2spz2l.html",
+                "type": "embed"
+              },
+              {
+                "id": "andor-s2-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-bo0wu301tmlk.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "andor-s2-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 6 من الموسم الثاني من أندور (Andor) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "andor-s2-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-lefcrwqul472.html",
+                "type": "embed"
+              },
+              {
+                "id": "andor-s2-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-h2g8cniuy46v.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "andor-s2-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 7 من الموسم الثاني من أندور (Andor) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "andor-s2-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-hrggaqnid5xz.html",
+                "type": "embed"
+              },
+              {
+                "id": "andor-s2-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-hncg6dtbrjg6.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "andor-s2-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 8 من الموسم الثاني من أندور (Andor) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "andor-s2-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-ocrmbi3xadc4.html",
+                "type": "embed"
+              },
+              {
+                "id": "andor-s2-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-h9p9hxy9o2sw.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "andor-s2-ep-9",
+            "episodeNumber": 9,
+            "title": "الحلقة 9",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 9 من الموسم الثاني من أندور (Andor) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "andor-s2-e9-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-9gbxphy2b11d.html",
+                "type": "embed"
+              },
+              {
+                "id": "andor-s2-e9-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-qzhufzrln27p.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "andor-s2-ep-10",
+            "episodeNumber": 10,
+            "title": "الحلقة 10",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 10 من الموسم الثاني من أندور (Andor) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "andor-s2-e10-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-9jegfqp747oi.html",
+                "type": "embed"
+              },
+              {
+                "id": "andor-s2-e10-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-ovx26gncxppw.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "andor-s2-ep-11",
+            "episodeNumber": 11,
+            "title": "الحلقة 11",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 11 من الموسم الثاني من أندور (Andor) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "andor-s2-e11-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-4qmj3au8guni.html",
+                "type": "embed"
+              },
+              {
+                "id": "andor-s2-e11-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-7ut91expeecx.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "andor-s2-ep-12",
+            "episodeNumber": 12,
+            "title": "الحلقة 12",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 12 من الموسم الثاني من أندور (Andor) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "andor-s2-e12-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-livdxzkdonm5.html",
+                "type": "embed"
+              },
+              {
+                "id": "andor-s2-e12-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-3le7mfx9klm2.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "dark-matter-2024",
+    "type": "series",
+    "categoryId": "foreign_scifi",
+    "title": "المادة المظلمة (Dark Matter)",
+    "originalTitle": "Dark Matter",
+    "keywords": [
+      "المادة المظلمة",
+      "دارك ماتر",
+      "Dark Matter"
+    ],
+    "year": 2024,
+    "rating": 7.8,
+    "quality": "1080p FHD",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "خيال علمي",
+      "غموض",
+      "إثارة"
+    ],
+    "synopsis": "عالم فيزياء يُختطف إلى نسخة بديلة من حياته عبر الأكوان الموازية، فيخوض صراعاً للعودة إلى عائلته الحقيقية قبل فوات الأوان.",
+    "cast": [
+      "جويل إجيرتون",
+      "جينيفر كونيلي",
+      "أليس براغا"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/3edbab9b2-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/3edbab9b2-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#091826",
+      "bgTo": "#09090d",
+      "accent": "#0ea5e9",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 317900,
+    "seasons": [
+      {
+        "id": "dark-matter-2024-s1",
+        "seasonNumber": 1,
+        "title": "الموسم الأول",
+        "episodes": [
+          {
+            "id": "dark-matter-2024-s1-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 1 من الموسم الأول من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "dark-matter-2024-s1-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-umena9hprspn.html",
+                "type": "embed"
+              },
+              {
+                "id": "dark-matter-2024-s1-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-qr1unaedc3l9.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "dark-matter-2024-s1-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 2 من الموسم الأول من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "dark-matter-2024-s1-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-zm2zu26q1kn6.html",
+                "type": "embed"
+              },
+              {
+                "id": "dark-matter-2024-s1-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-mejn0kouwef2.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "dark-matter-2024-s1-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 3 من الموسم الأول من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "dark-matter-2024-s1-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-6chvm6h2n1p5.html",
+                "type": "embed"
+              },
+              {
+                "id": "dark-matter-2024-s1-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-ceefe592am2p.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "dark-matter-2024-s1-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 4 من الموسم الأول من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "dark-matter-2024-s1-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-uae5e8o8mo4s.html",
+                "type": "embed"
+              },
+              {
+                "id": "dark-matter-2024-s1-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-jdpr4vssg5l4.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "dark-matter-2024-s1-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 5 من الموسم الأول من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "dark-matter-2024-s1-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-9ynopafi3l9t.html",
+                "type": "embed"
+              },
+              {
+                "id": "dark-matter-2024-s1-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-z3qsd9t6kdhg.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "dark-matter-2024-s1-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 6 من الموسم الأول من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "dark-matter-2024-s1-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-8buz1o4kpo1l.html",
+                "type": "embed"
+              },
+              {
+                "id": "dark-matter-2024-s1-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-kjqnr3kq4oe3.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "dark-matter-2024-s1-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 7 من الموسم الأول من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "dark-matter-2024-s1-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-9ouwhbnpb7zv.html",
+                "type": "embed"
+              },
+              {
+                "id": "dark-matter-2024-s1-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-2mlh2cgo9iuw.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "dark-matter-2024-s1-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 8 من الموسم الأول من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "dark-matter-2024-s1-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-k0600lw615dm.html",
+                "type": "embed"
+              },
+              {
+                "id": "dark-matter-2024-s1-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-jsqfjd63yy6i.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "dark-matter-2024-s1-ep-9",
+            "episodeNumber": 9,
+            "title": "الحلقة 9",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 9 من الموسم الأول من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "dark-matter-2024-s1-e9-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-05rmag8mjtd9.html",
+                "type": "embed"
+              },
+              {
+                "id": "dark-matter-2024-s1-e9-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-5c4sehupuwp3.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dark-matter-2024-s2",
+        "seasonNumber": 2,
+        "title": "الموسم الثاني",
+        "episodes": [
+          {
+            "id": "dark-matter-2024-s2-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 1 من الموسم الثاني من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "dark-matter-2024-s2-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-tj1bl7vu1csn.html",
+                "type": "embed"
+              },
+              {
+                "id": "dark-matter-2024-s2-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-9onun6d4yojy.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "dark-matter-2024-s2-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 2 من الموسم الثاني من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "dark-matter-2024-s2-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-ckw17yg265db.html",
+                "type": "embed"
+              },
+              {
+                "id": "dark-matter-2024-s2-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-5cm63qudnfgt.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "dark-matter-2024-s2-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 3 من الموسم الثاني من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "dark-matter-2024-s2-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-4d7xz7ve5r6f.html",
+                "type": "embed"
+              },
+              {
+                "id": "dark-matter-2024-s2-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-l7qksz9axd3b.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "dark-matter-2024-s2-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 4 من الموسم الثاني من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "dark-matter-2024-s2-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-w3d9xz20kt4q.html",
+                "type": "embed"
+              },
+              {
+                "id": "dark-matter-2024-s2-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-uncfl4d35njv.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "dark-matter-2024-s2-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 5 من الموسم الثاني من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "dark-matter-2024-s2-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-e4ejgndfkwig.html",
+                "type": "embed"
+              },
+              {
+                "id": "dark-matter-2024-s2-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-xk4p7ee46rwx.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "dark-matter-2024-s2-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 6 من الموسم الثاني من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "dark-matter-2024-s2-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-3fyh6h1g1r2q.html",
+                "type": "embed"
+              },
+              {
+                "id": "dark-matter-2024-s2-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-s4lsxaq2ijbx.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "dark-matter-2024-s2-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 7 من الموسم الثاني من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "dark-matter-2024-s2-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-qqinbgr567mu.html",
+                "type": "embed"
+              },
+              {
+                "id": "dark-matter-2024-s2-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-3fst59ca8kzu.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "dark-matter-2024-s2-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 8 من الموسم الثاني من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "dark-matter-2024-s2-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-rikxu1bv8pj3.html",
+                "type": "embed"
+              },
+              {
+                "id": "dark-matter-2024-s2-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-61fymyz6vd6s.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "dark-matter-2024-s2-ep-9",
+            "episodeNumber": 9,
+            "title": "الحلقة 9",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 9 من الموسم الثاني من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "dark-matter-2024-s2-e9-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-7imkjtpe6bcs.html",
+                "type": "embed"
+              },
+              {
+                "id": "dark-matter-2024-s2-e9-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-jnz1wi62rkw0.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "dark-matter-2024-s2-ep-10",
+            "episodeNumber": 10,
+            "title": "الحلقة 10",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 10 من الموسم الثاني من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "dark-matter-2024-s2-e10-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-3gy4nqfzib2m.html",
+                "type": "embed"
+              },
+              {
+                "id": "dark-matter-2024-s2-e10-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-qi5rsvuxbn91.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "black-doves",
+    "type": "series",
+    "categoryId": "foreign_action",
+    "title": "الحمائم السوداء (Black Doves)",
+    "originalTitle": "Black Doves",
+    "keywords": [
+      "الحمائم السوداء",
+      "كيرا نايتلي",
+      "Black Doves"
+    ],
+    "year": 2024,
+    "rating": 7.5,
+    "quality": "1080p FHD",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "جاسوسية",
+      "أكشن",
+      "غموض",
+      "إثارة"
+    ],
+    "synopsis": "عميلة سرية متخفية في قلب الدوائر السياسية البريطانية تشن حرباً صامتة بمساعدة قاتل محترف لكشف مؤامرة دولية خطيرة.",
+    "cast": [
+      "كيرا نايتلي",
+      "بن ويشو",
+      "سارة لانكشاير"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/feb0943f5-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/feb0943f5-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 289200,
+    "seasons": [
+      {
+        "id": "black-doves-s1",
+        "seasonNumber": 1,
+        "title": "الموسم الأول",
+        "episodes": [
+          {
+            "id": "black-doves-s1-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 1 من الموسم الأول من الحمائم السوداء (Black Doves) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "black-doves-s1-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-ofcemb82tyax.html",
+                "type": "embed"
+              },
+              {
+                "id": "black-doves-s1-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-71adzhe0hk65.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "black-doves-s1-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 2 من الموسم الأول من الحمائم السوداء (Black Doves) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "black-doves-s1-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-qxt8t4vps1tk.html",
+                "type": "embed"
+              },
+              {
+                "id": "black-doves-s1-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-hokfkfstznm0.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "black-doves-s1-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 3 من الموسم الأول من الحمائم السوداء (Black Doves) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "black-doves-s1-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-3pqj644i65dp.html",
+                "type": "embed"
+              },
+              {
+                "id": "black-doves-s1-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-o98tvmbytulh.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "black-doves-s1-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 4 من الموسم الأول من الحمائم السوداء (Black Doves) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "black-doves-s1-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-fx1strz9oyas.html",
+                "type": "embed"
+              },
+              {
+                "id": "black-doves-s1-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-zp97umjj42tv.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "black-doves-s1-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 5 من الموسم الأول من الحمائم السوداء (Black Doves) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "black-doves-s1-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-aviniom4aln2.html",
+                "type": "embed"
+              },
+              {
+                "id": "black-doves-s1-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-nchjnn0usi5d.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "black-doves-s1-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 6 من الموسم الأول من الحمائم السوداء (Black Doves) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "black-doves-s1-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-6zcstmfy3vew.html",
+                "type": "embed"
+              },
+              {
+                "id": "black-doves-s1-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-k00z66cjj5em.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "black-doves-s2",
+        "seasonNumber": 2,
+        "title": "الموسم الثاني",
+        "episodes": [
+          {
+            "id": "black-doves-s2-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 1 من الموسم الثاني من الحمائم السوداء (Black Doves) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "black-doves-s2-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-ly4skn6ngjx0.html",
+                "type": "embed"
+              },
+              {
+                "id": "black-doves-s2-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-ouipog0exw8r.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "black-doves-s2-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 2 من الموسم الثاني من الحمائم السوداء (Black Doves) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "black-doves-s2-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-ms54zsirtbji.html",
+                "type": "embed"
+              },
+              {
+                "id": "black-doves-s2-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-zmz52vknxro4.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "black-doves-s2-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 3 من الموسم الثاني من الحمائم السوداء (Black Doves) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "black-doves-s2-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-0kesi7m3fl3d.html",
+                "type": "embed"
+              },
+              {
+                "id": "black-doves-s2-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-xpo82ccwgilh.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "black-doves-s2-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 4 من الموسم الثاني من الحمائم السوداء (Black Doves) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "black-doves-s2-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-rpw684xdqosj.html",
+                "type": "embed"
+              },
+              {
+                "id": "black-doves-s2-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-oc5du9s2fpxx.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "black-doves-s2-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 5 من الموسم الثاني من الحمائم السوداء (Black Doves) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "black-doves-s2-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-twnt4or5lgy3.html",
+                "type": "embed"
+              },
+              {
+                "id": "black-doves-s2-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-oeg8o9ue64aw.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "black-doves-s2-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 6 من الموسم الثاني من الحمائم السوداء (Black Doves) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "black-doves-s2-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-k27clwu4qr7p.html",
+                "type": "embed"
+              },
+              {
+                "id": "black-doves-s2-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-c4vvgiakbhum.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "from-series",
+    "type": "series",
+    "categoryId": "foreign_scifi",
+    "title": "من (From)",
+    "originalTitle": "From",
+    "keywords": [
+      "فروم",
+      "مسلسل من",
+      "From"
+    ],
+    "year": 2025,
+    "rating": 7.9,
+    "quality": "1080p FHD",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "غموض",
+      "رعب",
+      "خيال علمي",
+      "دراما"
+    ],
+    "synopsis": "بلدة أمريكية غامضة تحاصر كل من يدخلها ليلاً وسط مخلوقات مرعبة في الغابة، بينما يبحث السكان عن طريقة لفك اللغز والنجاة.",
+    "cast": [
+      "هارولد بيرينو",
+      "كاتالينا ساندينو مورينو",
+      "إيون بيلي"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/099bb03c6-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/099bb03c6-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#091826",
+      "bgTo": "#09090d",
+      "accent": "#0ea5e9",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": true,
+    "views": 404000,
+    "seasons": [
+      {
+        "id": "from-series-s1",
+        "seasonNumber": 1,
+        "title": "الموسم الأول",
+        "episodes": [
+          {
+            "id": "from-series-s1-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 1 من الموسم الأول من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s1-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-j52bs0xcpn3p.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s1-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/vw43eyiu9wmn",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s1-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 2 من الموسم الأول من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s1-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-o47t2irkn46i.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s1-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/njyrs3mlus6g",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s1-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 3 من الموسم الأول من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s1-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-smzmyo5zbmc4.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s1-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/zquf4ip7p4y8",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s1-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 4 من الموسم الأول من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s1-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-30sgh3q4ifkb.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s1-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/ic7caesj5o3d",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s1-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 5 من الموسم الأول من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s1-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-zuj4bygfy0je.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s1-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/8si8v11527jh",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s1-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 6 من الموسم الأول من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s1-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-j5p3fkic503i.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s1-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/ytxrxuh9hvc5",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s1-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 7 من الموسم الأول من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s1-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-9huh3herzl0e.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s1-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/qm53tz989t36",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s1-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 8 من الموسم الأول من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s1-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-0a0qh80qyozp.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s1-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/a29tp7ugkybh",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s1-ep-9",
+            "episodeNumber": 9,
+            "title": "الحلقة 9",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 9 من الموسم الأول من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s1-e9-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-zmt3kkbel87q.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s1-e9-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/762c2on6afo2",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s1-ep-10",
+            "episodeNumber": 10,
+            "title": "الحلقة 10",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 10 من الموسم الأول من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s1-e10-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-0euo228viwn3.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s1-e10-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/z2va9fr5q7jv",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "from-series-s2",
+        "seasonNumber": 2,
+        "title": "الموسم الثاني",
+        "episodes": [
+          {
+            "id": "from-series-s2-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 1 من الموسم الثاني من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s2-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-gdcx14h2omof.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s2-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/xoo1gd2v975l",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s2-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 2 من الموسم الثاني من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s2-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-r4rqp9tg00wo.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s2-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/4yzedd65h4rk",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s2-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 3 من الموسم الثاني من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s2-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-4j66qqjej0jc.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s2-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/xy5i3jl4p3we",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s2-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 4 من الموسم الثاني من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s2-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-xc7gio9gp1j6.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s2-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/379m3jygm3m4",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s2-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 5 من الموسم الثاني من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s2-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-wf15zbxk1yze.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s2-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/uhbi3qcfn5nh",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s2-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 6 من الموسم الثاني من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s2-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-ypbnlvtqnbbg.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s2-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/4tv757hsuq10",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s2-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 7 من الموسم الثاني من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s2-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-sth88ypj0uds.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s2-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/ij9r5nexdcpm",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s2-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 8 من الموسم الثاني من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s2-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-za1q74vzfcki.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s2-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/5wupcfvr5i50",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s2-ep-9",
+            "episodeNumber": 9,
+            "title": "الحلقة 9",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 9 من الموسم الثاني من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s2-e9-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-4jey5syao8c6.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s2-e9-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/hhbwqqsd5nmr",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s2-ep-10",
+            "episodeNumber": 10,
+            "title": "الحلقة 10",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 10 من الموسم الثاني من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s2-e10-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-ug0khp7pfy2q.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s2-e10-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/7okn70md5fku",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "from-series-s3",
+        "seasonNumber": 3,
+        "title": "الموسم الثالث",
+        "episodes": [
+          {
+            "id": "from-series-s3-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 1 من الموسم الثالث من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s3-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-tbf8bd49yx49.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s3-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/yppkv5g07g02",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s3-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 2 من الموسم الثالث من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s3-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-il1pl4hyuhgu.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s3-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/9kuekgl5s9y6",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s3-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 3 من الموسم الثالث من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s3-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-dfcji87ftyy9.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s3-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/aolvcdiqcgtc",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s3-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 4 من الموسم الثالث من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s3-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-2f356aevnxae.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s3-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/zx3p7yzajhrv",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s3-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 5 من الموسم الثالث من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s3-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-yq0s3b3vvopo.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s3-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/1p8ckft9qg95",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s3-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 6 من الموسم الثالث من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s3-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-5dpwy1gnx24p.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s3-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/yln10k1mbnpq",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s3-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 7 من الموسم الثالث من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s3-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-lve89d2q1ysp.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s3-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/p5mu31zfzcfp",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s3-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 8 من الموسم الثالث من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s3-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-nstmjh1im2ye.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s3-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/fy0l5780fq7n",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s3-ep-9",
+            "episodeNumber": 9,
+            "title": "الحلقة 9",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 9 من الموسم الثالث من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s3-e9-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-n8nf7lgs07nd.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s3-e9-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/oenzzkt04897",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s3-ep-10",
+            "episodeNumber": 10,
+            "title": "الحلقة 10",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 10 من الموسم الثالث من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s3-e10-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-ilqeqhtut9bd.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s3-e10-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/z04g8urtjg0d",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "from-series-s4",
+        "seasonNumber": 4,
+        "title": "الموسم الرابع",
+        "episodes": [
+          {
+            "id": "from-series-s4-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 1 من الموسم الرابع من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s4-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-3czpfzikjmpj.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s4-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/m9f3xm66zsj6",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s4-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 2 من الموسم الرابع من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s4-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-nzhkc823xh6g.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s4-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/o3grmiazpmhg",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s4-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 3 من الموسم الرابع من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s4-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-qf9w73h8c7hm.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s4-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/0useuw75k6l7",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s4-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 4 من الموسم الرابع من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s4-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-gsx3d5vrd4kt.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s4-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-zn1fi8zp399s.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s4-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 5 من الموسم الرابع من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s4-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-qtnn3vx0gnil.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s4-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://hgcloud.to/e/07uzb9b6p186",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s4-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 6 من الموسم الرابع من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s4-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-0tnimgbblxw8.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s4-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-67s120zhiyt2.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s4-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 7 من الموسم الرابع من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s4-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-hpqh14q9lcmd.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s4-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-c9pf7vxtfmwf.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s4-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 8 من الموسم الرابع من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s4-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-e8w9dhulrcs7.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s4-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-sefs9fbfqb5d.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s4-ep-9",
+            "episodeNumber": 9,
+            "title": "الحلقة 9",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 9 من الموسم الرابع من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s4-e9-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-4jjqhcxwneze.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s4-e9-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-09sewc63hlef.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "from-series-s4-ep-10",
+            "episodeNumber": 10,
+            "title": "الحلقة 10",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 10 من الموسم الرابع من من (From) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "from-series-s4-e10-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-bntlcdhukioy.html",
+                "type": "embed"
+              },
+              {
+                "id": "from-series-s4-e10-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-xvf1famjjmw2.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "invincible",
+    "type": "series",
+    "categoryId": "foreign_action",
+    "title": "لا يقهر (Invincible)",
+    "originalTitle": "Invincible",
+    "keywords": [
+      "انفنسبل",
+      "لا يقهر",
+      "كرتون",
+      "Invincible"
+    ],
+    "year": 2025,
+    "rating": 8.7,
+    "quality": "1080p FHD",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أنيميشن",
+      "كرتون",
+      "أكشن",
+      "خيال علمي"
+    ],
+    "synopsis": "مارك غرايسون مراهق يرث قوى خارقة من والده أومني مان، ليكتشف أسراراً مروعة تهدد كوكب الأرض بأكمله.",
+    "cast": [
+      "ستيفن يون",
+      "ساندرا أوه",
+      "جي كي سيمونز"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/2ad78b66d-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/2ad78b66d-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": true,
+    "views": 272800,
+    "seasons": [
+      {
+        "id": "invincible-s3",
+        "seasonNumber": 3,
+        "title": "الموسم الثالث",
+        "episodes": [
+          {
+            "id": "invincible-s3-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 1 من الموسم الثالث من لا يقهر (Invincible) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "invincible-s3-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-t3kyw8sgvpp6.html",
+                "type": "embed"
+              },
+              {
+                "id": "invincible-s3-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-mf2pd7kijzx7.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "invincible-s3-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 2 من الموسم الثالث من لا يقهر (Invincible) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "invincible-s3-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-loyqjd5rfc23.html",
+                "type": "embed"
+              },
+              {
+                "id": "invincible-s3-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-iazel8pzbpvk.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "invincible-s3-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 3 من الموسم الثالث من لا يقهر (Invincible) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "invincible-s3-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-2ipokbmsgnx3.html",
+                "type": "embed"
+              },
+              {
+                "id": "invincible-s3-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-b7ih9u3lnh87.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "invincible-s3-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 4 من الموسم الثالث من لا يقهر (Invincible) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "invincible-s3-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-69522m2msz6p.html",
+                "type": "embed"
+              },
+              {
+                "id": "invincible-s3-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-pqfmt52mcy60.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "invincible-s3-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 5 من الموسم الثالث من لا يقهر (Invincible) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "invincible-s3-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-xj27e585y6kr.html",
+                "type": "embed"
+              },
+              {
+                "id": "invincible-s3-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-1h5x3bos5tk7.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "invincible-s3-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 6 من الموسم الثالث من لا يقهر (Invincible) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "invincible-s3-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-0nqzriadwbhn.html",
+                "type": "embed"
+              },
+              {
+                "id": "invincible-s3-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-p42o5ag18jo0.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "invincible-s3-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 7 من الموسم الثالث من لا يقهر (Invincible) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "invincible-s3-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-061n0b859aaw.html",
+                "type": "embed"
+              },
+              {
+                "id": "invincible-s3-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-1pmlnqurhu0k.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "invincible-s3-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 8 من الموسم الثالث من لا يقهر (Invincible) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "invincible-s3-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-3eiojfxeksg5.html",
+                "type": "embed"
+              },
+              {
+                "id": "invincible-s3-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-y2tjk6g06j56.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "batman-caped-crusader",
+    "type": "series",
+    "categoryId": "foreign_action",
+    "title": "باتمان: الفارس المقنع (Batman: Caped Crusader)",
+    "originalTitle": "Batman: Caped Crusader",
+    "keywords": [
+      "باتمان",
+      "كرتون باتمان",
+      "انمي باتمان",
+      "Batman Caped Crusader"
+    ],
+    "year": 2024,
+    "rating": 7.6,
+    "quality": "1080p FHD",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أنيميشن",
+      "كرتون",
+      "أكشن",
+      "غموض"
+    ],
+    "synopsis": "في أجواء نوار كلاسيكية مظلمة، يبدأ بروس واين حملته الأولى لمطاردة أخطر مجرمي غوثام وحلفائهم الفاسدين.",
+    "cast": [
+      "هاميش لينكلاتر",
+      "كريستينا ريتشي",
+      "جيمي تشونغ"
+    ],
+    "posterUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/29def760f-1.jpg",
+    "backdropUrl": "https://iegybest.cimawbas.tv/uploads/thumbs/29def760f-1.jpg",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 322000,
+    "seasons": [
+      {
+        "id": "batman-caped-crusader-s1",
+        "seasonNumber": 1,
+        "title": "الموسم الأول",
+        "episodes": [
+          {
+            "id": "batman-caped-crusader-s1-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 1 من الموسم الأول من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "batman-caped-crusader-s1-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-gqm9ojyf1hnm.html",
+                "type": "embed"
+              },
+              {
+                "id": "batman-caped-crusader-s1-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-feob3ixo79o4.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "batman-caped-crusader-s1-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 2 من الموسم الأول من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "batman-caped-crusader-s1-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-xhxchvq0qqbu.html",
+                "type": "embed"
+              },
+              {
+                "id": "batman-caped-crusader-s1-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-pf444xv5ibm2.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "batman-caped-crusader-s1-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 3 من الموسم الأول من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "batman-caped-crusader-s1-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-tj39dxyrdr7n.html",
+                "type": "embed"
+              },
+              {
+                "id": "batman-caped-crusader-s1-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-1mrcw6whg1ty.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "batman-caped-crusader-s1-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 4 من الموسم الأول من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "batman-caped-crusader-s1-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-p5upwhbm4nli.html",
+                "type": "embed"
+              },
+              {
+                "id": "batman-caped-crusader-s1-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-hkf6vzkpaoed.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "batman-caped-crusader-s1-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 5 من الموسم الأول من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "batman-caped-crusader-s1-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-hf3n3cnvtgbg.html",
+                "type": "embed"
+              },
+              {
+                "id": "batman-caped-crusader-s1-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-di2d1dr4rco9.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "batman-caped-crusader-s1-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 6 من الموسم الأول من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "batman-caped-crusader-s1-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-816x41ae8t6u.html",
+                "type": "embed"
+              },
+              {
+                "id": "batman-caped-crusader-s1-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-6ixxqzcc6gu7.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "batman-caped-crusader-s1-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 7 من الموسم الأول من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "batman-caped-crusader-s1-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-4kll9rpydi9n.html",
+                "type": "embed"
+              },
+              {
+                "id": "batman-caped-crusader-s1-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-kijhfxf9tgsj.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "batman-caped-crusader-s1-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 8 من الموسم الأول من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "batman-caped-crusader-s1-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-v035okx9ewff.html",
+                "type": "embed"
+              },
+              {
+                "id": "batman-caped-crusader-s1-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-4c1lg6joulty.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "batman-caped-crusader-s1-ep-9",
+            "episodeNumber": 9,
+            "title": "الحلقة 9",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 9 من الموسم الأول من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "batman-caped-crusader-s1-e9-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-bvdc46zi12kp.html",
+                "type": "embed"
+              },
+              {
+                "id": "batman-caped-crusader-s1-e9-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-jtodmomelkif.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "batman-caped-crusader-s1-ep-10",
+            "episodeNumber": 10,
+            "title": "الحلقة 10",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 10 من الموسم الأول من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "batman-caped-crusader-s1-e10-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-yn3oozblyrl1.html",
+                "type": "embed"
+              },
+              {
+                "id": "batman-caped-crusader-s1-e10-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-y7af5fs0z4c2.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "batman-caped-crusader-s2",
+        "seasonNumber": 2,
+        "title": "الموسم الثاني",
+        "episodes": [
+          {
+            "id": "batman-caped-crusader-s2-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 1 من الموسم الثاني من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "batman-caped-crusader-s2-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-k80703biydab.html",
+                "type": "embed"
+              },
+              {
+                "id": "batman-caped-crusader-s2-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-nbumupncwalq.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "batman-caped-crusader-s2-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 2 من الموسم الثاني من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "batman-caped-crusader-s2-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-wizmq6peyeod.html",
+                "type": "embed"
+              },
+              {
+                "id": "batman-caped-crusader-s2-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-ulr79kcz3mch.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "batman-caped-crusader-s2-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 3 من الموسم الثاني من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "batman-caped-crusader-s2-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-7jom7olukll9.html",
+                "type": "embed"
+              },
+              {
+                "id": "batman-caped-crusader-s2-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-2wnbo86rmj2w.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "batman-caped-crusader-s2-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 4 من الموسم الثاني من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "batman-caped-crusader-s2-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-c4aqbh3crklx.html",
+                "type": "embed"
+              },
+              {
+                "id": "batman-caped-crusader-s2-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-7hlt0tx42zwo.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "batman-caped-crusader-s2-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 5 من الموسم الثاني من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "batman-caped-crusader-s2-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-g3b6xt51ybye.html",
+                "type": "embed"
+              },
+              {
+                "id": "batman-caped-crusader-s2-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-n36gxr9hvxsp.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "batman-caped-crusader-s2-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 6 من الموسم الثاني من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "batman-caped-crusader-s2-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-y5dymqzl0mp5.html",
+                "type": "embed"
+              },
+              {
+                "id": "batman-caped-crusader-s2-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-98o3yhsllz42.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "batman-caped-crusader-s2-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 7 من الموسم الثاني من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "batman-caped-crusader-s2-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-gwh1qzetx5i2.html",
+                "type": "embed"
+              },
+              {
+                "id": "batman-caped-crusader-s2-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-cmnxk5p8lo5u.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "batman-caped-crusader-s2-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 8 من الموسم الثاني من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "batman-caped-crusader-s2-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-b8pf7yt8j4ld.html",
+                "type": "embed"
+              },
+              {
+                "id": "batman-caped-crusader-s2-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-u3enrypanfbz.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "batman-caped-crusader-s2-ep-9",
+            "episodeNumber": 9,
+            "title": "الحلقة 9",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 9 من الموسم الثاني من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "batman-caped-crusader-s2-e9-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-mnfj1ia0da5c.html",
+                "type": "embed"
+              },
+              {
+                "id": "batman-caped-crusader-s2-e9-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-qrpmk1dtzz84.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "batman-caped-crusader-s2-ep-10",
+            "episodeNumber": 10,
+            "title": "الحلقة 10",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 10 من الموسم الثاني من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "batman-caped-crusader-s2-e10-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-z6ajczn020ft.html",
+                "type": "embed"
+              },
+              {
+                "id": "batman-caped-crusader-s2-e10-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-ojzoxedgh3uj.html",
                 "type": "embed"
               }
             ]

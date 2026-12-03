@@ -16,7 +16,7 @@ import { CATEGORIES, INITIAL_CATALOG } from './data/catalog';
 import { AdSettings, MediaItem, NavTab } from './types/media';
 import { buildWatchPath, updateSeoMetadata } from './utils/seo';
 
-const STORAGE_CATALOG_KEY = 'egyflix_b4_catalog_v3';
+const STORAGE_CATALOG_KEY = 'egyflix_b4_catalog_v4';
 const STORAGE_MYLIST_KEY = 'egyflix_b4_mylist_v1';
 const STORAGE_ADS_KEY = 'egyflix_b4_ads_v2';
 
