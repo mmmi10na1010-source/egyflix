@@ -20,6 +20,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({
   const featured = items.filter((i) => i.isFeatured);
   const slides = featured.length > 0 ? featured : items.slice(0, 3);
   const [activeIndex, setActiveIndex] = useState(0);
+  const [isPortraitBackdrop, setIsPortraitBackdrop] = useState(false);
 
   useEffect(() => {
     if (slides.length <= 1) return;
@@ -30,29 +31,35 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({
   }, [slides.length]);
 
   const item = slides[activeIndex % Math.max(slides.length, 1)];
+
+  useEffect(() => {
+    setIsPortraitBackdrop(false);
+  }, [item?.backdropUrl, item?.posterUrl]);
+
   if (!item) return null;
 
   const saved = isSavedInList(item.id);
   const backdrop = item.backdropUrl || item.posterUrl;
 
   return (
-    <section className="relative w-full h-[500px] sm:h-[540px] md:h-[580px] overflow-hidden border-b border-zinc-800/70">
+    <section className="relative w-full h-[500px] sm:h-[540px] md:h-[580px] overflow-hidden border-b border-zinc-800/70 select-none">
       {backdrop ? (
-        <>
-          <img
-            src={backdrop}
-            alt=""
-            aria-hidden="true"
-            referrerPolicy="no-referrer"
-            className="absolute inset-0 w-full h-full object-cover object-[center_20%] opacity-45 blur-md scale-105 transition-opacity duration-700"
-          />
+        <div className="absolute inset-0 z-0 bg-[#060608]">
           <img
             src={backdrop}
             alt={item.title}
             referrerPolicy="no-referrer"
-            className="absolute inset-0 w-full h-full object-cover object-[center_18%] opacity-70 transition-opacity duration-700 md:hidden"
+            onLoad={(e) => {
+              const img = e.currentTarget;
+              setIsPortraitBackdrop(img.naturalHeight > img.naturalWidth);
+            }}
+            className={`w-full h-full object-cover object-[center_20%] transition-all duration-500 ${
+              isPortraitBackdrop
+                ? 'scale-110 blur-xl opacity-45'
+                : 'filter brightness-[0.82] contrast-[1.05]'
+            }`}
           />
-        </>
+        </div>
       ) : (
         <div
           className="absolute inset-0"
@@ -63,8 +70,8 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({
       )}
 
       {/* B3 Scrim Layers */}
-      <div className="absolute inset-0 bg-gradient-to-t from-[#060608] via-[#060608]/65 to-[#060608]/40 pointer-events-none" />
-      <div className="absolute inset-0 bg-gradient-to-l from-[#060608]/95 via-[#060608]/70 to-[#060608]/40 pointer-events-none" />
+      <div className="absolute inset-0 bg-gradient-to-t from-[#060608] via-[#060608]/60 to-black/20 pointer-events-none" />
+      <div className="absolute inset-0 bg-gradient-to-l from-[#060608] via-[#060608]/75 to-transparent pointer-events-none" />
 
       <div className="relative z-10 max-w-7xl mx-auto h-full px-4 md:px-8 flex items-end justify-between gap-8 pb-12 md:pb-14">
         <div className="max-w-2xl space-y-3.5">
