@@ -1,0 +1,503 @@
+import React, { useState } from 'react';
+import {
+  Edit3,
+  Film,
+  Lock,
+  Plus,
+  RotateCcw,
+  Save,
+  ShieldCheck,
+  Trash2,
+  X,
+} from 'lucide-react';
+import { CategoryId, MediaItem, MediaType } from '../types/media';
+
+interface AdminModalProps {
+  isOpen: boolean;
+  items: MediaItem[];
+  onSaveItems: (items: MediaItem[]) => void;
+  onResetCatalog: () => void;
+  onClose: () => void;
+}
+
+export const AdminModal: React.FC<AdminModalProps> = ({
+  isOpen,
+  items,
+  onSaveItems,
+  onResetCatalog,
+  onClose,
+}) => {
+  const [unlocked, setUnlocked] = useState(
+    () => sessionStorage.getItem('egyflix_b4_admin') === 'true'
+  );
+  const [passcode, setPasscode] = useState('');
+  const [authError, setAuthError] = useState('');
+
+  const [editingItem, setEditingItem] = useState<MediaItem | null>(null);
+  const [showForm, setShowForm] = useState(false);
+
+  const [title, setTitle] = useState('');
+  const [originalTitle, setOriginalTitle] = useState('');
+  const [type, setType] = useState<MediaType>('movie');
+  const [categoryId, setCategoryId] = useState<CategoryId>('foreign_movies');
+  const [year, setYear] = useState(2026);
+  const [rating, setRating] = useState(8.5);
+  const [quality, setQuality] = useState('1080p FHD');
+  const [country, setCountry] = useState('الولايات المتحدة');
+  const [genresText, setGenresText] = useState('أكشن، إثارة');
+  const [synopsis, setSynopsis] = useState('');
+  const [serverUrl, setServerUrl] = useState('');
+  const [isFeatured, setIsFeatured] = useState(false);
+
+  if (!isOpen) return null;
+
+  const handleLogin = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (passcode.trim() === 'admin123' || passcode.trim() === 'b4') {
+      sessionStorage.setItem('egyflix_b4_admin', 'true');
+      setUnlocked(true);
+      setAuthError('');
+    } else {
+      setAuthError('كلمة المرور غير صحيحة (جرب admin123)');
+    }
+  };
+
+  const openNewForm = () => {
+    setEditingItem(null);
+    setTitle('');
+    setOriginalTitle('');
+    setType('movie');
+    setCategoryId('foreign_movies');
+    setYear(2026);
+    setRating(8.5);
+    setQuality('1080p FHD');
+    setCountry('الولايات المتحدة');
+    setGenresText('أكشن، إثارة');
+    setSynopsis('');
+    setServerUrl('');
+    setIsFeatured(false);
+    setShowForm(true);
+  };
+
+  const openEditForm = (item: MediaItem) => {
+    setEditingItem(item);
+    setTitle(item.title);
+    setOriginalTitle(item.originalTitle);
+    setType(item.type);
+    setCategoryId(item.categoryId);
+    setYear(item.year);
+    setRating(item.rating);
+    setQuality(item.quality);
+    setCountry(item.country);
+    setGenresText(item.genres.join('، '));
+    setSynopsis(item.synopsis);
+    setServerUrl(
+      item.servers?.[0]?.url || item.seasons?.[0]?.episodes?.[0]?.servers?.[0]?.url || ''
+    );
+    setIsFeatured(Boolean(item.isFeatured));
+    setShowForm(true);
+  };
+
+  const handleSaveForm = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!title.trim()) return;
+
+    const genres = genresText
+      .split(/[،,]/)
+      .map((g) => g.trim())
+      .filter(Boolean);
+
+    const trimmedUrl = serverUrl.trim();
+    const serverType = trimmedUrl
+      ? trimmedUrl.endsWith('.mp4')
+        ? 'video'
+        : 'embed'
+      : 'cinema';
+
+    if (editingItem) {
+      const updated = items.map((x) =>
+        x.id === editingItem.id
+          ? {
+              ...x,
+              title: title.trim(),
+              originalTitle: originalTitle.trim() || title.trim(),
+              type,
+              categoryId,
+              year,
+              rating,
+              quality,
+              country,
+              genres: genres.length ? genres : ['دراما'],
+              synopsis: synopsis.trim() || x.synopsis,
+              isFeatured,
+              servers:
+                type === 'movie'
+                  ? [
+                      {
+                        id: `${x.id}-s1`,
+                        name: 'سيرفر 1 الرئيسي',
+                        quality,
+                        url: trimmedUrl,
+                        type: serverType as 'embed' | 'video' | 'cinema',
+                      },
+                      ...(x.servers?.slice(1) || []),
+                    ]
+                  : x.servers,
+            }
+          : x
+      );
+      onSaveItems(updated);
+    } else {
+      const id = `efx-${Date.now()}`;
+      const newItem: MediaItem = {
+        id,
+        type,
+        categoryId,
+        title: title.trim(),
+        originalTitle: originalTitle.trim() || 'EGYFLIX Original',
+        year,
+        rating,
+        quality,
+        duration: type === 'movie' ? '1س 55د' : undefined,
+        country,
+        genres: genres.length ? genres : ['أكشن'],
+        synopsis:
+          synopsis.trim() ||
+          `مشاهدة ${title.trim()} مترجم كامل بأعلى جودة على منصة ايجي فليكس EGYFLIX.`,
+        cast: [],
+        posterTheme: {
+          bgFrom: '#260812',
+          bgTo: '#09090d',
+          accent: '#9B111E',
+          motif: 'noir',
+        },
+        isFeatured,
+        views: 1500,
+        servers:
+          type === 'movie'
+            ? [
+                {
+                  id: `${id}-s1`,
+                  name: 'سيرفر 1 الرئيسي',
+                  quality,
+                  url: trimmedUrl,
+                  type: serverType,
+                },
+              ]
+            : undefined,
+        seasons:
+          type === 'series'
+            ? [
+                {
+                  id: `${id}-season-1`,
+                  seasonNumber: 1,
+                  title: 'الموسم الأول',
+                  episodes: [
+                    {
+                      id: `${id}-ep-1`,
+                      episodeNumber: 1,
+                      title: 'الحلقة 1',
+                      duration: '48 دقيقة',
+                      description: `الحلقة 1 من مسلسل ${title.trim()}`,
+                      servers: [
+                        {
+                          id: `${id}-ep1-s1`,
+                          name: 'سيرفر 1 الرئيسي',
+                          quality,
+                          url: trimmedUrl,
+                          type: serverType,
+                        },
+                      ],
+                    },
+                  ],
+                },
+              ]
+            : undefined,
+        updatedAt: new Date().toISOString().slice(0, 10),
+      };
+      onSaveItems([newItem, ...items]);
+    }
+    setShowForm(false);
+  };
+
+  const handleDelete = (id: string) => {
+    onSaveItems(items.filter((x) => x.id !== id));
+  };
+
+  return (
+    <div className="fixed inset-0 z-50 bg-black/85 backdrop-blur-md flex items-center justify-center p-3 sm:p-6 overflow-y-auto">
+      <div className="w-full max-w-4xl bg-[#0e0e14] border border-zinc-800 rounded-3xl p-5 sm:p-7 shadow-2xl my-auto max-h-[90vh] overflow-y-auto space-y-5">
+        <div className="flex items-center justify-between pb-3 border-b border-zinc-800">
+          <div className="flex items-center gap-2.5">
+            <ShieldCheck className="w-5 h-5 text-[#dc2626]" />
+            <h2 className="text-lg font-black text-white">
+              لوحة تحكم المشرف — EGYFLIX (B4)
+            </h2>
+          </div>
+          <button
+            type="button"
+            onClick={onClose}
+            className="p-2 rounded-xl bg-[#161620] text-zinc-400 hover:text-white cursor-pointer"
+          >
+            <X className="w-4 h-4" />
+          </button>
+        </div>
+
+        {!unlocked ? (
+          <form onSubmit={handleLogin} className="max-w-sm mx-auto py-8 space-y-4">
+            <div className="w-12 h-12 rounded-2xl bg-[#2a0812] border border-[#881337] flex items-center justify-center mx-auto text-rose-300">
+              <Lock className="w-5 h-5" />
+            </div>
+            <div className="text-center space-y-1">
+              <h3 className="text-base font-bold text-white">تسجيل دخول المشرف</h3>
+              <p className="text-xs text-zinc-400">
+                أدخل رمز الدخول لإدارة الأفلام والمسلسلات والسيرفرات (الرمز التجريبي: admin123)
+              </p>
+            </div>
+            <input
+              type="password"
+              value={passcode}
+              onChange={(e) => setPasscode(e.target.value)}
+              placeholder="رمز الدخول..."
+              className="w-full bg-[#161620] border border-zinc-700 focus:border-[#9B111E] rounded-xl px-4 py-2.5 text-sm text-white outline-none text-center"
+            />
+            {authError && (
+              <p className="text-xs text-rose-400 text-center font-semibold">
+                {authError}
+              </p>
+            )}
+            <button
+              type="submit"
+              className="w-full py-2.5 rounded-xl bg-gradient-to-r from-[#b91c1c] to-[#881337] hover:from-[#dc2626] hover:to-[#9F1239] text-white text-sm font-bold cursor-pointer"
+            >
+              دخول لوحة التحكم
+            </button>
+          </form>
+        ) : showForm ? (
+          <form onSubmit={handleSaveForm} className="space-y-4">
+            <div className="flex items-center justify-between">
+              <h3 className="text-base font-bold text-white">
+                {editingItem ? `تعديل: ${editingItem.title}` : 'إضافة فيلم أو مسلسل أجنبي جديد'}
+              </h3>
+              <button
+                type="button"
+                onClick={() => setShowForm(false)}
+                className="text-xs text-zinc-400 hover:text-white cursor-pointer"
+              >
+                رجوع للقائمة
+              </button>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label className="block text-xs font-bold text-zinc-300 mb-1">
+                  اسم العمل بالعربية *
+                </label>
+                <input
+                  type="text"
+                  required
+                  value={title}
+                  onChange={(e) => setTitle(e.target.value)}
+                  className="w-full bg-[#161620] border border-zinc-700 rounded-xl px-3.5 py-2 text-sm text-white outline-none"
+                />
+              </div>
+              <div>
+                <label className="block text-xs font-bold text-zinc-300 mb-1">
+                  الاسم الإنجليزي الأصلي
+                </label>
+                <input
+                  type="text"
+                  dir="ltr"
+                  value={originalTitle}
+                  onChange={(e) => setOriginalTitle(e.target.value)}
+                  className="w-full bg-[#161620] border border-zinc-700 rounded-xl px-3.5 py-2 text-sm text-white outline-none"
+                />
+              </div>
+              <div>
+                <label className="block text-xs font-bold text-zinc-300 mb-1">
+                  النوع
+                </label>
+                <select
+                  value={type}
+                  onChange={(e) => setType(e.target.value as MediaType)}
+                  className="w-full bg-[#161620] border border-zinc-700 rounded-xl px-3.5 py-2 text-sm text-white outline-none"
+                >
+                  <option value="movie">فيلم أجنبي</option>
+                  <option value="series">مسلسل أجنبي</option>
+                </select>
+              </div>
+              <div>
+                <label className="block text-xs font-bold text-zinc-300 mb-1">
+                  التصنيف
+                </label>
+                <select
+                  value={categoryId}
+                  onChange={(e) => setCategoryId(e.target.value as CategoryId)}
+                  className="w-full bg-[#161620] border border-zinc-700 rounded-xl px-3.5 py-2 text-sm text-white outline-none"
+                >
+                  <option value="foreign_action">أكشن وإثارة</option>
+                  <option value="foreign_drama">دراما أجنبية</option>
+                  <option value="foreign_scifi">خيال علمي وفانتازيا</option>
+                  <option value="foreign_movies">أفلام أجنبية</option>
+                </select>
+              </div>
+              <div>
+                <label className="block text-xs font-bold text-zinc-300 mb-1">
+                  سنة الإصدار
+                </label>
+                <input
+                  type="number"
+                  value={year}
+                  onChange={(e) => setYear(Number(e.target.value))}
+                  className="w-full bg-[#161620] border border-zinc-700 rounded-xl px-3.5 py-2 text-sm text-white outline-none"
+                />
+              </div>
+              <div>
+                <label className="block text-xs font-bold text-zinc-300 mb-1">
+                  التقييم (من 10)
+                </label>
+                <input
+                  type="number"
+                  step="0.1"
+                  max={10}
+                  min={1}
+                  value={rating}
+                  onChange={(e) => setRating(Number(e.target.value))}
+                  className="w-full bg-[#161620] border border-zinc-700 rounded-xl px-3.5 py-2 text-sm text-white outline-none"
+                />
+              </div>
+              <div>
+                <label className="block text-xs font-bold text-zinc-300 mb-1">
+                  الأنواع (مفصولة بفاصلة)
+                </label>
+                <input
+                  type="text"
+                  value={genresText}
+                  onChange={(e) => setGenresText(e.target.value)}
+                  className="w-full bg-[#161620] border border-zinc-700 rounded-xl px-3.5 py-2 text-sm text-white outline-none"
+                />
+              </div>
+              <div>
+                <label className="block text-xs font-bold text-zinc-300 mb-1">
+                  رابط البث / التضمين (اختياري)
+                </label>
+                <input
+                  type="text"
+                  dir="ltr"
+                  placeholder="https://... (mp4 أو embed)"
+                  value={serverUrl}
+                  onChange={(e) => setServerUrl(e.target.value)}
+                  className="w-full bg-[#161620] border border-zinc-700 rounded-xl px-3.5 py-2 text-sm text-white font-mono outline-none"
+                />
+              </div>
+            </div>
+
+            <div>
+              <label className="block text-xs font-bold text-zinc-300 mb-1">
+                قصة العمل
+              </label>
+              <textarea
+                rows={3}
+                value={synopsis}
+                onChange={(e) => setSynopsis(e.target.value)}
+                className="w-full bg-[#161620] border border-zinc-700 rounded-xl px-3.5 py-2 text-sm text-white outline-none"
+              />
+            </div>
+
+            <label className="flex items-center gap-2 text-xs font-semibold text-zinc-200 cursor-pointer">
+              <input
+                type="checkbox"
+                checked={isFeatured}
+                onChange={(e) => setIsFeatured(e.target.checked)}
+                className="rounded border-zinc-700"
+              />
+              <span>تثبيت في البانر الرئيسي (Hero Banner)</span>
+            </label>
+
+            <div className="flex items-center justify-end gap-3 pt-2">
+              <button
+                type="button"
+                onClick={() => setShowForm(false)}
+                className="px-4 py-2 rounded-xl bg-[#161620] border border-zinc-700 text-xs font-bold text-zinc-300 cursor-pointer"
+              >
+                إلغاء
+              </button>
+              <button
+                type="submit"
+                className="flex items-center gap-1.5 px-5 py-2 rounded-xl bg-gradient-to-r from-[#b91c1c] to-[#881337] text-white text-xs font-bold cursor-pointer"
+              >
+                <Save className="w-4 h-4" />
+                <span>حفظ العمل</span>
+              </button>
+            </div>
+          </form>
+        ) : (
+          <div className="space-y-4">
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <button
+                type="button"
+                onClick={openNewForm}
+                className="flex items-center gap-1.5 px-4 py-2 rounded-xl bg-gradient-to-r from-[#b91c1c] to-[#881337] text-white text-xs font-bold cursor-pointer"
+              >
+                <Plus className="w-4 h-4" />
+                <span>إضافة عمل جديد</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={onResetCatalog}
+                className="flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#161620] hover:bg-zinc-800 border border-zinc-700 text-xs font-semibold text-zinc-300 cursor-pointer"
+              >
+                <RotateCcw className="w-3.5 h-3.5" />
+                <span>استعادة الكتالوج الافتراضي</span>
+              </button>
+            </div>
+
+            <div className="divide-y divide-zinc-800/80 border border-zinc-800 rounded-2xl overflow-hidden">
+              {items.map((item) => (
+                <div
+                  key={item.id}
+                  className="flex items-center justify-between gap-3 p-3.5 bg-[#101017] hover:bg-[#15151f] transition-colors"
+                >
+                  <div className="flex items-center gap-3 min-w-0">
+                    <div className="p-2 rounded-lg bg-[#2a0812] text-rose-300 shrink-0">
+                      <Film className="w-4 h-4" />
+                    </div>
+                    <div className="min-w-0">
+                      <p className="text-sm font-bold text-white truncate">
+                        {item.title}
+                      </p>
+                      <p className="text-[11px] text-zinc-400">
+                        {item.type === 'series' ? 'مسلسل' : 'فيلم'} · {item.year} ·{' '}
+                        {item.quality}
+                      </p>
+                    </div>
+                  </div>
+
+                  <div className="flex items-center gap-2 shrink-0">
+                    <button
+                      type="button"
+                      onClick={() => openEditForm(item)}
+                      className="p-2 rounded-lg bg-[#161620] hover:bg-zinc-800 border border-zinc-700 text-zinc-300 hover:text-white cursor-pointer"
+                      title="تعديل"
+                    >
+                      <Edit3 className="w-3.5 h-3.5" />
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => handleDelete(item.id)}
+                      className="p-2 rounded-lg bg-[#161620] hover:bg-rose-950 border border-zinc-700 hover:border-rose-700 text-zinc-400 hover:text-rose-300 cursor-pointer"
+                      title="حذف"
+                    >
+                      <Trash2 className="w-3.5 h-3.5" />
+                    </button>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+      </div>
+    </div>
+  );
+};
