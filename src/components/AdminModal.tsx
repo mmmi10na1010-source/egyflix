@@ -5,6 +5,7 @@ import {
   EyeOff,
   Film,
   Lock,
+  Megaphone,
   Plus,
   RotateCcw,
   Save,
@@ -13,7 +14,7 @@ import {
   User,
   X,
 } from 'lucide-react';
-import { CategoryId, MediaItem, MediaType } from '../types/media';
+import { AdSettings, CategoryId, MediaItem, MediaType } from '../types/media';
 
 const ADMIN_CRED_HASH =
   '4f51e4abc1fdabdb7df9dd69a17a47e15f45a26e4bcf7e58646d0e20daadb8ee';
@@ -29,7 +30,9 @@ async function sha256Hex(input: string): Promise<string> {
 interface AdminModalProps {
   isOpen: boolean;
   items: MediaItem[];
+  adSettings: AdSettings;
   onSaveItems: (items: MediaItem[]) => void;
+  onSaveAdSettings: (settings: AdSettings) => void;
   onResetCatalog: () => void;
   onClose: () => void;
 }
@@ -37,7 +40,9 @@ interface AdminModalProps {
 export const AdminModal: React.FC<AdminModalProps> = ({
   isOpen,
   items,
+  adSettings,
   onSaveItems,
+  onSaveAdSettings,
   onResetCatalog,
   onClose,
 }) => {
@@ -49,12 +54,18 @@ export const AdminModal: React.FC<AdminModalProps> = ({
   const [showPass, setShowPass] = useState(false);
   const [authError, setAuthError] = useState('');
 
+  const [activeTab, setActiveTab] = useState<'catalog' | 'ads'>('catalog');
+  const [adDraft, setAdDraft] = useState<AdSettings>(adSettings);
+  const [adSavedToast, setAdSavedToast] = useState(false);
+
   useEffect(() => {
     if (isOpen) {
       setUnlocked(sessionStorage.getItem('egyflix_b4_admin') === 'true');
       setAuthError('');
+      setAdDraft(adSettings);
+      setAdSavedToast(false);
     }
-  }, [isOpen]);
+  }, [isOpen, adSettings]);
 
   const [editingItem, setEditingItem] = useState<MediaItem | null>(null);
   const [showForm, setShowForm] = useState(false);
@@ -505,26 +516,179 @@ export const AdminModal: React.FC<AdminModalProps> = ({
           </form>
         ) : (
           <div className="space-y-4">
-            <div className="flex flex-wrap items-center justify-between gap-3">
-              <button
-                type="button"
-                onClick={openNewForm}
-                className="flex items-center gap-1.5 px-4 py-2 rounded-xl bg-gradient-to-r from-[#b91c1c] to-[#881337] text-white text-xs font-bold cursor-pointer"
-              >
-                <Plus className="w-4 h-4" />
-                <span>إضافة عمل جديد</span>
-              </button>
+            <div className="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-zinc-800/80">
+              <div className="flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => setActiveTab('catalog')}
+                  className={`flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold border transition-colors cursor-pointer ${
+                    activeTab === 'catalog'
+                      ? 'bg-[#881337] border-[#b91c1c] text-white'
+                      : 'bg-[#161620] border-zinc-700 text-zinc-300 hover:text-white'
+                  }`}
+                >
+                  <Film className="w-3.5 h-3.5" />
+                  <span>الأفلام والمسلسلات ({items.length})</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setActiveTab('ads')}
+                  className={`flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold border transition-colors cursor-pointer ${
+                    activeTab === 'ads'
+                      ? 'bg-[#881337] border-[#b91c1c] text-white'
+                      : 'bg-[#161620] border-zinc-700 text-zinc-300 hover:text-white'
+                  }`}
+                >
+                  <Megaphone className="w-3.5 h-3.5" />
+                  <span>أكواد الإعلانات</span>
+                </button>
+              </div>
 
-              <button
-                type="button"
-                onClick={onResetCatalog}
-                className="flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#161620] hover:bg-zinc-800 border border-zinc-700 text-xs font-semibold text-zinc-300 cursor-pointer"
-              >
-                <RotateCcw className="w-3.5 h-3.5" />
-                <span>استعادة الكتالوج الافتراضي</span>
-              </button>
+              {activeTab === 'catalog' && (
+                <div className="flex flex-wrap items-center gap-2">
+                  <button
+                    type="button"
+                    onClick={openNewForm}
+                    className="flex items-center gap-1.5 px-4 py-2 rounded-xl bg-gradient-to-r from-[#b91c1c] to-[#881337] text-white text-xs font-bold cursor-pointer"
+                  >
+                    <Plus className="w-4 h-4" />
+                    <span>إضافة عمل جديد</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={onResetCatalog}
+                    className="flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#161620] hover:bg-zinc-800 border border-zinc-700 text-xs font-semibold text-zinc-300 cursor-pointer"
+                  >
+                    <RotateCcw className="w-3.5 h-3.5" />
+                    <span>استعادة الكتالوج الافتراضي</span>
+                  </button>
+                </div>
+              )}
             </div>
 
+            {activeTab === 'ads' ? (
+              <div className="space-y-4">
+                <label className="flex items-center gap-2.5 text-xs font-bold text-white cursor-pointer">
+                  <input
+                    type="checkbox"
+                    checked={adDraft.isEnabled}
+                    onChange={(e) =>
+                      setAdDraft((d) => ({ ...d, isEnabled: e.target.checked }))
+                    }
+                    className="rounded border-zinc-700"
+                  />
+                  <span>تفعيل عرض الإعلانات في الموقع</span>
+                </label>
+
+                <div className="grid grid-cols-1 gap-3.5">
+                  <div>
+                    <label className="block text-xs font-bold text-zinc-300 mb-1">
+                      كود الهيدر العام (Header / Popunder / Social Bar Script)
+                    </label>
+                    <textarea
+                      rows={3}
+                      dir="ltr"
+                      value={adDraft.headerScript}
+                      onChange={(e) =>
+                        setAdDraft((d) => ({ ...d, headerScript: e.target.value }))
+                      }
+                      placeholder="<script src='...'></script>"
+                      className="w-full bg-[#161620] border border-zinc-700 rounded-xl p-3 text-xs text-white font-mono outline-none"
+                    />
+                  </div>
+
+                  <div>
+                    <label className="block text-xs font-bold text-zinc-300 mb-1">
+                      بانر أسفل المشغل (Player Banner HTML)
+                    </label>
+                    <textarea
+                      rows={3}
+                      dir="ltr"
+                      value={adDraft.playerBannerHtml}
+                      onChange={(e) =>
+                        setAdDraft((d) => ({ ...d, playerBannerHtml: e.target.value }))
+                      }
+                      placeholder="<script ...></script> أو HTML"
+                      className="w-full bg-[#161620] border border-zinc-700 rounded-xl p-3 text-xs text-white font-mono outline-none"
+                    />
+                  </div>
+
+                  <div>
+                    <label className="block text-xs font-bold text-zinc-300 mb-1">
+                      بانر الرئيسية (Home Banner HTML)
+                    </label>
+                    <textarea
+                      rows={3}
+                      dir="ltr"
+                      value={adDraft.homeBannerHtml}
+                      onChange={(e) =>
+                        setAdDraft((d) => ({ ...d, homeBannerHtml: e.target.value }))
+                      }
+                      placeholder="<script ...></script> أو HTML"
+                      className="w-full bg-[#161620] border border-zinc-700 rounded-xl p-3 text-xs text-white font-mono outline-none"
+                    />
+                  </div>
+
+                  <div>
+                    <label className="block text-xs font-bold text-zinc-300 mb-1">
+                      بانر الحلقات (Episodes Banner HTML)
+                    </label>
+                    <textarea
+                      rows={3}
+                      dir="ltr"
+                      value={adDraft.episodesBannerHtml}
+                      onChange={(e) =>
+                        setAdDraft((d) => ({
+                          ...d,
+                          episodesBannerHtml: e.target.value,
+                        }))
+                      }
+                      placeholder="<script ...></script> أو HTML"
+                      className="w-full bg-[#161620] border border-zinc-700 rounded-xl p-3 text-xs text-white font-mono outline-none"
+                    />
+                  </div>
+
+                  <div>
+                    <label className="block text-xs font-bold text-zinc-300 mb-1">
+                      رابط Smartlink المباشر (اختياري)
+                    </label>
+                    <input
+                      type="text"
+                      dir="ltr"
+                      value={adDraft.smartlinkUrl}
+                      onChange={(e) =>
+                        setAdDraft((d) => ({ ...d, smartlinkUrl: e.target.value }))
+                      }
+                      placeholder="https://..."
+                      className="w-full bg-[#161620] border border-zinc-700 rounded-xl px-3.5 py-2 text-xs text-white font-mono outline-none"
+                    />
+                  </div>
+                </div>
+
+                <div className="flex items-center justify-between pt-2">
+                  {adSavedToast ? (
+                    <span className="text-xs font-bold text-emerald-400">
+                      تم حفظ أكواد الإعلانات بنجاح
+                    </span>
+                  ) : (
+                    <span />
+                  )}
+                  <button
+                    type="button"
+                    onClick={() => {
+                      onSaveAdSettings(adDraft);
+                      setAdSavedToast(true);
+                      setTimeout(() => setAdSavedToast(false), 2500);
+                    }}
+                    className="flex items-center gap-1.5 px-5 py-2 rounded-xl bg-gradient-to-r from-[#b91c1c] to-[#881337] text-white text-xs font-bold cursor-pointer"
+                  >
+                    <Save className="w-4 h-4" />
+                    <span>حفظ أكواد الإعلانات</span>
+                  </button>
+                </div>
+              </div>
+            ) : (
             <div className="divide-y divide-zinc-800/80 border border-zinc-800 rounded-2xl overflow-hidden">
               {items.map((item) => (
                 <div
@@ -567,6 +731,7 @@ export const AdminModal: React.FC<AdminModalProps> = ({
                 </div>
               ))}
             </div>
+            )}
           </div>
         )}
       </div>

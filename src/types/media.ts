@@ -80,3 +80,12 @@ export interface CategoryMeta {
   titleAr: string;
   subtitleAr: string;
 }
+
+export interface AdSettings {
+  isEnabled: boolean;
+  headerScript: string;
+  homeBannerHtml: string;
+  playerBannerHtml: string;
+  episodesBannerHtml: string;
+  smartlinkUrl: string;
+}

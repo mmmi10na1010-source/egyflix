@@ -13,11 +13,21 @@ import { SplashIntro } from './components/SplashIntro';
 import { TrendingRow } from './components/TrendingRow';
 import { WatchView } from './components/WatchView';
 import { CATEGORIES, INITIAL_CATALOG } from './data/catalog';
-import { MediaItem, NavTab } from './types/media';
+import { AdSettings, MediaItem, NavTab } from './types/media';
 import { buildWatchPath, updateSeoMetadata } from './utils/seo';
 
 const STORAGE_CATALOG_KEY = 'egyflix_b4_catalog_v3';
 const STORAGE_MYLIST_KEY = 'egyflix_b4_mylist_v1';
+const STORAGE_ADS_KEY = 'egyflix_b4_ads_v1';
+
+const DEFAULT_AD_SETTINGS: AdSettings = {
+  isEnabled: false,
+  headerScript: '',
+  homeBannerHtml: '',
+  playerBannerHtml: '',
+  episodesBannerHtml: '',
+  smartlinkUrl: '',
+};
 
 const VALID_TABS: NavTab[] = [
   'home',
@@ -136,6 +146,21 @@ export default function App() {
     return [];
   });
 
+  const [adSettings, setAdSettings] = useState<AdSettings>(() => {
+    try {
+      const saved = localStorage.getItem(STORAGE_ADS_KEY);
+      if (saved) {
+        const parsed = JSON.parse(saved);
+        if (parsed && typeof parsed === 'object') {
+          return { ...DEFAULT_AD_SETTINGS, ...parsed };
+        }
+      }
+    } catch {
+      // ignore
+    }
+    return DEFAULT_AD_SETTINGS;
+  });
+
   const [isAdmin, setIsAdmin] = useState(
     () => sessionStorage.getItem('egyflix_b4_admin') === 'true'
   );
@@ -172,6 +197,30 @@ export default function App() {
       // ignore
     }
   }, [myList]);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(STORAGE_ADS_KEY, JSON.stringify(adSettings));
+    } catch {
+      // ignore
+    }
+  }, [adSettings]);
+
+  useEffect(() => {
+    document
+      .querySelectorAll('[data-egyflix-header-ad="true"]')
+      .forEach((el) => el.remove());
+
+    if (!adSettings.isEnabled || !adSettings.headerScript.trim()) return;
+
+    const range = document.createRange();
+    range.selectNode(document.head);
+    const frag = range.createContextualFragment(adSettings.headerScript);
+    Array.from(frag.children).forEach((child) => {
+      child.setAttribute('data-egyflix-header-ad', 'true');
+    });
+    document.head.appendChild(frag);
+  }, [adSettings.isEnabled, adSettings.headerScript]);
 
   const isSavedInList = useCallback(
     (id: string) => myList.includes(id),
@@ -392,6 +441,7 @@ export default function App() {
             initialSeasonNumber={route.seasonNumber}
             initialEpisodeNumber={route.episodeNumber}
             autoplay={route.autoplay}
+            adSettings={adSettings}
             onBackHome={() => navigateTab('home')}
             onSelectCategory={navigateTab}
             onSelectEpisode={(item, epNum, seasonNum) =>
@@ -495,7 +545,7 @@ export default function App() {
                 <div className="max-w-7xl mx-auto px-4 md:px-8 my-5">
                   <PromoBanner
                     variant="home"
-                    onAction={() => openWatch(items[0], true)}
+                    adSettings={adSettings}
                   />
                 </div>
 
@@ -534,7 +584,7 @@ export default function App() {
                 <div className="max-w-7xl mx-auto px-4 md:px-8 my-5">
                   <PromoBanner
                     variant="episodes"
-                    onAction={() => navigateTab('series')}
+                    adSettings={adSettings}
                   />
                 </div>
 
@@ -590,7 +640,9 @@ export default function App() {
       <AdminModal
         isOpen={adminOpen}
         items={items}
+        adSettings={adSettings}
         onSaveItems={setItems}
+        onSaveAdSettings={setAdSettings}
         onResetCatalog={handleResetCatalog}
         onClose={handleAdminClose}
       />
