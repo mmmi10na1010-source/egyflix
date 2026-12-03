@@ -1,6 +1,8 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   Edit3,
+  Eye,
+  EyeOff,
   Film,
   Lock,
   Plus,
@@ -8,9 +10,21 @@ import {
   Save,
   ShieldCheck,
   Trash2,
+  User,
   X,
 } from 'lucide-react';
 import { CategoryId, MediaItem, MediaType } from '../types/media';
+
+const ADMIN_CRED_HASH =
+  '4f51e4abc1fdabdb7df9dd69a17a47e15f45a26e4bcf7e58646d0e20daadb8ee';
+
+async function sha256Hex(input: string): Promise<string> {
+  const bytes = new TextEncoder().encode(input);
+  const digest = await crypto.subtle.digest('SHA-256', bytes);
+  return Array.from(new Uint8Array(digest))
+    .map((b) => b.toString(16).padStart(2, '0'))
+    .join('');
+}
 
 interface AdminModalProps {
   isOpen: boolean;
@@ -30,8 +44,17 @@ export const AdminModal: React.FC<AdminModalProps> = ({
   const [unlocked, setUnlocked] = useState(
     () => sessionStorage.getItem('egyflix_b4_admin') === 'true'
   );
+  const [username, setUsername] = useState('');
   const [passcode, setPasscode] = useState('');
+  const [showPass, setShowPass] = useState(false);
   const [authError, setAuthError] = useState('');
+
+  useEffect(() => {
+    if (isOpen) {
+      setUnlocked(sessionStorage.getItem('egyflix_b4_admin') === 'true');
+      setAuthError('');
+    }
+  }, [isOpen]);
 
   const [editingItem, setEditingItem] = useState<MediaItem | null>(null);
   const [showForm, setShowForm] = useState(false);
@@ -51,14 +74,20 @@ export const AdminModal: React.FC<AdminModalProps> = ({
 
   if (!isOpen) return null;
 
-  const handleLogin = (e: React.FormEvent) => {
+  const handleLogin = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (passcode.trim() === 'admin123' || passcode.trim() === 'b4') {
-      sessionStorage.setItem('egyflix_b4_admin', 'true');
-      setUnlocked(true);
-      setAuthError('');
-    } else {
-      setAuthError('كلمة المرور غير صحيحة (جرب admin123)');
+    try {
+      const hash = await sha256Hex(`${username.trim()}:${passcode}`);
+      if (hash === ADMIN_CRED_HASH) {
+        sessionStorage.setItem('egyflix_b4_admin', 'true');
+        setUnlocked(true);
+        setPasscode('');
+        setAuthError('');
+      } else {
+        setAuthError('بيانات الدخول غير صحيحة. يرجى التأكد من اسم المستخدم وكلمة المرور.');
+      }
+    } catch {
+      setAuthError('حدث خطأ أثناء التحقق من البيانات.');
     }
   };
 
@@ -249,18 +278,61 @@ export const AdminModal: React.FC<AdminModalProps> = ({
               <Lock className="w-5 h-5" />
             </div>
             <div className="text-center space-y-1">
-              <h3 className="text-base font-bold text-white">تسجيل دخول المشرف</h3>
+              <h3 className="text-base font-bold text-white">تسجيل دخول الإدارة</h3>
               <p className="text-xs text-zinc-400">
-                أدخل رمز الدخول لإدارة الأفلام والمسلسلات والسيرفرات (الرمز التجريبي: admin123)
+                إدارة كتالوج EGYFLIX للأفلام والمسلسلات الأجنبية
               </p>
             </div>
-            <input
-              type="password"
-              value={passcode}
-              onChange={(e) => setPasscode(e.target.value)}
-              placeholder="رمز الدخول..."
-              className="w-full bg-[#161620] border border-zinc-700 focus:border-[#9B111E] rounded-xl px-4 py-2.5 text-sm text-white outline-none text-center"
-            />
+
+            <div>
+              <label className="block text-xs font-semibold text-zinc-300 mb-1.5 text-right">
+                اسم المستخدم (Username)
+              </label>
+              <div className="relative flex items-center">
+                <input
+                  type="text"
+                  value={username}
+                  onChange={(e) => setUsername(e.target.value)}
+                  placeholder="اسم المستخدم"
+                  autoComplete="username"
+                  required
+                  dir="ltr"
+                  className="w-full bg-[#161620] border border-zinc-700 focus:border-[#9F1239] rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 outline-none pl-10 text-left font-mono"
+                />
+                <User className="absolute left-3 w-4 h-4 text-zinc-400" />
+              </div>
+            </div>
+
+            <div>
+              <label className="block text-xs font-semibold text-zinc-300 mb-1.5 text-right">
+                كلمة المرور (Password)
+              </label>
+              <div className="relative flex items-center">
+                <input
+                  type={showPass ? 'text' : 'password'}
+                  value={passcode}
+                  onChange={(e) => setPasscode(e.target.value)}
+                  placeholder="كلمة المرور"
+                  autoComplete="current-password"
+                  required
+                  dir="ltr"
+                  className="w-full bg-[#161620] border border-zinc-700 focus:border-[#9F1239] rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 outline-none pl-10 text-left font-mono"
+                />
+                <button
+                  type="button"
+                  onClick={() => setShowPass((v) => !v)}
+                  className="absolute left-3 text-zinc-400 hover:text-white cursor-pointer"
+                  aria-label={showPass ? 'إخفاء كلمة المرور' : 'إظهار كلمة المرور'}
+                >
+                  {showPass ? (
+                    <EyeOff className="w-4 h-4" />
+                  ) : (
+                    <Eye className="w-4 h-4" />
+                  )}
+                </button>
+              </div>
+            </div>
+
             {authError && (
               <p className="text-xs text-rose-400 text-center font-semibold">
                 {authError}

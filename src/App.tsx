@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { Bookmark, Film, ShieldCheck } from 'lucide-react';
+import { Bookmark, Film } from 'lucide-react';
 import { AdminModal } from './components/AdminModal';
 import { CategoryRow } from './components/CategoryRow';
 import { CategoryStrip } from './components/CategoryStrip';
@@ -401,17 +401,6 @@ export default function App() {
               منصة ايجي فليكس EGYFLIX المتخصصة في مشاهدة وتحميل أحدث المسلسلات
               والأفلام الأجنبية المترجمة للعربية بأعلى جودة وسيرفرات فائقة السرعة.
             </p>
-          </div>
-
-          <div className="flex flex-wrap items-center justify-center gap-6 text-zinc-400">
-            <button
-              type="button"
-              onClick={() => setAdminOpen(true)}
-              className="hover:text-rose-300 transition-colors flex items-center gap-1 font-medium cursor-pointer"
-            >
-              <ShieldCheck className="w-3.5 h-3.5 text-[#b91c1c]" />
-              <span>لوحة تحكم المشرف</span>
-            </button>
           </div>
         </div>
 
