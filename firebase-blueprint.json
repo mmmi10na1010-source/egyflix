@@ -1,0 +1,234 @@
+{
+  "entities": {
+    "MediaItem": {
+      "title": "MediaItem",
+      "description": "Movie or series document stored in Firestore for real-time catalog synchronization across all clients.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "type": {
+          "type": "string",
+          "enum": ["movie", "series"]
+        },
+        "categoryId": {
+          "type": "string",
+          "enum": [
+            "foreign_marvel",
+            "foreign_horror",
+            "foreign_cartoons",
+            "foreign_action",
+            "foreign_drama",
+            "foreign_scifi",
+            "foreign_movies"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "originalTitle": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "keywords": {
+          "type": "array",
+          "description": "Search keywords (up to 25)"
+        },
+        "year": {
+          "type": "number"
+        },
+        "rating": {
+          "type": "number"
+        },
+        "quality": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "duration": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "country": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "genres": {
+          "type": "array",
+          "description": "Genre tags (1 to 10)"
+        },
+        "synopsis": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        },
+        "cast": {
+          "type": "array",
+          "description": "Cast names (up to 20)"
+        },
+        "posterUrl": {
+          "type": "string",
+          "maxLength": 600
+        },
+        "backdropUrl": {
+          "type": "string",
+          "maxLength": 600
+        },
+        "posterTheme": {
+          "type": "object"
+        },
+        "isFeatured": {
+          "type": "boolean"
+        },
+        "isExclusive": {
+          "type": "boolean"
+        },
+        "views": {
+          "type": "number"
+        },
+        "downloadUrl": {
+          "type": "string",
+          "maxLength": 600
+        },
+        "servers": {
+          "type": "array",
+          "description": "Streaming server objects (up to 6)"
+        },
+        "seasons": {
+          "type": "array",
+          "description": "Seasons and episodes for series (up to 15)"
+        },
+        "deleted": {
+          "type": "boolean"
+        },
+        "updatedAt": {
+          "type": "string",
+          "maxLength": 32
+        },
+        "updatedBy": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "serverUpdatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "type",
+        "categoryId",
+        "title",
+        "originalTitle",
+        "year",
+        "rating",
+        "quality",
+        "country",
+        "genres",
+        "synopsis",
+        "cast",
+        "views",
+        "deleted",
+        "updatedAt",
+        "updatedBy",
+        "createdAt",
+        "serverUpdatedAt"
+      ]
+    },
+    "SiteConfig": {
+      "title": "SiteConfig",
+      "description": "Global site ad configuration synchronized across all clients.",
+      "type": "object",
+      "properties": {
+        "isEnabled": {
+          "type": "boolean"
+        },
+        "headerScript": {
+          "type": "string",
+          "maxLength": 5000
+        },
+        "homeBannerHtml": {
+          "type": "string",
+          "maxLength": 5000
+        },
+        "playerBannerHtml": {
+          "type": "string",
+          "maxLength": 5000
+        },
+        "episodesBannerHtml": {
+          "type": "string",
+          "maxLength": 5000
+        },
+        "smartlinkUrl": {
+          "type": "string",
+          "maxLength": 600
+        },
+        "updatedBy": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "isEnabled",
+        "headerScript",
+        "homeBannerHtml",
+        "playerBannerHtml",
+        "episodesBannerHtml",
+        "smartlinkUrl",
+        "updatedBy",
+        "updatedAt"
+      ]
+    },
+    "AdminUser": {
+      "title": "AdminUser",
+      "description": "Admin role entry keyed by Firebase Auth UID.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "email", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/media_items/{itemId}": {
+      "schema": { "$ref": "#/entities/MediaItem" },
+      "description": "Public streaming catalog overrides (additions, edits, and tombstones) managed by admins."
+    },
+    "/site_config/{configId}": {
+      "schema": { "$ref": "#/entities/SiteConfig" },
+      "description": "Global site configuration and ad placements managed by admins."
+    },
+    "/admins/{uid}": {
+      "schema": { "$ref": "#/entities/AdminUser" },
+      "description": "Verified administrator UIDs for role-based access control."
+    }
+  }
+}

@@ -264,37 +264,49 @@ export const WatchView: React.FC<WatchViewProps> = ({
 
           <div className="flex items-center gap-2 flex-wrap">
             {isEpisodeWatchMode && prevEp && activeRouteSeason && (
-              <button
-                type="button"
-                onClick={() =>
+              <a
+                href={buildWatchPath(
+                  item,
+                  true,
+                  activeRouteSeason.seasonNumber,
+                  prevEp.episodeNumber
+                )}
+                onClick={(e) => {
+                  e.preventDefault();
                   onSelectEpisode(
                     item,
                     prevEp.episodeNumber,
                     activeRouteSeason.seasonNumber
-                  )
-                }
+                  );
+                }}
                 className="flex items-center gap-1 px-3 py-1.5 rounded-xl bg-[#161620] hover:bg-zinc-800 border border-zinc-700 text-zinc-200 hover:text-white text-xs font-bold transition-all cursor-pointer"
               >
                 <ChevronRight className="w-3.5 h-3.5" />
                 <span>الحلقة السابقة</span>
-              </button>
+              </a>
             )}
 
             {isEpisodeWatchMode && nextEp && activeRouteSeason && (
-              <button
-                type="button"
-                onClick={() =>
+              <a
+                href={buildWatchPath(
+                  item,
+                  true,
+                  activeRouteSeason.seasonNumber,
+                  nextEp.episodeNumber
+                )}
+                onClick={(e) => {
+                  e.preventDefault();
                   onSelectEpisode(
                     item,
                     nextEp.episodeNumber,
                     activeRouteSeason.seasonNumber
-                  )
-                }
+                  );
+                }}
                 className="flex items-center gap-1 px-3.5 py-1.5 rounded-xl bg-gradient-to-r from-[#b91c1c] to-[#881337] hover:from-[#dc2626] hover:to-[#9F1239] text-white text-xs font-bold shadow-sm transition-all cursor-pointer"
               >
                 <span>الحلقة التالية</span>
                 <ChevronLeft className="w-3.5 h-3.5" />
-              </button>
+              </a>
             )}
 
             <button
@@ -328,7 +340,7 @@ export const WatchView: React.FC<WatchViewProps> = ({
         <div className="flex flex-wrap items-center gap-2.5">
           {servers.map((srv, idx) => {
             const active = serverIdx === idx;
-            const label = `سيرفر ${idx + 1}`;
+            const label = srv.name?.trim() || `سيرفر ${idx + 1}`;
             const activeStyle =
               idx === 0
                 ? 'bg-gradient-to-r from-[#dc2626] to-[#991b1b] border-rose-400/80 text-white shadow-lg shadow-red-950/60 ring-1 ring-rose-400/30 scale-[1.02]'
@@ -418,7 +430,8 @@ export const WatchView: React.FC<WatchViewProps> = ({
                   اضغط لبدء المشاهدة الآن (1080p FHD)
                 </p>
                 <p className="text-[11px] sm:text-xs text-rose-200/90 font-medium">
-                  سيرفر {serverIdx + 1} · جودة عالية 1080p FHD · بث مباشر سريع
+                  {activeServer.name || `سيرفر ${serverIdx + 1}`} · جودة عالية{' '}
+                  {activeServer.quality || '1080p FHD'} · بث مباشر سريع
                 </p>
               </div>
             </div>
@@ -426,10 +439,10 @@ export const WatchView: React.FC<WatchViewProps> = ({
         ) : (
           <>
             {loadingStream && (
-              <div className="absolute inset-0 z-20 flex flex-col items-center justify-center bg-black/80 backdrop-blur-sm pointer-events-none">
+              <div className="absolute inset-0 z-20 flex flex-col items-center justify-center bg-black/80 pointer-events-none">
                 <div className="w-10 h-10 border-4 border-[#881337]/30 border-t-[#dc2626] rounded-full animate-spin mb-3" />
                 <span className="text-sm text-rose-200 font-medium">
-                  جاري تحميل البث...
+                  جاري تشغيل {activeServer.name || `سيرفر ${serverIdx + 1}`}...
                 </span>
               </div>
             )}
@@ -438,16 +451,11 @@ export const WatchView: React.FC<WatchViewProps> = ({
               <iframe
                 key={activeServer.url}
                 src={activeServer.url}
-                title={item.title}
+                title={`${item.title} - ${activeServer.name || `سيرفر ${serverIdx + 1}`}`}
                 loading="eager"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen"
                 allowFullScreen
                 referrerPolicy="no-referrer"
-                sandbox={
-                  !activeServer.url.includes('vidmoly')
-                    ? 'allow-scripts allow-same-origin allow-forms allow-presentation'
-                    : undefined
-                }
                 onLoad={() => setLoadingStream(false)}
                 className="w-full h-full border-0 bg-black"
               />
@@ -754,20 +762,26 @@ export const WatchView: React.FC<WatchViewProps> = ({
                   </p>
                 </div>
 
-                <button
-                  type="button"
-                  onClick={() =>
+                <a
+                  href={buildWatchPath(
+                    item,
+                    true,
+                    activeRouteSeason.seasonNumber,
+                    nextEp.episodeNumber
+                  )}
+                  onClick={(e) => {
+                    e.preventDefault();
                     onSelectEpisode(
                       item,
                       nextEp.episodeNumber,
                       activeRouteSeason.seasonNumber
-                    )
-                  }
+                    );
+                  }}
                   className="shrink-0 flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#dc2626] to-[#881337] hover:from-[#ef4444] hover:to-[#9F1239] text-white text-xs sm:text-sm font-black shadow-md transition-all active:scale-95 cursor-pointer"
                 >
                   <Play className="w-4 h-4 fill-current" />
                   <span>تشغيل الحلقة {nextEp.episodeNumber} الآن</span>
-                </button>
+                </a>
               </div>
             )}
           </div>

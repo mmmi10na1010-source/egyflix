@@ -1,4 +1,5 @@
 import SEO_CATALOG from './src/data/seoManifest.json';
+import firebaseConfig from './firebase-applet-config.json';
 
 const SITE_NAME = 'ايجي فليكس EGYFLIX';
 const DEFAULT_DESC =
@@ -14,6 +15,120 @@ const ALL_TABS = [
   { tab: 'movies', label: 'أفلام أجنبية مترجمة' },
   { tab: 'series', label: 'المسلسلات الأجنبية الكاملة' },
 ];
+
+function decodeFirestoreValue(val) {
+  if (!val || typeof val !== 'object') return undefined;
+  if ('stringValue' in val) return val.stringValue;
+  if ('booleanValue' in val) return val.booleanValue;
+  if ('integerValue' in val) return Number(val.integerValue);
+  if ('doubleValue' in val) return Number(val.doubleValue);
+  if ('timestampValue' in val) return val.timestampValue;
+  if ('nullValue' in val) return null;
+  if ('arrayValue' in val) {
+    return (val.arrayValue.values || []).map(decodeFirestoreValue);
+  }
+  if ('mapValue' in val) {
+    const out = {};
+    const fields = val.mapValue.fields || {};
+    for (const k of Object.keys(fields)) {
+      out[k] = decodeFirestoreValue(fields[k]);
+    }
+    return out;
+  }
+  return undefined;
+}
+
+async function fetchLiveSeoCatalog() {
+  const baseIds = new Set(SEO_CATALOG.map((x) => x.id));
+  const overrides = new Map();
+
+  try {
+    const endpoint = `https://firestore.googleapis.com/v1/projects/${firebaseConfig.projectId}/databases/${firebaseConfig.firestoreDatabaseId}/documents:runQuery?key=${firebaseConfig.apiKey}`;
+    const res = await fetch(endpoint, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({
+        structuredQuery: {
+          from: [{ collectionId: 'media_items' }],
+          where: {
+            fieldFilter: {
+              field: { fieldPath: 'deleted' },
+              op: 'IN',
+              value: {
+                arrayValue: {
+                  values: [{ booleanValue: false }, { booleanValue: true }],
+                },
+              },
+            },
+          },
+          limit: 300,
+        },
+      }),
+    });
+
+    if (res.ok) {
+      const rows = await res.json();
+      if (Array.isArray(rows)) {
+        for (const row of rows) {
+          const fields = row?.document?.fields;
+          if (!fields) continue;
+          const docObj = {};
+          for (const k of Object.keys(fields)) {
+            docObj[k] = decodeFirestoreValue(fields[k]);
+          }
+          if (!docObj.id) continue;
+          const seasons = Array.isArray(docObj.seasons)
+            ? docObj.seasons.map((s) => ({
+                seasonNumber: Number(s.seasonNumber) || 1,
+                title: s.title || `الموسم ${s.seasonNumber || 1}`,
+                episodes: Array.isArray(s.episodes)
+                  ? s.episodes.map((ep) =>
+                      typeof ep === 'number' ? ep : Number(ep.episodeNumber) || 1
+                    )
+                  : [],
+              }))
+            : [];
+
+          overrides.set(docObj.id, {
+            id: docObj.id,
+            type: docObj.type || 'movie',
+            title: docObj.title || docObj.id,
+            originalTitle: docObj.originalTitle || docObj.title || '',
+            year: Number(docObj.year) || 2026,
+            rating: Number(docObj.rating) || 8.0,
+            genres: Array.isArray(docObj.genres) ? docObj.genres : [],
+            synopsis: docObj.synopsis || '',
+            posterUrl: docObj.posterUrl || '',
+            updatedAt: docObj.updatedAt || new Date().toISOString().slice(0, 10),
+            seasons,
+            deleted: Boolean(docObj.deleted),
+          });
+        }
+      }
+    }
+  } catch {
+    // fallback gracefully to static manifest
+  }
+
+  const additions = [];
+  for (const [id, ov] of overrides.entries()) {
+    if (!baseIds.has(id) && !ov.deleted) {
+      additions.push(ov);
+    }
+  }
+
+  const mergedBase = [];
+  for (const item of SEO_CATALOG) {
+    const ov = overrides.get(item.id);
+    if (ov) {
+      if (!ov.deleted) mergedBase.push(ov);
+    } else {
+      mergedBase.push(item);
+    }
+  }
+
+  return [...additions, ...mergedBase];
+}
 
 function escXml(str = '') {
   return String(str)
@@ -42,7 +157,7 @@ function buildWatchUrl(origin, item, seasonNum, epNum) {
   return `${origin}/watch/${item.id}`;
 }
 
-function buildSitemapXml(origin) {
+function buildSitemapXml(origin, catalog) {
   const today = new Date().toISOString().slice(0, 10);
   const urls = [];
 
@@ -56,7 +171,7 @@ function buildSitemapXml(origin) {
     );
   }
 
-  for (const item of SEO_CATALOG) {
+  for (const item of catalog) {
     const baseLoc = `${origin}/watch/${item.id}`;
     const imgBlock = item.posterUrl
       ? `<image:image><image:loc>${escXml(item.posterUrl)}</image:loc><image:title>${escXml(item.title)}</image:title></image:image>`
@@ -80,8 +195,8 @@ function buildSitemapXml(origin) {
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls.join('\n')}\n</urlset>`;
 }
 
-function buildRssXml(origin) {
-  const itemsXml = SEO_CATALOG.slice(0, 50)
+function buildRssXml(origin, catalog) {
+  const itemsXml = catalog.slice(0, 50)
     .map((item) => {
       const link = `${origin}/watch/${item.id}`;
       return `    <item>\n      <title>${escXml(`${item.title} (${item.year})`)}</title>\n      <link>${escXml(link)}</link>\n      <guid>${escXml(link)}</guid>\n      <description>${escXml(item.synopsis)}</description>\n    </item>`;
@@ -91,38 +206,38 @@ function buildRssXml(origin) {
   return `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0">\n  <channel>\n    <title>${escXml(SITE_NAME)}</title>\n    <link>${escXml(origin)}/</link>\n    <description>${escXml(DEFAULT_DESC)}</description>\n    <language>ar</language>\n${itemsXml}\n  </channel>\n</rss>`;
 }
 
-function filterByTab(tab) {
-  if (!tab || tab === 'home') return SEO_CATALOG;
-  if (tab === 'movies') return SEO_CATALOG.filter((i) => i.type === 'movie');
-  if (tab === 'series') return SEO_CATALOG.filter((i) => i.type === 'series');
+function filterByTab(tab, catalog) {
+  if (!tab || tab === 'home') return catalog;
+  if (tab === 'movies') return catalog.filter((i) => i.type === 'movie');
+  if (tab === 'series') return catalog.filter((i) => i.type === 'series');
   if (tab === 'marvel') {
-    return SEO_CATALOG.filter((i) => (i.genres || []).includes('مارفيل'));
+    return catalog.filter((i) => (i.genres || []).includes('مارفيل'));
   }
   if (tab === 'horror') {
-    return SEO_CATALOG.filter((i) => (i.genres || []).includes('رعب'));
+    return catalog.filter((i) => (i.genres || []).includes('رعب'));
   }
   if (tab === 'cartoons') {
-    return SEO_CATALOG.filter((i) =>
+    return catalog.filter((i) =>
       (i.genres || []).some((g) => g === 'كرتون' || g === 'أنيميشن')
     );
   }
   if (tab === 'drama') {
-    return SEO_CATALOG.filter((i) => (i.genres || []).includes('دراما'));
+    return catalog.filter((i) => (i.genres || []).includes('دراما'));
   }
   if (tab === 'scifi') {
-    return SEO_CATALOG.filter((i) =>
+    return catalog.filter((i) =>
       (i.genres || []).some((g) => g === 'خيال علمي' || g === 'فانتازيا')
     );
   }
   if (tab === 'action') {
-    return SEO_CATALOG.filter((i) =>
+    return catalog.filter((i) =>
       (i.genres || []).some((g) => g === 'أكشن' || g === 'جريمة' || g === 'إثارة')
     );
   }
-  return SEO_CATALOG;
+  return catalog;
 }
 
-function buildSsrBody(origin, seo, matchedItem, sNum, eNum, tab) {
+function buildSsrBody(origin, seo, matchedItem, sNum, eNum, tab, catalog) {
   const navLinks = ALL_TABS.map(
     ({ tab: t, label }) => `<a href="${escHtml(origin)}/?tab=${t}">${escHtml(label)}</a>`
   ).join(' · ');
@@ -143,7 +258,7 @@ function buildSsrBody(origin, seo, matchedItem, sNum, eNum, tab) {
             .join('\n')
         : '';
 
-    const relatedLinks = SEO_CATALOG.filter((x) => x.id !== matchedItem.id)
+    const relatedLinks = catalog.filter((x) => x.id !== matchedItem.id)
       .slice(0, 12)
       .map(
         (x) =>
@@ -169,7 +284,7 @@ function buildSsrBody(origin, seo, matchedItem, sNum, eNum, tab) {
     </main>`;
   }
 
-  const list = filterByTab(tab);
+  const list = filterByTab(tab, catalog);
   const cards = list
     .map(
       (item) => `<article>
@@ -190,7 +305,7 @@ function buildSsrBody(origin, seo, matchedItem, sNum, eNum, tab) {
   </main>`;
 }
 
-function resolveRouteSeo(url) {
+function resolveRouteSeo(url, catalog) {
   const origin = url.origin;
   const pathname = url.pathname || '/';
   const tab = url.searchParams.get('tab');
@@ -205,7 +320,7 @@ function resolveRouteSeo(url) {
   let matchedSeason = null;
   let matchedEpisode = null;
 
-  const listPreview = filterByTab(tab).slice(0, 30);
+  const listPreview = filterByTab(tab, catalog).slice(0, 30);
   let jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -260,7 +375,7 @@ function resolveRouteSeo(url) {
     );
     if (match) {
       const id = decodeURIComponent(match[1]);
-      const item = SEO_CATALOG.find((x) => x.id === id);
+      const item = catalog.find((x) => x.id === id);
       if (item) {
         matchedItem = item;
         const sNum = match[3] ? Number(match[3]) : null;
@@ -358,19 +473,21 @@ export default {
     }
 
     if (url.pathname === '/sitemap.xml') {
-      return new Response(buildSitemapXml(origin), {
+      const liveCatalog = await fetchLiveSeoCatalog();
+      return new Response(buildSitemapXml(origin, liveCatalog), {
         headers: {
           'content-type': 'application/xml; charset=utf-8',
-          'cache-control': 'public, max-age=3600',
+          'cache-control': 'public, max-age=300',
         },
       });
     }
 
     if (url.pathname === '/rss.xml') {
-      return new Response(buildRssXml(origin), {
+      const liveCatalog = await fetchLiveSeoCatalog();
+      return new Response(buildRssXml(origin, liveCatalog), {
         headers: {
           'content-type': 'application/rss+xml; charset=utf-8',
-          'cache-control': 'public, max-age=3600',
+          'cache-control': 'public, max-age=300',
         },
       });
     }
@@ -385,7 +502,8 @@ export default {
       return res;
     }
 
-    const seo = resolveRouteSeo(url);
+    const liveCatalog = await fetchLiveSeoCatalog();
+    const seo = resolveRouteSeo(url, liveCatalog);
     let html = await res.text();
     const headTags = [
       `<link rel="canonical" href="${escHtml(seo.canonical)}" />`,
@@ -404,7 +522,8 @@ export default {
       seo.matchedItem,
       seo.matchedSeason,
       seo.matchedEpisode,
-      seo.tab
+      seo.tab,
+      liveCatalog
     );
 
     html = html

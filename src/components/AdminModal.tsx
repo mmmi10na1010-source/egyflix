@@ -1,71 +1,89 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
+import { onAuthStateChanged, signInWithPopup, signOut, User } from 'firebase/auth';
+import { doc, getDoc } from 'firebase/firestore';
 import {
+  Cloud,
   Edit3,
-  Eye,
-  EyeOff,
   Film,
-  Lock,
+  Loader2,
+  LogOut,
   Megaphone,
   Plus,
   RotateCcw,
   Save,
+  Search,
+  Server,
   ShieldCheck,
   Trash2,
-  User,
   X,
 } from 'lucide-react';
-import { AdSettings, CategoryId, MediaItem, MediaType } from '../types/media';
-
-const ADMIN_CRED_HASH =
-  '4f51e4abc1fdabdb7df9dd69a17a47e15f45a26e4bcf7e58646d0e20daadb8ee';
-
-async function sha256Hex(input: string): Promise<string> {
-  const bytes = new TextEncoder().encode(input);
-  const digest = await crypto.subtle.digest('SHA-256', bytes);
-  return Array.from(new Uint8Array(digest))
-    .map((b) => b.toString(16).padStart(2, '0'))
-    .join('');
-}
+import { ADMIN_EMAIL, auth, db, googleProvider } from '../firebase';
+import {
+  deleteCatalogItemInCloud,
+  resetCatalogInCloud,
+  saveAdSettingsToCloud,
+  saveCatalogItemToCloud,
+} from '../services/catalogSync';
+import {
+  AdSettings,
+  CategoryId,
+  MediaItem,
+  MediaType,
+  Season,
+  StreamServer,
+} from '../types/media';
 
 interface AdminModalProps {
   isOpen: boolean;
   items: MediaItem[];
+  overrideIds: string[];
   adSettings: AdSettings;
-  onSaveItems: (items: MediaItem[]) => void;
-  onSaveAdSettings: (settings: AdSettings) => void;
-  onResetCatalog: () => void;
   onClose: () => void;
+}
+
+function inferServerLabel(url: string, idx: number): string {
+  const num = idx + 1;
+  try {
+    const host = new URL(url).hostname
+      .replace(/^vipserver\./i, '')
+      .replace(/^www\./i, '')
+      .toLowerCase();
+    if (host.includes('liiivideo')) return `سيرفر ${num} (LiiiVideo)`;
+    if (host.includes('vidmoly')) return `سيرفر ${num} (Vidmoly)`;
+    if (host.includes('okhd')) return `سيرفر ${num} (OKHD)`;
+    if (host.includes('ok.ru')) return `سيرفر ${num} (OK.ru)`;
+    if (host.includes('vk.com') || host.includes('vkvideo')) return `سيرفر ${num} (VK Video)`;
+    if (host.includes('hgcloud')) return `سيرفر ${num} (HgCloud)`;
+    if (host.includes('filemoon')) return `سيرفر ${num} (FileMoon)`;
+    if (host.includes('vidspeeds')) return `سيرفر ${num} (VidSpeeds)`;
+    if (host.includes('vidspeed')) return `سيرفر ${num} (VidSpeed)`;
+    if (host.includes('uqload')) return `سيرفر ${num} (Uqload)`;
+    if (host.includes('film77')) return `سيرفر ${num} (Film77)`;
+    const short = host.split('.')[0];
+    return short ? `سيرفر ${num} (${short.toUpperCase()})` : `سيرفر ${num}`;
+  } catch {
+    return `سيرفر ${num}`;
+  }
 }
 
 export const AdminModal: React.FC<AdminModalProps> = ({
   isOpen,
   items,
+  overrideIds,
   adSettings,
-  onSaveItems,
-  onSaveAdSettings,
-  onResetCatalog,
   onClose,
 }) => {
-  const [unlocked, setUnlocked] = useState(
-    () => sessionStorage.getItem('egyflix_b4_admin') === 'true'
-  );
-  const [username, setUsername] = useState('');
-  const [passcode, setPasscode] = useState('');
-  const [showPass, setShowPass] = useState(false);
+  const [fbUser, setFbUser] = useState<User | null>(() => auth.currentUser);
+  const [isVerifiedAdmin, setIsVerifiedAdmin] = useState(false);
+  const [checkingAuth, setCheckingAuth] = useState(true);
   const [authError, setAuthError] = useState('');
 
   const [activeTab, setActiveTab] = useState<'catalog' | 'ads'>('catalog');
   const [adDraft, setAdDraft] = useState<AdSettings>(adSettings);
   const [adSavedToast, setAdSavedToast] = useState(false);
-
-  useEffect(() => {
-    if (isOpen) {
-      setUnlocked(sessionStorage.getItem('egyflix_b4_admin') === 'true');
-      setAuthError('');
-      setAdDraft(adSettings);
-      setAdSavedToast(false);
-    }
-  }, [isOpen, adSettings]);
+  const [catalogFilter, setCatalogFilter] = useState('');
+  const [busyAction, setBusyAction] = useState(false);
+  const [statusNotice, setStatusNotice] = useState('');
 
   const [editingItem, setEditingItem] = useState<MediaItem | null>(null);
   const [showForm, setShowForm] = useState(false);
@@ -80,26 +98,87 @@ export const AdminModal: React.FC<AdminModalProps> = ({
   const [country, setCountry] = useState('الولايات المتحدة');
   const [genresText, setGenresText] = useState('أكشن، إثارة');
   const [synopsis, setSynopsis] = useState('');
-  const [serverUrl, setServerUrl] = useState('');
+  const [posterUrl, setPosterUrl] = useState('');
+  const [backdropUrl, setBackdropUrl] = useState('');
+  const [downloadUrl, setDownloadUrl] = useState('');
+  const [server1Url, setServer1Url] = useState('');
+  const [server2Url, setServer2Url] = useState('');
+  const [server3Url, setServer3Url] = useState('');
+  const [targetSeasonNum, setTargetSeasonNum] = useState(1);
+  const [targetEpNum, setTargetEpNum] = useState(1);
   const [isFeatured, setIsFeatured] = useState(false);
+
+  useEffect(() => {
+    const unsub = onAuthStateChanged(auth, async (user) => {
+      setFbUser(user);
+      if (!user) {
+        setIsVerifiedAdmin(false);
+        setCheckingAuth(false);
+        return;
+      }
+      setCheckingAuth(true);
+      try {
+        if (user.emailVerified && user.email === ADMIN_EMAIL) {
+          setIsVerifiedAdmin(true);
+          setAuthError('');
+        } else {
+          const adminDoc = await getDoc(doc(db, 'admins', user.uid));
+          if (user.emailVerified && adminDoc.exists()) {
+            setIsVerifiedAdmin(true);
+            setAuthError('');
+          } else {
+            setIsVerifiedAdmin(false);
+            setAuthError(
+              `الحساب (${user.email || 'غير معروف'}) لا يملك صلاحيات المشرف. يرجى الدخول بحساب الإدارة المعتمد.`
+            );
+          }
+        }
+      } catch {
+        setIsVerifiedAdmin(false);
+      } finally {
+        setCheckingAuth(false);
+      }
+    });
+    return () => unsub();
+  }, []);
+
+  useEffect(() => {
+    if (isOpen) {
+      setAuthError('');
+      setAdDraft(adSettings);
+      setAdSavedToast(false);
+      setStatusNotice('');
+    }
+  }, [isOpen, adSettings]);
+
+  const filteredAdminItems = useMemo(() => {
+    const q = catalogFilter.trim().toLowerCase();
+    if (!q) return items;
+    return items.filter(
+      (x) =>
+        x.title.toLowerCase().includes(q) ||
+        x.originalTitle.toLowerCase().includes(q) ||
+        x.id.toLowerCase().includes(q)
+    );
+  }, [items, catalogFilter]);
 
   if (!isOpen) return null;
 
-  const handleLogin = async (e: React.FormEvent) => {
-    e.preventDefault();
+  const handleGoogleSignIn = async () => {
+    setAuthError('');
     try {
-      const hash = await sha256Hex(`${username.trim()}:${passcode}`);
-      if (hash === ADMIN_CRED_HASH) {
-        sessionStorage.setItem('egyflix_b4_admin', 'true');
-        setUnlocked(true);
-        setPasscode('');
-        setAuthError('');
-      } else {
-        setAuthError('بيانات الدخول غير صحيحة. يرجى التأكد من اسم المستخدم وكلمة المرور.');
+      await signInWithPopup(auth, googleProvider);
+    } catch (err) {
+      const msg = err instanceof Error ? err.message : '';
+      if (!msg.includes('popup-closed-by-user')) {
+        setAuthError('تعذر إتمام تسجيل الدخول بحساب جوجل، يرجى المحاولة مرة أخرى.');
       }
-    } catch {
-      setAuthError('حدث خطأ أثناء التحقق من البيانات.');
     }
+  };
+
+  const handleLogout = async () => {
+    await signOut(auth);
+    setIsVerifiedAdmin(false);
   };
 
   const openNewForm = () => {
@@ -114,7 +193,14 @@ export const AdminModal: React.FC<AdminModalProps> = ({
     setCountry('الولايات المتحدة');
     setGenresText('أكشن، إثارة');
     setSynopsis('');
-    setServerUrl('');
+    setPosterUrl('');
+    setBackdropUrl('');
+    setDownloadUrl('');
+    setServer1Url('');
+    setServer2Url('');
+    setServer3Url('');
+    setTargetSeasonNum(1);
+    setTargetEpNum(1);
     setIsFeatured(false);
     setShowForm(true);
   };
@@ -131,231 +217,253 @@ export const AdminModal: React.FC<AdminModalProps> = ({
     setCountry(item.country);
     setGenresText(item.genres.join('، '));
     setSynopsis(item.synopsis);
-    setServerUrl(
-      item.servers?.[0]?.url || item.seasons?.[0]?.episodes?.[0]?.servers?.[0]?.url || ''
-    );
+    setPosterUrl(item.posterUrl || '');
+    setBackdropUrl(item.backdropUrl || '');
+    setDownloadUrl(item.downloadUrl || '');
+
+    const firstSeason = item.seasons?.[0];
+    const firstEp = firstSeason?.episodes?.[0];
+    setTargetSeasonNum(firstSeason?.seasonNumber || 1);
+    setTargetEpNum(firstEp?.episodeNumber || 1);
+
+    const srvs =
+      item.type === 'series' ? firstEp?.servers || [] : item.servers || [];
+    setServer1Url(srvs[0]?.url || '');
+    setServer2Url(srvs[1]?.url || '');
+    setServer3Url(srvs[2]?.url || '');
     setIsFeatured(Boolean(item.isFeatured));
     setShowForm(true);
   };
 
-  const handleSaveForm = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!title.trim()) return;
-
-    const genres = genresText
-      .split(/[،,]/)
-      .map((g) => g.trim())
+  const buildServersList = (baseId: string): StreamServer[] => {
+    const rawUrls = [server1Url, server2Url, server3Url]
+      .map((u) => u.trim())
       .filter(Boolean);
+    const list: StreamServer[] = rawUrls.map((url, idx) => ({
+      id: `${baseId}-s${idx + 1}`,
+      name: inferServerLabel(url, idx),
+      quality: idx === 0 ? quality : idx === 1 ? '1080p HD' : '720p HD',
+      url,
+      type: url.toLowerCase().endsWith('.mp4') ? 'video' : 'embed',
+    }));
+    if (list.length === 0) {
+      list.push({
+        id: `${baseId}-s1`,
+        name: 'سيرفر 1 الرئيسي',
+        quality,
+        url: '',
+        type: 'cinema',
+      });
+    }
+    return list;
+  };
 
-    const trimmedUrl = serverUrl.trim();
-    const serverType = trimmedUrl
-      ? trimmedUrl.endsWith('.mp4')
-        ? 'video'
-        : 'embed'
-      : 'cinema';
+  const handleSaveForm = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!title.trim() || busyAction) return;
 
-    if (editingItem) {
-      const updated = items.map((x) =>
-        x.id === editingItem.id
-          ? {
-              ...x,
-              title: title.trim(),
-              originalTitle: originalTitle.trim() || title.trim(),
-              type,
-              categoryId,
-              year,
-              rating,
-              quality,
-              country,
-              genres: genres.length ? genres : ['دراما'],
-              synopsis: synopsis.trim() || x.synopsis,
-              isFeatured,
-              servers:
-                type === 'movie'
-                  ? [
-                      {
-                        id: `${x.id}-s1`,
-                        name: 'سيرفر 1 الرئيسي',
-                        quality,
-                        url: trimmedUrl,
-                        type: serverType as 'embed' | 'video' | 'cinema',
-                      },
-                      ...(x.servers?.slice(1) || []),
-                    ]
-                  : x.servers,
-            }
-          : x
-      );
-      onSaveItems(updated);
-    } else {
-      const id = `efx-${Date.now()}`;
-      const newItem: MediaItem = {
+    setBusyAction(true);
+    setStatusNotice('');
+    try {
+      const genres = genresText
+        .split(/[،,]/)
+        .map((g) => g.trim())
+        .filter(Boolean);
+
+      const safeSlug = (originalTitle.trim() || title.trim())
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/^-|-$/g, '')
+        .slice(0, 60);
+      const id =
+        editingItem?.id || (safeSlug ? `${safeSlug}-${Date.now()}` : `efx-${Date.now()}`);
+
+      const builtServers = buildServersList(id);
+      let nextSeasons: Season[] | undefined = editingItem?.seasons;
+
+      if (type === 'series') {
+        const prevSeasons: Season[] = editingItem?.seasons
+          ? JSON.parse(JSON.stringify(editingItem.seasons))
+          : [];
+        const sNum = Math.max(1, Number(targetSeasonNum) || 1);
+        const eNum = Math.max(1, Number(targetEpNum) || 1);
+        let sObj = prevSeasons.find((s) => s.seasonNumber === sNum);
+        if (!sObj) {
+          sObj = {
+            id: `${id}-season-${sNum}`,
+            seasonNumber: sNum,
+            title: `الموسم ${sNum}`,
+            episodes: [],
+          };
+          prevSeasons.push(sObj);
+          prevSeasons.sort((a, b) => a.seasonNumber - b.seasonNumber);
+        }
+        const epIdx = sObj.episodes.findIndex((ep) => ep.episodeNumber === eNum);
+        const epPayload = {
+          id: `${id}-s${sNum}-ep-${eNum}`,
+          episodeNumber: eNum,
+          title: `الحلقة ${eNum}`,
+          duration: '48 دقيقة',
+          description: `مشاهدة مسلسل ${title.trim()} الموسم ${sNum} الحلقة ${eNum} مترجمة`,
+          servers: builtServers,
+        };
+        if (epIdx >= 0) {
+          sObj.episodes[epIdx] = epPayload;
+        } else {
+          sObj.episodes.push(epPayload);
+          sObj.episodes.sort((a, b) => a.episodeNumber - b.episodeNumber);
+        }
+        nextSeasons = prevSeasons;
+      }
+
+      const itemToSave: MediaItem = {
         id,
         type,
         categoryId,
         title: title.trim(),
-        originalTitle: originalTitle.trim() || 'EGYFLIX Original',
+        originalTitle: originalTitle.trim() || title.trim(),
+        keywords: editingItem?.keywords || [title.trim(), originalTitle.trim()].filter(Boolean),
         year,
         rating,
         quality,
-        duration: type === 'movie' ? '1س 55د' : undefined,
+        duration: type === 'movie' ? editingItem?.duration || '1س 55د' : undefined,
         country,
-        genres: genres.length ? genres : ['أكشن'],
+        genres: genres.length ? genres : ['دراما'],
         synopsis:
           synopsis.trim() ||
           `مشاهدة ${title.trim()} مترجم كامل بأعلى جودة على منصة ايجي فليكس EGYFLIX.`,
-        cast: [],
-        posterTheme: {
+        cast: editingItem?.cast || [],
+        posterUrl: posterUrl.trim() || editingItem?.posterUrl || '',
+        backdropUrl: backdropUrl.trim() || editingItem?.backdropUrl || '',
+        downloadUrl: downloadUrl.trim() || editingItem?.downloadUrl || '',
+        posterTheme: editingItem?.posterTheme || {
           bgFrom: '#260812',
           bgTo: '#09090d',
           accent: '#9B111E',
           motif: 'noir',
         },
         isFeatured,
-        views: 1500,
-        servers:
-          type === 'movie'
-            ? [
-                {
-                  id: `${id}-s1`,
-                  name: 'سيرفر 1 الرئيسي',
-                  quality,
-                  url: trimmedUrl,
-                  type: serverType,
-                },
-              ]
-            : undefined,
-        seasons:
-          type === 'series'
-            ? [
-                {
-                  id: `${id}-season-1`,
-                  seasonNumber: 1,
-                  title: 'الموسم الأول',
-                  episodes: [
-                    {
-                      id: `${id}-ep-1`,
-                      episodeNumber: 1,
-                      title: 'الحلقة 1',
-                      duration: '48 دقيقة',
-                      description: `الحلقة 1 من مسلسل ${title.trim()}`,
-                      servers: [
-                        {
-                          id: `${id}-ep1-s1`,
-                          name: 'سيرفر 1 الرئيسي',
-                          quality,
-                          url: trimmedUrl,
-                          type: serverType,
-                        },
-                      ],
-                    },
-                  ],
-                },
-              ]
-            : undefined,
+        isExclusive: editingItem?.isExclusive,
+        views: editingItem?.views || 1500,
+        servers: type === 'movie' ? builtServers : undefined,
+        seasons: type === 'series' ? nextSeasons : undefined,
         updatedAt: new Date().toISOString().slice(0, 10),
       };
-      onSaveItems([newItem, ...items]);
+
+      await saveCatalogItemToCloud(itemToSave);
+      setShowForm(false);
+      setStatusNotice('تم حفظ العمل ومزامنته على Firebase للجميع فوراً.');
+    } catch (err) {
+      setStatusNotice(
+        err instanceof Error ? err.message : 'حدث خطأ أثناء الحفظ في Firebase.'
+      );
+    } finally {
+      setBusyAction(false);
     }
-    setShowForm(false);
   };
 
-  const handleDelete = (id: string) => {
-    onSaveItems(items.filter((x) => x.id !== id));
+  const handleDelete = async (item: MediaItem) => {
+    if (busyAction) return;
+    setBusyAction(true);
+    setStatusNotice('');
+    try {
+      await deleteCatalogItemInCloud(item);
+      setStatusNotice(`تم حذف "${item.title}" من قاعدة البيانات لجميع الزوار.`);
+    } catch {
+      setStatusNotice('تعذر حذف العمل، يرجى التأكد من صلاحيات المشرف.');
+    } finally {
+      setBusyAction(false);
+    }
+  };
+
+  const handleResetCloud = async () => {
+    if (busyAction) return;
+    setBusyAction(true);
+    try {
+      await resetCatalogInCloud(overrideIds);
+      setStatusNotice('تمت استعادة الكتالوج الافتراضي في السحابة للجميع.');
+    } catch {
+      setStatusNotice('تعذر استعادة الكتالوج الافتراضي.');
+    } finally {
+      setBusyAction(false);
+    }
   };
 
   return (
-    <div className="fixed inset-0 z-50 bg-black/85 backdrop-blur-md flex items-center justify-center p-3 sm:p-6 overflow-y-auto">
+    <div className="fixed inset-0 z-50 bg-black/85 flex items-center justify-center p-3 sm:p-6 overflow-y-auto">
       <div className="w-full max-w-4xl bg-[#0e0e14] border border-zinc-800 rounded-3xl p-5 sm:p-7 shadow-2xl my-auto max-h-[90vh] overflow-y-auto space-y-5">
         <div className="flex items-center justify-between pb-3 border-b border-zinc-800">
           <div className="flex items-center gap-2.5">
             <ShieldCheck className="w-5 h-5 text-[#dc2626]" />
             <h2 className="text-lg font-black text-white">
-              لوحة تحكم المشرف — EGYFLIX (B4)
+              لوحة تحكم المشرف — EGYFLIX (Firebase Cloud)
             </h2>
           </div>
-          <button
-            type="button"
-            onClick={onClose}
-            className="p-2 rounded-xl bg-[#161620] text-zinc-400 hover:text-white cursor-pointer"
-          >
-            <X className="w-4 h-4" />
-          </button>
+          <div className="flex items-center gap-2">
+            {isVerifiedAdmin && fbUser && (
+              <button
+                type="button"
+                onClick={handleLogout}
+                className="flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-[#161620] hover:bg-rose-950/60 border border-zinc-700 text-xs font-semibold text-zinc-300 hover:text-rose-200 cursor-pointer"
+                title="تسجيل الخروج"
+              >
+                <LogOut className="w-3.5 h-3.5" />
+                <span className="hidden sm:inline">خروج</span>
+              </button>
+            )}
+            <button
+              type="button"
+              onClick={onClose}
+              className="p-2 rounded-xl bg-[#161620] text-zinc-400 hover:text-white cursor-pointer"
+            >
+              <X className="w-4 h-4" />
+            </button>
+          </div>
         </div>
 
-        {!unlocked ? (
-          <form onSubmit={handleLogin} className="max-w-sm mx-auto py-8 space-y-4">
-            <div className="w-12 h-12 rounded-2xl bg-[#2a0812] border border-[#881337] flex items-center justify-center mx-auto text-rose-300">
-              <Lock className="w-5 h-5" />
+        {checkingAuth ? (
+          <div className="py-12 flex flex-col items-center justify-center gap-3 text-zinc-300">
+            <Loader2 className="w-7 h-7 animate-spin text-rose-500" />
+            <p className="text-xs font-semibold">جاري التحقق من صلاحيات المشرف...</p>
+          </div>
+        ) : !isVerifiedAdmin ? (
+          <div className="max-w-sm mx-auto py-8 space-y-5 text-center">
+            <div className="w-14 h-14 rounded-2xl bg-[#2a0812] border border-[#881337] flex items-center justify-center mx-auto text-rose-300">
+              <Cloud className="w-6 h-6" />
             </div>
-            <div className="text-center space-y-1">
-              <h3 className="text-base font-bold text-white">تسجيل دخول الإدارة</h3>
-              <p className="text-xs text-zinc-400">
-                إدارة كتالوج EGYFLIX للأفلام والمسلسلات الأجنبية
+            <div className="space-y-1.5">
+              <h3 className="text-base font-black text-white">
+                تسجيل دخول الإدارة عبر Google
+              </h3>
+              <p className="text-xs text-zinc-400 leading-relaxed">
+                سجّل الدخول بحساب جوجل المعتمد لإدارة الكتالوج ومزامنة الإضافات والحذف والإعلانات مباشرة عبر Firebase على جميع الأجهزة.
               </p>
-            </div>
-
-            <div>
-              <label className="block text-xs font-semibold text-zinc-300 mb-1.5 text-right">
-                اسم المستخدم (Username)
-              </label>
-              <div className="relative flex items-center">
-                <input
-                  type="text"
-                  value={username}
-                  onChange={(e) => setUsername(e.target.value)}
-                  placeholder="اسم المستخدم"
-                  autoComplete="username"
-                  required
-                  dir="ltr"
-                  className="w-full bg-[#161620] border border-zinc-700 focus:border-[#9F1239] rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 outline-none pl-10 text-left font-mono"
-                />
-                <User className="absolute left-3 w-4 h-4 text-zinc-400" />
-              </div>
-            </div>
-
-            <div>
-              <label className="block text-xs font-semibold text-zinc-300 mb-1.5 text-right">
-                كلمة المرور (Password)
-              </label>
-              <div className="relative flex items-center">
-                <input
-                  type={showPass ? 'text' : 'password'}
-                  value={passcode}
-                  onChange={(e) => setPasscode(e.target.value)}
-                  placeholder="كلمة المرور"
-                  autoComplete="current-password"
-                  required
-                  dir="ltr"
-                  className="w-full bg-[#161620] border border-zinc-700 focus:border-[#9F1239] rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 outline-none pl-10 text-left font-mono"
-                />
-                <button
-                  type="button"
-                  onClick={() => setShowPass((v) => !v)}
-                  className="absolute left-3 text-zinc-400 hover:text-white cursor-pointer"
-                  aria-label={showPass ? 'إخفاء كلمة المرور' : 'إظهار كلمة المرور'}
-                >
-                  {showPass ? (
-                    <EyeOff className="w-4 h-4" />
-                  ) : (
-                    <Eye className="w-4 h-4" />
-                  )}
-                </button>
-              </div>
             </div>
 
             {authError && (
-              <p className="text-xs text-rose-400 text-center font-semibold">
+              <p className="text-xs text-rose-400 font-semibold bg-rose-950/40 border border-rose-800/50 rounded-xl p-3">
                 {authError}
               </p>
             )}
+
             <button
-              type="submit"
-              className="w-full py-2.5 rounded-xl bg-gradient-to-r from-[#b91c1c] to-[#881337] hover:from-[#dc2626] hover:to-[#9F1239] text-white text-sm font-bold cursor-pointer"
+              type="button"
+              onClick={handleGoogleSignIn}
+              className="w-full py-3 rounded-xl bg-gradient-to-r from-[#b91c1c] to-[#881337] hover:from-[#dc2626] hover:to-[#9F1239] text-white text-sm font-black shadow-lg cursor-pointer transition-all active:scale-95"
             >
-              دخول لوحة التحكم
+              تسجيل الدخول بحساب Google المعتمد
             </button>
-          </form>
+
+            {fbUser && (
+              <button
+                type="button"
+                onClick={handleLogout}
+                className="text-xs text-zinc-400 hover:text-white underline cursor-pointer"
+              >
+                تسجيل الخروج من الحساب الحالي ({fbUser.email})
+              </button>
+            )}
+          </div>
         ) : showForm ? (
           <form onSubmit={handleSaveForm} className="space-y-4">
             <div className="flex items-center justify-between">
@@ -465,15 +573,103 @@ export const AdminModal: React.FC<AdminModalProps> = ({
               </div>
               <div>
                 <label className="block text-xs font-bold text-zinc-300 mb-1">
-                  رابط البث / التضمين (اختياري)
+                  رابط البوستر (Poster URL)
                 </label>
                 <input
-                  type="text"
+                  type="url"
                   dir="ltr"
-                  placeholder="https://... (mp4 أو embed)"
-                  value={serverUrl}
-                  onChange={(e) => setServerUrl(e.target.value)}
-                  className="w-full bg-[#161620] border border-zinc-700 rounded-xl px-3.5 py-2 text-sm text-white font-mono outline-none"
+                  placeholder="https://images.metahub.space/poster/..."
+                  value={posterUrl}
+                  onChange={(e) => setPosterUrl(e.target.value)}
+                  className="w-full bg-[#161620] border border-zinc-700 rounded-xl px-3.5 py-2 text-xs text-white font-mono outline-none"
+                />
+              </div>
+              <div>
+                <label className="block text-xs font-bold text-zinc-300 mb-1">
+                  رابط الخلفية العريضة (Backdrop URL)
+                </label>
+                <input
+                  type="url"
+                  dir="ltr"
+                  placeholder="https://images.metahub.space/background/..."
+                  value={backdropUrl}
+                  onChange={(e) => setBackdropUrl(e.target.value)}
+                  className="w-full bg-[#161620] border border-zinc-700 rounded-xl px-3.5 py-2 text-xs text-white font-mono outline-none"
+                />
+              </div>
+              <div>
+                <label className="block text-xs font-bold text-zinc-300 mb-1">
+                  رابط التحميل المباشر (اختياري)
+                </label>
+                <input
+                  type="url"
+                  dir="ltr"
+                  placeholder="https://..."
+                  value={downloadUrl}
+                  onChange={(e) => setDownloadUrl(e.target.value)}
+                  className="w-full bg-[#161620] border border-zinc-700 rounded-xl px-3.5 py-2 text-xs text-white font-mono outline-none"
+                />
+              </div>
+            </div>
+
+            {type === 'series' && (
+              <div className="grid grid-cols-2 gap-3 p-3 rounded-2xl bg-[#13131c] border border-zinc-800">
+                <div>
+                  <label className="block text-xs font-bold text-rose-300 mb-1">
+                    رقم الموسم للحلقة
+                  </label>
+                  <input
+                    type="number"
+                    min={1}
+                    value={targetSeasonNum}
+                    onChange={(e) => setTargetSeasonNum(Number(e.target.value))}
+                    className="w-full bg-[#161620] border border-zinc-700 rounded-xl px-3 py-1.5 text-sm text-white outline-none"
+                  />
+                </div>
+                <div>
+                  <label className="block text-xs font-bold text-rose-300 mb-1">
+                    رقم الحلقة (إضافة أو تعديل)
+                  </label>
+                  <input
+                    type="number"
+                    min={1}
+                    value={targetEpNum}
+                    onChange={(e) => setTargetEpNum(Number(e.target.value))}
+                    className="w-full bg-[#161620] border border-zinc-700 rounded-xl px-3 py-1.5 text-sm text-white outline-none"
+                  />
+                </div>
+              </div>
+            )}
+
+            <div className="p-3.5 rounded-2xl bg-[#13131c] border border-zinc-800 space-y-3">
+              <div className="flex items-center gap-2 text-xs font-bold text-rose-300">
+                <Server className="w-4 h-4" />
+                <span>روابط سيرفرات المشاهدة (ضع رابطاً مختلفاً لكل سيرفر)</span>
+              </div>
+              <div className="grid grid-cols-1 gap-2.5">
+                <input
+                  type="url"
+                  dir="ltr"
+                  placeholder="رابط سيرفر 1 الرئيسي (مثلاً LiiiVideo أو Embed)"
+                  value={server1Url}
+                  onChange={(e) => setServer1Url(e.target.value)}
+                  className="w-full bg-[#161620] border border-zinc-700 rounded-xl px-3.5 py-2 text-xs text-white font-mono outline-none"
+                />
+                <input
+                  type="url"
+                  dir="ltr"
+                  placeholder="رابط سيرفر 2 البديل المختلف (مثلاً Vidmoly / OK.ru / HgCloud)"
+                  value={server2Url}
+                  onChange={(e) => setServer2Url(e.target.value)}
+                  className="w-full bg-[#161620] border border-zinc-700 rounded-xl px-3.5 py-2 text-xs text-white font-mono outline-none"
+                />
+                <input
+                  type="url"
+                  dir="ltr"
+                  placeholder="رابط سيرفر 3 إضافي (اختياري)"
+                  value={server3Url}
+                  onChange={(e) => setServer3Url(e.target.value)}
+                  className="w-full bg-[#161620] border border-zinc-700 rounded-xl px-3.5 py-2 text-xs text-white font-mono outline-none"
                 />
               </div>
             </div>
@@ -510,10 +706,15 @@ export const AdminModal: React.FC<AdminModalProps> = ({
               </button>
               <button
                 type="submit"
-                className="flex items-center gap-1.5 px-5 py-2 rounded-xl bg-gradient-to-r from-[#b91c1c] to-[#881337] text-white text-xs font-bold cursor-pointer"
+                disabled={busyAction}
+                className="flex items-center gap-1.5 px-5 py-2 rounded-xl bg-gradient-to-r from-[#b91c1c] to-[#881337] text-white text-xs font-bold cursor-pointer disabled:opacity-60"
               >
-                <Save className="w-4 h-4" />
-                <span>حفظ العمل</span>
+                {busyAction ? (
+                  <Loader2 className="w-4 h-4 animate-spin" />
+                ) : (
+                  <Save className="w-4 h-4" />
+                )}
+                <span>حفظ ومزامنة في Firebase</span>
               </button>
             </div>
           </form>
@@ -558,17 +759,26 @@ export const AdminModal: React.FC<AdminModalProps> = ({
                     <span>إضافة عمل جديد</span>
                   </button>
 
-                  <button
-                    type="button"
-                    onClick={onResetCatalog}
-                    className="flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#161620] hover:bg-zinc-800 border border-zinc-700 text-xs font-semibold text-zinc-300 cursor-pointer"
-                  >
-                    <RotateCcw className="w-3.5 h-3.5" />
-                    <span>استعادة الكتالوج الافتراضي</span>
-                  </button>
+                  {overrideIds.length > 0 && (
+                    <button
+                      type="button"
+                      disabled={busyAction}
+                      onClick={handleResetCloud}
+                      className="flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#161620] hover:bg-zinc-800 border border-zinc-700 text-xs font-semibold text-zinc-300 cursor-pointer"
+                    >
+                      <RotateCcw className="w-3.5 h-3.5" />
+                      <span>استعادة الافتراضي</span>
+                    </button>
+                  )}
                 </div>
               )}
             </div>
+
+            {statusNotice && (
+              <div className="rounded-xl bg-emerald-950/40 border border-emerald-700/50 px-3.5 py-2.5 text-xs font-semibold text-emerald-200">
+                {statusNotice}
+              </div>
+            )}
 
             {activeTab === 'ads' ? (
               <div className="space-y-4">
@@ -672,73 +882,105 @@ export const AdminModal: React.FC<AdminModalProps> = ({
                 <div className="flex items-center justify-between pt-2">
                   {adSavedToast ? (
                     <span className="text-xs font-bold text-emerald-400">
-                      تم حفظ أكواد الإعلانات بنجاح
+                      تم حفظ ومزامنة الإعلانات في Firebase بنجاح
                     </span>
                   ) : (
                     <span />
                   )}
                   <button
                     type="button"
-                    onClick={() => {
-                      onSaveAdSettings(adDraft);
-                      setAdSavedToast(true);
-                      setTimeout(() => setAdSavedToast(false), 2500);
+                    disabled={busyAction}
+                    onClick={async () => {
+                      setBusyAction(true);
+                      try {
+                        await saveAdSettingsToCloud(adDraft);
+                        setAdSavedToast(true);
+                        setTimeout(() => setAdSavedToast(false), 2500);
+                      } finally {
+                        setBusyAction(false);
+                      }
                     }}
-                    className="flex items-center gap-1.5 px-5 py-2 rounded-xl bg-gradient-to-r from-[#b91c1c] to-[#881337] text-white text-xs font-bold cursor-pointer"
+                    className="flex items-center gap-1.5 px-5 py-2 rounded-xl bg-gradient-to-r from-[#b91c1c] to-[#881337] text-white text-xs font-bold cursor-pointer disabled:opacity-60"
                   >
                     <Save className="w-4 h-4" />
-                    <span>حفظ أكواد الإعلانات</span>
+                    <span>حفظ ومزامنة الإعلانات</span>
                   </button>
                 </div>
               </div>
             ) : (
-            <div className="space-y-3">
-              <div className="rounded-xl bg-amber-950/30 border border-amber-700/40 px-3.5 py-2.5 text-[11px] text-amber-200/90 leading-relaxed">
-                ملاحظة: أي تعديلات أو إضافات من لوحة التحكم تحفظ محلياً في هذا المتصفح فقط. لنشر أي عمل جديد لجميع الزوار وأرشفته في بحث جوجل يتم إضافته في كتالوج الموقع الرئيسي ورفعه.
-              </div>
-              <div className="divide-y divide-zinc-800/80 border border-zinc-800 rounded-2xl overflow-hidden">
-              {items.map((item) => (
-                <div
-                  key={item.id}
-                  className="flex items-center justify-between gap-3 p-3.5 bg-[#101017] hover:bg-[#15151f] transition-colors"
-                >
-                  <div className="flex items-center gap-3 min-w-0">
-                    <div className="p-2 rounded-lg bg-[#2a0812] text-rose-300 shrink-0">
-                      <Film className="w-4 h-4" />
-                    </div>
-                    <div className="min-w-0">
-                      <p className="text-sm font-bold text-white truncate">
-                        {item.title}
-                      </p>
-                      <p className="text-[11px] text-zinc-400">
-                        {item.type === 'series' ? 'مسلسل' : 'فيلم'} · {item.year} ·{' '}
-                        {item.quality}
-                      </p>
-                    </div>
-                  </div>
-
-                  <div className="flex items-center gap-2 shrink-0">
-                    <button
-                      type="button"
-                      onClick={() => openEditForm(item)}
-                      className="p-2 rounded-lg bg-[#161620] hover:bg-zinc-800 border border-zinc-700 text-zinc-300 hover:text-white cursor-pointer"
-                      title="تعديل"
-                    >
-                      <Edit3 className="w-3.5 h-3.5" />
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => handleDelete(item.id)}
-                      className="p-2 rounded-lg bg-[#161620] hover:bg-rose-950 border border-zinc-700 hover:border-rose-700 text-zinc-400 hover:text-rose-300 cursor-pointer"
-                      title="حذف"
-                    >
-                      <Trash2 className="w-3.5 h-3.5" />
-                    </button>
+              <div className="space-y-3">
+                <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-emerald-950/30 border border-emerald-700/40 px-3.5 py-2.5 text-[11px] text-emerald-200/95">
+                  <div className="flex items-center gap-2">
+                    <Cloud className="w-4 h-4 text-emerald-400 shrink-0" />
+                    <span>
+                      متصل بـ Firebase Firestore — أي إضافة أو تعديل أو حذف يظهر فوراً في جميع المتصفحات والأجهزة.
+                    </span>
                   </div>
                 </div>
-              ))}
+
+                <div className="relative">
+                  <input
+                    type="text"
+                    value={catalogFilter}
+                    onChange={(e) => setCatalogFilter(e.target.value)}
+                    placeholder="ابحث داخل الكتالوج بالاسم أو المعرّف لتعديله أو حذفه..."
+                    className="w-full bg-[#161620] border border-zinc-700 focus:border-[#b91c1c] rounded-xl px-4 py-2 pr-9 text-xs text-white placeholder-zinc-500 outline-none"
+                  />
+                  <Search className="w-4 h-4 text-zinc-400 absolute right-3 top-2.5" />
+                </div>
+
+                <div className="divide-y divide-zinc-800/80 border border-zinc-800 rounded-2xl overflow-hidden max-h-[46vh] overflow-y-auto">
+                  {filteredAdminItems.map((item) => (
+                    <div
+                      key={item.id}
+                      className="flex items-center justify-between gap-3 p-3.5 bg-[#101017] hover:bg-[#15151f] transition-colors"
+                    >
+                      <div className="flex items-center gap-3 min-w-0">
+                        {item.posterUrl ? (
+                          <img
+                            src={item.posterUrl}
+                            alt={item.title}
+                            className="w-9 h-12 rounded-lg object-cover border border-zinc-700 shrink-0"
+                          />
+                        ) : (
+                          <div className="p-2 rounded-lg bg-[#2a0812] text-rose-300 shrink-0">
+                            <Film className="w-4 h-4" />
+                          </div>
+                        )}
+                        <div className="min-w-0">
+                          <p className="text-sm font-bold text-white truncate">
+                            {item.title}
+                          </p>
+                          <p className="text-[11px] text-zinc-400">
+                            {item.type === 'series' ? 'مسلسل' : 'فيلم'} · {item.year} ·{' '}
+                            {item.quality}
+                          </p>
+                        </div>
+                      </div>
+
+                      <div className="flex items-center gap-2 shrink-0">
+                        <button
+                          type="button"
+                          onClick={() => openEditForm(item)}
+                          className="p-2 rounded-lg bg-[#161620] hover:bg-zinc-800 border border-zinc-700 text-zinc-300 hover:text-white cursor-pointer"
+                          title="تعديل"
+                        >
+                          <Edit3 className="w-3.5 h-3.5" />
+                        </button>
+                        <button
+                          type="button"
+                          disabled={busyAction}
+                          onClick={() => handleDelete(item)}
+                          className="p-2 rounded-lg bg-[#161620] hover:bg-rose-950 border border-zinc-700 hover:border-rose-700 text-zinc-400 hover:text-rose-300 cursor-pointer disabled:opacity-50"
+                          title="حذف للجميع"
+                        >
+                          <Trash2 className="w-3.5 h-3.5" />
+                        </button>
+                      </div>
+                    </div>
+                  ))}
+                </div>
               </div>
-            </div>
             )}
           </div>
         )}

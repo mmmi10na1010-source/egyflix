@@ -1,0 +1,176 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isAdmin() {
+      return isVerified() && (
+        request.auth.token.email == 'mmmi10na1010@gmail.com' ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    function isOwner(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+
+    function isValidString(val, minLen, maxLen) {
+      return val is string && val.size() >= minLen && val.size() <= maxLen;
+    }
+
+    function isValidOptionalUrl(data, key, maxLen) {
+      return !(key in data) || (data[key] is string && data[key].size() <= maxLen);
+    }
+
+    function isValidMediaItem(data, itemId) {
+      return data.keys().hasAll([
+          'id', 'type', 'categoryId', 'title', 'originalTitle',
+          'year', 'rating', 'quality', 'country', 'genres',
+          'synopsis', 'cast', 'views', 'deleted', 'updatedAt',
+          'updatedBy', 'createdAt', 'serverUpdatedAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'type', 'categoryId', 'title', 'originalTitle', 'keywords',
+          'year', 'rating', 'quality', 'duration', 'country', 'genres',
+          'synopsis', 'cast', 'posterUrl', 'backdropUrl', 'posterTheme',
+          'isFeatured', 'isExclusive', 'views', 'downloadUrl', 'servers',
+          'seasons', 'deleted', 'updatedAt', 'updatedBy', 'createdAt', 'serverUpdatedAt'
+        ])
+        && data.id == itemId
+        && isValidId(data.id)
+        && data.type in ['movie', 'series']
+        && data.categoryId in [
+          'foreign_marvel', 'foreign_horror', 'foreign_cartoons',
+          'foreign_action', 'foreign_drama', 'foreign_scifi', 'foreign_movies'
+        ]
+        && isValidString(data.title, 1, 200)
+        && isValidString(data.originalTitle, 1, 200)
+        && data.year is number && data.year >= 1950 && data.year <= 2035
+        && data.rating is number && data.rating >= 0 && data.rating <= 10
+        && isValidString(data.quality, 1, 40)
+        && isValidString(data.country, 1, 80)
+        && data.genres is list && data.genres.size() >= 1 && data.genres.size() <= 10 && data.genres[0] is string
+        && isValidString(data.synopsis, 1, 2000)
+        && data.cast is list && data.cast.size() <= 20 && (data.cast.size() == 0 || data.cast[0] is string)
+        && (!('keywords' in data) || (data.keywords is list && data.keywords.size() <= 25 && (data.keywords.size() == 0 || data.keywords[0] is string)))
+        && (!('duration' in data) || isValidString(data.duration, 0, 60))
+        && isValidOptionalUrl(data, 'posterUrl', 600)
+        && isValidOptionalUrl(data, 'backdropUrl', 600)
+        && isValidOptionalUrl(data, 'downloadUrl', 600)
+        && (!('posterTheme' in data) || data.posterTheme is map)
+        && (!('isFeatured' in data) || data.isFeatured is bool)
+        && (!('isExclusive' in data) || data.isExclusive is bool)
+        && data.views is number && data.views >= 0
+        && (!('servers' in data) || (data.servers is list && data.servers.size() <= 6 && (data.servers.size() == 0 || data.servers[0] is map)))
+        && (!('seasons' in data) || (data.seasons is list && data.seasons.size() <= 15 && (data.seasons.size() == 0 || data.seasons[0] is map)))
+        && data.deleted is bool
+        && isValidString(data.updatedAt, 1, 32)
+        && data.updatedBy == request.auth.uid
+        && data.createdAt is timestamp
+        && data.serverUpdatedAt == request.time;
+    }
+
+    function isValidSiteConfig(data) {
+      return data.keys().hasAll([
+          'isEnabled', 'headerScript', 'homeBannerHtml',
+          'playerBannerHtml', 'episodesBannerHtml', 'smartlinkUrl',
+          'updatedBy', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'isEnabled', 'headerScript', 'homeBannerHtml',
+          'playerBannerHtml', 'episodesBannerHtml', 'smartlinkUrl',
+          'updatedBy', 'updatedAt'
+        ])
+        && data.isEnabled is bool
+        && isValidString(data.headerScript, 0, 5000)
+        && isValidString(data.homeBannerHtml, 0, 5000)
+        && isValidString(data.playerBannerHtml, 0, 5000)
+        && isValidString(data.episodesBannerHtml, 0, 5000)
+        && isValidString(data.smartlinkUrl, 0, 600)
+        && data.updatedBy == request.auth.uid
+        && data.updatedAt == request.time;
+    }
+
+    function isValidAdminUser(data, uid) {
+      return data.keys().hasAll(['uid', 'email', 'createdAt'])
+        && data.keys().hasOnly(['uid', 'email', 'createdAt'])
+        && data.uid == uid
+        && isValidId(data.uid)
+        && isValidString(data.email, 3, 200)
+        && data.createdAt == request.time;
+    }
+
+    match /test/connection {
+      allow get: if true;
+    }
+
+    match /media_items/{itemId} {
+      allow get: if isValidId(itemId);
+      allow list: if existing().deleted in [false, true];
+      allow create: if isAdmin()
+        && isValidId(itemId)
+        && isValidMediaItem(incoming(), itemId)
+        && incoming().createdAt == request.time;
+      allow update: if isAdmin()
+        && isValidId(itemId)
+        && isValidMediaItem(incoming(), itemId)
+        && incoming().id == existing().id
+        && incoming().createdAt == existing().createdAt
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'type', 'categoryId', 'title', 'originalTitle', 'keywords',
+          'year', 'rating', 'quality', 'duration', 'country', 'genres',
+          'synopsis', 'cast', 'posterUrl', 'backdropUrl', 'posterTheme',
+          'isFeatured', 'isExclusive', 'views', 'downloadUrl', 'servers',
+          'seasons', 'deleted', 'updatedAt', 'updatedBy', 'serverUpdatedAt'
+        ]);
+      allow delete: if isAdmin() && isValidId(itemId);
+    }
+
+    match /site_config/{configId} {
+      allow get: if isValidId(configId) && configId == 'ads';
+      allow create: if isAdmin()
+        && isValidId(configId)
+        && configId == 'ads'
+        && isValidSiteConfig(incoming());
+      allow update: if isAdmin()
+        && isValidId(configId)
+        && configId == 'ads'
+        && isValidSiteConfig(incoming())
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'isEnabled', 'headerScript', 'homeBannerHtml',
+          'playerBannerHtml', 'episodesBannerHtml', 'smartlinkUrl',
+          'updatedBy', 'updatedAt'
+        ]);
+      allow delete: if isAdmin() && isValidId(configId);
+    }
+
+    match /admins/{uid} {
+      allow get: if isValidId(uid) && (isOwner(uid) || isAdmin());
+      allow create: if isAdmin() && isValidId(uid) && isValidAdminUser(incoming(), uid);
+      allow delete: if isAdmin() && isValidId(uid);
+    }
+  }
+}

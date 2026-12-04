@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
+import { onAuthStateChanged, signOut } from 'firebase/auth';
 import { Bookmark, Film } from 'lucide-react';
 import { AdminModal } from './components/AdminModal';
 import { CategoryRow } from './components/CategoryRow';
@@ -13,10 +14,17 @@ import { SplashIntro } from './components/SplashIntro';
 import { TrendingRow } from './components/TrendingRow';
 import { WatchView } from './components/WatchView';
 import { CATEGORIES, INITIAL_CATALOG } from './data/catalog';
+import { ADMIN_EMAIL, auth } from './firebase';
+import {
+  CloudMediaOverride,
+  mergeCatalogWithOverrides,
+  subscribeCatalogOverrides,
+  subscribeSiteAdSettings,
+} from './services/catalogSync';
 import { AdSettings, MediaItem, NavTab } from './types/media';
 import { buildWatchPath, updateSeoMetadata } from './utils/seo';
 
-const STORAGE_CATALOG_KEY = 'egyflix_b4_catalog_v6';
+const STORAGE_OVERRIDES_CACHE_KEY = 'egyflix_b4_cloud_overrides_v1';
 const STORAGE_VIEWS_KEY = 'egyflix_b4_views_v1';
 const STORAGE_MYLIST_KEY = 'egyflix_b4_mylist_v1';
 const STORAGE_ADS_KEY = 'egyflix_b4_ads_v2';
@@ -128,32 +136,50 @@ function parseRouteFromLocation(): { route: ViewRoute; search: string } {
 }
 
 export default function App() {
-  const [items, setItems] = useState<MediaItem[]>(() => {
-    let base: MediaItem[] = INITIAL_CATALOG;
+  const [cloudOverrides, setCloudOverrides] = useState<Map<string, CloudMediaOverride>>(() => {
+    const map = new Map<string, CloudMediaOverride>();
     try {
-      const saved = localStorage.getItem(STORAGE_CATALOG_KEY);
-      if (saved) {
-        const parsed = JSON.parse(saved);
-        if (Array.isArray(parsed) && parsed.length > 0) {
-          base = parsed;
-        }
-      }
-      const savedViews = localStorage.getItem(STORAGE_VIEWS_KEY);
-      if (savedViews) {
-        const viewsMap = JSON.parse(savedViews) as Record<string, number>;
-        if (viewsMap && typeof viewsMap === 'object') {
-          base = base.map((item) =>
-            typeof viewsMap[item.id] === 'number' && viewsMap[item.id] > item.views
-              ? { ...item, views: viewsMap[item.id] }
-              : item
-          );
+      const cached = localStorage.getItem(STORAGE_OVERRIDES_CACHE_KEY);
+      if (cached) {
+        const arr = JSON.parse(cached) as CloudMediaOverride[];
+        if (Array.isArray(arr)) {
+          for (const entry of arr) {
+            if (entry && entry.id) map.set(entry.id, entry);
+          }
         }
       }
     } catch {
       // ignore storage errors
     }
-    return base;
+    return map;
   });
+
+  const [viewOverrides, setViewOverrides] = useState<Record<string, number>>(() => {
+    try {
+      const savedViews = localStorage.getItem(STORAGE_VIEWS_KEY);
+      if (savedViews) {
+        const parsed = JSON.parse(savedViews);
+        if (parsed && typeof parsed === 'object') return parsed;
+      }
+    } catch {
+      // ignore
+    }
+    return {};
+  });
+
+  const items = useMemo(() => {
+    const merged = mergeCatalogWithOverrides(INITIAL_CATALOG, cloudOverrides);
+    return merged.map((item) =>
+      typeof viewOverrides[item.id] === 'number' && viewOverrides[item.id] > item.views
+        ? { ...item, views: viewOverrides[item.id] }
+        : item
+    );
+  }, [cloudOverrides, viewOverrides]);
+
+  const overrideIds = useMemo(
+    () => Array.from(cloudOverrides.keys()),
+    [cloudOverrides]
+  );
 
   const [myList, setMyList] = useState<string[]>(() => {
     try {
@@ -184,7 +210,8 @@ export default function App() {
   });
 
   const [isAdmin, setIsAdmin] = useState(
-    () => sessionStorage.getItem('egyflix_b4_admin') === 'true'
+    () =>
+      Boolean(auth.currentUser?.emailVerified && auth.currentUser?.email === ADMIN_EMAIL)
   );
 
   const initialParsed = useMemo(() => parseRouteFromLocation(), []);
@@ -193,6 +220,70 @@ export default function App() {
   const [visibleGridCount, setVisibleGridCount] = useState(36);
   const [adminOpen, setAdminOpen] = useState(false);
   const [splashOpen, setSplashOpen] = useState(false);
+
+  // Real-time Firebase Firestore synchronization across all devices & browsers
+  useEffect(() => {
+    let unsubCatalog = () => {};
+    let unsubAds = () => {};
+
+    try {
+      unsubCatalog = subscribeCatalogOverrides((nextMap) => {
+        setCloudOverrides(nextMap);
+        try {
+          const serializable = Array.from(nextMap.values()).map((x) => ({
+            ...x,
+            createdAt: undefined,
+            serverUpdatedAt: undefined,
+          }));
+          localStorage.setItem(
+            STORAGE_OVERRIDES_CACHE_KEY,
+            JSON.stringify(serializable)
+          );
+        } catch {
+          // ignore cache error
+        }
+      });
+
+      unsubAds = subscribeSiteAdSettings((cloudAds) => {
+        if (cloudAds) {
+          const merged = {
+            ...DEFAULT_AD_SETTINGS,
+            isEnabled:
+              typeof cloudAds.isEnabled === 'boolean'
+                ? cloudAds.isEnabled
+                : DEFAULT_AD_SETTINGS.isEnabled,
+            headerScript: cloudAds.headerScript ?? DEFAULT_AD_SETTINGS.headerScript,
+            homeBannerHtml:
+              cloudAds.homeBannerHtml ?? DEFAULT_AD_SETTINGS.homeBannerHtml,
+            playerBannerHtml:
+              cloudAds.playerBannerHtml ?? DEFAULT_AD_SETTINGS.playerBannerHtml,
+            episodesBannerHtml:
+              cloudAds.episodesBannerHtml ?? DEFAULT_AD_SETTINGS.episodesBannerHtml,
+            smartlinkUrl:
+              cloudAds.smartlinkUrl ?? DEFAULT_AD_SETTINGS.smartlinkUrl,
+          };
+          setAdSettings(merged);
+          try {
+            localStorage.setItem(STORAGE_ADS_KEY, JSON.stringify(merged));
+          } catch {
+            // ignore
+          }
+        }
+      });
+    } catch (err) {
+      console.error('Firebase real-time sync init error:', err);
+    }
+
+    const unsubAuth = onAuthStateChanged(auth, (user) => {
+      setIsAdmin(Boolean(user?.emailVerified && user?.email === ADMIN_EMAIL));
+    });
+
+    return () => {
+      unsubCatalog();
+      unsubAds();
+      unsubAuth();
+    };
+  }, []);
 
   useEffect(() => {
     const onPopState = () => {
@@ -216,14 +307,6 @@ export default function App() {
       // ignore
     }
   }, [myList]);
-
-  useEffect(() => {
-    try {
-      localStorage.setItem(STORAGE_ADS_KEY, JSON.stringify(adSettings));
-    } catch {
-      // ignore
-    }
-  }, [adSettings]);
 
   useEffect(() => {
     document
@@ -253,22 +336,18 @@ export default function App() {
   }, []);
 
   const incrementViews = useCallback((id: string) => {
-    setItems((prev) =>
-      prev.map((item) => {
-        if (item.id !== id) return item;
-        const nextViews = (item.views || 0) + 1;
-        try {
-          const raw = localStorage.getItem(STORAGE_VIEWS_KEY);
-          const map = raw ? (JSON.parse(raw) as Record<string, number>) : {};
-          map[id] = nextViews;
-          localStorage.setItem(STORAGE_VIEWS_KEY, JSON.stringify(map));
-        } catch {
-          // ignore storage quota errors
-        }
-        return { ...item, views: nextViews };
-      })
-    );
-  }, []);
+    setViewOverrides((prev) => {
+      const baseViews =
+        items.find((x) => x.id === id)?.views ?? prev[id] ?? 0;
+      const nextMap = { ...prev, [id]: baseViews + 1 };
+      try {
+        localStorage.setItem(STORAGE_VIEWS_KEY, JSON.stringify(nextMap));
+      } catch {
+        // ignore
+      }
+      return nextMap;
+    });
+  }, [items]);
 
   const pushUrl = useCallback((url: string, replace = false) => {
     if (typeof window === 'undefined') return;
@@ -280,56 +359,62 @@ export default function App() {
     }
   }, []);
 
-  const navigateTab = useCallback((tab: NavTab) => {
-    setSearchQuery('');
-    setRoute({
-      mode: 'home',
-      tab,
-      itemId: null,
-      seasonNumber: null,
-      episodeNumber: null,
-      autoplay: false,
-    });
-    pushUrl(tab === 'home' ? '/' : `/?tab=${tab}`);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  }, [pushUrl]);
+  const navigateTab = useCallback(
+    (tab: NavTab) => {
+      setSearchQuery('');
+      setRoute({
+        mode: 'home',
+        tab,
+        itemId: null,
+        seasonNumber: null,
+        episodeNumber: null,
+        autoplay: false,
+      });
+      pushUrl(tab === 'home' ? '/' : `/?tab=${tab}`);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    },
+    [pushUrl]
+  );
 
-  const openWatch = useCallback((
-    item: MediaItem,
-    autoplay = false,
-    episodeNum: number | null = null,
-    seasonNum: number | null = null
-  ) => {
-    let resolvedSeason = seasonNum;
-    let resolvedEp = episodeNum;
+  const openWatch = useCallback(
+    (
+      item: MediaItem,
+      autoplay = false,
+      episodeNum: number | null = null,
+      seasonNum: number | null = null
+    ) => {
+      let resolvedSeason = seasonNum;
+      let resolvedEp = episodeNum;
 
-    if (item.type === 'series') {
-      const targetSeason =
-        (typeof resolvedSeason === 'number'
-          ? item.seasons?.find((s) => s.seasonNumber === resolvedSeason)
-          : undefined) || item.seasons?.[0];
-      if (targetSeason) {
-        resolvedSeason = targetSeason.seasonNumber;
-        if (resolvedEp === null && autoplay) {
-          const firstEp = targetSeason.episodes?.[0]?.episodeNumber;
-          resolvedEp = typeof firstEp === 'number' ? firstEp : 1;
+      if (item.type === 'series') {
+        const targetSeason =
+          (typeof resolvedSeason === 'number'
+            ? item.seasons?.find((s) => s.seasonNumber === resolvedSeason)
+            : undefined) || item.seasons?.[0];
+        if (targetSeason) {
+          resolvedSeason = targetSeason.seasonNumber;
+          if (resolvedEp === null && autoplay) {
+            const firstEp = targetSeason.episodes?.[0]?.episodeNumber;
+            resolvedEp = typeof firstEp === 'number' ? firstEp : 1;
+          }
         }
       }
-    }
 
-    const nextPath = buildWatchPath(item, autoplay, resolvedSeason, resolvedEp);
-    pushUrl(nextPath);
+      const nextPath = buildWatchPath(item, autoplay, resolvedSeason, resolvedEp);
+      pushUrl(nextPath);
 
-    setRoute((prev) => ({
-      ...prev,
-      mode: 'watch',
-      itemId: item.id,
-      seasonNumber: resolvedSeason,
-      episodeNumber: resolvedEp,
-      autoplay,
-    }));
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  }, [pushUrl]);
+      setRoute((prev) => ({
+        ...prev,
+        mode: 'watch',
+        itemId: item.id,
+        seasonNumber: resolvedSeason,
+        episodeNumber: resolvedEp,
+        autoplay,
+      }));
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    },
+    [pushUrl]
+  );
 
   const activeWatchItem = useMemo(
     () =>
@@ -428,32 +513,8 @@ export default function App() {
     mylist: 'قائمتي الخاصة',
   };
 
-  const handleSaveCatalog = (nextItems: MediaItem[]) => {
-    setItems(nextItems);
-    try {
-      localStorage.setItem(STORAGE_CATALOG_KEY, JSON.stringify(nextItems));
-    } catch {
-      // ignore storage quota errors
-    }
-  };
-
-  const handleResetCatalog = () => {
-    setItems(INITIAL_CATALOG);
-    try {
-      localStorage.removeItem(STORAGE_CATALOG_KEY);
-      localStorage.removeItem(STORAGE_VIEWS_KEY);
-    } catch {
-      // ignore
-    }
-  };
-
-  const handleAdminClose = () => {
-    setAdminOpen(false);
-    setIsAdmin(sessionStorage.getItem('egyflix_b4_admin') === 'true');
-  };
-
-  const handleAdminLogout = () => {
-    sessionStorage.removeItem('egyflix_b4_admin');
+  const handleAdminLogout = async () => {
+    await signOut(auth);
     setIsAdmin(false);
   };
 
@@ -712,11 +773,9 @@ export default function App() {
       <AdminModal
         isOpen={adminOpen}
         items={items}
+        overrideIds={overrideIds}
         adSettings={adSettings}
-        onSaveItems={handleSaveCatalog}
-        onSaveAdSettings={setAdSettings}
-        onResetCatalog={handleResetCatalog}
-        onClose={handleAdminClose}
+        onClose={() => setAdminOpen(false)}
       />
 
       <SplashIntro isOpen={splashOpen} onClose={() => setSplashOpen(false)} />
