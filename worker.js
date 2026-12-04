@@ -1,14 +1,13 @@
 import SEO_CATALOG from './src/data/seoManifest.json';
 import firebaseConfig from './firebase-applet-config.json';
 
-const SITE_NAME = 'ايجي فليكس EGYFLIX';
-const DEFAULT_DESC =
-  'منصة ايجي فليكس EGYFLIX لمشاهدة وتحميل أحدث الأفلام والمسلسلات الأجنبية المترجمة للعربية (مارفيل، رعب، كرتون مدبلج ومترجم، أكشن، دراما، خيال علمي) كاملة مجاناً وبأعلى جودة 1080p FHD و 4K.';
+const SITE_NAME = 'EGYFLIX ايجي فليكس';
+const DEFAULT_DESC = 'EGYFLIX ايجي فليكس — Watch & download foreign movies, series, and Animation dubbed & subbed in HD & 4K | مشاهدة أحدث الأفلام والمسلسلات والأنيميشن الأجنبي مترجم ومدبلج للعربية.';
 
 const ALL_TABS = [
   { tab: 'marvel', label: 'عالم مارفيل وسبايدرمان' },
   { tab: 'horror', label: 'أفلام ومسلسلات الرعب' },
-  { tab: 'cartoons', label: 'كرتون وأنيميشن مترجم ومدبلج' },
+  { tab: 'cartoons', label: 'Animation & Cartoons — أنيميشن وكرتون مترجم ومدبلج' },
   { tab: 'action', label: 'أكشن وإثارة أجنبية' },
   { tab: 'drama', label: 'دراما أجنبية مترجمة' },
   { tab: 'scifi', label: 'خيال علمي وفانتازيا' },
@@ -268,8 +267,8 @@ function buildSsrBody(origin, seo, matchedItem, sNum, eNum, tab, catalog) {
 
     const heading =
       matchedItem.type === 'series' && eNum != null
-        ? `مشاهدة مسلسل ${matchedItem.title}${sNum != null ? ` الموسم ${sNum}` : ''} الحلقة ${eNum} مترجمة`
-        : `${matchedItem.title} (${matchedItem.originalTitle}) - ${matchedItem.year}`;
+        ? `${matchedItem.originalTitle || matchedItem.title} — ${matchedItem.title}${sNum != null ? ` الموسم ${sNum}` : ''} الحلقة ${eNum}`
+        : `${matchedItem.title} (${matchedItem.year})`;
 
     return `<main dir="rtl" lang="ar" style="background:#060608;color:#f4f4f5;padding:16px;font-family:Cairo,sans-serif">
       <header><a href="${escHtml(origin)}/">${escHtml(SITE_NAME)}</a> | ${navLinks}</header>
@@ -292,7 +291,7 @@ function buildSsrBody(origin, seo, matchedItem, sNum, eNum, tab, catalog) {
           ${item.posterUrl ? `<img src="${escHtml(item.posterUrl)}" alt="${escHtml(item.title)}" width="180" height="270" />` : ''}
           <h2>${escHtml(item.title)} (${item.year})</h2>
         </a>
-        <p>${escHtml(item.originalTitle)} - ${escHtml(item.synopsis)}</p>
+        <p>${escHtml(item.synopsis)}</p>
       </article>`
     )
     .join('\n');
@@ -358,7 +357,7 @@ function resolveRouteSeo(url, catalog) {
     const tabTitles = {
       marvel: 'أفلام عالم مارفيل وسبايدرمان والمعاقب مترجمة كاملة',
       horror: 'أفلام ومسلسلات الرعب الأجنبية المترجمة',
-      cartoons: 'أفلام ومسلسلات كرتون وأنيميشن مترجم ومدبلج للعربية',
+      cartoons: 'Animation & Cartoons — أفلام ومسلسلات الأنيميشن والكرتون مترجم ومدبلج',
       action: 'أفلام ومسلسلات الأكشن والإثارة الأجنبية المترجمة',
       drama: 'مسلسلات وأفلام الدراما الأجنبية المترجمة',
       scifi: 'أعمال الخيال العلمي والفانتازيا الأجنبية المترجمة',
@@ -385,35 +384,45 @@ function resolveRouteSeo(url, catalog) {
         image = item.posterUrl || '';
         canonical = buildWatchUrl(origin, item, sNum, eNum);
 
+        const englishName = item.originalTitle || item.title;
+        const arabicName = item.title.includes(' — ')
+          ? item.title.split(' — ').slice(1).join(' — ').trim()
+          : item.title;
+        const isAnimation =
+          item.categoryId === 'foreign_cartoons' ||
+          (item.genres || []).some((g) => g === 'كرتون' || g === 'أنيميشن');
+        const animHint = isAnimation ? 'Animation · أنيميشن ' : '';
+
         if (item.type === 'series' && eNum != null) {
           const seasonObj =
             (sNum != null
               ? item.seasons?.find((s) => s.seasonNumber === sNum)
               : item.seasons?.[0]) || item.seasons?.[0];
           const sLabel =
-            (item.seasons?.length || 0) > 1 && seasonObj ? `${seasonObj.title} ` : '';
-          title = `مشاهدة مسلسل ${item.title} ${sLabel}الحلقة ${eNum} مترجمة HD | ${SITE_NAME}`;
-          description = `مشاهدة وتحميل مسلسل ${item.title} (${item.originalTitle}) ${sLabel}الحلقة ${eNum} مترجمة للعربية بأعلى جودة. ${item.synopsis}`;
+            (item.seasons?.length || 0) > 1 && seasonObj ? `S${seasonObj.seasonNumber} · ${seasonObj.title} ` : '';
+          title = `${englishName}${arabicName ? ` — ${arabicName}` : ''} ${sLabel}Ep ${eNum} الحلقة ${eNum} | ${SITE_NAME}`;
+          description = `Watch ${animHint}${englishName}${arabicName ? ` (${arabicName})` : ''} ${sLabel}Episode ${eNum} (الحلقة ${eNum}) subbed/dubbed HD. ${item.synopsis}`;
           ogType = 'video.episode';
         } else if (item.type === 'series') {
-          title = `مشاهدة مسلسل ${item.title} جميع المواسم والحلقات مترجم | ${SITE_NAME}`;
-          description = `شاهد وحمل جميع مواسم وحلقات مسلسل ${item.title} (${item.originalTitle}) مترجم للعربية. ${item.synopsis}`;
+          title = `${englishName}${arabicName ? ` — ${arabicName}` : ''} (${item.year}) ${animHint}Full Series | ${SITE_NAME}`;
+          description = `Watch & download ${animHint}${englishName}${arabicName ? ` (${arabicName})` : ''} (${item.year}) all seasons & episodes subbed/dubbed HD. ${item.synopsis}`;
           ogType = 'video.tv_show';
         } else {
-          title = `مشاهدة فيلم ${item.title} (${item.year}) مترجم كامل HD | ${SITE_NAME}`;
-          description = `مشاهدة وتحميل فيلم ${item.title} (${item.originalTitle}) ${item.year} مترجم للعربية كامل بأعلى جودة. ${item.synopsis}`;
+          title = `${englishName}${arabicName ? ` — ${arabicName}` : ''} (${item.year}) ${animHint}HD | ${SITE_NAME}`;
+          description = `Watch & download ${animHint}${englishName}${arabicName ? ` (${arabicName})` : ''} (${item.year}) subbed/dubbed HD. ${item.synopsis}`;
           ogType = 'video.movie';
         }
 
         jsonLd = {
           '@context': 'https://schema.org',
           '@type': item.type === 'series' ? (eNum != null ? 'TVEpisode' : 'TVSeries') : 'Movie',
-          name: item.title,
-          alternateName: item.originalTitle,
-          description: item.synopsis,
+          name: englishName,
+          alternateName: arabicName ? [arabicName, item.title] : item.title,
+          description,
           image: item.posterUrl,
           datePublished: `${item.year}-01-01`,
-          genre: item.genres,
+          genre: isAnimation ? [...(item.genres || []), 'Animation', 'Cartoon'] : item.genres,
+          inLanguage: ['en', 'ar'],
           url: canonical,
         };
       }

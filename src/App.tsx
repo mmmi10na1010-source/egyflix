@@ -24,7 +24,7 @@ import {
 import { AdSettings, MediaItem, NavTab } from './types/media';
 import { buildWatchPath, updateSeoMetadata } from './utils/seo';
 
-const STORAGE_OVERRIDES_CACHE_KEY = 'egyflix_b4_cloud_overrides_v1';
+const STORAGE_OVERRIDES_CACHE_KEY = 'egyflix_b4_cloud_overrides_v2';
 const STORAGE_VIEWS_KEY = 'egyflix_b4_views_v1';
 const STORAGE_MYLIST_KEY = 'egyflix_b4_mylist_v1';
 const STORAGE_ADS_KEY = 'egyflix_b4_ads_v2';
@@ -429,7 +429,7 @@ export default function App() {
       mode: route.mode,
       tab: route.tab,
       searchQuery,
-      item: activeWatchItem,
+      item: activeWatchItem ?? undefined,
       seasonNumber: route.seasonNumber,
       episodeNumber: route.episodeNumber,
       autoplay: route.autoplay,

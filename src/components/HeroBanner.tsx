@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Check, Info, Play, Plus, Star } from 'lucide-react';
 import { MediaItem } from '../types/media';
+import { splitDualTitle } from '../utils/seo';
 
 interface HeroBannerProps {
   items: MediaItem[];
@@ -40,6 +41,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({
 
   const saved = isSavedInList(item.id);
   const backdrop = item.backdropUrl || item.posterUrl;
+  const { english, arabic, combined } = splitDualTitle(item);
 
   return (
     <section className="relative w-full h-[500px] sm:h-[540px] md:h-[580px] overflow-hidden border-b border-zinc-800/70 select-none">
@@ -47,7 +49,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({
         <div className="absolute inset-0 z-0 bg-[#060608]">
           <img
             src={backdrop}
-            alt={item.title}
+            alt={combined}
             referrerPolicy="no-referrer"
             onLoad={(e) => {
               const img = e.currentTarget;
@@ -74,16 +76,26 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({
       <div className="absolute inset-0 bg-gradient-to-l from-[#060608] via-[#060608]/75 to-transparent pointer-events-none" />
 
       <div className="relative z-10 max-w-7xl mx-auto h-full px-4 md:px-8 flex items-end justify-between gap-8 pb-12 md:pb-14">
-        <div className="max-w-2xl space-y-3.5">
+        <div className="max-w-2xl space-y-3">
           <div className="flex items-center gap-2 text-xs font-semibold text-rose-300">
             <span className="w-1.5 h-1.5 rounded-full bg-[#b91c1c]" />
             <span>
-              {item.isExclusive ? 'حصري على ايجي فليكس' : 'مترجم الآن بأعلى دقة'}
+              {item.isExclusive ? 'حصري على ايجي فليكس EGYFLIX' : 'مترجم الآن بأعلى دقة HD'}
             </span>
           </div>
 
-          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-white tracking-tight leading-tight text-balance drop-shadow-md">
-            {item.title}
+          <h1 className="space-y-1 drop-shadow-md">
+            <span
+              dir="ltr"
+              className="block text-right text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-white tracking-tight leading-tight text-balance"
+            >
+              {english}
+            </span>
+            {arabic && (
+              <span className="block text-lg sm:text-2xl font-extrabold text-rose-200">
+                {arabic}
+              </span>
+            )}
           </h1>
 
           <div className="flex flex-wrap items-center gap-2.5 text-xs md:text-sm text-zinc-300 font-medium">
@@ -172,7 +184,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({
           >
             <img
               src={item.posterUrl}
-              alt={item.title}
+              alt={combined}
               referrerPolicy="no-referrer"
               className="w-full h-full object-cover object-[center_14%]"
             />

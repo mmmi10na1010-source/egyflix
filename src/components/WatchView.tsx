@@ -24,7 +24,7 @@ import {
 } from 'lucide-react';
 import { CATEGORIES } from '../data/catalog';
 import { AdSettings, MediaItem, NavTab, StreamServer } from '../types/media';
-import { buildWatchPath } from '../utils/seo';
+import { buildWatchPath, splitDualTitle } from '../utils/seo';
 import { MediaCard } from './MediaCard';
 import { PosterArtwork } from './PosterArtwork';
 import { PromoBanner } from './PromoBanner';
@@ -105,13 +105,19 @@ export const WatchView: React.FC<WatchViewProps> = ({
     return activeRouteSeason.episodes[0] || null;
   }, [isSeries, activeRouteSeason, initialEpisodeNumber]);
 
+  const { english, arabic, combined } = splitDualTitle(item);
+  const isAnimation =
+    item.categoryId === 'foreign_cartoons' ||
+    (item.genres || []).some((g) => g === 'كرتون' || g === 'أنيميشن');
+
   const servers: StreamServer[] = useMemo(() => {
-    if (isSeries && activeEpisode?.servers?.length) return activeEpisode.servers;
-    if (item.servers?.length) return item.servers;
-    return [
-      { id: 'def-1', name: 'سيرفر 1', quality: '1080p FHD', url: '', type: 'cinema' },
-      { id: 'def-2', name: 'سيرفر 2', quality: '1080p HD', url: '', type: 'cinema' },
-    ];
+    if (isSeries && activeEpisode?.servers?.length) {
+      return activeEpisode.servers.filter((s) => Boolean(s.url && s.url.trim()));
+    }
+    if (item.servers?.length) {
+      return item.servers.filter((s) => Boolean(s.url && s.url.trim()));
+    }
+    return [];
   }, [isSeries, activeEpisode, item.servers]);
 
   const [serverIdx, setServerIdx] = useState(0);
@@ -414,7 +420,7 @@ export const WatchView: React.FC<WatchViewProps> = ({
             {backdrop && (
               <img
                 src={backdrop}
-                alt={item.title}
+                alt={combined}
                 referrerPolicy="no-referrer"
                 className="absolute inset-0 w-full h-full object-cover opacity-40 group-hover:scale-105 transition-transform duration-700"
               />
@@ -431,7 +437,7 @@ export const WatchView: React.FC<WatchViewProps> = ({
                 </p>
                 <p className="text-[11px] sm:text-xs text-rose-200/90 font-medium">
                   سيرفر {serverIdx + 1} · جودة عالية{' '}
-                  {activeServer.quality || '1080p FHD'} · بث مباشر سريع
+                  {activeServer?.quality || item.quality || '1080p FHD'} · بث مباشر سريع
                 </p>
               </div>
             </div>
@@ -447,11 +453,17 @@ export const WatchView: React.FC<WatchViewProps> = ({
               </div>
             )}
 
-            {activeServer.type === 'embed' && activeServer.url ? (
+            {!activeServer || servers.length === 0 ? (
+              <div className="w-full h-full flex flex-col items-center justify-center bg-[#09090d] text-center px-6 gap-2">
+                <Server className="w-10 h-10 text-zinc-500" />
+                <p className="text-sm font-bold text-white">لا تتوفر سيرفرات عاملة حالياً</p>
+                <p className="text-xs text-zinc-400">سيتم تحديث سيرفر المشاهدة قريباً.</p>
+              </div>
+            ) : activeServer.type === 'embed' && activeServer.url ? (
               <iframe
                 key={activeServer.url}
                 src={activeServer.url}
-                title={`${item.title} - سيرفر ${serverIdx + 1}`}
+                title={`${combined} - سيرفر ${serverIdx + 1}`}
                 loading="eager"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen"
                 allowFullScreen
@@ -474,7 +486,7 @@ export const WatchView: React.FC<WatchViewProps> = ({
                 {backdrop && (
                   <img
                     src={backdrop}
-                    alt={item.title}
+                    alt={combined}
                     referrerPolicy="no-referrer"
                     className={`absolute inset-0 w-full h-full object-cover transition-all duration-1000 ${
                       isPlaying ? 'opacity-55 scale-105' : 'opacity-35 scale-100'
@@ -487,7 +499,7 @@ export const WatchView: React.FC<WatchViewProps> = ({
                   <div className="flex items-center gap-2.5 text-xs font-bold text-white/90">
                     <Film className="w-4 h-4 text-rose-400" />
                     <span>
-                      {item.title}
+                      {combined}
                       {isSeries && activeEpisode
                         ? ` — الحلقة ${activeEpisode.episodeNumber}`
                         : ''}
@@ -606,7 +618,7 @@ export const WatchView: React.FC<WatchViewProps> = ({
       <div className="mt-3">
         <PromoBanner
           variant="player"
-          titleHint={item.title}
+          titleHint={combined}
           adSettings={adSettings}
         />
       </div>
@@ -645,7 +657,7 @@ export const WatchView: React.FC<WatchViewProps> = ({
               isEpisodeWatchMode ? 'hover:text-white' : 'text-white font-bold'
             }`}
           >
-            {item.title}
+            {combined}
           </button>
           {isEpisodeWatchMode && activeEpisode && (
             <>
@@ -683,7 +695,7 @@ export const WatchView: React.FC<WatchViewProps> = ({
               <div className="space-y-2">
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="text-xs px-2.5 py-0.5 rounded-md bg-gradient-to-r from-[#b91c1c] to-[#881337] text-white font-black">
-                    مسلسل أجنبي
+                    {isAnimation ? 'مسلسل أنيميشن · Animation' : 'مسلسل أجنبي'}
                   </span>
                   {activeRouteSeason && (
                     <span className="text-xs px-2.5 py-0.5 rounded-md bg-[#161620] border border-zinc-700 text-rose-300 font-semibold">
@@ -695,12 +707,17 @@ export const WatchView: React.FC<WatchViewProps> = ({
                   </span>
                 </div>
 
-                <h1 className="text-2xl sm:text-3xl font-black text-white leading-snug">
-                  مشاهدة مسلسل {item.title}{' '}
-                  {seasons.length > 1 && activeRouteSeason
-                    ? `${activeRouteSeason.title} `
-                    : ''}
-                  الحلقة {activeEpisode.episodeNumber} مترجمة HD
+                <h1 className="text-2xl sm:text-3xl font-black text-white leading-snug space-y-1">
+                  <span dir="ltr" className="block text-right">
+                    {english}
+                  </span>
+                  <span className="block text-base sm:text-xl font-extrabold text-rose-200">
+                    {arabic ? `${arabic} · ` : ''}
+                    {seasons.length > 1 && activeRouteSeason
+                      ? `${activeRouteSeason.title} `
+                      : ''}
+                    الحلقة {activeEpisode.episodeNumber}
+                  </span>
                 </h1>
 
                 <p className="text-xs sm:text-sm text-zinc-400">
@@ -758,7 +775,7 @@ export const WatchView: React.FC<WatchViewProps> = ({
                     متابعة المشاهدة بدون تقطيع
                   </p>
                   <p className="text-sm font-black text-white">
-                    الحلقة التالية جاهزة: {item.title} — الحلقة {nextEp.episodeNumber}
+                    الحلقة التالية جاهزة: {combined} — الحلقة {nextEp.episodeNumber}
                   </p>
                 </div>
 
@@ -792,7 +809,7 @@ export const WatchView: React.FC<WatchViewProps> = ({
               onClick={() => onOpenDetails(item)}
               className="shrink-0 w-24 sm:w-28 aspect-[2/3] rounded-xl overflow-hidden border border-zinc-700/80 shadow-md bg-[#161620] cursor-pointer"
             >
-              <PosterArtwork item={item} alt={item.title} eager />
+              <PosterArtwork item={item} alt={combined} eager />
             </button>
 
             <div className="flex-1 space-y-2.5">
@@ -833,7 +850,7 @@ export const WatchView: React.FC<WatchViewProps> = ({
               {backdrop && (
                 <img
                   src={backdrop}
-                  alt={item.title}
+                  alt={combined}
                   referrerPolicy="no-referrer"
                   onLoad={(e) => {
                     const img = e.currentTarget;
@@ -852,13 +869,19 @@ export const WatchView: React.FC<WatchViewProps> = ({
 
             <div className="relative z-10 px-4 sm:px-8 pb-6 sm:pb-8 -mt-14 sm:-mt-28 flex flex-col sm:flex-row gap-4 sm:gap-6 items-start">
               <div className="w-28 sm:w-44 aspect-[2/3] rounded-2xl overflow-hidden border-2 border-zinc-700/80 shadow-2xl bg-[#14141c] shrink-0">
-                <PosterArtwork item={item} alt={item.title} eager />
+                <PosterArtwork item={item} alt={combined} eager />
               </div>
 
               <div className="flex-1 pt-1 sm:pt-12 space-y-3.5">
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="text-xs px-2.5 py-0.5 rounded-md bg-gradient-to-r from-[#b91c1c] to-[#881337] text-white font-black">
-                    {isSeries ? 'مسلسل أجنبي' : 'فيلم أجنبي'}
+                    {isAnimation
+                      ? isSeries
+                        ? 'مسلسل أنيميشن · Animation'
+                        : 'فيلم أنيميشن · Animation'
+                      : isSeries
+                      ? 'مسلسل أجنبي'
+                      : 'فيلم أجنبي'}
                   </span>
                   {isSeries && activeEpisode && (
                     <div className="flex items-center shadow-md rounded-md overflow-hidden border border-red-500/80">
@@ -879,8 +902,8 @@ export const WatchView: React.FC<WatchViewProps> = ({
 
                 <h1 className="text-xl sm:text-3xl md:text-4xl font-black text-white leading-snug">
                   {isSeries
-                    ? `مشاهدة مسلسل ${item.title} (${item.year}) الأجنبي كامل مترجم`
-                    : `مشاهدة فيلم ${item.title} (${item.year}) الأجنبي مترجم HD`}
+                    ? `مشاهدة مسلسل ${combined} (${item.year}) الأجنبي كامل مترجم`
+                    : `مشاهدة فيلم ${combined} (${item.year}) الأجنبي مترجم HD`}
                 </h1>
 
                 {item.originalTitle && (
@@ -1012,7 +1035,7 @@ export const WatchView: React.FC<WatchViewProps> = ({
               <div className="flex items-center gap-2">
                 <Play className="w-4 h-4 text-rose-400 fill-current" />
                 <h2 className="text-lg sm:text-xl font-black text-white">
-                  مشغل فيلم {item.title} مباشرة أون لاين
+                  مشغل فيلم {combined} مباشرة أون لاين
                 </h2>
               </div>
               {renderVideoPlayer()}
@@ -1024,7 +1047,7 @@ export const WatchView: React.FC<WatchViewProps> = ({
       {/* Episodes Ad Slot (only renders when configured) */}
       <PromoBanner
         variant="episodes"
-        titleHint={item.title}
+        titleHint={combined}
         adSettings={adSettings}
       />
 
@@ -1036,8 +1059,8 @@ export const WatchView: React.FC<WatchViewProps> = ({
               <Tv className="w-5 h-5 text-rose-400" />
               <h2 className="text-lg sm:text-xl font-black text-white">
                 {isEpisodeWatchMode
-                  ? `جميع حلقات مسلسل ${item.title}`
-                  : `حلقات مسلسل ${item.title}`}
+                  ? `جميع حلقات مسلسل ${combined}`
+                  : `حلقات مسلسل ${combined}`}
               </h2>
               <span className="text-xs font-mono px-2.5 py-0.5 rounded-full bg-[#2a0812] text-rose-200 border border-[#881337]">
                 {currentSeason.episodes.length} حلقة
@@ -1099,7 +1122,7 @@ export const WatchView: React.FC<WatchViewProps> = ({
                       currentSeason.seasonNumber
                     );
                   }}
-                  title={`مشاهدة مسلسل ${item.title} الحلقة ${ep.episodeNumber} مترجمة HD كاملة`}
+                  title={`مشاهدة مسلسل ${combined} الحلقة ${ep.episodeNumber} مترجمة HD كاملة`}
                   className={`flex flex-col items-center justify-center p-3 rounded-xl border transition-all duration-200 group cursor-pointer ${
                     isCurrent
                       ? 'bg-gradient-to-r from-[#b91c1c] to-[#881337] border-rose-300 text-white shadow-lg scale-[1.03]'
@@ -1157,7 +1180,7 @@ export const WatchView: React.FC<WatchViewProps> = ({
           <div className="w-full max-w-md bg-[#0e0e14] border border-zinc-800 rounded-2xl p-6 space-y-4 shadow-2xl">
             <div className="flex items-center justify-between">
               <h3 className="text-base font-black text-white">
-                روابط التحميل المباشر — {item.title}
+                روابط التحميل المباشر — {combined}
               </h3>
               <button
                 type="button"

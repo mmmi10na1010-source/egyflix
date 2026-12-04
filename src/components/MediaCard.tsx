@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Check, Eye, Info, Play, Plus, Star } from 'lucide-react';
 import { MediaItem } from '../types/media';
+import { splitDualTitle } from '../utils/seo';
 import { PosterArtwork } from './PosterArtwork';
 
 interface MediaCardProps {
@@ -20,6 +21,10 @@ export const MediaCard: React.FC<MediaCardProps> = React.memo(({
 }) => {
   const [hovered, setHovered] = useState(false);
   const detailsHref = `/watch/${encodeURIComponent(item.id)}`;
+  const { english, arabic, combined } = splitDualTitle(item);
+  const isAnimation =
+    item.categoryId === 'foreign_cartoons' ||
+    (item.genres || []).some((g) => g === 'كرتون' || g === 'أنيميشن');
 
   const latestEpisodeNum =
     item.type === 'series' && item.seasons?.length
@@ -46,20 +51,24 @@ export const MediaCard: React.FC<MediaCardProps> = React.memo(({
           onOpenDetails(item);
         }}
         className="relative aspect-[2/3] w-full overflow-hidden cursor-pointer bg-gradient-to-b from-[#171720] to-[#0a0a0e] block"
-        title={`مشاهدة ${item.title} مترجم`}
+        title={`Watch ${combined}`}
       >
         <PosterArtwork
           item={item}
-          alt={item.title}
+          alt={combined}
           className="transform group-hover:scale-105 transition-transform duration-500 ease-out"
         />
 
         <div className="absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-[#060608]/90 via-[#060608]/40 to-transparent pointer-events-none" />
         <div className="absolute inset-x-0 bottom-0 h-36 bg-gradient-to-t from-[#101016] via-[#101016]/80 to-transparent pointer-events-none group-hover:opacity-90 transition-opacity" />
 
-        {/* B3 Exact Top Badges: 'فيلم' or Split 'الحلقة | N' */}
-        <div className="absolute top-2 inset-x-2 flex items-start justify-between z-10 pointer-events-none">
-          {item.type === 'movie' ? (
+        {/* Top Badges */}
+        <div className="absolute top-2 inset-x-2 flex items-start justify-between z-10 pointer-events-none gap-1">
+          {isAnimation ? (
+            <span className="text-[10px] font-black px-2 py-0.5 rounded-md bg-gradient-to-r from-[#0284c7] to-[#1e40af] text-white shadow-sm tracking-tight">
+              أنيميشن · Animation
+            </span>
+          ) : item.type === 'movie' ? (
             <span className="text-[10px] font-black px-2 py-0.5 rounded-md bg-gradient-to-r from-[#b91c1c] to-[#881337] text-white shadow-sm uppercase tracking-wider">
               فيلم
             </span>
@@ -90,7 +99,7 @@ export const MediaCard: React.FC<MediaCardProps> = React.memo(({
           </div>
         </div>
 
-        {/* Bottom Hover Overlay Action Buttons (Exact B3 Layout) */}
+        {/* Bottom Hover Overlay Action Buttons */}
         <div
           className={`absolute bottom-2.5 inset-x-2.5 z-20 flex items-center gap-1.5 transition-all duration-300 ${
             hovered
@@ -120,7 +129,7 @@ export const MediaCard: React.FC<MediaCardProps> = React.memo(({
               onOpenDetails(item);
             }}
             className="w-8 h-8 rounded-xl bg-black/85 border border-zinc-700 text-zinc-300 hover:border-[#b91c1c] hover:text-white flex items-center justify-center transition-all active:scale-90 shadow-md shrink-0 cursor-pointer"
-            title="تفاصيل الحلقات"
+            title="التفاصيل"
           >
             <Info className="w-4 h-4" />
           </button>
@@ -148,29 +157,36 @@ export const MediaCard: React.FC<MediaCardProps> = React.memo(({
         </div>
       </a>
 
-      {/* Exact B3 Card Footer */}
+      {/* Dual-Language Card Footer: English FIRST, Arabic SECOND */}
       <div className="p-3 flex flex-col justify-between flex-1 bg-[#101016]">
         <div>
-          <h3 className="text-xs sm:text-sm font-black line-clamp-1">
+          <h3 className="text-xs sm:text-[13px] font-black leading-snug">
             <a
               href={detailsHref}
               onClick={(e) => {
                 e.preventDefault();
                 onOpenDetails(item);
               }}
-              className="block text-white hover:text-rose-300 transition-colors cursor-pointer text-right truncate"
-              title={item.title}
+              className="block text-white hover:text-rose-300 transition-colors cursor-pointer space-y-0.5"
+              title={combined}
             >
-              {item.title}
-              {item.type === 'series' && latestEpisodeNum !== null && (
-                <span className="text-rose-400 font-normal mr-1.5 text-xs">
-                  - الحلقة {latestEpisodeNum}
+              <span dir="ltr" className="block truncate text-left font-bold tracking-tight">
+                {english}
+              </span>
+              {(arabic || (item.type === 'series' && latestEpisodeNum !== null)) && (
+                <span className="block truncate text-right text-[11px] font-semibold text-zinc-300">
+                  {arabic}
+                  {item.type === 'series' && latestEpisodeNum !== null && (
+                    <span className="text-rose-400 font-normal mr-1">
+                      · الحلقة {latestEpisodeNum}
+                    </span>
+                  )}
                 </span>
               )}
             </a>
           </h3>
 
-          <div className="flex flex-wrap items-center gap-1.5 text-[11px] text-zinc-400 mt-1 font-medium">
+          <div className="flex flex-wrap items-center gap-1.5 text-[11px] text-zinc-400 mt-1.5 font-medium">
             <span className="flex items-center gap-0.5 text-amber-400 font-bold">
               <Star className="w-3 h-3 fill-amber-400" />
               <span className="tabular-nums">{item.rating.toFixed(1)}</span>
@@ -188,7 +204,7 @@ export const MediaCard: React.FC<MediaCardProps> = React.memo(({
 
         <div className="mt-2 flex items-center justify-between text-[11px] text-zinc-400 pt-1.5 border-t border-zinc-800/80">
           <span className="truncate text-rose-300 font-semibold">
-            {item.genres[0] || 'عمل أجنبي'}
+            {isAnimation ? 'أنيميشن · Animation' : item.genres[0] || 'عمل أجنبي'}
           </span>
           <span className="flex items-center gap-1 text-[10px] text-zinc-400 shrink-0 tabular-nums font-mono">
             <Eye className="w-3 h-3 text-zinc-500" />
@@ -199,4 +215,5 @@ export const MediaCard: React.FC<MediaCardProps> = React.memo(({
     </div>
   );
 });
+
 MediaCard.displayName = 'MediaCard';

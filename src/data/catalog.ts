@@ -16,8 +16,8 @@ export const CATEGORIES: CategoryMeta[] = [
   {
     "id": "foreign_cartoons",
     "tab": "cartoons",
-    "titleAr": "كرتون وأنيميشن (مترجم ومدبلج)",
-    "subtitleAr": "أجمل أفلام ومسلسلات الكرتون والأنيميشن العالمية المترجمة والمدبلجة للعربية"
+    "titleAr": "أنيميشن وكرتون | Animation",
+    "subtitleAr": "أفلام ومسلسلات الأنيميشن والكرتون مترجمة ومدبلجة (English & Arabic)"
   },
   {
     "id": "foreign_action",
@@ -50,15 +50,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "house-of-the-dragon",
     "type": "series",
     "categoryId": "foreign_scifi",
-    "title": "آل التنين (House of the Dragon)",
+    "title": "House of the Dragon — آل التنين",
     "originalTitle": "House of the Dragon",
     "keywords": [
+      "House of the Dragon",
+      "آل التنين",
+      "House of the Dragon — آل التنين",
+      "House of the Dragon مترجم",
+      "watch House of the Dragon",
       "هوس اوف ذا دراجون",
       "هاوس اوف ذا دراجون",
       "ال التنين",
-      "آل التنين",
       "صراع العروش",
-      "House of the Dragon",
       "HOTD",
       "تارجاريان"
     ],
@@ -101,18 +104,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل آل التنين (House of the Dragon) الموسم الأول الحلقة 1 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة House of the Dragon — آل التنين الموسم الأول الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "house-of-the-dragon-s1-ep1-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-461nhme0ghmo.html",
                 "type": "embed"
               },
               {
                 "id": "house-of-the-dragon-s1-ep1-srv2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://hgcloud.to/e/ix4a92w0oils",
                 "type": "embed"
@@ -124,18 +127,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل آل التنين (House of the Dragon) الموسم الأول الحلقة 2 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة House of the Dragon — آل التنين الموسم الأول الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "house-of-the-dragon-s1-ep2-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-3pwz5672jj6d.html",
                 "type": "embed"
               },
               {
                 "id": "house-of-the-dragon-s1-ep2-srv2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://hgcloud.to/e/r8ej7hg5znb7",
                 "type": "embed"
@@ -147,18 +150,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل آل التنين (House of the Dragon) الموسم الأول الحلقة 3 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة House of the Dragon — آل التنين الموسم الأول الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "house-of-the-dragon-s1-ep3-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-zc9eq39mkns8.html",
                 "type": "embed"
               },
               {
                 "id": "house-of-the-dragon-s1-ep3-srv2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://hgcloud.to/e/jlmscyixlpkl",
                 "type": "embed"
@@ -170,18 +173,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل آل التنين (House of the Dragon) الموسم الأول الحلقة 4 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة House of the Dragon — آل التنين الموسم الأول الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "house-of-the-dragon-s1-ep4-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-tsbqbchykl73.html",
                 "type": "embed"
               },
               {
                 "id": "house-of-the-dragon-s1-ep4-srv2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://hgcloud.to/e/aq5fdgu55e1n",
                 "type": "embed"
@@ -193,18 +196,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل آل التنين (House of the Dragon) الموسم الأول الحلقة 5 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة House of the Dragon — آل التنين الموسم الأول الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "house-of-the-dragon-s1-ep5-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-ghed8vfondxl.html",
                 "type": "embed"
               },
               {
                 "id": "house-of-the-dragon-s1-ep5-srv2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://hgcloud.to/e/8wvd7j1ydllh",
                 "type": "embed"
@@ -216,18 +219,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل آل التنين (House of the Dragon) الموسم الأول الحلقة 6 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة House of the Dragon — آل التنين الموسم الأول الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "house-of-the-dragon-s1-ep6-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-j6c4kqc4he7f.html",
                 "type": "embed"
               },
               {
                 "id": "house-of-the-dragon-s1-ep6-srv2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://hgcloud.to/e/0f6byzh2ig9k",
                 "type": "embed"
@@ -239,18 +242,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل آل التنين (House of the Dragon) الموسم الأول الحلقة 7 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة House of the Dragon — آل التنين الموسم الأول الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "house-of-the-dragon-s1-ep7-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-eupxqcnevdre.html",
                 "type": "embed"
               },
               {
                 "id": "house-of-the-dragon-s1-ep7-srv2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://hgcloud.to/e/0bdy4crht2q8",
                 "type": "embed"
@@ -262,18 +265,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل آل التنين (House of the Dragon) الموسم الأول الحلقة 8 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة House of the Dragon — آل التنين الموسم الأول الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "house-of-the-dragon-s1-ep8-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-22v94tfrnbn6.html",
                 "type": "embed"
               },
               {
                 "id": "house-of-the-dragon-s1-ep8-srv2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://hgcloud.to/e/0wjy1qvwfl60",
                 "type": "embed"
@@ -285,18 +288,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 9,
             "title": "الحلقة 9",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل آل التنين (House of the Dragon) الموسم الأول الحلقة 9 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة House of the Dragon — آل التنين الموسم الأول الحلقة 9 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "house-of-the-dragon-s1-ep9-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-vyudlq5djqod.html",
                 "type": "embed"
               },
               {
                 "id": "house-of-the-dragon-s1-ep9-srv2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://hgcloud.to/e/rvtyzfkx3fen",
                 "type": "embed"
@@ -308,18 +311,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 10,
             "title": "الحلقة 10",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل آل التنين (House of the Dragon) الموسم الأول الحلقة 10 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة House of the Dragon — آل التنين الموسم الأول الحلقة 10 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "house-of-the-dragon-s1-ep10-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-f88juv0jiwqj.html",
                 "type": "embed"
               },
               {
                 "id": "house-of-the-dragon-s1-ep10-srv2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://hgcloud.to/e/m5zj9czicf2v",
                 "type": "embed"
@@ -338,18 +341,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل آل التنين (House of the Dragon) الموسم الثاني الحلقة 1 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة House of the Dragon — آل التنين الموسم الثاني الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "house-of-the-dragon-s2-ep1-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-gk4qa0bsus00.html",
                 "type": "embed"
               },
               {
                 "id": "house-of-the-dragon-s2-ep1-srv2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://hgcloud.to/e/3t72kbo9yo64",
                 "type": "embed"
@@ -361,18 +364,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل آل التنين (House of the Dragon) الموسم الثاني الحلقة 2 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة House of the Dragon — آل التنين الموسم الثاني الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "house-of-the-dragon-s2-ep2-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-jd6c03385hx1.html",
                 "type": "embed"
               },
               {
                 "id": "house-of-the-dragon-s2-ep2-srv2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://hgcloud.to/e/6f8fkgizhj1v",
                 "type": "embed"
@@ -384,18 +387,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل آل التنين (House of the Dragon) الموسم الثاني الحلقة 3 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة House of the Dragon — آل التنين الموسم الثاني الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "house-of-the-dragon-s2-ep3-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-5chxu3i8jrz5.html",
                 "type": "embed"
               },
               {
                 "id": "house-of-the-dragon-s2-ep3-srv2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://hgcloud.to/e/fr6ednuouoat",
                 "type": "embed"
@@ -407,18 +410,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل آل التنين (House of the Dragon) الموسم الثاني الحلقة 4 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة House of the Dragon — آل التنين الموسم الثاني الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "house-of-the-dragon-s2-ep4-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-isqnz0f1cesc.html",
                 "type": "embed"
               },
               {
                 "id": "house-of-the-dragon-s2-ep4-srv2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://hgcloud.to/e/m9a1nzpnutbq",
                 "type": "embed"
@@ -430,18 +433,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل آل التنين (House of the Dragon) الموسم الثاني الحلقة 5 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة House of the Dragon — آل التنين الموسم الثاني الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "house-of-the-dragon-s2-ep5-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-iskl5qerjou6.html",
                 "type": "embed"
               },
               {
                 "id": "house-of-the-dragon-s2-ep5-srv2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://hgcloud.to/e/pm6tuf8lji7s",
                 "type": "embed"
@@ -453,18 +456,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل آل التنين (House of the Dragon) الموسم الثاني الحلقة 6 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة House of the Dragon — آل التنين الموسم الثاني الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "house-of-the-dragon-s2-ep6-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-vterki9xcrzi.html",
                 "type": "embed"
               },
               {
                 "id": "house-of-the-dragon-s2-ep6-srv2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://hgcloud.to/e/6ejx1zxh1cky",
                 "type": "embed"
@@ -476,18 +479,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل آل التنين (House of the Dragon) الموسم الثاني الحلقة 7 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة House of the Dragon — آل التنين الموسم الثاني الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "house-of-the-dragon-s2-ep7-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-09bct1tcyven.html",
                 "type": "embed"
               },
               {
                 "id": "house-of-the-dragon-s2-ep7-srv2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://hgcloud.to/e/94qtxbcdlohz",
                 "type": "embed"
@@ -499,18 +502,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل آل التنين (House of the Dragon) الموسم الثاني الحلقة 8 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة House of the Dragon — آل التنين الموسم الثاني الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "house-of-the-dragon-s2-ep8-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-bjomw596319l.html",
                 "type": "embed"
               },
               {
                 "id": "house-of-the-dragon-s2-ep8-srv2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://hgcloud.to/e/dexs94i1g4er",
                 "type": "embed"
@@ -529,20 +532,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل آل التنين (House of the Dragon) الموسم الثالث الحلقة 1 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة House of the Dragon — آل التنين الموسم الثالث الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "house-of-the-dragon-s3-ep1-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-1ax2wgcw6bt3.html",
-                "type": "embed"
-              },
-              {
-                "id": "house-of-the-dragon-s3-ep1-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.biz/embed-adkiw41fj1rf.html",
                 "type": "embed"
               }
             ]
@@ -552,18 +548,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل آل التنين (House of the Dragon) الموسم الثالث الحلقة 2 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة House of the Dragon — آل التنين الموسم الثالث الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "house-of-the-dragon-s3-ep2-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-x0hb72sv01ld.html",
                 "type": "embed"
               },
               {
                 "id": "house-of-the-dragon-s3-ep2-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://vidmoly.net/embed-xz03d54p7f6r.html",
                 "type": "embed"
@@ -575,20 +571,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل آل التنين (House of the Dragon) الموسم الثالث الحلقة 3 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة House of the Dragon — آل التنين الموسم الثالث الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "house-of-the-dragon-s3-ep3-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-klzich8dadib.html",
-                "type": "embed"
-              },
-              {
-                "id": "house-of-the-dragon-s3-ep3-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-gteh5lgj88iv.html",
                 "type": "embed"
               }
             ]
@@ -598,20 +587,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل آل التنين (House of the Dragon) الموسم الثالث الحلقة 4 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة House of the Dragon — آل التنين الموسم الثالث الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "house-of-the-dragon-s3-ep4-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-zhvor0zty18i.html",
-                "type": "embed"
-              },
-              {
-                "id": "house-of-the-dragon-s3-ep4-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-3rgds7r55puj.html",
                 "type": "embed"
               }
             ]
@@ -621,18 +603,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل آل التنين (House of the Dragon) الموسم الثالث الحلقة 5 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة House of the Dragon — آل التنين الموسم الثالث الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "house-of-the-dragon-s3-ep5-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-c23up7x2axfm.html",
                 "type": "embed"
               },
               {
                 "id": "house-of-the-dragon-s3-ep5-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://vidmoly.net/embed-16u7qmgm3ein.html",
                 "type": "embed"
@@ -644,18 +626,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل آل التنين (House of the Dragon) الموسم الثالث الحلقة 6 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة House of the Dragon — آل التنين الموسم الثالث الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "house-of-the-dragon-s3-ep6-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-rbx0o5pwj5gk.html",
                 "type": "embed"
               },
               {
                 "id": "house-of-the-dragon-s3-ep6-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://vidmoly.net/embed-nrwfnu6i6b89.html",
                 "type": "embed"
@@ -667,18 +649,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل آل التنين (House of the Dragon) الموسم الثالث الحلقة 7 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة House of the Dragon — آل التنين الموسم الثالث الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "house-of-the-dragon-s3-ep7-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-rbx0o5pwj5gk.html",
                 "type": "embed"
               },
               {
                 "id": "house-of-the-dragon-s3-ep7-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://vidmoly.net/embed-nrwfnu6i6b89.html",
                 "type": "embed"
@@ -690,18 +672,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل آل التنين (House of the Dragon) الموسم الثالث الحلقة 8 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة House of the Dragon — آل التنين الموسم الثالث الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "house-of-the-dragon-s3-ep8-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-nx35bhmlpt7g.html",
                 "type": "embed"
               },
               {
                 "id": "house-of-the-dragon-s3-ep8-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://vidmoly.net/embed-z9c2ipvdnbt0.html",
                 "type": "embed"
@@ -711,19 +693,22 @@ export const INITIAL_CATALOG: MediaItem[] = [
         ]
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "peaky-blinders",
     "type": "series",
     "categoryId": "foreign_action",
-    "title": "بيكي بلايندرز (Peaky Blinders)",
+    "title": "Peaky Blinders — بيكي بلايندرز",
     "originalTitle": "Peaky Blinders",
     "keywords": [
+      "Peaky Blinders",
       "بيكي بلايندرز",
+      "Peaky Blinders — بيكي بلايندرز",
+      "Peaky Blinders مترجم",
+      "watch Peaky Blinders",
       "بيكي بليندر",
-      "توماس شيلبي",
-      "Peaky Blinders"
+      "توماس شيلبي"
     ],
     "year": 2022,
     "rating": 8.8,
@@ -764,20 +749,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 1 من الموسم الأول من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم الأول الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s1-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-qj73xusoww63.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s1-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-565jr4porjal.html",
                 "type": "embed"
               }
             ]
@@ -787,20 +765,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 2 من الموسم الأول من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم الأول الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s1-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-674zeucnn047.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s1-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-5ag4wuxjqj1t.html",
                 "type": "embed"
               }
             ]
@@ -810,20 +781,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 3 من الموسم الأول من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم الأول الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s1-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-al5eb9k72x8m.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s1-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-zt8l8jffv40k.html",
                 "type": "embed"
               }
             ]
@@ -833,20 +797,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 4 من الموسم الأول من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم الأول الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s1-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-wvs0uu6r6aoi.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s1-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-bcivkyzqvh3l.html",
                 "type": "embed"
               }
             ]
@@ -856,20 +813,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 5 من الموسم الأول من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم الأول الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s1-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-o2h7defz2eip.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s1-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-3ls9be6lr20b.html",
                 "type": "embed"
               }
             ]
@@ -879,20 +829,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 6 من الموسم الأول من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم الأول الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s1-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-e27c25dbm2zd.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s1-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-e3vos6q32c3f.html",
                 "type": "embed"
               }
             ]
@@ -909,20 +852,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 1 من الموسم الثاني من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم الثاني الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s2-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-qehbadr89s75.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s2-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-2doo4hq1n37v.html",
                 "type": "embed"
               }
             ]
@@ -932,20 +868,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 2 من الموسم الثاني من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم الثاني الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s2-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-24f29f0yyn3a.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s2-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-4tajdibuxemd.html",
                 "type": "embed"
               }
             ]
@@ -955,20 +884,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 3 من الموسم الثاني من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم الثاني الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s2-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-uh0ghuaqvv3h.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s2-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-8urpvt0j3wj5.html",
                 "type": "embed"
               }
             ]
@@ -978,20 +900,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 4 من الموسم الثاني من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم الثاني الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s2-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-2obvz5yvebon.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s2-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-fss8gpa3eflc.html",
                 "type": "embed"
               }
             ]
@@ -1001,20 +916,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 5 من الموسم الثاني من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم الثاني الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s2-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-6yfmk4h8y0ur.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s2-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-vvelj78wc6jj.html",
                 "type": "embed"
               }
             ]
@@ -1024,20 +932,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 6 من الموسم الثاني من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم الثاني الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s2-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-uezb9ow28y9r.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s2-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-2pq4frvrpwed.html",
                 "type": "embed"
               }
             ]
@@ -1054,20 +955,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 1 من الموسم الثالث من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم الثالث الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s3-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-iqu8jj9onhbo.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s3-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-e1vg2qw2ez2s.html",
                 "type": "embed"
               }
             ]
@@ -1077,20 +971,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 2 من الموسم الثالث من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم الثالث الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s3-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-nlt8o4hx4hjw.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s3-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-lcrjgmgdgrxa.html",
                 "type": "embed"
               }
             ]
@@ -1100,20 +987,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 3 من الموسم الثالث من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم الثالث الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s3-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-2mkn9rryj54a.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s3-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-ywpd8h3nmwvs.html",
                 "type": "embed"
               }
             ]
@@ -1123,20 +1003,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 4 من الموسم الثالث من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم الثالث الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s3-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-pwvpcj7lin90.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s3-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-1wzepjxpi940.html",
                 "type": "embed"
               }
             ]
@@ -1146,20 +1019,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 5 من الموسم الثالث من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم الثالث الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s3-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-5bxgxo6u370o.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s3-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-bt5pyxo7ute1.html",
                 "type": "embed"
               }
             ]
@@ -1169,20 +1035,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 6 من الموسم الثالث من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم الثالث الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s3-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-yzpb5bc2vb97.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s3-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-a3hlcu26usaj.html",
                 "type": "embed"
               }
             ]
@@ -1199,20 +1058,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 1 من الموسم الرابع من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم الرابع الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s4-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-sf0q8toca984.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s4-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-sx7qum9puxmt.html",
                 "type": "embed"
               }
             ]
@@ -1222,20 +1074,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 2 من الموسم الرابع من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم الرابع الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s4-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-py6b3dpwqv45.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s4-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-2m3fc819o0re.html",
                 "type": "embed"
               }
             ]
@@ -1245,20 +1090,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 3 من الموسم الرابع من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم الرابع الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s4-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-wcx9547camxa.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s4-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-rzo0hq6wbiye.html",
                 "type": "embed"
               }
             ]
@@ -1268,20 +1106,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 4 من الموسم الرابع من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم الرابع الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s4-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-vbyvrmyu8cvc.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s4-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-ulsh6moky080.html",
                 "type": "embed"
               }
             ]
@@ -1291,20 +1122,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 5 من الموسم الرابع من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم الرابع الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s4-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-fezr7gcgy227.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s4-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-n52g2u8dvdfw.html",
                 "type": "embed"
               }
             ]
@@ -1314,20 +1138,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 6 من الموسم الرابع من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم الرابع الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s4-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-uchw93vf64vw.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s4-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-j9zfu0yd2ot2.html",
                 "type": "embed"
               }
             ]
@@ -1344,20 +1161,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 1 من الموسم الخامس من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم الخامس الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s5-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-015b74y4mv7b.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s5-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-hedsi1dmyl64.html",
                 "type": "embed"
               }
             ]
@@ -1367,20 +1177,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 2 من الموسم الخامس من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم الخامس الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s5-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-fa3ggrnpgteu.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s5-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-n1e09xn9aljv.html",
                 "type": "embed"
               }
             ]
@@ -1390,20 +1193,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 3 من الموسم الخامس من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم الخامس الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s5-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-zml1102ft7be.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s5-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-9wbafx6hr4pk.html",
                 "type": "embed"
               }
             ]
@@ -1413,20 +1209,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 4 من الموسم الخامس من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم الخامس الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s5-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-cq5yr5sqowgq.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s5-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-9p2syo63bx8q.html",
                 "type": "embed"
               }
             ]
@@ -1436,20 +1225,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 5 من الموسم الخامس من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم الخامس الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s5-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-ukyg6283h9jl.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s5-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-5zt7r8zs29ma.html",
                 "type": "embed"
               }
             ]
@@ -1459,20 +1241,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 6 من الموسم الخامس من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم الخامس الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s5-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-c4k6jvr8pks5.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s5-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-hv5f7zqilgnl.html",
                 "type": "embed"
               }
             ]
@@ -1489,20 +1264,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 1 من الموسم السادس من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم السادس الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s6-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-lj704d512xhw.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s6-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-icsbg9qfa9b2.html",
                 "type": "embed"
               }
             ]
@@ -1512,20 +1280,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 2 من الموسم السادس من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم السادس الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s6-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-2kkllq0i8jlu.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s6-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-f1fh3b96egm1.html",
                 "type": "embed"
               }
             ]
@@ -1535,20 +1296,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 3 من الموسم السادس من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم السادس الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s6-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-tui8rgupb7dl.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s6-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-697xe2274sgm.html",
                 "type": "embed"
               }
             ]
@@ -1558,20 +1312,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 4 من الموسم السادس من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم السادس الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s6-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-zvcdoisnij03.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s6-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-1nnll2k46sfv.html",
                 "type": "embed"
               }
             ]
@@ -1581,20 +1328,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 5 من الموسم السادس من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم السادس الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s6-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-o4m6xosgz4ej.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s6-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-wzcyk00jkarn.html",
                 "type": "embed"
               }
             ]
@@ -1604,20 +1344,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 6 من الموسم السادس من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Peaky Blinders — بيكي بلايندرز الموسم السادس الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "peaky-blinders-s6-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-vpfml060qj8h.html",
-                "type": "embed"
-              },
-              {
-                "id": "peaky-blinders-s6-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-0qe01xhxvuok.html",
                 "type": "embed"
               }
             ]
@@ -1631,9 +1364,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "avengers-endgame-2019",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "المنتقمون: نهاية اللعبة (Avengers: Endgame)",
+    "title": "Avengers: Endgame — المنتقمون: نهاية اللعبة",
     "originalTitle": "Avengers: Endgame",
     "keywords": [
+      "Avengers: Endgame",
+      "المنتقمون: نهاية اللعبة",
+      "Avengers: Endgame — المنتقمون: نهاية اللعبة",
+      "Avengers: Endgame مترجم",
+      "watch Avengers: Endgame",
       "افنجرز 4",
       "اند جيم",
       "نهاية اللعبة",
@@ -1673,22 +1411,8 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "views": 351500,
     "servers": [
       {
-        "id": "avengers-endgame-2019-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
-        "quality": "1080p FHD",
-        "url": "https://vipserver.liiivideo.com/embed-79edu6yxyagr.html",
-        "type": "embed"
-      },
-      {
-        "id": "avengers-endgame-2019-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-gdxjo2eepyh5.html",
-        "type": "embed"
-      },
-      {
         "id": "avengers-endgame-2019-s3",
-        "name": "سيرفر 3 (VK Video)",
+        "name": "سيرفر 1",
         "quality": "720p HD",
         "url": "https://vk.com/video_ext.php?oid=888426734&id=456241227",
         "type": "embed"
@@ -1700,9 +1424,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "spider-man-no-way-home-2021",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "سبايدرمان: لا عودة إلى الديار (No Way Home)",
+    "title": "Spider-Man: No Way Home — سبايدرمان: لا عودة إلى الديار",
     "originalTitle": "Spider-Man: No Way Home",
     "keywords": [
+      "Spider-Man: No Way Home",
+      "سبايدرمان: لا عودة إلى الديار",
+      "Spider-Man: No Way Home — سبايدرمان: لا عودة إلى الديار",
+      "Spider-Man: No Way Home مترجم",
+      "watch Spider-Man: No Way Home",
       "سبايدر مان نو واي هوم",
       "لا عودة الى الديار",
       "اسبايدر مان",
@@ -1743,23 +1472,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "spider-man-no-way-home-2021-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-7hiw1289noko.html",
-        "type": "embed"
-      },
-      {
-        "id": "spider-man-no-way-home-2021-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-9uc0g7neqi8m.html",
-        "type": "embed"
-      },
-      {
-        "id": "spider-man-no-way-home-2021-s3",
-        "name": "سيرفر 3 (Film77)",
-        "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-95217i91lxok.html",
         "type": "embed"
       }
     ],
@@ -1769,9 +1484,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "ballerina-2025",
     "type": "movie",
     "categoryId": "foreign_action",
-    "title": "باليرينا: من عالم جون ويك (Ballerina)",
+    "title": "From the World of John Wick: Ballerina — باليرينا: من عالم جون ويك",
     "originalTitle": "From the World of John Wick: Ballerina",
     "keywords": [
+      "From the World of John Wick: Ballerina",
+      "باليرينا: من عالم جون ويك",
+      "From the World of John Wick: Ballerina — باليرينا: من عالم جون ويك",
+      "From the World of John Wick: Ballerina مترجم",
+      "watch From the World of John Wick: Ballerina",
       "باليرينا",
       "بلارينا",
       "جون ويك",
@@ -1810,39 +1530,36 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "ballerina-2025-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-vwcy424gmso0.html",
         "type": "embed"
       },
       {
-        "id": "ballerina-2025-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-akgedloou118.html",
-        "type": "embed"
-      },
-      {
-        "id": "ballerina-2025-s3",
-        "name": "سيرفر 3 (Film77)",
+        "id": "ballerina-2025-srv-2",
+        "name": "سيرفر 2",
         "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-f6tkkxp35ivb.html",
+        "url": "https://liiivideo.com/embed-rxzdkrn17pz7.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "mobland",
     "type": "series",
     "categoryId": "foreign_action",
-    "title": "أرض العصابات (MobLand)",
+    "title": "MobLand — أرض العصابات",
     "originalTitle": "MobLand",
     "keywords": [
+      "MobLand",
+      "أرض العصابات",
+      "MobLand — أرض العصابات",
+      "MobLand مترجم",
+      "watch MobLand",
       "موب لاند",
       "توم هاردي",
-      "بيرس بروسنان",
-      "MobLand"
+      "بيرس بروسنان"
     ],
     "year": 2025,
     "rating": 8.4,
@@ -1881,20 +1598,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 1 من الموسم الأول من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة MobLand — أرض العصابات الموسم الأول الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "mobland-s1-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-6foacqbi3ouh.html",
-                "type": "embed"
-              },
-              {
-                "id": "mobland-s1-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-03r3k4tpwj8y.html",
                 "type": "embed"
               }
             ]
@@ -1904,20 +1614,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 2 من الموسم الأول من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة MobLand — أرض العصابات الموسم الأول الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "mobland-s1-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-zbfe2ahr3b3c.html",
-                "type": "embed"
-              },
-              {
-                "id": "mobland-s1-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-syn8h8dre0xr.html",
                 "type": "embed"
               }
             ]
@@ -1927,20 +1630,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 3 من الموسم الأول من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة MobLand — أرض العصابات الموسم الأول الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "mobland-s1-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-euytvrkgandm.html",
-                "type": "embed"
-              },
-              {
-                "id": "mobland-s1-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-gd7u9n9tq0wj.html",
                 "type": "embed"
               }
             ]
@@ -1950,20 +1646,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 4 من الموسم الأول من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة MobLand — أرض العصابات الموسم الأول الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "mobland-s1-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-2y2uk4hvn17w.html",
-                "type": "embed"
-              },
-              {
-                "id": "mobland-s1-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-y8709krt1m82.html",
                 "type": "embed"
               }
             ]
@@ -1973,20 +1662,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 5 من الموسم الأول من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة MobLand — أرض العصابات الموسم الأول الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "mobland-s1-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-228li6y4l50a.html",
-                "type": "embed"
-              },
-              {
-                "id": "mobland-s1-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-wgu2jgocrs89.html",
                 "type": "embed"
               }
             ]
@@ -1996,20 +1678,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 6 من الموسم الأول من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة MobLand — أرض العصابات الموسم الأول الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "mobland-s1-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-mn9kt6b39u0k.html",
-                "type": "embed"
-              },
-              {
-                "id": "mobland-s1-e6-srv-2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "720p HD",
-                "url": "https://filemoon.sx/e/kfgm8z92cdxn",
                 "type": "embed"
               }
             ]
@@ -2019,20 +1694,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 7 من الموسم الأول من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة MobLand — أرض العصابات الموسم الأول الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "mobland-s1-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-hclyo4m2js67.html",
-                "type": "embed"
-              },
-              {
-                "id": "mobland-s1-e7-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-5fbsyfs72hyg.html",
                 "type": "embed"
               }
             ]
@@ -2042,20 +1710,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 8 من الموسم الأول من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة MobLand — أرض العصابات الموسم الأول الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "mobland-s1-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-ocmqej1gw8z2.html",
-                "type": "embed"
-              },
-              {
-                "id": "mobland-s1-e8-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-ekcyk9z5mq26.html",
                 "type": "embed"
               }
             ]
@@ -2065,20 +1726,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 9,
             "title": "الحلقة 9",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 9 من الموسم الأول من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة MobLand — أرض العصابات الموسم الأول الحلقة 9 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "mobland-s1-e9-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-ypg1mibs57dh.html",
-                "type": "embed"
-              },
-              {
-                "id": "mobland-s1-e9-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-kf1dom19yosp.html",
                 "type": "embed"
               }
             ]
@@ -2088,20 +1742,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 10,
             "title": "الحلقة 10",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 10 من الموسم الأول من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة MobLand — أرض العصابات الموسم الأول الحلقة 10 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "mobland-s1-e10-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-noya0dqldf3w.html",
-                "type": "embed"
-              },
-              {
-                "id": "mobland-s1-e10-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-uhxc0zniljqi.html",
                 "type": "embed"
               }
             ]
@@ -2118,18 +1765,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 1 من الموسم الثاني من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة MobLand — أرض العصابات الموسم الثاني الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "mobland-s2-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-egh4tnamy4ff.html",
                 "type": "embed"
               },
               {
                 "id": "mobland-s2-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-rqzi9o41kmcs.html",
                 "type": "embed"
@@ -2141,18 +1788,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 2 من الموسم الثاني من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة MobLand — أرض العصابات الموسم الثاني الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "mobland-s2-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-h2jrwxd0f0uu.html",
                 "type": "embed"
               },
               {
                 "id": "mobland-s2-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-h8z25yfp6epq.html",
                 "type": "embed"
@@ -2164,18 +1811,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 3 من الموسم الثاني من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة MobLand — أرض العصابات الموسم الثاني الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "mobland-s2-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-m6de46cpblqb.html",
                 "type": "embed"
               },
               {
                 "id": "mobland-s2-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-qxw60mxvm5h8.html",
                 "type": "embed"
@@ -2187,18 +1834,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 4 من الموسم الثاني من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة MobLand — أرض العصابات الموسم الثاني الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "mobland-s2-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-ha7mp387im1u.html",
                 "type": "embed"
               },
               {
                 "id": "mobland-s2-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-yh8vmr7ryv2h.html",
                 "type": "embed"
@@ -2210,18 +1857,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 5 من الموسم الثاني من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة MobLand — أرض العصابات الموسم الثاني الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "mobland-s2-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-xhn8wy9t1q60.html",
                 "type": "embed"
               },
               {
                 "id": "mobland-s2-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-m3fvkr7ydp73.html",
                 "type": "embed"
@@ -2233,18 +1880,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 6 من الموسم الثاني من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة MobLand — أرض العصابات الموسم الثاني الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "mobland-s2-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-2j5o001hcesy.html",
                 "type": "embed"
               },
               {
                 "id": "mobland-s2-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-qspqkq1dfaqd.html",
                 "type": "embed"
@@ -2256,18 +1903,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 7 من الموسم الثاني من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة MobLand — أرض العصابات الموسم الثاني الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "mobland-s2-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-1e98850eljju.html",
                 "type": "embed"
               },
               {
                 "id": "mobland-s2-e7-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-5ra2kygad8ot.html",
                 "type": "embed"
@@ -2279,18 +1926,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 8 من الموسم الثاني من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة MobLand — أرض العصابات الموسم الثاني الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "mobland-s2-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-u0ud4uw62zvl.html",
                 "type": "embed"
               },
               {
                 "id": "mobland-s2-e8-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-zr6a3rs6z3sx.html",
                 "type": "embed"
@@ -2302,18 +1949,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 9,
             "title": "الحلقة 9",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 9 من الموسم الثاني من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة MobLand — أرض العصابات الموسم الثاني الحلقة 9 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "mobland-s2-e9-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-befl23g20fy3.html",
                 "type": "embed"
               },
               {
                 "id": "mobland-s2-e9-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-xmv102sllqmg.html",
                 "type": "embed"
@@ -2325,18 +1972,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 10,
             "title": "الحلقة 10",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 10 من الموسم الثاني من أرض العصابات (MobLand) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة MobLand — أرض العصابات الموسم الثاني الحلقة 10 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "mobland-s2-e10-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-6uiekscnd0a4.html",
                 "type": "embed"
               },
               {
                 "id": "mobland-s2-e10-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-0kf6vtljuv7o.html",
                 "type": "embed"
@@ -2346,18 +1993,21 @@ export const INITIAL_CATALOG: MediaItem[] = [
         ]
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "the-odyssey-2026",
     "type": "movie",
     "categoryId": "foreign_scifi",
-    "title": "الأوديسة (The Odyssey)",
+    "title": "The Odyssey — الأوديسة",
     "originalTitle": "The Odyssey",
     "keywords": [
-      "الأوديسة",
-      "كريستوفر نولان",
       "The Odyssey",
+      "الأوديسة",
+      "The Odyssey — الأوديسة",
+      "The Odyssey مترجم",
+      "watch The Odyssey",
+      "كريستوفر نولان",
       "Christopher Nolan"
     ],
     "year": 2026,
@@ -2392,36 +2042,48 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "the-odyssey-2026-srv-1",
-        "name": "سيرفر 1 (OK.ru)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://ok.ru/videoembed/16517814684277",
         "type": "embed"
       },
       {
         "id": "the-odyssey-2026-srv-2",
-        "name": "سيرفر 2 (LiiiVideo)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://vipserver.liiivideo.com/embed-3shyv988dgtt.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "zootopia-2-2025",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "زوتوبيا 2 (Zootopia 2)",
+    "title": "Zootopia 2 — زوتوبيا 2",
     "originalTitle": "Zootopia 2",
     "keywords": [
+      "Zootopia 2",
       "زوتوبيا 2",
+      "Zootopia 2 — زوتوبيا 2",
+      "Zootopia 2 مترجم",
+      "watch Zootopia 2",
       "زوتوبيا",
       "كرتون",
-      "Zootopia 2",
-      "ديزني"
+      "ديزني",
+      "Zootopia 2 animation",
+      "Zootopia 2 cartoon",
+      "Zootopia 2 انميشن",
+      "Zootopia 2 كرتون",
+      "Zootopia 2 مدبلج",
+      "انميشن زوتوبيا 2",
+      "كرتون زوتوبيا 2",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2025,
-    "rating": 8.0,
+    "rating": 8,
     "quality": "4K UHD",
     "duration": "1س 48د",
     "country": "الولايات المتحدة",
@@ -2451,39 +2113,43 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "zootopia-2-2025-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-b0yfq0qgy408.html",
         "type": "embed"
       },
       {
-        "id": "zootopia-2-2025-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-9qbqnvfin573.html",
-        "type": "embed"
-      },
-      {
         "id": "zootopia-2-2025-s3",
-        "name": "سيرفر 3 (VK Video)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://vk.com/video_ext.php?oid=1104439211&id=456239235",
         "type": "embed"
+      },
+      {
+        "id": "zootopia-2-2025-srv-2",
+        "name": "سيرفر 3",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-nrhto6bwyepo.html",
+        "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "the-conjuring-2013",
     "type": "movie",
     "categoryId": "foreign_horror",
-    "title": "الشعوذة 1 (The Conjuring)",
+    "title": "The Conjuring — الشعوذة 1",
     "originalTitle": "The Conjuring",
     "keywords": [
+      "The Conjuring",
+      "الشعوذة 1",
+      "The Conjuring — الشعوذة 1",
+      "The Conjuring مترجم",
+      "watch The Conjuring",
       "كونجورينج",
       "الشعوذة",
-      "رعب",
-      "The Conjuring"
+      "رعب"
     ],
     "year": 2013,
     "rating": 7.5,
@@ -2515,23 +2181,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "the-conjuring-2013-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-anqctd97jnfe.html",
-        "type": "embed"
-      },
-      {
-        "id": "the-conjuring-2013-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-0m78ob15z9ww.html",
-        "type": "embed"
-      },
-      {
-        "id": "the-conjuring-2013-s3",
-        "name": "سيرفر 3 (Film77)",
-        "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-zf7ar37p9h7c.html",
         "type": "embed"
       }
     ],
@@ -2541,13 +2193,16 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "breaking-bad",
     "type": "series",
     "categoryId": "foreign_drama",
-    "title": "اختلال ضال (Breaking Bad)",
+    "title": "Breaking Bad — اختلال ضال",
     "originalTitle": "Breaking Bad",
     "keywords": [
-      "بريكنج باد",
+      "Breaking Bad",
       "اختلال ضال",
-      "والتر وايت",
-      "Breaking Bad"
+      "Breaking Bad — اختلال ضال",
+      "Breaking Bad مترجم",
+      "watch Breaking Bad",
+      "بريكنج باد",
+      "والتر وايت"
     ],
     "year": 2013,
     "rating": 9.5,
@@ -2586,20 +2241,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 1 من الموسم الأول من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الأول الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s1-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-fu4i89mbjikq.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s1-e1-srv-2",
-                "name": "سيرفر 2 (VidSpeeds)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
-                "url": "https://www.vidspeeds.com/embed-o7ffcej3eogq.html",
+                "url": "https://vidspeed.space/embed-o7ffcej3eogq.html",
                 "type": "embed"
               }
             ]
@@ -2609,20 +2264,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 2 من الموسم الأول من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الأول الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s1-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-aqbmz6r4cyxl.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s1-e2-srv-2",
-                "name": "سيرفر 2 (VidSpeeds)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
-                "url": "https://www.vidspeeds.com/embed-bwgseoqdz4yx.html",
+                "url": "https://vidspeed.space/embed-bwgseoqdz4yx.html",
                 "type": "embed"
               }
             ]
@@ -2632,20 +2287,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 3 من الموسم الأول من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الأول الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s1-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-1vifahqvbwjb.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s1-e3-srv-2",
-                "name": "سيرفر 2 (VidSpeeds)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
-                "url": "https://www.vidspeeds.com/embed-ib2gsi8xvhla.html",
+                "url": "https://vidspeed.space/embed-ib2gsi8xvhla.html",
                 "type": "embed"
               }
             ]
@@ -2655,20 +2310,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 4 من الموسم الأول من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الأول الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s1-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-rjrzt8x0s4gq.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s1-e4-srv-2",
-                "name": "سيرفر 2 (VidSpeeds)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
-                "url": "https://www.vidspeeds.com/embed-457bkf35oftw.html",
+                "url": "https://vidspeed.space/embed-457bkf35oftw.html",
                 "type": "embed"
               }
             ]
@@ -2678,20 +2333,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 5 من الموسم الأول من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الأول الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s1-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-awuuchmlhdb5.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s1-e5-srv-2",
-                "name": "سيرفر 2 (VidSpeeds)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
-                "url": "https://www.vidspeeds.com/embed-b138pkmcsn79.html",
+                "url": "https://vidspeed.space/embed-b138pkmcsn79.html",
                 "type": "embed"
               }
             ]
@@ -2701,20 +2356,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 6 من الموسم الأول من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الأول الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s1-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-ij4uooymd3aw.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s1-e6-srv-2",
-                "name": "سيرفر 2 (VidSpeeds)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
-                "url": "https://www.vidspeeds.com/embed-fb53srfpkrv1.html",
+                "url": "https://vidspeed.space/embed-fb53srfpkrv1.html",
                 "type": "embed"
               }
             ]
@@ -2724,20 +2379,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 7 من الموسم الأول من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الأول الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s1-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-0scrnb5htoj1.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s1-e7-srv-2",
-                "name": "سيرفر 2 (VidSpeeds)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
-                "url": "https://www.vidspeeds.com/embed-7ux5qj7o4ftv.html",
+                "url": "https://vidspeed.space/embed-7ux5qj7o4ftv.html",
                 "type": "embed"
               }
             ]
@@ -2754,20 +2409,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 1 من الموسم الثاني من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الثاني الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s2-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-6yzapshnei2a.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s2-e1-srv-2",
-                "name": "سيرفر 2 (VidSpeeds)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
-                "url": "https://www.vidspeeds.com:2096/embed-4vu3rdmvpuao.html",
+                "url": "https://vidspeed.space/embed-4vu3rdmvpuao.html",
                 "type": "embed"
               }
             ]
@@ -2777,20 +2432,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 2 من الموسم الثاني من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الثاني الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s2-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-upmzmrhxmcda.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s2-e2-srv-2",
-                "name": "سيرفر 2 (VidSpeeds)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
-                "url": "https://www.vidspeeds.com:2096/embed-6qvoeqwcq4kj.html",
+                "url": "https://vidspeed.space/embed-6qvoeqwcq4kj.html",
                 "type": "embed"
               }
             ]
@@ -2800,20 +2455,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 3 من الموسم الثاني من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الثاني الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s2-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-xgm064r4tfgj.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s2-e3-srv-2",
-                "name": "سيرفر 2 (VidSpeeds)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
-                "url": "https://www.vidspeeds.com:2096/embed-xlv7nvouc1k5.html",
+                "url": "https://vidspeed.space/embed-xlv7nvouc1k5.html",
                 "type": "embed"
               }
             ]
@@ -2823,20 +2478,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 4 من الموسم الثاني من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الثاني الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s2-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-du0gtdd9o5cx.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s2-e4-srv-2",
-                "name": "سيرفر 2 (VidSpeeds)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
-                "url": "https://www.vidspeeds.com:2096/embed-eu6tawhks7f3.html",
+                "url": "https://vidspeed.space/embed-eu6tawhks7f3.html",
                 "type": "embed"
               }
             ]
@@ -2846,20 +2501,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 5 من الموسم الثاني من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الثاني الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s2-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-q25sk9i3352n.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s2-e5-srv-2",
-                "name": "سيرفر 2 (VidSpeeds)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
-                "url": "https://www.vidspeeds.com:2096/embed-p6jnqv7lnmt6.html",
+                "url": "https://vidspeed.space/embed-p6jnqv7lnmt6.html",
                 "type": "embed"
               }
             ]
@@ -2869,20 +2524,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 6 من الموسم الثاني من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الثاني الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s2-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-ayjvds4g3k4y.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s2-e6-srv-2",
-                "name": "سيرفر 2 (VidSpeeds)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
-                "url": "https://www.vidspeeds.com:2096/embed-c9c63b2s20ay.html",
+                "url": "https://vidspeed.space/embed-c9c63b2s20ay.html",
                 "type": "embed"
               }
             ]
@@ -2892,20 +2547,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 7 من الموسم الثاني من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الثاني الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s2-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-hoa5scp68jvq.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s2-e7-srv-2",
-                "name": "سيرفر 2 (VidSpeeds)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
-                "url": "https://www.vidspeeds.com:2096/embed-ljdsehh9ekpk.html",
+                "url": "https://vidspeed.space/embed-ljdsehh9ekpk.html",
                 "type": "embed"
               }
             ]
@@ -2915,20 +2570,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 8 من الموسم الثاني من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الثاني الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s2-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-mpwstp6dutj7.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s2-e8-srv-2",
-                "name": "سيرفر 2 (VidSpeeds)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
-                "url": "https://www.vidspeeds.com:2096/embed-wtdszmgps0pn.html",
+                "url": "https://vidspeed.space/embed-wtdszmgps0pn.html",
                 "type": "embed"
               }
             ]
@@ -2938,20 +2593,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 9,
             "title": "الحلقة 9",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 9 من الموسم الثاني من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الثاني الحلقة 9 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s2-e9-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-huwyr4ucrysp.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s2-e9-srv-2",
-                "name": "سيرفر 2 (VidSpeeds)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
-                "url": "https://www.vidspeeds.com:2096/embed-f9s4ekcyyx9k.html",
+                "url": "https://vidspeed.space/embed-f9s4ekcyyx9k.html",
                 "type": "embed"
               }
             ]
@@ -2961,20 +2616,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 10,
             "title": "الحلقة 10",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 10 من الموسم الثاني من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الثاني الحلقة 10 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s2-e10-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-v0m0ax6yhfwm.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s2-e10-srv-2",
-                "name": "سيرفر 2 (VidSpeeds)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
-                "url": "https://www.vidspeeds.com:2096/embed-59nhr5wlyvz6.html",
+                "url": "https://vidspeed.space/embed-59nhr5wlyvz6.html",
                 "type": "embed"
               }
             ]
@@ -2984,20 +2639,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 11,
             "title": "الحلقة 11",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 11 من الموسم الثاني من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الثاني الحلقة 11 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s2-e11-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-nxtl0la47g6n.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s2-e11-srv-2",
-                "name": "سيرفر 2 (VidSpeeds)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
-                "url": "https://www.vidspeeds.com:2096/embed-1qnqi5j4r8o9.html",
+                "url": "https://vidspeed.space/embed-1qnqi5j4r8o9.html",
                 "type": "embed"
               }
             ]
@@ -3007,20 +2662,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 12,
             "title": "الحلقة 12",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 12 من الموسم الثاني من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الثاني الحلقة 12 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s2-e12-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-g7qc5wbphfkl.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s2-e12-srv-2",
-                "name": "سيرفر 2 (VidSpeeds)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
-                "url": "https://www.vidspeeds.com:2096/embed-569zza0ysoum.html",
+                "url": "https://vidspeed.space/embed-569zza0ysoum.html",
                 "type": "embed"
               }
             ]
@@ -3030,20 +2685,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 13,
             "title": "الحلقة 13",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 13 من الموسم الثاني من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الثاني الحلقة 13 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s2-e13-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-uwcovelwhdke.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s2-e13-srv-2",
-                "name": "سيرفر 2 (VidSpeeds)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
-                "url": "https://www.vidspeeds.com:2096/embed-fqjnf6kefouk.html",
+                "url": "https://vidspeed.space/embed-fqjnf6kefouk.html",
                 "type": "embed"
               }
             ]
@@ -3060,18 +2715,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 1 من الموسم الثالث من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الثالث الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s3-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-pev8m18u2p8u.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s3-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.to/embed-zx1q4qvdyd72.html",
                 "type": "embed"
@@ -3083,18 +2738,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 2 من الموسم الثالث من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الثالث الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s3-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-c77gqwej4zqj.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s3-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.to/embed-lqqdw81q5ydz.html",
                 "type": "embed"
@@ -3106,18 +2761,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 3 من الموسم الثالث من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الثالث الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s3-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-z6b1h3h2j1tp.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s3-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.to/embed-lb8eeep8yulv.html",
                 "type": "embed"
@@ -3129,18 +2784,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 4 من الموسم الثالث من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الثالث الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s3-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-jwmy4wc5asl5.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s3-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.to/embed-ugytqa3ht9p8.html",
                 "type": "embed"
@@ -3152,18 +2807,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 5 من الموسم الثالث من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الثالث الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s3-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-5648ux8pto1m.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s3-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.to/embed-2ln0awbay6vo.html",
                 "type": "embed"
@@ -3175,18 +2830,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 6 من الموسم الثالث من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الثالث الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s3-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-uanjdrot750l.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s3-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.to/embed-80er5ez5h3iq.html",
                 "type": "embed"
@@ -3198,18 +2853,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 7 من الموسم الثالث من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الثالث الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s3-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-wo4acga804i4.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s3-e7-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.to/embed-63r8zjv4dkx8.html",
                 "type": "embed"
@@ -3221,18 +2876,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 8 من الموسم الثالث من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الثالث الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s3-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-f4qu5ax32n3g.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s3-e8-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.to/embed-a61comepm4b8.html",
                 "type": "embed"
@@ -3244,18 +2899,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 9,
             "title": "الحلقة 9",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 9 من الموسم الثالث من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الثالث الحلقة 9 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s3-e9-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-sricb4tide2z.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s3-e9-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.to/embed-t7x3pao5ltw8.html",
                 "type": "embed"
@@ -3267,20 +2922,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 10,
             "title": "الحلقة 10",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 10 من الموسم الثالث من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الثالث الحلقة 10 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s3-e10-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-p06aabiomrcp.html",
-                "type": "embed"
-              },
-              {
-                "id": "breaking-bad-s3-e10-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.to/embed-6o3ksduk8guc.html",
                 "type": "embed"
               }
             ]
@@ -3290,18 +2938,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 11,
             "title": "الحلقة 11",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 11 من الموسم الثالث من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الثالث الحلقة 11 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s3-e11-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-epotv8qs63pc.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s3-e11-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.to/embed-c47or9h8wsc6.html",
                 "type": "embed"
@@ -3313,18 +2961,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 12,
             "title": "الحلقة 12",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 12 من الموسم الثالث من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الثالث الحلقة 12 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s3-e12-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-mu6ntpxehu6m.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s3-e12-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.to/embed-xaghkxpsw7fh.html",
                 "type": "embed"
@@ -3336,18 +2984,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 13,
             "title": "الحلقة 13",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 13 من الموسم الثالث من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الثالث الحلقة 13 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s3-e13-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-ehn0us1mw0hf.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s3-e13-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.to/embed-ix8iyf4sruhz.html",
                 "type": "embed"
@@ -3366,18 +3014,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 1 من الموسم الرابع من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الرابع الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s4-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-8wtc2fg392b9.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s4-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.to/embed-igmjdhlgl7tz.html",
                 "type": "embed"
@@ -3389,18 +3037,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 2 من الموسم الرابع من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الرابع الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s4-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-bervyr8ksmqs.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s4-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.to/embed-95zqyv87d23b.html",
                 "type": "embed"
@@ -3412,18 +3060,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 3 من الموسم الرابع من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الرابع الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s4-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-onmjx3f3i1i3.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s4-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.to/embed-wmn03n5zc5aa.html",
                 "type": "embed"
@@ -3435,18 +3083,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 4 من الموسم الرابع من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الرابع الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s4-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-7tjyymruvwht.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s4-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-jaz54kcfjf9c.html",
                 "type": "embed"
@@ -3458,18 +3106,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 5 من الموسم الرابع من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الرابع الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s4-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-tg38rpb2tn9x.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s4-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-km0m0gewv0hk.html",
                 "type": "embed"
@@ -3481,18 +3129,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 6 من الموسم الرابع من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الرابع الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s4-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-adedi2zb1clr.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s4-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-e3mi84gm03tt.html",
                 "type": "embed"
@@ -3504,18 +3152,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 7 من الموسم الرابع من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الرابع الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s4-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-3g4zcm7edkcz.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s4-e7-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-2olk8fn5u72a.html",
                 "type": "embed"
@@ -3527,18 +3175,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 8 من الموسم الرابع من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الرابع الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s4-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-44eg64gp2t9k.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s4-e8-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-624jva7jcycl.html",
                 "type": "embed"
@@ -3550,18 +3198,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 9,
             "title": "الحلقة 9",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 9 من الموسم الرابع من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الرابع الحلقة 9 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s4-e9-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-quzsdbhmju3v.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s4-e9-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-8wrdv7ztcl1n.html",
                 "type": "embed"
@@ -3573,18 +3221,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 10,
             "title": "الحلقة 10",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 10 من الموسم الرابع من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الرابع الحلقة 10 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s4-e10-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-57sghcvh39gb.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s4-e10-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-01ir9402d9q8.html",
                 "type": "embed"
@@ -3596,18 +3244,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 11,
             "title": "الحلقة 11",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 11 من الموسم الرابع من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الرابع الحلقة 11 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s4-e11-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-kfeglhsuig88.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s4-e11-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-33ad2up7vw4w.html",
                 "type": "embed"
@@ -3619,18 +3267,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 12,
             "title": "الحلقة 12",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 12 من الموسم الرابع من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الرابع الحلقة 12 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s4-e12-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-2vd8nggddmpr.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s4-e12-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-wz54zjkadrks.html",
                 "type": "embed"
@@ -3642,18 +3290,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 13,
             "title": "الحلقة 13",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 13 من الموسم الرابع من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الرابع الحلقة 13 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s4-e13-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-bmsus3yte91a.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s4-e13-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-frpoe5jzt9qr.html",
                 "type": "embed"
@@ -3672,18 +3320,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 1 من الموسم الخامس من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الخامس الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s5-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-sbujdjdu5pmf.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s5-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-b79x02rt5lr3.html",
                 "type": "embed"
@@ -3695,18 +3343,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 2 من الموسم الخامس من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الخامس الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s5-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-i4xn1ci18oj2.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s5-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-ssjrk71tjute.html",
                 "type": "embed"
@@ -3718,18 +3366,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 3 من الموسم الخامس من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الخامس الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s5-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-tcut9cils46p.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s5-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-ke1mqe6ncq46.html",
                 "type": "embed"
@@ -3741,18 +3389,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 4 من الموسم الخامس من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الخامس الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s5-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-fvo3xc25cur3.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s5-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-xn6p60jk8wuw.html",
                 "type": "embed"
@@ -3764,18 +3412,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 5 من الموسم الخامس من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الخامس الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s5-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-ylm17nnarj4t.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s5-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-1almif46fu2i.html",
                 "type": "embed"
@@ -3787,18 +3435,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 6 من الموسم الخامس من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الخامس الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s5-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-wf3t71eoxlib.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s5-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-qrqotugtjc2q.html",
                 "type": "embed"
@@ -3810,18 +3458,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 7 من الموسم الخامس من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الخامس الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s5-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-ucob296bi01q.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s5-e7-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-dvtgv2ipmy8j.html",
                 "type": "embed"
@@ -3833,18 +3481,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 8 من الموسم الخامس من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الخامس الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s5-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-yvn61o6mntgi.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s5-e8-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-ac2d2swd9h25.html",
                 "type": "embed"
@@ -3856,18 +3504,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 9,
             "title": "الحلقة 9",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 9 من الموسم الخامس من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الخامس الحلقة 9 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s5-e9-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-cc0153h2wvx9.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s5-e9-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-vgny6i0xdkl9.html",
                 "type": "embed"
@@ -3879,18 +3527,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 10,
             "title": "الحلقة 10",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 10 من الموسم الخامس من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الخامس الحلقة 10 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s5-e10-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-1dxzbtpjwhjw.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s5-e10-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-ell8e39rx197.html",
                 "type": "embed"
@@ -3902,18 +3550,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 11,
             "title": "الحلقة 11",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 11 من الموسم الخامس من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الخامس الحلقة 11 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s5-e11-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-y4dudzeolmzn.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s5-e11-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-rumeeafnq100.html",
                 "type": "embed"
@@ -3925,18 +3573,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 12,
             "title": "الحلقة 12",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 12 من الموسم الخامس من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الخامس الحلقة 12 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s5-e12-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-n39jl8zf09tn.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s5-e12-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-t4evj5bs8lsk.html",
                 "type": "embed"
@@ -3948,18 +3596,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 13,
             "title": "الحلقة 13",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 13 من الموسم الخامس من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الخامس الحلقة 13 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s5-e13-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-1mh42ehobgnf.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s5-e13-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-xyv5xpmk1xgf.html",
                 "type": "embed"
@@ -3971,18 +3619,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 14,
             "title": "الحلقة 14",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 14 من الموسم الخامس من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الخامس الحلقة 14 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s5-e14-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-g426z6zs8rm2.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s5-e14-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-whcxo7vnxqpc.html",
                 "type": "embed"
@@ -3994,18 +3642,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 15,
             "title": "الحلقة 15",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 15 من الموسم الخامس من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الخامس الحلقة 15 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s5-e15-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-450ttyj8al98.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s5-e15-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-e7nbp28bigew.html",
                 "type": "embed"
@@ -4017,18 +3665,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 16,
             "title": "الحلقة 16",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 16 من الموسم الخامس من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Breaking Bad — اختلال ضال الموسم الخامس الحلقة 16 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "breaking-bad-s5-e16-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-dilxp2kn5jay.html",
                 "type": "embed"
               },
               {
                 "id": "breaking-bad-s5-e16-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-dbhjwssvi6l6.html",
                 "type": "embed"
@@ -4044,12 +3692,15 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "squid-game",
     "type": "series",
     "categoryId": "foreign_action",
-    "title": "لعبة الحبار (Squid Game)",
+    "title": "Squid Game — لعبة الحبار",
     "originalTitle": "Squid Game",
     "keywords": [
-      "لعبة الحبار",
-      "سكويد جيم",
       "Squid Game",
+      "لعبة الحبار",
+      "Squid Game — لعبة الحبار",
+      "Squid Game مترجم",
+      "watch Squid Game",
+      "سكويد جيم",
       "الموسم الثاني",
       "الموسم الثالث"
     ],
@@ -4091,20 +3742,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل لعبة الحبار (Squid Game) الموسم الأول الحلقة 1 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Squid Game — لعبة الحبار الموسم الأول الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "squid-game-s1-ep1-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-d5oo3yvztbbg.html",
                 "type": "embed"
               },
               {
                 "id": "squid-game-s1-ep1-srv2",
-                "name": "سيرفر 2 (VidSpeeds)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
-                "url": "https://www.vidspeeds.com:2053/embed-6s83bm7wzs6y.html",
+                "url": "https://vidspeed.space/embed-6s83bm7wzs6y.html",
                 "type": "embed"
               }
             ]
@@ -4114,20 +3765,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل لعبة الحبار (Squid Game) الموسم الأول الحلقة 2 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Squid Game — لعبة الحبار الموسم الأول الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "squid-game-s1-ep2-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-ciq9bny3dypc.html",
                 "type": "embed"
               },
               {
                 "id": "squid-game-s1-ep2-srv2",
-                "name": "سيرفر 2 (VidSpeeds)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
-                "url": "https://vidspeeds.com:2053/embed-ef9l5yc4097g.html",
+                "url": "https://vidspeed.space/embed-ef9l5yc4097g.html",
                 "type": "embed"
               }
             ]
@@ -4137,20 +3788,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل لعبة الحبار (Squid Game) الموسم الأول الحلقة 3 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Squid Game — لعبة الحبار الموسم الأول الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "squid-game-s1-ep3-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-cysgjpfznhxz.html",
                 "type": "embed"
               },
               {
                 "id": "squid-game-s1-ep3-srv2",
-                "name": "سيرفر 2 (VidSpeeds)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
-                "url": "https://vidspeeds.com:2053/embed-t6k2qv9tztev.html",
+                "url": "https://vidspeed.space/embed-t6k2qv9tztev.html",
                 "type": "embed"
               }
             ]
@@ -4160,20 +3811,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل لعبة الحبار (Squid Game) الموسم الأول الحلقة 4 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Squid Game — لعبة الحبار الموسم الأول الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "squid-game-s1-ep4-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-durpuc76ng6r.html",
                 "type": "embed"
               },
               {
                 "id": "squid-game-s1-ep4-srv2",
-                "name": "سيرفر 2 (VidSpeeds)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
-                "url": "https://vidspeeds.com:2053/embed-y7f4hslry7y4.html",
+                "url": "https://vidspeed.space/embed-y7f4hslry7y4.html",
                 "type": "embed"
               }
             ]
@@ -4183,20 +3834,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل لعبة الحبار (Squid Game) الموسم الأول الحلقة 5 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Squid Game — لعبة الحبار الموسم الأول الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "squid-game-s1-ep5-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-x92okn5hx2lb.html",
                 "type": "embed"
               },
               {
                 "id": "squid-game-s1-ep5-srv2",
-                "name": "سيرفر 2 (VidSpeeds)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
-                "url": "https://vidspeeds.com:2053/embed-t6mm6wntuvwj.html",
+                "url": "https://vidspeed.space/embed-t6mm6wntuvwj.html",
                 "type": "embed"
               }
             ]
@@ -4206,20 +3857,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل لعبة الحبار (Squid Game) الموسم الأول الحلقة 6 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Squid Game — لعبة الحبار الموسم الأول الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "squid-game-s1-ep6-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-8a9umbqy9plk.html",
                 "type": "embed"
               },
               {
                 "id": "squid-game-s1-ep6-srv2",
-                "name": "سيرفر 2 (VidSpeeds)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
-                "url": "https://vidspeeds.com:2053/embed-lpab5efe7g8y.html",
+                "url": "https://vidspeed.space/embed-lpab5efe7g8y.html",
                 "type": "embed"
               }
             ]
@@ -4229,18 +3880,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل لعبة الحبار (Squid Game) الموسم الأول الحلقة 7 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Squid Game — لعبة الحبار الموسم الأول الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "squid-game-s1-ep7-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-cm00pp9kidzs.html",
                 "type": "embed"
               },
               {
                 "id": "squid-game-s1-ep7-srv2",
-                "name": "سيرفر 2 (Uqload)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://www.uqload.com/embed-6dcsb6xke7br.html",
                 "type": "embed"
@@ -4252,20 +3903,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل لعبة الحبار (Squid Game) الموسم الأول الحلقة 8 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Squid Game — لعبة الحبار الموسم الأول الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "squid-game-s1-ep8-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-03zu5g8v0y3c.html",
                 "type": "embed"
               },
               {
                 "id": "squid-game-s1-ep8-srv2",
-                "name": "سيرفر 2 (VidSpeeds)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
-                "url": "https://vidspeeds.com:2053/embed-ygegkzs2krpk.html",
+                "url": "https://vidspeed.space/embed-ygegkzs2krpk.html",
                 "type": "embed"
               }
             ]
@@ -4275,20 +3926,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 9,
             "title": "الحلقة 9",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل لعبة الحبار (Squid Game) الموسم الأول الحلقة 9 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Squid Game — لعبة الحبار الموسم الأول الحلقة 9 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "squid-game-s1-ep9-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-5schrsymaphz.html",
                 "type": "embed"
               },
               {
                 "id": "squid-game-s1-ep9-srv2",
-                "name": "سيرفر 2 (VidSpeeds)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
-                "url": "https://www.vidspeeds.com:2053/embed-5spdqxhrsbkj.html",
+                "url": "https://vidspeed.space/embed-5spdqxhrsbkj.html",
                 "type": "embed"
               }
             ]
@@ -4305,20 +3956,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل لعبة الحبار (Squid Game) الموسم الثاني الحلقة 1 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Squid Game — لعبة الحبار الموسم الثاني الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "squid-game-s2-ep1-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-xws5pf8am6jt.html",
-                "type": "embed"
-              },
-              {
-                "id": "squid-game-s2-ep1-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-iuaolfm2fwv0.html",
                 "type": "embed"
               }
             ]
@@ -4328,20 +3972,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل لعبة الحبار (Squid Game) الموسم الثاني الحلقة 2 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Squid Game — لعبة الحبار الموسم الثاني الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "squid-game-s2-ep2-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-czvg3kssp40f.html",
-                "type": "embed"
-              },
-              {
-                "id": "squid-game-s2-ep2-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-kltkioki63sl.html",
                 "type": "embed"
               }
             ]
@@ -4351,20 +3988,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل لعبة الحبار (Squid Game) الموسم الثاني الحلقة 3 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Squid Game — لعبة الحبار الموسم الثاني الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "squid-game-s2-ep3-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-hwlcwzx2ln18.html",
-                "type": "embed"
-              },
-              {
-                "id": "squid-game-s2-ep3-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-akz1skldn3y3.html",
                 "type": "embed"
               }
             ]
@@ -4374,20 +4004,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل لعبة الحبار (Squid Game) الموسم الثاني الحلقة 4 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Squid Game — لعبة الحبار الموسم الثاني الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "squid-game-s2-ep4-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-d27i6vqzh4s5.html",
-                "type": "embed"
-              },
-              {
-                "id": "squid-game-s2-ep4-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-titjpj1l7xzz.html",
                 "type": "embed"
               }
             ]
@@ -4397,20 +4020,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل لعبة الحبار (Squid Game) الموسم الثاني الحلقة 5 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Squid Game — لعبة الحبار الموسم الثاني الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "squid-game-s2-ep5-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-opf5bratw15o.html",
-                "type": "embed"
-              },
-              {
-                "id": "squid-game-s2-ep5-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-998hgnk9rzkp.html",
                 "type": "embed"
               }
             ]
@@ -4420,20 +4036,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل لعبة الحبار (Squid Game) الموسم الثاني الحلقة 6 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Squid Game — لعبة الحبار الموسم الثاني الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "squid-game-s2-ep6-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-37aolffe2pp6.html",
-                "type": "embed"
-              },
-              {
-                "id": "squid-game-s2-ep6-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-h5d4itx82eyd.html",
                 "type": "embed"
               }
             ]
@@ -4443,20 +4052,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل لعبة الحبار (Squid Game) الموسم الثاني الحلقة 7 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Squid Game — لعبة الحبار الموسم الثاني الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "squid-game-s2-ep7-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-95twmpw0blld.html",
-                "type": "embed"
-              },
-              {
-                "id": "squid-game-s2-ep7-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-bke55bh52ap7.html",
                 "type": "embed"
               }
             ]
@@ -4473,20 +4075,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل لعبة الحبار (Squid Game) الموسم الثالث الحلقة 1 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Squid Game — لعبة الحبار الموسم الثالث الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "squid-game-s3-ep1-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-jgee7to10xdl.html",
-                "type": "embed"
-              },
-              {
-                "id": "squid-game-s3-ep1-srv2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "4K UHD",
-                "url": "https://filemoon.sx/e/m1qac2y6iorq",
                 "type": "embed"
               }
             ]
@@ -4496,20 +4091,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل لعبة الحبار (Squid Game) الموسم الثالث الحلقة 2 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Squid Game — لعبة الحبار الموسم الثالث الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "squid-game-s3-ep2-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-40kej62c2fry.html",
-                "type": "embed"
-              },
-              {
-                "id": "squid-game-s3-ep2-srv2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "4K UHD",
-                "url": "https://filemoon.sx/e/k1gjf1h6fva7",
                 "type": "embed"
               }
             ]
@@ -4519,20 +4107,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل لعبة الحبار (Squid Game) الموسم الثالث الحلقة 3 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Squid Game — لعبة الحبار الموسم الثالث الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "squid-game-s3-ep3-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-jktkr7165y5g.html",
-                "type": "embed"
-              },
-              {
-                "id": "squid-game-s3-ep3-srv2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "4K UHD",
-                "url": "https://filemoon.sx/e/h6c5socz2bm2",
                 "type": "embed"
               }
             ]
@@ -4542,20 +4123,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل لعبة الحبار (Squid Game) الموسم الثالث الحلقة 4 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Squid Game — لعبة الحبار الموسم الثالث الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "squid-game-s3-ep4-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-w6dijf66dfj6.html",
-                "type": "embed"
-              },
-              {
-                "id": "squid-game-s3-ep4-srv2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "4K UHD",
-                "url": "https://filemoon.sx/e/0nf1rmfwgpdv",
                 "type": "embed"
               }
             ]
@@ -4565,20 +4139,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل لعبة الحبار (Squid Game) الموسم الثالث الحلقة 5 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Squid Game — لعبة الحبار الموسم الثالث الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "squid-game-s3-ep5-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-h72houo79sh5.html",
-                "type": "embed"
-              },
-              {
-                "id": "squid-game-s3-ep5-srv2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "4K UHD",
-                "url": "https://filemoon.sx/e/xv3ih9rljj6p",
                 "type": "embed"
               }
             ]
@@ -4588,20 +4155,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل لعبة الحبار (Squid Game) الموسم الثالث الحلقة 6 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Squid Game — لعبة الحبار الموسم الثالث الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "squid-game-s3-ep6-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-kioypt61jolu.html",
-                "type": "embed"
-              },
-              {
-                "id": "squid-game-s3-ep6-srv2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "4K UHD",
-                "url": "https://filemoon.sx/e/bh7wfl00ckk0",
                 "type": "embed"
               }
             ]
@@ -4609,15 +4169,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
         ]
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "dune-part-two",
     "type": "movie",
     "categoryId": "foreign_movies",
-    "title": "كثيب: الجزء الثاني (Dune: Part Two)",
+    "title": "Dune: Part Two — كثيب: الجزء الثاني",
     "originalTitle": "Dune: Part Two",
     "keywords": [
+      "Dune: Part Two",
+      "كثيب: الجزء الثاني",
+      "Dune: Part Two — كثيب: الجزء الثاني",
+      "Dune: Part Two مترجم",
+      "watch Dune: Part Two",
       "كثيب 2",
       "ديون 2",
       "Dune Part Two",
@@ -4655,28 +4220,33 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "dune-part-two-srv1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "4K UHD",
         "url": "https://liiivideo.com/embed-3qw0lhmmwehm.html",
         "type": "embed"
       },
       {
         "id": "dune-part-two-srv2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "4K UHD",
         "url": "https://vidspeeds.org/embed-ar2owblvaztm.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "peaky-blinders-immortal-man-2026",
     "type": "movie",
     "categoryId": "foreign_action",
-    "title": "بيكي بلايندرز: الرجل الخالد (Peaky Blinders Movie)",
+    "title": "Peaky Blinders: The Immortal Man — بيكي بلايندرز: الرجل الخالد",
     "originalTitle": "Peaky Blinders: The Immortal Man",
     "keywords": [
+      "Peaky Blinders: The Immortal Man",
+      "بيكي بلايندرز: الرجل الخالد",
+      "Peaky Blinders: The Immortal Man — بيكي بلايندرز: الرجل الخالد",
+      "Peaky Blinders: The Immortal Man مترجم",
+      "watch Peaky Blinders: The Immortal Man",
       "بيكي بلايندرز",
       "بيكي بليندر",
       "توماس شيلبي",
@@ -4713,14 +4283,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "peaky-blinders-immortal-man-2026-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://liiivideo.com/embed-e9kb7wyn8t0u.html",
         "type": "embed"
       },
       {
         "id": "peaky-blinders-immortal-man-2026-srv-2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://vidspeeds.org/embed-shcpaunggq9d.html",
         "type": "embed"
@@ -4732,15 +4302,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "spider-noir-2026",
     "type": "series",
     "categoryId": "foreign_marvel",
-    "title": "سبايدر نوار (Spider-Noir)",
+    "title": "Spider-Noir — سبايدر نوار",
     "originalTitle": "Spider-Noir",
     "keywords": [
+      "Spider-Noir",
       "سبايدر نوار",
+      "Spider-Noir — سبايدر نوار",
+      "Spider-Noir مترجم",
+      "watch Spider-Noir",
       "نيكولاس كيج",
       "سبايدرمان",
       "اسبايدر مان",
       "مارفل",
-      "Spider-Noir",
       "مارفيل",
       "Marvel"
     ],
@@ -4782,20 +4355,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 1 من الموسم الأول من سبايدر نوار (Spider-Noir) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Spider-Noir — سبايدر نوار الموسم الأول الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "spider-noir-2026-s1-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-ulgwx6tzalb6.html",
-                "type": "embed"
-              },
-              {
-                "id": "spider-noir-2026-s1-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-tpfc9n6xnz86.html",
                 "type": "embed"
               }
             ]
@@ -4805,20 +4371,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 2 من الموسم الأول من سبايدر نوار (Spider-Noir) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Spider-Noir — سبايدر نوار الموسم الأول الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "spider-noir-2026-s1-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-sv7bqdpefuox.html",
-                "type": "embed"
-              },
-              {
-                "id": "spider-noir-2026-s1-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-xprvaz6a7ca7.html",
                 "type": "embed"
               }
             ]
@@ -4828,20 +4387,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 3 من الموسم الأول من سبايدر نوار (Spider-Noir) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Spider-Noir — سبايدر نوار الموسم الأول الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "spider-noir-2026-s1-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-itecm8sg3pyy.html",
-                "type": "embed"
-              },
-              {
-                "id": "spider-noir-2026-s1-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-zuntvwwkjfj5.html",
                 "type": "embed"
               }
             ]
@@ -4851,20 +4403,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 4 من الموسم الأول من سبايدر نوار (Spider-Noir) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Spider-Noir — سبايدر نوار الموسم الأول الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "spider-noir-2026-s1-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-4gviajczibp8.html",
-                "type": "embed"
-              },
-              {
-                "id": "spider-noir-2026-s1-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-nux5q50b30yv.html",
                 "type": "embed"
               }
             ]
@@ -4874,20 +4419,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 5 من الموسم الأول من سبايدر نوار (Spider-Noir) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Spider-Noir — سبايدر نوار الموسم الأول الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "spider-noir-2026-s1-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-nfq0nqo3zew4.html",
-                "type": "embed"
-              },
-              {
-                "id": "spider-noir-2026-s1-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-db0scrbthiri.html",
                 "type": "embed"
               }
             ]
@@ -4897,20 +4435,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 6 من الموسم الأول من سبايدر نوار (Spider-Noir) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Spider-Noir — سبايدر نوار الموسم الأول الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "spider-noir-2026-s1-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-qrycdy5imsvy.html",
-                "type": "embed"
-              },
-              {
-                "id": "spider-noir-2026-s1-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-mvjyaxzakyu4.html",
                 "type": "embed"
               }
             ]
@@ -4920,20 +4451,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 7 من الموسم الأول من سبايدر نوار (Spider-Noir) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Spider-Noir — سبايدر نوار الموسم الأول الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "spider-noir-2026-s1-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-yskx4y2kmt3t.html",
-                "type": "embed"
-              },
-              {
-                "id": "spider-noir-2026-s1-e7-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-h6b8l0mfyz6t.html",
                 "type": "embed"
               }
             ]
@@ -4943,20 +4467,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 8 من الموسم الأول من سبايدر نوار (Spider-Noir) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Spider-Noir — سبايدر نوار الموسم الأول الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "spider-noir-2026-s1-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-g3uq9piqdkyj.html",
-                "type": "embed"
-              },
-              {
-                "id": "spider-noir-2026-s1-e8-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-rukahumno042.html",
                 "type": "embed"
               }
             ]
@@ -4970,12 +4487,16 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "the-punisher-2004",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "المعاقب (The Punisher 2004)",
+    "title": "The Punisher — المعاقب",
     "originalTitle": "The Punisher",
     "keywords": [
+      "The Punisher",
+      "المعاقب",
+      "The Punisher — المعاقب",
+      "The Punisher مترجم",
+      "watch The Punisher",
       "بانشر",
       "بانيشر",
-      "المعاقب",
       "Punisher",
       "مارفيل",
       "مارفل",
@@ -5010,16 +4531,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "the-punisher-2004-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://liiivideo.com/embed-nrkcgg00vabw.html",
-        "type": "embed"
-      },
-      {
-        "id": "the-punisher-2004-srv-2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "720p HD",
-        "url": "https://mp5.okhd.site/embed-r57cnkqfpslq.html",
         "type": "embed"
       }
     ],
@@ -5029,9 +4543,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "punisher-war-zone-2008",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "المعاقب: منطقة الحرب (Punisher: War Zone)",
+    "title": "Punisher: War Zone — المعاقب: منطقة الحرب",
     "originalTitle": "Punisher: War Zone",
     "keywords": [
+      "Punisher: War Zone",
+      "المعاقب: منطقة الحرب",
+      "Punisher: War Zone — المعاقب: منطقة الحرب",
+      "Punisher: War Zone مترجم",
+      "watch Punisher: War Zone",
       "بانشر",
       "بانيشر",
       "المعاقب",
@@ -5071,23 +4590,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "punisher-war-zone-2008-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-yg33lch6761b.html",
-        "type": "embed"
-      },
-      {
-        "id": "punisher-war-zone-2008-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-pce6qdjshxyq.html",
-        "type": "embed"
-      },
-      {
-        "id": "punisher-war-zone-2008-s3",
-        "name": "سيرفر 3 (Film77)",
-        "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-w9s9mekn5a1o.html",
         "type": "embed"
       }
     ],
@@ -5097,9 +4602,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "avengers-infinity-war-2018",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "المنتقمون: الحرب اللانهائية (Infinity War)",
+    "title": "Avengers: Infinity War — المنتقمون: الحرب اللانهائية",
     "originalTitle": "Avengers: Infinity War",
     "keywords": [
+      "Avengers: Infinity War",
+      "المنتقمون: الحرب اللانهائية",
+      "Avengers: Infinity War — المنتقمون: الحرب اللانهائية",
+      "Avengers: Infinity War مترجم",
+      "watch Avengers: Infinity War",
       "افنجرز 3",
       "انفينيتي وور",
       "ثانوس",
@@ -5140,23 +4650,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "avengers-infinity-war-2018-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-8du1ev1c96xp.html",
-        "type": "embed"
-      },
-      {
-        "id": "avengers-infinity-war-2018-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-jxgudnovtfs1.html",
-        "type": "embed"
-      },
-      {
-        "id": "avengers-infinity-war-2018-s3",
-        "name": "سيرفر 3 (VK Video)",
-        "quality": "720p HD",
-        "url": "https://vk.com/video_ext.php?oid=888426734&id=456241225",
         "type": "embed"
       }
     ],
@@ -5166,9 +4662,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "deadpool-and-wolverine",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "ديدبول وولفيرين (Deadpool & Wolverine)",
+    "title": "Deadpool & Wolverine — ديدبول وولفيرين",
     "originalTitle": "Deadpool & Wolverine",
     "keywords": [
+      "Deadpool & Wolverine",
+      "ديدبول وولفيرين",
+      "Deadpool & Wolverine — ديدبول وولفيرين",
+      "Deadpool & Wolverine مترجم",
+      "watch Deadpool & Wolverine",
       "ديدبول",
       "وولفيرين",
       "Deadpool",
@@ -5179,7 +4680,7 @@ export const INITIAL_CATALOG: MediaItem[] = [
       "Marvel"
     ],
     "year": 2024,
-    "rating": 8.0,
+    "rating": 8,
     "quality": "4K UHD",
     "duration": "2س 08د",
     "country": "الولايات المتحدة",
@@ -5208,32 +4709,28 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "deadpool-and-wolverine-srv1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "4K UHD",
         "url": "https://vipserver.liiivideo.com/embed-jf6wxuv7ciaf.html",
         "type": "embed"
-      },
-      {
-        "id": "deadpool-and-wolverine-srv2",
-        "name": "سيرفر 2 (Vidmoly)",
-        "quality": "4K UHD",
-        "url": "https://vidmoly.net/embed-mrq52b7varqz.html",
-        "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "silo",
     "type": "series",
     "categoryId": "foreign_scifi",
-    "title": "الصومعة (Silo)",
+    "title": "Silo — الصومعة",
     "originalTitle": "Silo",
     "keywords": [
-      "سايلو",
+      "Silo",
       "الصومعة",
-      "ريبيكا فيرغسون",
-      "Silo"
+      "Silo — الصومعة",
+      "Silo مترجم",
+      "watch Silo",
+      "سايلو",
+      "ريبيكا فيرغسون"
     ],
     "year": 2025,
     "rating": 8.2,
@@ -5272,20 +4769,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 1 من الموسم الأول من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Silo — الصومعة الموسم الأول الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "silo-s1-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-lqnpzjegldqw.html",
-                "type": "embed"
-              },
-              {
-                "id": "silo-s1-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-lja9miznn4oe.html",
                 "type": "embed"
               }
             ]
@@ -5295,20 +4785,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 2 من الموسم الأول من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Silo — الصومعة الموسم الأول الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "silo-s1-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-oylu55pp0cfm.html",
-                "type": "embed"
-              },
-              {
-                "id": "silo-s1-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-75azv2839m9k.html",
                 "type": "embed"
               }
             ]
@@ -5318,20 +4801,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 3 من الموسم الأول من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Silo — الصومعة الموسم الأول الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "silo-s1-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-kiyy3wa7492i.html",
-                "type": "embed"
-              },
-              {
-                "id": "silo-s1-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-8jpszc5s9wik.html",
                 "type": "embed"
               }
             ]
@@ -5341,20 +4817,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 4 من الموسم الأول من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Silo — الصومعة الموسم الأول الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "silo-s1-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-pgrtzi4llpbe.html",
-                "type": "embed"
-              },
-              {
-                "id": "silo-s1-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-3zbizkb1j346.html",
                 "type": "embed"
               }
             ]
@@ -5364,20 +4833,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 5 من الموسم الأول من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Silo — الصومعة الموسم الأول الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "silo-s1-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-b0s1kk89i7ze.html",
-                "type": "embed"
-              },
-              {
-                "id": "silo-s1-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-gyddp4x0q0o2.html",
                 "type": "embed"
               }
             ]
@@ -5387,20 +4849,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 6 من الموسم الأول من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Silo — الصومعة الموسم الأول الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "silo-s1-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-epl98rmlhezx.html",
-                "type": "embed"
-              },
-              {
-                "id": "silo-s1-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-spe04d3g4xpy.html",
                 "type": "embed"
               }
             ]
@@ -5410,20 +4865,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 7 من الموسم الأول من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Silo — الصومعة الموسم الأول الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "silo-s1-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-w1ffjk4ddmaz.html",
-                "type": "embed"
-              },
-              {
-                "id": "silo-s1-e7-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-f0z3m14fjh1x.html",
                 "type": "embed"
               }
             ]
@@ -5433,20 +4881,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 8 من الموسم الأول من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Silo — الصومعة الموسم الأول الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "silo-s1-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-xzy3pf4o2z9s.html",
-                "type": "embed"
-              },
-              {
-                "id": "silo-s1-e8-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-ebpesaacjsi2.html",
                 "type": "embed"
               }
             ]
@@ -5456,20 +4897,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 9,
             "title": "الحلقة 9",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 9 من الموسم الأول من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Silo — الصومعة الموسم الأول الحلقة 9 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "silo-s1-e9-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-9urvv8pt5pfq.html",
-                "type": "embed"
-              },
-              {
-                "id": "silo-s1-e9-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-11j3un0h9j4s.html",
                 "type": "embed"
               }
             ]
@@ -5479,20 +4913,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 10,
             "title": "الحلقة 10",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 10 من الموسم الأول من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Silo — الصومعة الموسم الأول الحلقة 10 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "silo-s1-e10-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-bbnv2q3or0il.html",
-                "type": "embed"
-              },
-              {
-                "id": "silo-s1-e10-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-e8djc3ngepif.html",
                 "type": "embed"
               }
             ]
@@ -5509,20 +4936,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 1 من الموسم الثاني من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Silo — الصومعة الموسم الثاني الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "silo-s2-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-3i853mtqi1u4.html",
-                "type": "embed"
-              },
-              {
-                "id": "silo-s2-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-5fpnj74vbtlh.html",
                 "type": "embed"
               }
             ]
@@ -5532,20 +4952,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 2 من الموسم الثاني من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Silo — الصومعة الموسم الثاني الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "silo-s2-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-ofo4ny421hmt.html",
-                "type": "embed"
-              },
-              {
-                "id": "silo-s2-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-5j540c7prf0j.html",
                 "type": "embed"
               }
             ]
@@ -5555,20 +4968,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 3 من الموسم الثاني من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Silo — الصومعة الموسم الثاني الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "silo-s2-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-ybhc8rotgyx8.html",
-                "type": "embed"
-              },
-              {
-                "id": "silo-s2-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-146ldhba95wm.html",
                 "type": "embed"
               }
             ]
@@ -5578,20 +4984,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 4 من الموسم الثاني من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Silo — الصومعة الموسم الثاني الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "silo-s2-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-4wbya5mnb5eq.html",
-                "type": "embed"
-              },
-              {
-                "id": "silo-s2-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-prrb48iu0ice.html",
                 "type": "embed"
               }
             ]
@@ -5601,20 +5000,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 5 من الموسم الثاني من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Silo — الصومعة الموسم الثاني الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "silo-s2-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-f1qldgucr80r.html",
-                "type": "embed"
-              },
-              {
-                "id": "silo-s2-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-lml1bwd2n3cg.html",
                 "type": "embed"
               }
             ]
@@ -5624,20 +5016,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 6 من الموسم الثاني من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Silo — الصومعة الموسم الثاني الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "silo-s2-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-zucv3556pffi.html",
-                "type": "embed"
-              },
-              {
-                "id": "silo-s2-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-27x3ber4cmbb.html",
                 "type": "embed"
               }
             ]
@@ -5647,20 +5032,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 7 من الموسم الثاني من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Silo — الصومعة الموسم الثاني الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "silo-s2-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-r1hbnjvocg13.html",
-                "type": "embed"
-              },
-              {
-                "id": "silo-s2-e7-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-mdbs5pnqkozj.html",
                 "type": "embed"
               }
             ]
@@ -5670,66 +5048,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 8 من الموسم الثاني من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Silo — الصومعة الموسم الثاني الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "silo-s2-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-0ifqnsjr34ni.html",
-                "type": "embed"
-              },
-              {
-                "id": "silo-s2-e8-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-qhw80ynhhhg4.html",
-                "type": "embed"
-              }
-            ]
-          },
-          {
-            "id": "silo-s2-ep-9",
-            "episodeNumber": 9,
-            "title": "الحلقة 9",
-            "duration": "46د",
-            "description": "مشاهدة الحلقة 9 من الموسم الثاني من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
-            "servers": [
-              {
-                "id": "silo-s2-e9-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "1080p FHD",
-                "url": "https://vipserver.liiivideo.com/embed-dqirpxlfp33m.html",
-                "type": "embed"
-              },
-              {
-                "id": "silo-s2-e9-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-o2uqu0uhu6n7.html",
-                "type": "embed"
-              }
-            ]
-          },
-          {
-            "id": "silo-s2-ep-10",
-            "episodeNumber": 10,
-            "title": "الحلقة 10",
-            "duration": "46د",
-            "description": "مشاهدة الحلقة 10 من الموسم الثاني من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
-            "servers": [
-              {
-                "id": "silo-s2-e10-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "1080p FHD",
-                "url": "https://vipserver.liiivideo.com/embed-3qrlknd6h760.html",
-                "type": "embed"
-              },
-              {
-                "id": "silo-s2-e10-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-uy9bl31d94qn.html",
                 "type": "embed"
               }
             ]
@@ -5746,18 +5071,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 1 من الموسم الثالث من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Silo — الصومعة الموسم الثالث الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "silo-s3-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-f8uimynbvi3v.html",
                 "type": "embed"
               },
               {
                 "id": "silo-s3-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-43mno59ydgn4.html",
                 "type": "embed"
@@ -5769,18 +5094,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 2 من الموسم الثالث من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Silo — الصومعة الموسم الثالث الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "silo-s3-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-dcr6io6eqttm.html",
                 "type": "embed"
               },
               {
                 "id": "silo-s3-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-diw014zu1h6z.html",
                 "type": "embed"
@@ -5792,18 +5117,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 3 من الموسم الثالث من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Silo — الصومعة الموسم الثالث الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "silo-s3-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-4bo0lsylyf6t.html",
                 "type": "embed"
               },
               {
                 "id": "silo-s3-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-ypcwuigf5yys.html",
                 "type": "embed"
@@ -5815,18 +5140,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 4 من الموسم الثالث من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Silo — الصومعة الموسم الثالث الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "silo-s3-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-t2d0obvszxub.html",
                 "type": "embed"
               },
               {
                 "id": "silo-s3-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-8k22z4itgmz6.html",
                 "type": "embed"
@@ -5838,18 +5163,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 5 من الموسم الثالث من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Silo — الصومعة الموسم الثالث الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "silo-s3-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-jnap3bam98k8.html",
                 "type": "embed"
               },
               {
                 "id": "silo-s3-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-3v4xahg000tv.html",
                 "type": "embed"
@@ -5861,18 +5186,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 6 من الموسم الثالث من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Silo — الصومعة الموسم الثالث الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "silo-s3-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-lk0faudr722v.html",
                 "type": "embed"
               },
               {
                 "id": "silo-s3-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-i4chddnul1v8.html",
                 "type": "embed"
@@ -5884,18 +5209,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 7 من الموسم الثالث من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Silo — الصومعة الموسم الثالث الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "silo-s3-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-6efykemkhcpl.html",
                 "type": "embed"
               },
               {
                 "id": "silo-s3-e7-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-n8mp8j96eqjy.html",
                 "type": "embed"
@@ -5907,18 +5232,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 8 من الموسم الثالث من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Silo — الصومعة الموسم الثالث الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "silo-s3-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-0sbflv7pna0g.html",
                 "type": "embed"
               },
               {
                 "id": "silo-s3-e8-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-7zbat74yiyqz.html",
                 "type": "embed"
@@ -5930,18 +5255,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 9,
             "title": "الحلقة 9",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 9 من الموسم الثالث من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Silo — الصومعة الموسم الثالث الحلقة 9 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "silo-s3-e9-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-wope49ich0ab.html",
                 "type": "embed"
               },
               {
                 "id": "silo-s3-e9-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-9d2dunvdz6yr.html",
                 "type": "embed"
@@ -5953,18 +5278,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 10,
             "title": "الحلقة 10",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 10 من الموسم الثالث من الصومعة (Silo) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Silo — الصومعة الموسم الثالث الحلقة 10 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "silo-s3-e10-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-kenqkyuvshqs.html",
                 "type": "embed"
               },
               {
                 "id": "silo-s3-e10-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-o9yb8qer2yuj.html",
                 "type": "embed"
@@ -5974,16 +5299,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
         ]
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "the-day-of-the-jackal",
     "type": "series",
     "categoryId": "foreign_action",
-    "title": "يوم ابن آوى (The Day of the Jackal)",
+    "title": "The Day of the Jackal — يوم ابن آوى",
     "originalTitle": "The Day of the Jackal",
     "keywords": [
+      "The Day of the Jackal",
       "يوم ابن آوى",
+      "The Day of the Jackal — يوم ابن آوى",
+      "The Day of the Jackal مترجم",
+      "watch The Day of the Jackal",
       "ذا جاكال",
       "إيدي ريدماين",
       "Day of the Jackal"
@@ -6026,20 +5355,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 1 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة The Day of the Jackal — يوم ابن آوى الموسم الأول الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "the-day-of-the-jackal-s1-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-5v8c1m7kum6i.html",
-                "type": "embed"
-              },
-              {
-                "id": "the-day-of-the-jackal-s1-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-wwx0hia48yjm.html",
                 "type": "embed"
               }
             ]
@@ -6049,20 +5371,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 2 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة The Day of the Jackal — يوم ابن آوى الموسم الأول الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "the-day-of-the-jackal-s1-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-7218ufysx31j.html",
-                "type": "embed"
-              },
-              {
-                "id": "the-day-of-the-jackal-s1-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-rdwycbp8xg4a.html",
                 "type": "embed"
               }
             ]
@@ -6072,20 +5387,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 3 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة The Day of the Jackal — يوم ابن آوى الموسم الأول الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "the-day-of-the-jackal-s1-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-iudi77yvy5bn.html",
-                "type": "embed"
-              },
-              {
-                "id": "the-day-of-the-jackal-s1-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-z2j7la9p1kwn.html",
                 "type": "embed"
               }
             ]
@@ -6095,20 +5403,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 4 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة The Day of the Jackal — يوم ابن آوى الموسم الأول الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "the-day-of-the-jackal-s1-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-07uiqu6331v9.html",
-                "type": "embed"
-              },
-              {
-                "id": "the-day-of-the-jackal-s1-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-wqx5dj23mp6v.html",
                 "type": "embed"
               }
             ]
@@ -6118,20 +5419,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 5 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة The Day of the Jackal — يوم ابن آوى الموسم الأول الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "the-day-of-the-jackal-s1-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-ok7umnei96qv.html",
-                "type": "embed"
-              },
-              {
-                "id": "the-day-of-the-jackal-s1-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-wlazadh72ezm.html",
                 "type": "embed"
               }
             ]
@@ -6141,43 +5435,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 6 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة The Day of the Jackal — يوم ابن آوى الموسم الأول الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "the-day-of-the-jackal-s1-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-myfjbsejh6mr.html",
-                "type": "embed"
-              },
-              {
-                "id": "the-day-of-the-jackal-s1-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-lwclnth3an5c.html",
-                "type": "embed"
-              }
-            ]
-          },
-          {
-            "id": "the-day-of-the-jackal-s1-ep-7",
-            "episodeNumber": 7,
-            "title": "الحلقة 7",
-            "duration": "46د",
-            "description": "مشاهدة الحلقة 7 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
-            "servers": [
-              {
-                "id": "the-day-of-the-jackal-s1-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "1080p FHD",
-                "url": "https://vipserver.liiivideo.com/embed-dcato9x72p6w.html",
-                "type": "embed"
-              },
-              {
-                "id": "the-day-of-the-jackal-s1-e7-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-3x89o5dtfprm.html",
                 "type": "embed"
               }
             ]
@@ -6187,20 +5451,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 8 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة The Day of the Jackal — يوم ابن آوى الموسم الأول الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "the-day-of-the-jackal-s1-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-3fxpp5q1z43b.html",
-                "type": "embed"
-              },
-              {
-                "id": "the-day-of-the-jackal-s1-e8-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-b2b9kut0kev5.html",
                 "type": "embed"
               }
             ]
@@ -6210,20 +5467,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 9,
             "title": "الحلقة 9",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 9 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة The Day of the Jackal — يوم ابن آوى الموسم الأول الحلقة 9 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "the-day-of-the-jackal-s1-e9-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-q9vdcot29ygt.html",
-                "type": "embed"
-              },
-              {
-                "id": "the-day-of-the-jackal-s1-e9-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-kebagm03heqv.html",
                 "type": "embed"
               }
             ]
@@ -6233,20 +5483,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 10,
             "title": "الحلقة 10",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 10 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة The Day of the Jackal — يوم ابن آوى الموسم الأول الحلقة 10 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "the-day-of-the-jackal-s1-e10-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-cdiugax63npx.html",
-                "type": "embed"
-              },
-              {
-                "id": "the-day-of-the-jackal-s1-e10-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-t30594kle96c.html",
                 "type": "embed"
               }
             ]
@@ -6254,19 +5497,22 @@ export const INITIAL_CATALOG: MediaItem[] = [
         ]
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "smile-2-2024",
     "type": "movie",
     "categoryId": "foreign_horror",
-    "title": "ابتسم 2 (Smile 2)",
+    "title": "Smile 2 — ابتسم 2",
     "originalTitle": "Smile 2",
     "keywords": [
-      "سمايل 2",
+      "Smile 2",
       "ابتسم 2",
-      "رعب",
-      "Smile 2"
+      "Smile 2 — ابتسم 2",
+      "Smile 2 مترجم",
+      "watch Smile 2",
+      "سمايل 2",
+      "رعب"
     ],
     "year": 2024,
     "rating": 6.9,
@@ -6298,16 +5544,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "smile-2-2024-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-w9ue3mfyvo08.html",
-        "type": "embed"
-      },
-      {
-        "id": "smile-2-2024-srv-2",
-        "name": "سيرفر 2 (Vidmoly)",
-        "quality": "720p HD",
-        "url": "https://vidmoly.net/embed-ki58wxytu3b6.html",
         "type": "embed"
       }
     ],
@@ -6317,13 +5556,16 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "nosferatu-2024",
     "type": "movie",
     "categoryId": "foreign_horror",
-    "title": "نوسفيراتو (Nosferatu)",
+    "title": "Nosferatu — نوسفيراتو",
     "originalTitle": "Nosferatu",
     "keywords": [
+      "Nosferatu",
       "نوسفيراتو",
+      "Nosferatu — نوسفيراتو",
+      "Nosferatu مترجم",
+      "watch Nosferatu",
       "مصاص دماء",
-      "رعب",
-      "Nosferatu"
+      "رعب"
     ],
     "year": 2024,
     "rating": 7.4,
@@ -6356,16 +5598,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "nosferatu-2024-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-i5160zimc7tr.html",
-        "type": "embed"
-      },
-      {
-        "id": "nosferatu-2024-srv-2",
-        "name": "سيرفر 2 (Vidmoly)",
-        "quality": "720p HD",
-        "url": "https://vidmoly.net/embed-cjwtkjsl5kj5.html",
         "type": "embed"
       }
     ],
@@ -6375,9 +5610,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "monsters-inc-dubbed-2001",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "شركة المرعبين المحدودة (مدبلج)",
+    "title": "Monsters, Inc. — شركة المرعبين المحدودة (مدبلج)",
     "originalTitle": "Monsters, Inc.",
     "keywords": [
+      "Monsters, Inc.",
+      "شركة المرعبين المحدودة (مدبلج)",
+      "Monsters, Inc. — شركة المرعبين المحدودة (مدبلج)",
+      "Monsters, Inc. مترجم",
+      "watch Monsters, Inc.",
       "شركة المرعبين المحدودة",
       "مدبلج",
       "كرتون مدبلج",
@@ -6386,7 +5626,15 @@ export const INITIAL_CATALOG: MediaItem[] = [
       "كرتون",
       "أنيميشن",
       "انميشن",
-      "Cartoon"
+      "Cartoon",
+      "Monsters, Inc. animation",
+      "Monsters, Inc. cartoon",
+      "Monsters, Inc. انميشن",
+      "Monsters, Inc. كرتون",
+      "Monsters, Inc. مدبلج",
+      "انميشن شركة المرعبين المحدودة (مدبلج)",
+      "كرتون شركة المرعبين المحدودة (مدبلج)",
+      "أفلام أنيميشن"
     ],
     "year": 2001,
     "rating": 8.1,
@@ -6418,16 +5666,16 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "monsters-inc-dubbed-2001-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-o8xhornra0og.html",
         "type": "embed"
       },
       {
         "id": "monsters-inc-dubbed-2001-srv-2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
-        "url": "https://www.vidspeeds.com:2053/embed-xd7qqwfdux4e.html",
+        "url": "https://vidspeed.space/embed-xd7qqwfdux4e.html",
         "type": "embed"
       }
     ],
@@ -6437,18 +5685,31 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "finding-nemo-dubbed-2003",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "البحث عن نيمو (مدبلج)",
+    "title": "Finding Nemo — البحث عن نيمو (مدبلج)",
     "originalTitle": "Finding Nemo",
     "keywords": [
+      "Finding Nemo",
+      "البحث عن نيمو (مدبلج)",
+      "Finding Nemo — البحث عن نيمو (مدبلج)",
+      "Finding Nemo مترجم",
+      "watch Finding Nemo",
       "البحث عن نيمو",
       "نيمو",
       "مدبلج",
       "كرتون مدبلج",
-      "Finding Nemo",
       "كرتون",
       "أنيميشن",
       "انميشن",
-      "Cartoon"
+      "Cartoon",
+      "Finding Nemo animation",
+      "Finding Nemo cartoon",
+      "Finding Nemo انميشن",
+      "Finding Nemo كرتون",
+      "Finding Nemo مدبلج",
+      "انميشن البحث عن نيمو (مدبلج)",
+      "كرتون البحث عن نيمو (مدبلج)",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2003,
     "rating": 8.2,
@@ -6479,15 +5740,8 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "views": 215500,
     "servers": [
       {
-        "id": "finding-nemo-dubbed-2003-srv-1",
-        "name": "سيرفر 1 (OK.ru)",
-        "quality": "1080p FHD",
-        "url": "https://ok.ru/videoembed/16375398664821",
-        "type": "embed"
-      },
-      {
         "id": "finding-nemo-dubbed-2003-srv-2",
-        "name": "سيرفر 2 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "720p HD",
         "url": "https://vipserver.liiivideo.com/embed-oani8gdplt47.html",
         "type": "embed"
@@ -6499,19 +5753,31 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "cars-1-dubbed-2006",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "سيارات 1 (Cars - مدبلج)",
+    "title": "Cars — سيارات 1 (مدبلج)",
     "originalTitle": "Cars",
     "keywords": [
+      "Cars",
+      "سيارات 1 (مدبلج)",
+      "Cars — سيارات 1 (مدبلج)",
+      "Cars مترجم",
+      "watch Cars",
       "سيارات",
       "برق بنزين",
       "كارز",
       "مدبلج",
       "كرتون مدبلج",
-      "Cars",
       "كرتون",
       "أنيميشن",
       "انميشن",
-      "Cartoon"
+      "Cartoon",
+      "Cars animation",
+      "Cars cartoon",
+      "Cars انميشن",
+      "Cars كرتون",
+      "Cars مدبلج",
+      "انميشن سيارات 1 (مدبلج)",
+      "كرتون سيارات 1 (مدبلج)",
+      "أفلام أنيميشن"
     ],
     "year": 2006,
     "rating": 7.3,
@@ -6543,84 +5809,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "cars-1-dubbed-2006-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-rg2y4iu7nxjj.html",
-        "type": "embed"
-      },
-      {
-        "id": "cars-1-dubbed-2006-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-oit19qammgc2.html",
-        "type": "embed"
-      },
-      {
-        "id": "cars-1-dubbed-2006-s3",
-        "name": "سيرفر 3 (Film77)",
-        "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-0x6f245cmtck.html",
-        "type": "embed"
-      }
-    ],
-    "updatedAt": "2026-12-04"
-  },
-  {
-    "id": "shrek-1-dubbed-2001",
-    "type": "movie",
-    "categoryId": "foreign_cartoons",
-    "title": "شريك 1 (Shrek - مدبلج)",
-    "originalTitle": "Shrek",
-    "keywords": [
-      "شريك",
-      "مدبلج",
-      "كرتون مدبلج",
-      "Shrek",
-      "كرتون",
-      "أنيميشن",
-      "انميشن",
-      "Cartoon"
-    ],
-    "year": 2001,
-    "rating": 7.9,
-    "quality": "1080p FHD",
-    "duration": "1س 30د",
-    "country": "الولايات المتحدة",
-    "genres": [
-      "كرتون",
-      "أنيميشن",
-      "مدبلج",
-      "كوميديا"
-    ],
-    "synopsis": "ينطلق شريك برفقة الحمار لإنقاذ الأميرة فيونا واستعادة مستنقعه.",
-    "cast": [
-      "مايك مايرز",
-      "إيدي ميرفي"
-    ],
-    "posterUrl": "https://images.metahub.space/poster/medium/tt0126029/img",
-    "backdropUrl": "https://images.metahub.space/background/medium/tt0126029/img",
-    "posterTheme": {
-      "bgFrom": "#0c1a2e",
-      "bgTo": "#09090d",
-      "accent": "#38bdf8",
-      "motif": "cyber"
-    },
-    "isFeatured": false,
-    "isExclusive": false,
-    "views": 203000,
-    "servers": [
-      {
-        "id": "shrek-1-dubbed-2001-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
-        "quality": "1080p FHD",
-        "url": "https://liiivideo.com/embed-IDofTheMovie.html",
-        "type": "embed"
-      },
-      {
-        "id": "shrek-1-dubbed-2001-srv-2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "720p HD",
-        "url": "https://mp5.okhd.site/embed-w6341y9ynle7.html",
         "type": "embed"
       }
     ],
@@ -6630,13 +5821,25 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "toy-story-5-2026",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "حكاية لعبة 5 (Toy Story 5)",
+    "title": "Toy Story 5 — حكاية لعبة 5",
     "originalTitle": "Toy Story 5",
     "keywords": [
+      "Toy Story 5",
       "حكاية لعبة 5",
+      "Toy Story 5 — حكاية لعبة 5",
+      "Toy Story 5 مترجم",
+      "watch Toy Story 5",
       "توي ستوري 5",
       "كرتون",
-      "Toy Story 5"
+      "Toy Story 5 animation",
+      "Toy Story 5 cartoon",
+      "Toy Story 5 انميشن",
+      "Toy Story 5 كرتون",
+      "Toy Story 5 مدبلج",
+      "انميشن حكاية لعبة 5",
+      "كرتون حكاية لعبة 5",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2026,
     "rating": 7.9,
@@ -6669,33 +5872,45 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "toy-story-5-2026-srv-1",
-        "name": "سيرفر 1 (OK.ru)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://ok.ru/videoembed/15898137070197",
         "type": "embed"
       },
       {
         "id": "toy-story-5-2026-srv-2",
-        "name": "سيرفر 2 (LiiiVideo)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://vipserver.liiivideo.com/embed-6rchn7r17wwi.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "the-wild-robot-2024",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "الروبوت البري (The Wild Robot)",
+    "title": "The Wild Robot — الروبوت البري",
     "originalTitle": "The Wild Robot",
     "keywords": [
+      "The Wild Robot",
       "الروبوت البري",
+      "The Wild Robot — الروبوت البري",
+      "The Wild Robot مترجم",
+      "watch The Wild Robot",
       "كرتون",
       "انميشن",
-      "The Wild Robot",
-      "كرتون مترجم"
+      "كرتون مترجم",
+      "The Wild Robot animation",
+      "The Wild Robot cartoon",
+      "The Wild Robot انميشن",
+      "The Wild Robot كرتون",
+      "The Wild Robot مدبلج",
+      "انميشن الروبوت البري",
+      "كرتون الروبوت البري",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2024,
     "rating": 8.4,
@@ -6728,36 +5943,41 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "the-wild-robot-2024-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-m02bzbue73ck.html",
         "type": "embed"
-      },
-      {
-        "id": "the-wild-robot-2024-srv-2",
-        "name": "سيرفر 2 (Vidmoly)",
-        "quality": "720p HD",
-        "url": "https://vidmoly.net/embed-3g8vqyj535et.html",
-        "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "arcane",
     "type": "series",
     "categoryId": "foreign_cartoons",
-    "title": "أركين (Arcane)",
+    "title": "Arcane — أركين",
     "originalTitle": "Arcane",
     "keywords": [
+      "Arcane",
       "أركين",
+      "Arcane — أركين",
+      "Arcane مترجم",
+      "watch Arcane",
       "كرتون",
       "انميشن",
-      "Arcane",
-      "League of Legends"
+      "League of Legends",
+      "Arcane animation",
+      "Arcane cartoon",
+      "Arcane انميشن",
+      "Arcane كرتون",
+      "Arcane مدبلج",
+      "انميشن أركين",
+      "كرتون أركين",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2024,
-    "rating": 9.0,
+    "rating": 9,
     "quality": "1080p FHD",
     "country": "الولايات المتحدة",
     "genres": [
@@ -6794,20 +6014,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 1 من الموسم الثاني من أركين (Arcane) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Arcane — أركين الموسم الثاني الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "arcane-s2-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-zs2ff4g1swq9.html",
-                "type": "embed"
-              },
-              {
-                "id": "arcane-s2-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-svasf5x49uzn.html",
                 "type": "embed"
               }
             ]
@@ -6817,20 +6030,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 2 من الموسم الثاني من أركين (Arcane) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Arcane — أركين الموسم الثاني الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "arcane-s2-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-cn1emuzyxwdn.html",
-                "type": "embed"
-              },
-              {
-                "id": "arcane-s2-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-351m70od4nfe.html",
                 "type": "embed"
               }
             ]
@@ -6840,20 +6046,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 3 من الموسم الثاني من أركين (Arcane) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Arcane — أركين الموسم الثاني الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "arcane-s2-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-32zvh4rn4my4.html",
-                "type": "embed"
-              },
-              {
-                "id": "arcane-s2-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-ml6viessx0b3.html",
                 "type": "embed"
               }
             ]
@@ -6863,18 +6062,11 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 4 من الموسم الثاني من أركين (Arcane) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Arcane — أركين الموسم الثاني الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
-                "id": "arcane-s2-e4-srv-1",
-                "name": "سيرفر 1 (OK.ru)",
-                "quality": "1080p FHD",
-                "url": "https://ok.ru/videoembed/8818643045041",
-                "type": "embed"
-              },
-              {
                 "id": "arcane-s2-e4-srv-2",
-                "name": "سيرفر 2 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "720p HD",
                 "url": "https://vipserver.liiivideo.com/embed-hkohh60kl7nm.html",
                 "type": "embed"
@@ -6886,18 +6078,11 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 5 من الموسم الثاني من أركين (Arcane) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Arcane — أركين الموسم الثاني الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
-                "id": "arcane-s2-e5-srv-1",
-                "name": "سيرفر 1 (OK.ru)",
-                "quality": "1080p FHD",
-                "url": "https://ok.ru/videoembed/8818642979505",
-                "type": "embed"
-              },
-              {
                 "id": "arcane-s2-e5-srv-2",
-                "name": "سيرفر 2 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "720p HD",
                 "url": "https://vipserver.liiivideo.com/embed-98uy1a7nk5er.html",
                 "type": "embed"
@@ -6909,18 +6094,11 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 6 من الموسم الثاني من أركين (Arcane) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Arcane — أركين الموسم الثاني الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
-                "id": "arcane-s2-e6-srv-1",
-                "name": "سيرفر 1 (OK.ru)",
-                "quality": "1080p FHD",
-                "url": "https://ok.ru/videoembed/8818643110577",
-                "type": "embed"
-              },
-              {
                 "id": "arcane-s2-e6-srv-2",
-                "name": "سيرفر 2 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "720p HD",
                 "url": "https://vipserver.liiivideo.com/embed-rzfb5tktradp.html",
                 "type": "embed"
@@ -6932,18 +6110,11 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 7 من الموسم الثاني من أركين (Arcane) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Arcane — أركين الموسم الثاني الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
-                "id": "arcane-s2-e7-srv-1",
-                "name": "سيرفر 1 (OK.ru)",
-                "quality": "1080p FHD",
-                "url": "https://ok.ru/videoembed/8981539261105",
-                "type": "embed"
-              },
-              {
                 "id": "arcane-s2-e7-srv-2",
-                "name": "سيرفر 2 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "720p HD",
                 "url": "https://vipserver.liiivideo.com/embed-o9e697jmj3k8.html",
                 "type": "embed"
@@ -6955,18 +6126,11 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 8 من الموسم الثاني من أركين (Arcane) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Arcane — أركين الموسم الثاني الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
-                "id": "arcane-s2-e8-srv-1",
-                "name": "سيرفر 1 (OK.ru)",
-                "quality": "1080p FHD",
-                "url": "https://ok.ru/videoembed/8981539326641",
-                "type": "embed"
-              },
-              {
                 "id": "arcane-s2-e8-srv-2",
-                "name": "سيرفر 2 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "720p HD",
                 "url": "https://vipserver.liiivideo.com/embed-xw0fj4sygvz5.html",
                 "type": "embed"
@@ -6978,18 +6142,11 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 9,
             "title": "الحلقة 9",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 9 من الموسم الثاني من أركين (Arcane) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Arcane — أركين الموسم الثاني الحلقة 9 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
-                "id": "arcane-s2-e9-srv-1",
-                "name": "سيرفر 1 (OK.ru)",
-                "quality": "1080p FHD",
-                "url": "https://ok.ru/videoembed/8981539392177",
-                "type": "embed"
-              },
-              {
                 "id": "arcane-s2-e9-srv-2",
-                "name": "سيرفر 2 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "720p HD",
                 "url": "https://vipserver.liiivideo.com/embed-rjzkh0i6hnj4.html",
                 "type": "embed"
@@ -6999,18 +6156,21 @@ export const INITIAL_CATALOG: MediaItem[] = [
         ]
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "a-working-man-2025",
     "type": "movie",
     "categoryId": "foreign_action",
-    "title": "رجل عامل (A Working Man)",
+    "title": "A Working Man — رجل عامل",
     "originalTitle": "A Working Man",
     "keywords": [
-      "رجل عامل",
-      "جيسون ستاثام",
       "A Working Man",
+      "رجل عامل",
+      "A Working Man — رجل عامل",
+      "A Working Man مترجم",
+      "watch A Working Man",
+      "جيسون ستاثام",
       "Jason Statham"
     ],
     "year": 2025,
@@ -7044,31 +6204,27 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "a-working-man-2025-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-8abdz5gdb1ch.html",
         "type": "embed"
-      },
-      {
-        "id": "a-working-man-2025-srv-2",
-        "name": "سيرفر 2 (FileMoon)",
-        "quality": "720p HD",
-        "url": "https://filemoon.sx/e/d08yoc3l88t4",
-        "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "the-amateur-2025",
     "type": "movie",
     "categoryId": "foreign_action",
-    "title": "الهاوي (The Amateur)",
+    "title": "The Amateur — الهاوي",
     "originalTitle": "The Amateur",
     "keywords": [
-      "الهاوي",
-      "رامي مالك",
       "The Amateur",
+      "الهاوي",
+      "The Amateur — الهاوي",
+      "The Amateur مترجم",
+      "watch The Amateur",
+      "رامي مالك",
       "Rami Malek"
     ],
     "year": 2025,
@@ -7102,36 +6258,27 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "views": 341200,
     "servers": [
       {
-        "id": "the-amateur-2025-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
-        "quality": "1080p FHD",
-        "url": "https://vipserver.liiivideo.com/embed-ckfiko7j7l09.html",
-        "type": "embed"
-      },
-      {
-        "id": "the-amateur-2025-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-2agndmpt9y0z.html",
-        "type": "embed"
-      },
-      {
-        "id": "the-amateur-2025-s3",
-        "name": "سيرفر 3 (Film77)",
+        "id": "the-amateur-2025-srv-2",
+        "name": "سيرفر 1",
         "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-kzarx6ucjvc2.html",
+        "url": "https://liiivideo.com/embed-rkfglpdl59jw.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "john-wick-4",
     "type": "movie",
     "categoryId": "foreign_action",
-    "title": "جون ويك: الفصل الرابع (John Wick: Chapter 4)",
+    "title": "John Wick: Chapter 4 — جون ويك: الفصل الرابع",
     "originalTitle": "John Wick: Chapter 4",
     "keywords": [
+      "John Wick: Chapter 4",
+      "جون ويك: الفصل الرابع",
+      "John Wick: Chapter 4 — جون ويك: الفصل الرابع",
+      "John Wick: Chapter 4 مترجم",
+      "watch John Wick: Chapter 4",
       "جون ويك 4",
       "جون ويك",
       "John Wick 4",
@@ -7168,35 +6315,33 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "john-wick-4-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-pneg0dg2e8tt.html",
         "type": "embed"
       },
       {
-        "id": "john-wick-4-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-akgedloou118.html",
-        "type": "embed"
-      },
-      {
-        "id": "john-wick-4-s3",
-        "name": "سيرفر 3 (Film77)",
+        "id": "john-wick-4-srv-2",
+        "name": "سيرفر 2",
         "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-f6tkkxp35ivb.html",
+        "url": "https://liiivideo.com/embed-digbtqlq99wg.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "john-wick-3",
     "type": "movie",
     "categoryId": "foreign_action",
-    "title": "جون ويك: الفصل الثالث - بارابيلوم (John Wick 3)",
+    "title": "John Wick: Chapter 3 - Parabellum — جون ويك: الفصل الثالث - بارابيلوم",
     "originalTitle": "John Wick: Chapter 3 - Parabellum",
     "keywords": [
+      "John Wick: Chapter 3 - Parabellum",
+      "جون ويك: الفصل الثالث - بارابيلوم",
+      "John Wick: Chapter 3 - Parabellum — جون ويك: الفصل الثالث - بارابيلوم",
+      "John Wick: Chapter 3 - Parabellum مترجم",
+      "watch John Wick: Chapter 3 - Parabellum",
       "جون ويك 3",
       "جون ويك",
       "بارابيلوم",
@@ -7233,29 +6378,27 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "views": 256000,
     "servers": [
       {
-        "id": "john-wick-3-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
-        "quality": "1080p FHD",
-        "url": "https://vipserver.liiivideo.com/embed-vj13th33e1al.html",
-        "type": "embed"
-      },
-      {
-        "id": "john-wick-3-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-257g1uw90u12.html",
+        "id": "john-wick-3-srv-2",
+        "name": "سيرفر 1",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-p5qc0u8hpc98.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "john-wick-2",
     "type": "movie",
     "categoryId": "foreign_action",
-    "title": "جون ويك: الفصل الثاني (John Wick: Chapter 2)",
+    "title": "John Wick: Chapter 2 — جون ويك: الفصل الثاني",
     "originalTitle": "John Wick: Chapter 2",
     "keywords": [
+      "John Wick: Chapter 2",
+      "جون ويك: الفصل الثاني",
+      "John Wick: Chapter 2 — جون ويك: الفصل الثاني",
+      "John Wick: Chapter 2 مترجم",
+      "watch John Wick: Chapter 2",
       "جون ويك 2",
       "جون ويك",
       "John Wick 2"
@@ -7291,38 +6434,34 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "john-wick-2-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-6r1jwqxn14wf.html",
         "type": "embed"
       },
       {
-        "id": "john-wick-2-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-7uxqg0hge0x7.html",
-        "type": "embed"
-      },
-      {
-        "id": "john-wick-2-s3",
-        "name": "سيرفر 3 (Film77)",
+        "id": "john-wick-2-srv-2",
+        "name": "سيرفر 2",
         "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-hr2hwkb2ooyq.html",
+        "url": "https://liiivideo.com/embed-8jjv5vxv60c3.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "john-wick-1",
     "type": "movie",
     "categoryId": "foreign_action",
-    "title": "جون ويك (John Wick)",
+    "title": "John Wick — جون ويك",
     "originalTitle": "John Wick",
     "keywords": [
-      "جون ويك 1",
+      "John Wick",
       "جون ويك",
-      "John Wick"
+      "John Wick — جون ويك",
+      "John Wick مترجم",
+      "watch John Wick",
+      "جون ويك 1"
     ],
     "year": 2014,
     "rating": 8.1,
@@ -7355,38 +6494,34 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "john-wick-1-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-dw8bh4u13zar.html",
         "type": "embed"
       },
       {
-        "id": "john-wick-1-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-akgedloou118.html",
-        "type": "embed"
-      },
-      {
-        "id": "john-wick-1-s3",
-        "name": "سيرفر 3 (Film77)",
+        "id": "john-wick-1-srv-2",
+        "name": "سيرفر 2",
         "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-f6tkkxp35ivb.html",
+        "url": "https://liiivideo.com/embed-f2bom14jqai9.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "the-accountant-2-2025",
     "type": "movie",
     "categoryId": "foreign_action",
-    "title": "المحاسب 2 (The Accountant 2)",
+    "title": "The Accountant 2 — المحاسب 2",
     "originalTitle": "The Accountant 2",
     "keywords": [
-      "المحاسب 2",
-      "بن أفليك",
       "The Accountant 2",
+      "المحاسب 2",
+      "The Accountant 2 — المحاسب 2",
+      "The Accountant 2 مترجم",
+      "watch The Accountant 2",
+      "بن أفليك",
       "Ben Affleck"
     ],
     "year": 2025,
@@ -7420,39 +6555,36 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "the-accountant-2-2025-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-e9w8gdahutd9.html",
         "type": "embed"
       },
       {
-        "id": "the-accountant-2-2025-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-9gl6gj5ik491.html",
-        "type": "embed"
-      },
-      {
-        "id": "the-accountant-2-2025-s3",
-        "name": "سيرفر 3 (Film77)",
+        "id": "the-accountant-2-2025-srv-2",
+        "name": "سيرفر 2",
         "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-no84z2pga34r.html",
+        "url": "https://liiivideo.com/embed-bwa0ihqegz1p.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "havoc-2025",
     "type": "movie",
     "categoryId": "foreign_action",
-    "title": "فوضى عارمة (Havoc)",
+    "title": "Havoc — فوضى عارمة",
     "originalTitle": "Havoc",
     "keywords": [
+      "Havoc",
+      "فوضى عارمة",
+      "Havoc — فوضى عارمة",
+      "Havoc مترجم",
+      "watch Havoc",
       "هافوك",
       "فوضى",
       "توم هاردي",
-      "Havoc",
       "Tom Hardy"
     ],
     "year": 2025,
@@ -7486,38 +6618,34 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "havoc-2025-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-0yskqatv2ulx.html",
         "type": "embed"
       },
       {
-        "id": "havoc-2025-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-pitfz5gjsrhp.html",
-        "type": "embed"
-      },
-      {
-        "id": "havoc-2025-s3",
-        "name": "سيرفر 3 (Film77)",
+        "id": "havoc-2025-srv-2",
+        "name": "سيرفر 2",
         "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-xpkblh2ubmd2.html",
+        "url": "https://liiivideo.com/embed-j9139v25y9x1.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "novocaine-2025",
     "type": "movie",
     "categoryId": "foreign_action",
-    "title": "نوفوكائين (Novocaine)",
+    "title": "Novocaine — نوفوكائين",
     "originalTitle": "Novocaine",
     "keywords": [
+      "Novocaine",
       "نوفوكائين",
-      "جاك كويد",
-      "Novocaine"
+      "Novocaine — نوفوكائين",
+      "Novocaine مترجم",
+      "watch Novocaine",
+      "جاك كويد"
     ],
     "year": 2025,
     "rating": 7.1,
@@ -7550,38 +6678,34 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "novocaine-2025-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-a2qgko0zdg21.html",
         "type": "embed"
       },
       {
-        "id": "novocaine-2025-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-pitfz5gjsrhp.html",
-        "type": "embed"
-      },
-      {
-        "id": "novocaine-2025-s3",
-        "name": "سيرفر 3 (Film77)",
+        "id": "novocaine-2025-srv-2",
+        "name": "سيرفر 2",
         "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-xpkblh2ubmd2.html",
+        "url": "https://liiivideo.com/embed-pfxdtbru5g1h.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "mickey-17-2025",
     "type": "movie",
     "categoryId": "foreign_scifi",
-    "title": "ميكي 17 (Mickey 17)",
+    "title": "Mickey 17 — ميكي 17",
     "originalTitle": "Mickey 17",
     "keywords": [
+      "Mickey 17",
       "ميكي 17",
-      "روبرت باتينسون",
-      "Mickey 17"
+      "Mickey 17 — ميكي 17",
+      "Mickey 17 مترجم",
+      "watch Mickey 17",
+      "روبرت باتينسون"
     ],
     "year": 2025,
     "rating": 7.4,
@@ -7614,31 +6738,34 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "mickey-17-2025-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-mnkc2r6sb2c8.html",
         "type": "embed"
       },
       {
-        "id": "mickey-17-2025-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-qvztc9mksd7g.html",
+        "id": "mickey-17-2025-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-pzvy2ljvi3lt.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "the-gorge-2025",
     "type": "movie",
     "categoryId": "foreign_scifi",
-    "title": "الوادي (The Gorge)",
+    "title": "The Gorge — الوادي",
     "originalTitle": "The Gorge",
     "keywords": [
+      "The Gorge",
       "الوادي",
-      "أنيا تايلور جوي",
-      "The Gorge"
+      "The Gorge — الوادي",
+      "The Gorge مترجم",
+      "watch The Gorge",
+      "أنيا تايلور جوي"
     ],
     "year": 2025,
     "rating": 7.3,
@@ -7669,36 +6796,27 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "views": 341200,
     "servers": [
       {
-        "id": "the-gorge-2025-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
-        "quality": "1080p FHD",
-        "url": "https://vipserver.liiivideo.com/embed-mvyiujrlwjen.html",
-        "type": "embed"
-      },
-      {
-        "id": "the-gorge-2025-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-8catmrmgkah3.html",
-        "type": "embed"
-      },
-      {
-        "id": "the-gorge-2025-s3",
-        "name": "سيرفر 3 (Film77)",
+        "id": "the-gorge-2025-srv-2",
+        "name": "سيرفر 1",
         "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-84uakskmjewo.html",
+        "url": "https://liiivideo.com/embed-n5hmz562dr1t.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "f1-the-movie-2025",
     "type": "movie",
     "categoryId": "foreign_movies",
-    "title": "فورمولا 1: الفيلم (F1: The Movie)",
+    "title": "F1: The Movie — فورمولا 1: الفيلم",
     "originalTitle": "F1: The Movie",
     "keywords": [
+      "F1: The Movie",
+      "فورمولا 1: الفيلم",
+      "F1: The Movie — فورمولا 1: الفيلم",
+      "F1: The Movie مترجم",
+      "watch F1: The Movie",
       "فورمولا 1",
       "براد بيت",
       "F1",
@@ -7735,31 +6853,34 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "f1-the-movie-2025-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-jq4qrbymoue3.html",
         "type": "embed"
       },
       {
         "id": "f1-the-movie-2025-srv-2",
-        "name": "سيرفر 2 (Vidmoly)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://vidmoly.net/embed-dsij0s2mnn5c.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "sinners-2025",
     "type": "movie",
     "categoryId": "foreign_horror",
-    "title": "الخطاة (Sinners)",
+    "title": "Sinners — الخطاة",
     "originalTitle": "Sinners",
     "keywords": [
-      "الخطاة",
-      "مايكل بي جوردان",
       "Sinners",
+      "الخطاة",
+      "Sinners — الخطاة",
+      "Sinners مترجم",
+      "watch Sinners",
+      "مايكل بي جوردان",
       "رعب",
       "افلام رعب",
       "Horror"
@@ -7796,35 +6917,31 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "sinners-2025-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-l23ep8l0swp2.html",
         "type": "embed"
-      },
-      {
-        "id": "sinners-2025-srv-2",
-        "name": "سيرفر 2 (Vidmoly)",
-        "quality": "720p HD",
-        "url": "https://vidmoly.net/embed-obgs73wse9f5.html",
-        "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "paradise-series",
     "type": "series",
     "categoryId": "foreign_drama",
-    "title": "الفردوس (Paradise)",
+    "title": "Paradise — الفردوس",
     "originalTitle": "Paradise",
     "keywords": [
-      "بارادايس",
+      "Paradise",
       "الفردوس",
-      "ستيرلنغ براون",
-      "Paradise"
+      "Paradise — الفردوس",
+      "Paradise مترجم",
+      "watch Paradise",
+      "بارادايس",
+      "ستيرلنغ براون"
     ],
     "year": 2025,
-    "rating": 8.0,
+    "rating": 8,
     "quality": "1080p FHD",
     "country": "الولايات المتحدة",
     "genres": [
@@ -7860,20 +6977,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 1 من الموسم الأول من الفردوس (Paradise) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Paradise — الفردوس الموسم الأول الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "paradise-series-s1-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-i3bve4eqs0a4.html",
-                "type": "embed"
-              },
-              {
-                "id": "paradise-series-s1-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-dxxdy51h82gw.html",
                 "type": "embed"
               }
             ]
@@ -7883,20 +6993,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 2 من الموسم الأول من الفردوس (Paradise) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Paradise — الفردوس الموسم الأول الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "paradise-series-s1-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-3i6l0toe6t5h.html",
-                "type": "embed"
-              },
-              {
-                "id": "paradise-series-s1-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-r5k9xz2rppze.html",
                 "type": "embed"
               }
             ]
@@ -7906,20 +7009,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 3 من الموسم الأول من الفردوس (Paradise) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Paradise — الفردوس الموسم الأول الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "paradise-series-s1-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-o8z5cdx0a0lh.html",
-                "type": "embed"
-              },
-              {
-                "id": "paradise-series-s1-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-o3470phj46d9.html",
                 "type": "embed"
               }
             ]
@@ -7929,20 +7025,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 4 من الموسم الأول من الفردوس (Paradise) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Paradise — الفردوس الموسم الأول الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "paradise-series-s1-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-p4315zrt04gy.html",
-                "type": "embed"
-              },
-              {
-                "id": "paradise-series-s1-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-ae66wfzdvqq6.html",
                 "type": "embed"
               }
             ]
@@ -7952,20 +7041,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 5 من الموسم الأول من الفردوس (Paradise) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Paradise — الفردوس الموسم الأول الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "paradise-series-s1-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-n38fuu1owrpt.html",
-                "type": "embed"
-              },
-              {
-                "id": "paradise-series-s1-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-gefgsk9zfru9.html",
                 "type": "embed"
               }
             ]
@@ -7975,20 +7057,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 6 من الموسم الأول من الفردوس (Paradise) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Paradise — الفردوس الموسم الأول الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "paradise-series-s1-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-x9389u4i9m5n.html",
-                "type": "embed"
-              },
-              {
-                "id": "paradise-series-s1-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-hzee7zupsqc4.html",
                 "type": "embed"
               }
             ]
@@ -7998,20 +7073,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 7 من الموسم الأول من الفردوس (Paradise) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Paradise — الفردوس الموسم الأول الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "paradise-series-s1-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-m7yyolsla614.html",
-                "type": "embed"
-              },
-              {
-                "id": "paradise-series-s1-e7-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-c0mco6oz97hr.html",
                 "type": "embed"
               }
             ]
@@ -8021,20 +7089,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 8 من الموسم الأول من الفردوس (Paradise) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Paradise — الفردوس الموسم الأول الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "paradise-series-s1-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-hhoki60lc245.html",
-                "type": "embed"
-              },
-              {
-                "id": "paradise-series-s1-e8-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-a6ixuj5mb017.html",
                 "type": "embed"
               }
             ]
@@ -8051,20 +7112,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 1 من الموسم الثاني من الفردوس (Paradise) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Paradise — الفردوس الموسم الثاني الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "paradise-series-s2-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-cok2pjhm7pel.html",
-                "type": "embed"
-              },
-              {
-                "id": "paradise-series-s2-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-xqybdg29zbnh.html",
                 "type": "embed"
               }
             ]
@@ -8074,20 +7128,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 2 من الموسم الثاني من الفردوس (Paradise) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Paradise — الفردوس الموسم الثاني الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "paradise-series-s2-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-jxkej01p74ly.html",
-                "type": "embed"
-              },
-              {
-                "id": "paradise-series-s2-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-2m25ni5l9pl6.html",
                 "type": "embed"
               }
             ]
@@ -8097,20 +7144,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 3 من الموسم الثاني من الفردوس (Paradise) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Paradise — الفردوس الموسم الثاني الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "paradise-series-s2-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-rpq30gcd37og.html",
-                "type": "embed"
-              },
-              {
-                "id": "paradise-series-s2-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-6isk7p6z9m8i.html",
                 "type": "embed"
               }
             ]
@@ -8120,20 +7160,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 4 من الموسم الثاني من الفردوس (Paradise) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Paradise — الفردوس الموسم الثاني الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "paradise-series-s2-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-25wx4eqk34jb.html",
-                "type": "embed"
-              },
-              {
-                "id": "paradise-series-s2-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-ijl9wqbmol2b.html",
                 "type": "embed"
               }
             ]
@@ -8143,18 +7176,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 5 من الموسم الثاني من الفردوس (Paradise) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Paradise — الفردوس الموسم الثاني الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "paradise-series-s2-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-j6f1yzmy46kz.html",
                 "type": "embed"
               },
               {
                 "id": "paradise-series-s2-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-5ltgnc0fwt89.html",
                 "type": "embed"
@@ -8166,18 +7199,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 6 من الموسم الثاني من الفردوس (Paradise) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Paradise — الفردوس الموسم الثاني الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "paradise-series-s2-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-oxk7rzkzkpqk.html",
                 "type": "embed"
               },
               {
                 "id": "paradise-series-s2-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-qnjad7yzyszc.html",
                 "type": "embed"
@@ -8189,18 +7222,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 7 من الموسم الثاني من الفردوس (Paradise) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Paradise — الفردوس الموسم الثاني الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "paradise-series-s2-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-zamw58e10niy.html",
                 "type": "embed"
               },
               {
                 "id": "paradise-series-s2-e7-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-rwg6gz8klt7l.html",
                 "type": "embed"
@@ -8212,18 +7245,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 8 من الموسم الثاني من الفردوس (Paradise) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Paradise — الفردوس الموسم الثاني الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "paradise-series-s2-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-mrtzyvzz7pbw.html",
                 "type": "embed"
               },
               {
                 "id": "paradise-series-s2-e8-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-klr266whj9u5.html",
                 "type": "embed"
@@ -8233,22 +7266,25 @@ export const INITIAL_CATALOG: MediaItem[] = [
         ]
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "tulsa-king",
     "type": "series",
     "categoryId": "foreign_action",
-    "title": "ملك تولسا (Tulsa King)",
+    "title": "Tulsa King — ملك تولسا",
     "originalTitle": "Tulsa King",
     "keywords": [
-      "تولسا كينج",
+      "Tulsa King",
       "ملك تولسا",
-      "سيلفستر ستالون",
-      "Tulsa King"
+      "Tulsa King — ملك تولسا",
+      "Tulsa King مترجم",
+      "watch Tulsa King",
+      "تولسا كينج",
+      "سيلفستر ستالون"
     ],
     "year": 2025,
-    "rating": 8.0,
+    "rating": 8,
     "quality": "1080p FHD",
     "country": "الولايات المتحدة",
     "genres": [
@@ -8284,20 +7320,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 1 من الموسم الثالث من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Tulsa King — ملك تولسا الموسم الثالث الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "tulsa-king-s3-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-u7jae9mafgyu.html",
-                "type": "embed"
-              },
-              {
-                "id": "tulsa-king-s3-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-j733d1ncuxs8.html",
                 "type": "embed"
               }
             ]
@@ -8307,20 +7336,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 2 من الموسم الثالث من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Tulsa King — ملك تولسا الموسم الثالث الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "tulsa-king-s3-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-tcj1lymu8v7j.html",
-                "type": "embed"
-              },
-              {
-                "id": "tulsa-king-s3-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-5yen988e2v19.html",
                 "type": "embed"
               }
             ]
@@ -8330,20 +7352,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 3 من الموسم الثالث من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Tulsa King — ملك تولسا الموسم الثالث الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "tulsa-king-s3-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-3bciiot1r006.html",
-                "type": "embed"
-              },
-              {
-                "id": "tulsa-king-s3-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-4xc4o41n2ibg.html",
                 "type": "embed"
               }
             ]
@@ -8353,20 +7368,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 4 من الموسم الثالث من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Tulsa King — ملك تولسا الموسم الثالث الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "tulsa-king-s3-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-sc6v3r10surp.html",
-                "type": "embed"
-              },
-              {
-                "id": "tulsa-king-s3-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-3o8gb3k9sazv.html",
                 "type": "embed"
               }
             ]
@@ -8376,20 +7384,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 5 من الموسم الثالث من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Tulsa King — ملك تولسا الموسم الثالث الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "tulsa-king-s3-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-8zdv0cf7vtkc.html",
-                "type": "embed"
-              },
-              {
-                "id": "tulsa-king-s3-e5-srv-2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "720p HD",
-                "url": "https://filemoon.sx/e/5e8f6d4i55rp",
                 "type": "embed"
               }
             ]
@@ -8399,20 +7400,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 6 من الموسم الثالث من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Tulsa King — ملك تولسا الموسم الثالث الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "tulsa-king-s3-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-t87pd11fzejs.html",
-                "type": "embed"
-              },
-              {
-                "id": "tulsa-king-s3-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-hnj2m5et37gz.html",
                 "type": "embed"
               }
             ]
@@ -8422,20 +7416,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 7 من الموسم الثالث من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Tulsa King — ملك تولسا الموسم الثالث الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "tulsa-king-s3-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-1e2dgswznsw1.html",
-                "type": "embed"
-              },
-              {
-                "id": "tulsa-king-s3-e7-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-jdfmihb6vjcx.html",
                 "type": "embed"
               }
             ]
@@ -8445,20 +7432,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 8 من الموسم الثالث من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Tulsa King — ملك تولسا الموسم الثالث الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "tulsa-king-s3-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-qis2l31w5ubg.html",
-                "type": "embed"
-              },
-              {
-                "id": "tulsa-king-s3-e8-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-mef0uymibkjw.html",
                 "type": "embed"
               }
             ]
@@ -8468,20 +7448,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 9,
             "title": "الحلقة 9",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 9 من الموسم الثالث من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Tulsa King — ملك تولسا الموسم الثالث الحلقة 9 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "tulsa-king-s3-e9-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-w9lwttg2di15.html",
-                "type": "embed"
-              },
-              {
-                "id": "tulsa-king-s3-e9-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-l4qo57fgmqi3.html",
                 "type": "embed"
               }
             ]
@@ -8491,20 +7464,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 10,
             "title": "الحلقة 10",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 10 من الموسم الثالث من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Tulsa King — ملك تولسا الموسم الثالث الحلقة 10 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "tulsa-king-s3-e10-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-y6xn5vedq9f2.html",
-                "type": "embed"
-              },
-              {
-                "id": "tulsa-king-s3-e10-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-jo1wt2l115wi.html",
                 "type": "embed"
               }
             ]
@@ -8521,18 +7487,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 1 من الموسم الرابع من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Tulsa King — ملك تولسا الموسم الرابع الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "tulsa-king-s4-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-sj4j1h7y5eop.html",
                 "type": "embed"
               },
               {
                 "id": "tulsa-king-s4-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-uwuqbdvkrdqn.html",
                 "type": "embed"
@@ -8544,18 +7510,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 2 من الموسم الرابع من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Tulsa King — ملك تولسا الموسم الرابع الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "tulsa-king-s4-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-hy96iakc6fv7.html",
                 "type": "embed"
               },
               {
                 "id": "tulsa-king-s4-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-kicxxy4lo4r7.html",
                 "type": "embed"
@@ -8567,18 +7533,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 3 من الموسم الرابع من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Tulsa King — ملك تولسا الموسم الرابع الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "tulsa-king-s4-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-kj2o6ui6jp6u.html",
                 "type": "embed"
               },
               {
                 "id": "tulsa-king-s4-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-f12bojr6bl5y.html",
                 "type": "embed"
@@ -8590,18 +7556,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 4 من الموسم الرابع من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Tulsa King — ملك تولسا الموسم الرابع الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "tulsa-king-s4-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-h5jbk7d6hg3l.html",
                 "type": "embed"
               },
               {
                 "id": "tulsa-king-s4-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-7npy2d6w1h98.html",
                 "type": "embed"
@@ -8613,18 +7579,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 5 من الموسم الرابع من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Tulsa King — ملك تولسا الموسم الرابع الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "tulsa-king-s4-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-sliqftlwfiyc.html",
                 "type": "embed"
               },
               {
                 "id": "tulsa-king-s4-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-uirka6zwm46v.html",
                 "type": "embed"
@@ -8636,18 +7602,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 6 من الموسم الرابع من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Tulsa King — ملك تولسا الموسم الرابع الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "tulsa-king-s4-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-yuurcpad1cfh.html",
                 "type": "embed"
               },
               {
                 "id": "tulsa-king-s4-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-5hg5myvy22ez.html",
                 "type": "embed"
@@ -8659,18 +7625,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 7 من الموسم الرابع من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Tulsa King — ملك تولسا الموسم الرابع الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "tulsa-king-s4-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-vrlot549djzn.html",
                 "type": "embed"
               },
               {
                 "id": "tulsa-king-s4-e7-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/spic828q9ph6",
                 "type": "embed"
@@ -8682,18 +7648,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 8 من الموسم الرابع من ملك تولسا (Tulsa King) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Tulsa King — ملك تولسا الموسم الرابع الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "tulsa-king-s4-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-vrlot549djzn.html",
                 "type": "embed"
               },
               {
                 "id": "tulsa-king-s4-e8-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/spic828q9ph6",
                 "type": "embed"
@@ -8703,19 +7669,33 @@ export const INITIAL_CATALOG: MediaItem[] = [
         ]
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "super-mario-galaxy-2026",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "فيلم سوبر ماريو جالاكسي (Super Mario Galaxy)",
+    "title": "The Super Mario Galaxy Movie — فيلم سوبر ماريو جالاكسي",
     "originalTitle": "The Super Mario Galaxy Movie",
     "keywords": [
+      "The Super Mario Galaxy Movie",
+      "فيلم سوبر ماريو جالاكسي",
+      "The Super Mario Galaxy Movie — فيلم سوبر ماريو جالاكسي",
+      "The Super Mario Galaxy Movie مترجم",
+      "watch The Super Mario Galaxy Movie",
       "سوبر ماريو",
       "ماريو",
       "كرتون",
-      "Super Mario"
+      "Super Mario",
+      "The Super Mario Galaxy Movie animation",
+      "The Super Mario Galaxy Movie cartoon",
+      "The Super Mario Galaxy Movie انميشن",
+      "The Super Mario Galaxy Movie كرتون",
+      "The Super Mario Galaxy Movie مدبلج",
+      "انميشن فيلم سوبر ماريو جالاكسي",
+      "كرتون فيلم سوبر ماريو جالاكسي",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2026,
     "rating": 7.8,
@@ -8749,42 +7729,48 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "super-mario-galaxy-2026-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-inv3xlp3x0c5.html",
         "type": "embed"
       },
       {
-        "id": "super-mario-galaxy-2026-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-nx4kzji2538m.html",
-        "type": "embed"
-      },
-      {
-        "id": "super-mario-galaxy-2026-s3",
-        "name": "سيرفر 3 (VK Video)",
+        "id": "super-mario-galaxy-2026-srv-2",
+        "name": "سيرفر 2",
         "quality": "720p HD",
-        "url": "https://vk.com/video_ext.php?oid=764822321&id=456241076&hash=472ded1a50108977",
+        "url": "https://liiivideo.com/embed-jzmu82efbrzw.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "a-minecraft-movie-2025",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "فيلم ماينكرافت (A Minecraft Movie)",
+    "title": "A Minecraft Movie — فيلم ماينكرافت",
     "originalTitle": "A Minecraft Movie",
     "keywords": [
+      "A Minecraft Movie",
+      "فيلم ماينكرافت",
+      "A Minecraft Movie — فيلم ماينكرافت",
+      "A Minecraft Movie مترجم",
+      "watch A Minecraft Movie",
       "ماينكرافت",
       "Minecraft",
-      "A Minecraft Movie",
       "كرتون",
       "أنيميشن",
       "انميشن",
-      "Cartoon"
+      "Cartoon",
+      "A Minecraft Movie animation",
+      "A Minecraft Movie cartoon",
+      "A Minecraft Movie انميشن",
+      "A Minecraft Movie كرتون",
+      "A Minecraft Movie مدبلج",
+      "انميشن فيلم ماينكرافت",
+      "كرتون فيلم ماينكرافت",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2025,
     "rating": 7.1,
@@ -8817,40 +7803,45 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "a-minecraft-movie-2025-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-czmt99x4rg5k.html",
         "type": "embed"
       },
       {
-        "id": "a-minecraft-movie-2025-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-6btaqrcjq46w.html",
-        "type": "embed"
-      },
-      {
-        "id": "a-minecraft-movie-2025-s3",
-        "name": "سيرفر 3 (Film77)",
+        "id": "a-minecraft-movie-2025-srv-2",
+        "name": "سيرفر 2",
         "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-ffgrfiiw5ro8.html",
+        "url": "https://liiivideo.com/embed-lxty3m2f1v5f.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "elio-2025",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "إليو (Elio)",
+    "title": "Elio — إليو",
     "originalTitle": "Elio",
     "keywords": [
+      "Elio",
       "إليو",
+      "Elio — إليو",
+      "Elio مترجم",
+      "watch Elio",
       "بيكسار",
       "كرتون",
-      "Elio",
-      "Pixar"
+      "Pixar",
+      "Elio animation",
+      "Elio cartoon",
+      "Elio انميشن",
+      "Elio كرتون",
+      "Elio مدبلج",
+      "انميشن إليو",
+      "كرتون إليو",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2025,
     "rating": 7.4,
@@ -8883,38 +7874,34 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "elio-2025-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-2xu6txdmoxol.html",
         "type": "embed"
       },
       {
-        "id": "elio-2025-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-0lmlgje8pz5b.html",
-        "type": "embed"
-      },
-      {
-        "id": "elio-2025-s3",
-        "name": "سيرفر 3 (Film77)",
+        "id": "elio-2025-srv-2",
+        "name": "سيرفر 2",
         "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-0gyy70mmsam5.html",
+        "url": "https://liiivideo.com/embed-uk0fjublvat5.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "nobody-2-2025",
     "type": "movie",
     "categoryId": "foreign_action",
-    "title": "لا أحد 2 (Nobody 2)",
+    "title": "Nobody 2 — لا أحد 2",
     "originalTitle": "Nobody 2",
     "keywords": [
-      "لا أحد 2",
-      "بوب أودينكيرك",
       "Nobody 2",
+      "لا أحد 2",
+      "Nobody 2 — لا أحد 2",
+      "Nobody 2 مترجم",
+      "watch Nobody 2",
+      "بوب أودينكيرك",
       "Nobody"
     ],
     "year": 2025,
@@ -8948,31 +7935,34 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "nobody-2-2025-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://liiivideo.com/embed-ip1mf9yj3psp.html",
         "type": "embed"
       },
       {
         "id": "nobody-2-2025-srv-2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://vidspeeds.org/embed-8a70chyckn1t.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "nobody-2021",
     "type": "movie",
     "categoryId": "foreign_action",
-    "title": "لا أحد (Nobody)",
+    "title": "Nobody — لا أحد",
     "originalTitle": "Nobody",
     "keywords": [
+      "Nobody",
       "لا أحد",
-      "بوب أودينكيرك",
-      "Nobody"
+      "Nobody — لا أحد",
+      "Nobody مترجم",
+      "watch Nobody",
+      "بوب أودينكيرك"
     ],
     "year": 2021,
     "rating": 7.8,
@@ -9004,35 +7994,33 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "nobody-2021-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-77vfxntyubaz.html",
         "type": "embed"
       },
       {
-        "id": "nobody-2021-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-4yqrc5gu3fam.html",
-        "type": "embed"
-      },
-      {
-        "id": "nobody-2021-s3",
-        "name": "سيرفر 3 (Film77)",
+        "id": "nobody-2021-srv-2",
+        "name": "سيرفر 2",
         "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-96940q4xa2tt.html",
+        "url": "https://liiivideo.com/embed-pix1s40co8kr.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "den-of-thieves-2-2025",
     "type": "movie",
     "categoryId": "foreign_action",
-    "title": "وكر اللصوص 2: بانثيرا (Den of Thieves 2)",
+    "title": "Den of Thieves 2: Pantera — وكر اللصوص 2: بانثيرا",
     "originalTitle": "Den of Thieves 2: Pantera",
     "keywords": [
+      "Den of Thieves 2: Pantera",
+      "وكر اللصوص 2: بانثيرا",
+      "Den of Thieves 2: Pantera — وكر اللصوص 2: بانثيرا",
+      "Den of Thieves 2: Pantera مترجم",
+      "watch Den of Thieves 2: Pantera",
       "وكر اللصوص 2",
       "جيرارد بتلر",
       "Den of Thieves 2",
@@ -9068,28 +8056,26 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "den-of-thieves-2-2025-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-hmu8qjbnsbul.html",
         "type": "embed"
-      },
-      {
-        "id": "den-of-thieves-2-2025-srv-2",
-        "name": "سيرفر 2 (Vidmoly)",
-        "quality": "720p HD",
-        "url": "https://vidmoly.net/embed-kdwst3z98twg.html",
-        "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "wake-up-dead-man-2025",
     "type": "movie",
     "categoryId": "foreign_movies",
-    "title": "استيقظ أيها الرجل الميت: لغز نايفز أوت (Wake Up Dead Man)",
+    "title": "Wake Up Dead Man: A Knives Out Mystery — استيقظ أيها الرجل الميت: لغز نايفز أوت",
     "originalTitle": "Wake Up Dead Man: A Knives Out Mystery",
     "keywords": [
+      "Wake Up Dead Man: A Knives Out Mystery",
+      "استيقظ أيها الرجل الميت: لغز نايفز أوت",
+      "Wake Up Dead Man: A Knives Out Mystery — استيقظ أيها الرجل الميت: لغز نايفز أوت",
+      "Wake Up Dead Man: A Knives Out Mystery مترجم",
+      "watch Wake Up Dead Man: A Knives Out Mystery",
       "نايفز أوت 3",
       "دانيال كريغ",
       "Wake Up Dead Man",
@@ -9126,32 +8112,35 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "wake-up-dead-man-2025-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-hcoxsgkj1cei.html",
         "type": "embed"
       },
       {
         "id": "wake-up-dead-man-2025-srv-2",
-        "name": "سيرفر 2 (Vidmoly)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://vidmoly.net/embed-hzxkszjldwc9.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "knives-out-2019",
     "type": "movie",
     "categoryId": "foreign_movies",
-    "title": "أخرجوا السكاكين (Knives Out)",
+    "title": "Knives Out — أخرجوا السكاكين",
     "originalTitle": "Knives Out",
     "keywords": [
+      "Knives Out",
       "أخرجوا السكاكين",
+      "Knives Out — أخرجوا السكاكين",
+      "Knives Out مترجم",
+      "watch Knives Out",
       "نايفز أوت",
-      "دانيال كريغ",
-      "Knives Out"
+      "دانيال كريغ"
     ],
     "year": 2019,
     "rating": 8.1,
@@ -9184,30 +8173,34 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "knives-out-2019-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://liiivideo.com/embed-j38pgvxwh8j4.html",
         "type": "embed"
       },
       {
         "id": "knives-out-2019-srv-2",
-        "name": "سيرفر 2 (Vidmoly)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://vidmoly.biz/embed-637665a451nv.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "28-years-later-2025",
     "type": "movie",
     "categoryId": "foreign_horror",
-    "title": "بعد 28 عاماً (28 Years Later)",
+    "title": "28 Years Later — بعد 28 عاماً",
     "originalTitle": "28 Years Later",
     "keywords": [
-      "بعد 28 عاما",
       "28 Years Later",
+      "بعد 28 عاماً",
+      "28 Years Later — بعد 28 عاماً",
+      "28 Years Later مترجم",
+      "watch 28 Years Later",
+      "بعد 28 عاما",
       "رعب",
       "افلام رعب",
       "Horror"
@@ -9241,32 +8234,28 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "views": 341200,
     "servers": [
       {
-        "id": "28-years-later-2025-srv-1",
-        "name": "سيرفر 1 (OK.ru)",
-        "quality": "1080p FHD",
-        "url": "https://ok.ru/videoembed/16495933852277",
-        "type": "embed"
-      },
-      {
         "id": "28-years-later-2025-srv-2",
-        "name": "سيرفر 2 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "720p HD",
         "url": "https://liiivideo.com/embed-3n22lrmlepr2.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "flight-risk-2025",
     "type": "movie",
     "categoryId": "foreign_action",
-    "title": "رحلة محفوفة بالمخاطر (Flight Risk)",
+    "title": "Flight Risk — رحلة محفوفة بالمخاطر",
     "originalTitle": "Flight Risk",
     "keywords": [
+      "Flight Risk",
       "رحلة محفوفة بالمخاطر",
-      "مارك والبيرغ",
-      "Flight Risk"
+      "Flight Risk — رحلة محفوفة بالمخاطر",
+      "Flight Risk مترجم",
+      "watch Flight Risk",
+      "مارك والبيرغ"
     ],
     "year": 2025,
     "rating": 6.7,
@@ -9298,39 +8287,35 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "flight-risk-2025-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-r1zyzw9emjbf.html",
         "type": "embed"
       },
       {
-        "id": "flight-risk-2025-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-enmx32f15ng5.html",
-        "type": "embed"
-      },
-      {
-        "id": "flight-risk-2025-s3",
-        "name": "سيرفر 3 (Film77)",
+        "id": "flight-risk-2025-srv-2",
+        "name": "سيرفر 2",
         "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-hjmrcdut2qyr.html",
+        "url": "https://liiivideo.com/embed-g2l55ooq9ujh.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "the-beekeeper-2024",
     "type": "movie",
     "categoryId": "foreign_action",
-    "title": "النحال (The Beekeeper)",
+    "title": "The Beekeeper — النحال",
     "originalTitle": "The Beekeeper",
     "keywords": [
+      "The Beekeeper",
       "النحال",
+      "The Beekeeper — النحال",
+      "The Beekeeper مترجم",
+      "watch The Beekeeper",
       "بي كيبر",
-      "جيسون ستاثام",
-      "The Beekeeper"
+      "جيسون ستاثام"
     ],
     "year": 2024,
     "rating": 7.3,
@@ -9363,39 +8348,28 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "the-beekeeper-2024-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-a0ztxrshdpqv.html",
         "type": "embed"
-      },
-      {
-        "id": "the-beekeeper-2024-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-8drivf1gml9v.html",
-        "type": "embed"
-      },
-      {
-        "id": "the-beekeeper-2024-s3",
-        "name": "سيرفر 3 (Film77)",
-        "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-xrv1v3c7rem4.html",
-        "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "carry-on-2024",
     "type": "movie",
     "categoryId": "foreign_action",
-    "title": "حقيبة سفر (Carry-On)",
+    "title": "Carry-On — حقيبة سفر",
     "originalTitle": "Carry-On",
     "keywords": [
+      "Carry-On",
       "حقيبة سفر",
+      "Carry-On — حقيبة سفر",
+      "Carry-On مترجم",
+      "watch Carry-On",
       "كاري أون",
-      "Carry On",
-      "Carry-On"
+      "Carry On"
     ],
     "year": 2024,
     "rating": 7.1,
@@ -9427,32 +8401,28 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "carry-on-2024-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-r09mn1jw59gx.html",
         "type": "embed"
-      },
-      {
-        "id": "carry-on-2024-srv-2",
-        "name": "سيرفر 2 (Vidmoly)",
-        "quality": "720p HD",
-        "url": "https://vidmoly.net/embed-e9uzrb3y0khi.html",
-        "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "red-one-2024",
     "type": "movie",
     "categoryId": "foreign_movies",
-    "title": "ريد وان (Red One)",
+    "title": "Red One — ريد وان",
     "originalTitle": "Red One",
     "keywords": [
+      "Red One",
       "ريد وان",
+      "Red One — ريد وان",
+      "Red One مترجم",
+      "watch Red One",
       "ذا روك",
-      "كريس إيفانز",
-      "Red One"
+      "كريس إيفانز"
     ],
     "year": 2024,
     "rating": 6.8,
@@ -9486,87 +8456,27 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "red-one-2024-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-9pzvge7yamap.html",
         "type": "embed"
-      },
-      {
-        "id": "red-one-2024-srv-2",
-        "name": "سيرفر 2 (Vidmoly)",
-        "quality": "720p HD",
-        "url": "https://vidmoly.net/embed-vmbtgfcu39uc.html",
-        "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
-  },
-  {
-    "id": "the-fall-guy-2024",
-    "type": "movie",
-    "categoryId": "foreign_action",
-    "title": "كبش الفداء (The Fall Guy)",
-    "originalTitle": "The Fall Guy",
-    "keywords": [
-      "كبش الفداء",
-      "رايان غوسلينغ",
-      "The Fall Guy"
-    ],
-    "year": 2024,
-    "rating": 7.3,
-    "quality": "1080p FHD",
-    "duration": "2س 06د",
-    "country": "الولايات المتحدة",
-    "genres": [
-      "أكشن",
-      "كوميديا",
-      "غموض"
-    ],
-    "synopsis": "ممثل مشاهد خطرة يجد نفسه متورطاً في البحث عن نجم سينمائي مفقود وكشف مؤامرة إجرامية حقيقية لإنقاذ فيلم حبيبته السابقة.",
-    "cast": [
-      "رايان غوسلينغ",
-      "إيميلي بلانت",
-      "آرون تايلور جونسون"
-    ],
-    "posterUrl": "https://images.metahub.space/poster/medium/tt1684562/img",
-    "backdropUrl": "https://images.metahub.space/background/medium/tt1684562/img",
-    "posterTheme": {
-      "bgFrom": "#1a0a0d",
-      "bgTo": "#09090d",
-      "accent": "#dc2626",
-      "motif": "noir"
-    },
-    "isFeatured": false,
-    "isExclusive": false,
-    "views": 327000,
-    "servers": [
-      {
-        "id": "the-fall-guy-2024-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
-        "quality": "1080p FHD",
-        "url": "https://liiivideo.com/embed-o31c387t31c5.html",
-        "type": "embed"
-      },
-      {
-        "id": "the-fall-guy-2024-srv-2",
-        "name": "سيرفر 2 (Filmey)",
-        "quality": "720p HD",
-        "url": "https://filmey.cc/albaplayer/the-fall-guy-2024/",
-        "type": "embed"
-      }
-    ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "rebel-ridge-2024",
     "type": "movie",
     "categoryId": "foreign_action",
-    "title": "حافة التمرد (Rebel Ridge)",
+    "title": "Rebel Ridge — حافة التمرد",
     "originalTitle": "Rebel Ridge",
     "keywords": [
+      "Rebel Ridge",
       "حافة التمرد",
-      "ريبل ريدج",
-      "Rebel Ridge"
+      "Rebel Ridge — حافة التمرد",
+      "Rebel Ridge مترجم",
+      "watch Rebel Ridge",
+      "ريبل ريدج"
     ],
     "year": 2024,
     "rating": 7.4,
@@ -9598,31 +8508,34 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "rebel-ridge-2024-srv-1",
-        "name": "سيرفر 1 (OK.ru)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://ok.ru/videoembed/16545427950197",
         "type": "embed"
       },
       {
         "id": "rebel-ridge-2024-srv-2",
-        "name": "سيرفر 2 (LiiiVideo)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://vipserver.liiivideo.com/d/axx0ryn1vw0u.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "civil-war-2024",
     "type": "movie",
     "categoryId": "foreign_action",
-    "title": "الحرب الأهلية (Civil War)",
+    "title": "Civil War — الحرب الأهلية",
     "originalTitle": "Civil War",
     "keywords": [
+      "Civil War",
       "الحرب الأهلية",
-      "سيفل وور",
-      "Civil War"
+      "Civil War — الحرب الأهلية",
+      "Civil War مترجم",
+      "watch Civil War",
+      "سيفل وور"
     ],
     "year": 2024,
     "rating": 7.3,
@@ -9654,144 +8567,27 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "civil-war-2024-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-9961wpcpo4vp.html",
         "type": "embed"
-      },
-      {
-        "id": "civil-war-2024-srv-2",
-        "name": "سيرفر 2 (Vidmoly)",
-        "quality": "720p HD",
-        "url": "https://vidmoly.net/embed-wnj7opedm5tl.html",
-        "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
-  },
-  {
-    "id": "kraven-the-hunter-2024",
-    "type": "movie",
-    "categoryId": "foreign_action",
-    "title": "كرافن الصياد (Kraven the Hunter)",
-    "originalTitle": "Kraven the Hunter",
-    "keywords": [
-      "كرافن",
-      "كرافن الصياد",
-      "Kraven",
-      "Kraven the Hunter"
-    ],
-    "year": 2024,
-    "rating": 6.6,
-    "quality": "1080p FHD",
-    "duration": "2س 07د",
-    "country": "الولايات المتحدة",
-    "genres": [
-      "أكشن",
-      "مغامرة",
-      "إثارة"
-    ],
-    "synopsis": "علاقة سيرجي كرافينوف المعقدة بوالده القاسي تدفعه إلى طريق الانتقام ليصبح أعظم وأخطر صياد في العالم.",
-    "cast": [
-      "آرون تايلور جونسون",
-      "راسل كرو",
-      "أريانا ديبوز"
-    ],
-    "posterUrl": "https://images.metahub.space/poster/medium/tt8790086/img",
-    "backdropUrl": "https://images.metahub.space/background/medium/tt8790086/img",
-    "posterTheme": {
-      "bgFrom": "#1a0a0d",
-      "bgTo": "#09090d",
-      "accent": "#dc2626",
-      "motif": "noir"
-    },
-    "isFeatured": false,
-    "isExclusive": false,
-    "views": 327000,
-    "servers": [
-      {
-        "id": "kraven-the-hunter-2024-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
-        "quality": "1080p FHD",
-        "url": "https://vipserver.liiivideo.com/embed-fibzhq42ijqg.html",
-        "type": "embed"
-      },
-      {
-        "id": "kraven-the-hunter-2024-srv-2",
-        "name": "سيرفر 2 (Vidmoly)",
-        "quality": "720p HD",
-        "url": "https://vidmoly.net/embed-hv96kfpbhzy6.html",
-        "type": "embed"
-      }
-    ],
-    "updatedAt": "2026-12-03"
-  },
-  {
-    "id": "godzilla-x-kong-2024",
-    "type": "movie",
-    "categoryId": "foreign_scifi",
-    "title": "غودزيلا ضد كونغ: الإمبراطورية الجديدة",
-    "originalTitle": "Godzilla x Kong: The New Empire",
-    "keywords": [
-      "غودزيلا",
-      "كونغ",
-      "Godzilla x Kong"
-    ],
-    "year": 2024,
-    "rating": 6.9,
-    "quality": "1080p FHD",
-    "duration": "1س 55د",
-    "country": "الولايات المتحدة",
-    "genres": [
-      "أكشن",
-      "خيال علمي",
-      "مغامرة"
-    ],
-    "synopsis": "يتحد العملاقان غودزيلا وكونغ في مواجهة تهديد هائل مدفون في أعماق الأرض الجوفاء يهدد وجودهما وبقاء البشرية.",
-    "cast": [
-      "ريبيكا هول",
-      "بريان تايري هنري",
-      "دان ستيفنز"
-    ],
-    "posterUrl": "https://images.metahub.space/poster/medium/tt14539740/img",
-    "backdropUrl": "https://images.metahub.space/background/medium/tt14539740/img",
-    "posterTheme": {
-      "bgFrom": "#091826",
-      "bgTo": "#09090d",
-      "accent": "#0ea5e9",
-      "motif": "cyber"
-    },
-    "isFeatured": false,
-    "isExclusive": false,
-    "views": 327000,
-    "servers": [
-      {
-        "id": "godzilla-x-kong-2024-srv-1",
-        "name": "سيرفر 1 (OK.ru)",
-        "quality": "1080p FHD",
-        "url": "https://www.ok.ru/videoembed/7155475810848",
-        "type": "embed"
-      },
-      {
-        "id": "godzilla-x-kong-2024-srv-2",
-        "name": "سيرفر 2 (LiiiVideo)",
-        "quality": "720p HD",
-        "url": "https://vipserver.liiivideo.com/embed-byc4rofr3u3k.html",
-        "type": "embed"
-      }
-    ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "trap-2024",
     "type": "movie",
     "categoryId": "foreign_movies",
-    "title": "فخ (Trap)",
+    "title": "Trap — فخ",
     "originalTitle": "Trap",
     "keywords": [
-      "فخ",
-      "تراب",
       "Trap",
+      "فخ",
+      "Trap — فخ",
+      "Trap مترجم",
+      "watch Trap",
+      "تراب",
       "M. Night Shyamalan"
     ],
     "year": 2024,
@@ -9824,88 +8620,27 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "trap-2024-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-5g3v87ed47zn.html",
         "type": "embed"
-      },
-      {
-        "id": "trap-2024-srv-2",
-        "name": "سيرفر 2 (FileMoon)",
-        "quality": "720p HD",
-        "url": "https://filemoon.sx/e/cxbleo3avgma",
-        "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
-  },
-  {
-    "id": "equalizer-3-2023",
-    "type": "movie",
-    "categoryId": "foreign_action",
-    "title": "المعادل 3 (The Equalizer 3)",
-    "originalTitle": "The Equalizer 3",
-    "keywords": [
-      "المعادل 3",
-      "دنزل واشنطن",
-      "Equalizer 3",
-      "The Equalizer"
-    ],
-    "year": 2023,
-    "rating": 7.4,
-    "quality": "1080p FHD",
-    "duration": "1س 49د",
-    "country": "الولايات المتحدة",
-    "genres": [
-      "أكشن",
-      "جريمة",
-      "إثارة"
-    ],
-    "synopsis": "يجد روبرت ماكول السلام في جنوب إيطاليا، لكنه يكتشف أن أصدقاءه الجدد يخضعون لسيطرة المافيا المحلية فيتولى حمايتهم بطريقته.",
-    "cast": [
-      "دنزل واشنطن",
-      "داكوتا فانينغ",
-      "أوجينيو ماستراندريا"
-    ],
-    "posterUrl": "https://images.metahub.space/poster/medium/tt17024450/img",
-    "backdropUrl": "https://images.metahub.space/background/medium/tt17024450/img",
-    "posterTheme": {
-      "bgFrom": "#1a0a0d",
-      "bgTo": "#09090d",
-      "accent": "#dc2626",
-      "motif": "noir"
-    },
-    "isFeatured": false,
-    "isExclusive": false,
-    "views": 312800,
-    "servers": [
-      {
-        "id": "equalizer-3-2023-srv-1",
-        "name": "سيرفر 1 (OK.ru)",
-        "quality": "1080p FHD",
-        "url": "https://www.ok.ru/videoembed/6325028588229",
-        "type": "embed"
-      },
-      {
-        "id": "equalizer-3-2023-srv-2",
-        "name": "سيرفر 2 (LiiiVideo)",
-        "quality": "720p HD",
-        "url": "https://vipserver.liiivideo.com/embed-5bgiu5ktggp1.html",
-        "type": "embed"
-      }
-    ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "extraction-2-2023",
     "type": "movie",
     "categoryId": "foreign_action",
-    "title": "استخراج 2 (Extraction 2)",
+    "title": "Extraction 2 — استخراج 2",
     "originalTitle": "Extraction 2",
     "keywords": [
+      "Extraction 2",
       "استخراج 2",
-      "كريس هيمسورث",
-      "Extraction 2"
+      "Extraction 2 — استخراج 2",
+      "Extraction 2 مترجم",
+      "watch Extraction 2",
+      "كريس هيمسورث"
     ],
     "year": 2023,
     "rating": 7.5,
@@ -9935,29 +8670,27 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "views": 312800,
     "servers": [
       {
-        "id": "extraction-2-2023-srv-1",
-        "name": "سيرفر 1 (OK.ru)",
-        "quality": "1080p FHD",
-        "url": "https://www.ok.ru/videoembed/5827728050773",
-        "type": "embed"
-      },
-      {
         "id": "extraction-2-2023-srv-2",
-        "name": "سيرفر 2 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "720p HD",
         "url": "https://vipserver.liiivideo.com/embed-i7rei2lvh64l.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "top-gun-maverick-2022",
     "type": "movie",
     "categoryId": "foreign_action",
-    "title": "توب غان: مافريك (Top Gun: Maverick)",
+    "title": "Top Gun: Maverick — توب غان: مافريك",
     "originalTitle": "Top Gun: Maverick",
     "keywords": [
+      "Top Gun: Maverick",
+      "توب غان: مافريك",
+      "Top Gun: Maverick — توب غان: مافريك",
+      "Top Gun: Maverick مترجم",
+      "watch Top Gun: Maverick",
       "توب غان",
       "مافريك",
       "توم كروز",
@@ -9994,39 +8727,42 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "top-gun-maverick-2022-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-o2smstqor24s.html",
         "type": "embed"
       },
       {
-        "id": "top-gun-maverick-2022-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-hd6jxzhdqipk.html",
-        "type": "embed"
-      },
-      {
         "id": "top-gun-maverick-2022-s3",
-        "name": "سيرفر 3 (Vidoba)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://vidoba.org/embed-f2ksxb7fkpmb.html",
         "type": "embed"
+      },
+      {
+        "id": "top-gun-maverick-2022-srv-2",
+        "name": "سيرفر 3",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-31om6xe2e1sa.html",
+        "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "bullet-train-2022",
     "type": "movie",
     "categoryId": "foreign_action",
-    "title": "قطار سريع (Bullet Train)",
+    "title": "Bullet Train — قطار سريع",
     "originalTitle": "Bullet Train",
     "keywords": [
+      "Bullet Train",
       "قطار سريع",
+      "Bullet Train — قطار سريع",
+      "Bullet Train مترجم",
+      "watch Bullet Train",
       "بوليت ترين",
-      "براد بيت",
-      "Bullet Train"
+      "براد بيت"
     ],
     "year": 2022,
     "rating": 7.4,
@@ -10059,31 +8795,34 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "bullet-train-2022-srv-1",
-        "name": "سيرفر 1 (OK.ru)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://ok.ru/videoembed/16799472421493",
         "type": "embed"
       },
       {
         "id": "bullet-train-2022-srv-2",
-        "name": "سيرفر 2 (LiiiVideo)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://vipserver.liiivideo.com/embed-p7bu06lppm5k.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "oppenheimer-2023",
     "type": "movie",
     "categoryId": "foreign_drama",
-    "title": "أوبنهايمر (Oppenheimer)",
+    "title": "Oppenheimer — أوبنهايمر",
     "originalTitle": "Oppenheimer",
     "keywords": [
+      "Oppenheimer",
       "أوبنهايمر",
-      "كريستوفر نولان",
-      "Oppenheimer"
+      "Oppenheimer — أوبنهايمر",
+      "Oppenheimer مترجم",
+      "watch Oppenheimer",
+      "كريستوفر نولان"
     ],
     "year": 2023,
     "rating": 8.5,
@@ -10117,35 +8856,33 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "oppenheimer-2023-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-wye7q93lejxw.html",
         "type": "embed"
       },
       {
-        "id": "oppenheimer-2023-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-pp4kno3hrj2z.html",
-        "type": "embed"
-      },
-      {
-        "id": "oppenheimer-2023-s3",
-        "name": "سيرفر 3 (Film77)",
+        "id": "oppenheimer-2023-srv-2",
+        "name": "سيرفر 2",
         "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-9v3xdvnf8mf2.html",
+        "url": "https://liiivideo.com/embed-x64s42rfbt2p.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "mission-impossible-dead-reckoning",
     "type": "movie",
     "categoryId": "foreign_action",
-    "title": "المهمة المستحيلة: الحساب الميت",
+    "title": "Mission: Impossible - Dead Reckoning — المهمة المستحيلة: الحساب الميت",
     "originalTitle": "Mission: Impossible - Dead Reckoning",
     "keywords": [
+      "Mission: Impossible - Dead Reckoning",
+      "المهمة المستحيلة: الحساب الميت",
+      "Mission: Impossible - Dead Reckoning — المهمة المستحيلة: الحساب الميت",
+      "Mission: Impossible - Dead Reckoning مترجم",
+      "watch Mission: Impossible - Dead Reckoning",
       "المهمة المستحيلة",
       "توم كروز",
       "Mission Impossible"
@@ -10182,39 +8919,46 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "mission-impossible-dead-reckoning-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-fidikrsztv3w.html",
         "type": "embed"
       },
       {
-        "id": "mission-impossible-dead-reckoning-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-0aeb232gefii.html",
-        "type": "embed"
-      },
-      {
-        "id": "mission-impossible-dead-reckoning-s3",
-        "name": "سيرفر 3 (Film77)",
+        "id": "mission-impossible-dead-reckoning-srv-2",
+        "name": "سيرفر 2",
         "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-vs5vu4d5piwm.html",
+        "url": "https://liiivideo.com/embed-o83zeogpjhzl.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "minions-and-monsters-2026",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "المينيونز والوحوش (Minions & Monsters)",
+    "title": "Minions & Monsters — المينيونز والوحوش",
     "originalTitle": "Minions & Monsters",
     "keywords": [
+      "Minions & Monsters",
+      "المينيونز والوحوش",
+      "Minions & Monsters — المينيونز والوحوش",
+      "Minions & Monsters مترجم",
+      "watch Minions & Monsters",
       "المينيونز",
       "مينيونز",
       "كرتون",
-      "Minions"
+      "Minions",
+      "Minions & Monsters animation",
+      "Minions & Monsters cartoon",
+      "Minions & Monsters انميشن",
+      "Minions & Monsters كرتون",
+      "Minions & Monsters مدبلج",
+      "انميشن المينيونز والوحوش",
+      "كرتون المينيونز والوحوش",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2026,
     "rating": 7.4,
@@ -10245,39 +8989,45 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "minions-and-monsters-2026-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-oichquwrxsa3.html",
         "type": "embed"
       },
       {
-        "id": "minions-and-monsters-2026-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-63t0yd3d0laq.html",
-        "type": "embed"
-      },
-      {
-        "id": "minions-and-monsters-2026-s3",
-        "name": "سيرفر 3 (Film77)",
+        "id": "minions-and-monsters-2026-srv-2",
+        "name": "سيرفر 2",
         "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-6kgyq319v088.html",
+        "url": "https://liiivideo.com/embed-mpejw5n40yd1.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "lilo-and-stitch-2025",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "ليلو وستيتش (Lilo & Stitch)",
+    "title": "Lilo & Stitch — ليلو وستيتش",
     "originalTitle": "Lilo & Stitch",
     "keywords": [
+      "Lilo & Stitch",
       "ليلو وستيتش",
+      "Lilo & Stitch — ليلو وستيتش",
+      "Lilo & Stitch مترجم",
+      "watch Lilo & Stitch",
       "ستيتش",
       "كرتون",
-      "Lilo and Stitch"
+      "Lilo and Stitch",
+      "Lilo & Stitch animation",
+      "Lilo & Stitch cartoon",
+      "Lilo & Stitch انميشن",
+      "Lilo & Stitch كرتون",
+      "Lilo & Stitch مدبلج",
+      "انميشن ليلو وستيتش",
+      "كرتون ليلو وستيتش",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2025,
     "rating": 7.3,
@@ -10310,39 +9060,44 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "lilo-and-stitch-2025-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-m4iziuy8264o.html",
         "type": "embed"
       },
       {
-        "id": "lilo-and-stitch-2025-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-nsraef1opbc5.html",
-        "type": "embed"
-      },
-      {
-        "id": "lilo-and-stitch-2025-s3",
-        "name": "سيرفر 3 (Film77)",
+        "id": "lilo-and-stitch-2025-srv-2",
+        "name": "سيرفر 2",
         "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-eghtxn3a708g.html",
+        "url": "https://liiivideo.com/embed-vltemkzhoxbc.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "kung-fu-panda-4-2024",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "كونغ فو باندا 4 (Kung Fu Panda 4)",
+    "title": "Kung Fu Panda 4 — كونغ فو باندا 4",
     "originalTitle": "Kung Fu Panda 4",
     "keywords": [
+      "Kung Fu Panda 4",
       "كونغ فو باندا 4",
+      "Kung Fu Panda 4 — كونغ فو باندا 4",
+      "Kung Fu Panda 4 مترجم",
+      "watch Kung Fu Panda 4",
       "باندا",
       "كرتون",
-      "Kung Fu Panda 4"
+      "Kung Fu Panda 4 animation",
+      "Kung Fu Panda 4 cartoon",
+      "Kung Fu Panda 4 انميشن",
+      "Kung Fu Panda 4 كرتون",
+      "Kung Fu Panda 4 مدبلج",
+      "انميشن كونغ فو باندا 4",
+      "كرتون كونغ فو باندا 4",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2024,
     "rating": 7.1,
@@ -10376,32 +9131,39 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "kung-fu-panda-4-2024-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://liiivideo.com/embed-v42gjykvp3xl.html",
         "type": "embed"
-      },
-      {
-        "id": "kung-fu-panda-4-2024-srv-2",
-        "name": "سيرفر 2 (Filmey)",
-        "quality": "720p HD",
-        "url": "https://filmey.cc/albaplayer/kung-fu-panda-4-2024/",
-        "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "spider-man-across-spider-verse-2023",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "سبايدرمان: عبر عالم العنكبوت (Across the Spider-Verse)",
+    "title": "Spider-Man: Across the Spider-Verse — سبايدرمان: عبر عالم العنكبوت",
     "originalTitle": "Spider-Man: Across the Spider-Verse",
     "keywords": [
+      "Spider-Man: Across the Spider-Verse",
+      "سبايدرمان: عبر عالم العنكبوت",
+      "Spider-Man: Across the Spider-Verse — سبايدرمان: عبر عالم العنكبوت",
+      "Spider-Man: Across the Spider-Verse مترجم",
+      "watch Spider-Man: Across the Spider-Verse",
       "سبايدرمان",
       "عبر عالم العنكبوت",
       "كرتون",
-      "Spider-Verse"
+      "Spider-Verse",
+      "Spider-Man: Across the Spider-Verse animation",
+      "Spider-Man: Across the Spider-Verse cartoon",
+      "Spider-Man: Across the Spider-Verse انميشن",
+      "Spider-Man: Across the Spider-Verse كرتون",
+      "Spider-Man: Across the Spider-Verse مدبلج",
+      "انميشن سبايدرمان: عبر عالم العنكبوت",
+      "كرتون سبايدرمان: عبر عالم العنكبوت",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2023,
     "rating": 8.7,
@@ -10434,32 +9196,44 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "spider-man-across-spider-verse-2023-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://liiivideo.com/embed-sbrmx8qztrok.html",
         "type": "embed"
       },
       {
         "id": "spider-man-across-spider-verse-2023-srv-2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://vidspeeds.org/embed-l661gcr1e7h0.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "elemental-2023",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "مدينة العناصر (Elemental)",
+    "title": "Elemental — مدينة العناصر",
     "originalTitle": "Elemental",
     "keywords": [
+      "Elemental",
       "مدينة العناصر",
+      "Elemental — مدينة العناصر",
+      "Elemental مترجم",
+      "watch Elemental",
       "اليمنتال",
       "كرتون",
-      "Elemental"
+      "Elemental animation",
+      "Elemental cartoon",
+      "Elemental انميشن",
+      "Elemental كرتون",
+      "Elemental مدبلج",
+      "انميشن مدينة العناصر",
+      "كرتون مدينة العناصر",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2023,
     "rating": 7.4,
@@ -10491,31 +9265,34 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "elemental-2023-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-xhe0pqhu2b1s.html",
         "type": "embed"
       },
       {
         "id": "elemental-2023-srv-2",
-        "name": "سيرفر 2 (VK Video)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://vkvideo.ru/video_ext.php?oid=746206514&id=456240617&hash=8553bbeb867ee211",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "the-gentlemen-series",
     "type": "series",
     "categoryId": "foreign_action",
-    "title": "السادة الأفاضل (The Gentlemen)",
+    "title": "The Gentlemen — السادة الأفاضل",
     "originalTitle": "The Gentlemen",
     "keywords": [
+      "The Gentlemen",
       "السادة الأفاضل",
-      "ذا جنتلمان",
-      "The Gentlemen"
+      "The Gentlemen — السادة الأفاضل",
+      "The Gentlemen مترجم",
+      "watch The Gentlemen",
+      "ذا جنتلمان"
     ],
     "year": 2024,
     "rating": 8.1,
@@ -10554,18 +9331,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 1 من الموسم الأول من السادة الأفاضل (The Gentlemen) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة The Gentlemen — السادة الأفاضل الموسم الأول الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "the-gentlemen-series-s1-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-y36zjgp2gxye.html",
                 "type": "embed"
               },
               {
                 "id": "the-gentlemen-series-s1-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-qto9wulzb7h7.html",
                 "type": "embed"
@@ -10577,18 +9354,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 2 من الموسم الأول من السادة الأفاضل (The Gentlemen) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة The Gentlemen — السادة الأفاضل الموسم الأول الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "the-gentlemen-series-s1-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-juq2koutymc1.html",
                 "type": "embed"
               },
               {
                 "id": "the-gentlemen-series-s1-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-fpjtgj3yieva.html",
                 "type": "embed"
@@ -10600,18 +9377,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 3 من الموسم الأول من السادة الأفاضل (The Gentlemen) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة The Gentlemen — السادة الأفاضل الموسم الأول الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "the-gentlemen-series-s1-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-6w0qnkfmd9j5.html",
                 "type": "embed"
               },
               {
                 "id": "the-gentlemen-series-s1-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-0c0tm4uuem0h.html",
                 "type": "embed"
@@ -10623,18 +9400,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 4 من الموسم الأول من السادة الأفاضل (The Gentlemen) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة The Gentlemen — السادة الأفاضل الموسم الأول الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "the-gentlemen-series-s1-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-o64r488q9l64.html",
                 "type": "embed"
               },
               {
                 "id": "the-gentlemen-series-s1-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-3nwol6gujztl.html",
                 "type": "embed"
@@ -10646,18 +9423,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 5 من الموسم الأول من السادة الأفاضل (The Gentlemen) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة The Gentlemen — السادة الأفاضل الموسم الأول الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "the-gentlemen-series-s1-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-uhfaukzxrwa5.html",
                 "type": "embed"
               },
               {
                 "id": "the-gentlemen-series-s1-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-3dqs0a3hj3yx.html",
                 "type": "embed"
@@ -10669,18 +9446,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 6 من الموسم الأول من السادة الأفاضل (The Gentlemen) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة The Gentlemen — السادة الأفاضل الموسم الأول الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "the-gentlemen-series-s1-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-gcusco27f6k7.html",
                 "type": "embed"
               },
               {
                 "id": "the-gentlemen-series-s1-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-3mhf0qvr0xg2.html",
                 "type": "embed"
@@ -10692,18 +9469,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 7 من الموسم الأول من السادة الأفاضل (The Gentlemen) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة The Gentlemen — السادة الأفاضل الموسم الأول الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "the-gentlemen-series-s1-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-ffkxnlp9456c.html",
                 "type": "embed"
               },
               {
                 "id": "the-gentlemen-series-s1-e7-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-v0hotjt4hh18.html",
                 "type": "embed"
@@ -10715,20 +9492,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 8 من الموسم الأول من السادة الأفاضل (The Gentlemen) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة The Gentlemen — السادة الأفاضل الموسم الأول الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "the-gentlemen-series-s1-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-tevbmt8aoem9.html",
-                "type": "embed"
-              },
-              {
-                "id": "the-gentlemen-series-s1-e8-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-snp3q8r4thn9.html",
                 "type": "embed"
               }
             ]
@@ -10736,18 +9506,21 @@ export const INITIAL_CATALOG: MediaItem[] = [
         ]
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "cross-series",
     "type": "series",
     "categoryId": "foreign_action",
-    "title": "كروس (Cross)",
+    "title": "Cross — كروس",
     "originalTitle": "Cross",
     "keywords": [
+      "Cross",
       "كروس",
-      "أليكس كروس",
-      "Cross"
+      "Cross — كروس",
+      "Cross مترجم",
+      "watch Cross",
+      "أليكس كروس"
     ],
     "year": 2024,
     "rating": 7.6,
@@ -10786,18 +9559,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 1 من الموسم الأول من كروس (Cross) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Cross — كروس الموسم الأول الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "cross-series-s1-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-4pc1vwolp3y3.html",
                 "type": "embed"
               },
               {
                 "id": "cross-series-s1-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-p8m5sc3dzp4g.html",
                 "type": "embed"
@@ -10809,18 +9582,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 2 من الموسم الأول من كروس (Cross) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Cross — كروس الموسم الأول الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "cross-series-s1-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-kw9rhexxrnjz.html",
                 "type": "embed"
               },
               {
                 "id": "cross-series-s1-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-1hkrxj59aqlr.html",
                 "type": "embed"
@@ -10832,18 +9605,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 3 من الموسم الأول من كروس (Cross) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Cross — كروس الموسم الأول الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "cross-series-s1-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-5ek5q9xddnxi.html",
                 "type": "embed"
               },
               {
                 "id": "cross-series-s1-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-9pn4rivdum4h.html",
                 "type": "embed"
@@ -10855,18 +9628,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 4 من الموسم الأول من كروس (Cross) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Cross — كروس الموسم الأول الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "cross-series-s1-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-up6i8dsnvicv.html",
                 "type": "embed"
               },
               {
                 "id": "cross-series-s1-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-aapmct1n9zqg.html",
                 "type": "embed"
@@ -10878,18 +9651,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 5 من الموسم الأول من كروس (Cross) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Cross — كروس الموسم الأول الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "cross-series-s1-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-8dikn3frio0r.html",
                 "type": "embed"
               },
               {
                 "id": "cross-series-s1-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-hwtz4vucc6je.html",
                 "type": "embed"
@@ -10901,18 +9674,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 6 من الموسم الأول من كروس (Cross) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Cross — كروس الموسم الأول الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "cross-series-s1-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-nr61j7icwu0b.html",
                 "type": "embed"
               },
               {
                 "id": "cross-series-s1-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-pwa7zyzsna9r.html",
                 "type": "embed"
@@ -10924,18 +9697,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 7 من الموسم الأول من كروس (Cross) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Cross — كروس الموسم الأول الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "cross-series-s1-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-5bxy0g2nqksp.html",
                 "type": "embed"
               },
               {
                 "id": "cross-series-s1-e7-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-ntwnzd8ugey8.html",
                 "type": "embed"
@@ -10947,18 +9720,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 8 من الموسم الأول من كروس (Cross) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Cross — كروس الموسم الأول الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "cross-series-s1-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-lq70kna0025c.html",
                 "type": "embed"
               },
               {
                 "id": "cross-series-s1-e8-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-z61n7uycaxxx.html",
                 "type": "embed"
@@ -10977,66 +9750,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 1 من الموسم الثاني من كروس (Cross) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Cross — كروس الموسم الثاني الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
-              {
-                "id": "cross-series-s2-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "1080p FHD",
-                "url": "https://vipserver.liiivideo.com/embed-bk4g6tx33xe6.html",
-                "type": "embed"
-              },
               {
                 "id": "cross-series-s2-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 1",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-cbvdzo9roazl.html",
-                "type": "embed"
-              }
-            ]
-          },
-          {
-            "id": "cross-series-s2-ep-2",
-            "episodeNumber": 2,
-            "title": "الحلقة 2",
-            "duration": "46د",
-            "description": "مشاهدة الحلقة 2 من الموسم الثاني من كروس (Cross) مترجمة كاملة بجودة عالية.",
-            "servers": [
-              {
-                "id": "cross-series-s2-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "1080p FHD",
-                "url": "https://vipserver.liiivideo.com/embed-wl6il7gme989.html",
-                "type": "embed"
-              },
-              {
-                "id": "cross-series-s2-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-jk5dw42xx1sr.html",
-                "type": "embed"
-              }
-            ]
-          },
-          {
-            "id": "cross-series-s2-ep-3",
-            "episodeNumber": 3,
-            "title": "الحلقة 3",
-            "duration": "46د",
-            "description": "مشاهدة الحلقة 3 من الموسم الثاني من كروس (Cross) مترجمة كاملة بجودة عالية.",
-            "servers": [
-              {
-                "id": "cross-series-s2-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "1080p FHD",
-                "url": "https://vipserver.liiivideo.com/embed-g5jakhgf9u2o.html",
-                "type": "embed"
-              },
-              {
-                "id": "cross-series-s2-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-43p2ur5b0n7z.html",
                 "type": "embed"
               }
             ]
@@ -11046,18 +9766,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 4 من الموسم الثاني من كروس (Cross) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Cross — كروس الموسم الثاني الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "cross-series-s2-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-rm1gcm9t5ji0.html",
                 "type": "embed"
               },
               {
                 "id": "cross-series-s2-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-ntvirrkeaab0.html",
                 "type": "embed"
@@ -11069,18 +9789,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 5 من الموسم الثاني من كروس (Cross) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Cross — كروس الموسم الثاني الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "cross-series-s2-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-hmtjs2b74v9d.html",
                 "type": "embed"
               },
               {
                 "id": "cross-series-s2-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-mcm7yo9y0gkp.html",
                 "type": "embed"
@@ -11092,18 +9812,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 6 من الموسم الثاني من كروس (Cross) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Cross — كروس الموسم الثاني الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "cross-series-s2-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-tuq4aqtfxufs.html",
                 "type": "embed"
               },
               {
                 "id": "cross-series-s2-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-ink4w5xacw7m.html",
                 "type": "embed"
@@ -11115,18 +9835,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 7 من الموسم الثاني من كروس (Cross) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Cross — كروس الموسم الثاني الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "cross-series-s2-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-or86bm55ryi2.html",
                 "type": "embed"
               },
               {
                 "id": "cross-series-s2-e7-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-90ese28t8me4.html",
                 "type": "embed"
@@ -11138,18 +9858,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 8 من الموسم الثاني من كروس (Cross) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Cross — كروس الموسم الثاني الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "cross-series-s2-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-l2qe6wm899g8.html",
                 "type": "embed"
               },
               {
                 "id": "cross-series-s2-e8-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-hmtaz6ihczlo.html",
                 "type": "embed"
@@ -11159,19 +9879,22 @@ export const INITIAL_CATALOG: MediaItem[] = [
         ]
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "slow-horses",
     "type": "series",
     "categoryId": "foreign_drama",
-    "title": "الخيول البطيئة (Slow Horses)",
+    "title": "Slow Horses — الخيول البطيئة",
     "originalTitle": "Slow Horses",
     "keywords": [
+      "Slow Horses",
       "الخيول البطيئة",
+      "Slow Horses — الخيول البطيئة",
+      "Slow Horses مترجم",
+      "watch Slow Horses",
       "سلو هورسز",
-      "غاري أولدمان",
-      "Slow Horses"
+      "غاري أولدمان"
     ],
     "year": 2025,
     "rating": 8.3,
@@ -11211,20 +9934,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 1 من الموسم الخامس من الخيول البطيئة (Slow Horses) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Slow Horses — الخيول البطيئة الموسم الخامس الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "slow-horses-s5-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-e8qnwf2mntd0.html",
-                "type": "embed"
-              },
-              {
-                "id": "slow-horses-s5-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-q8b9942vh40m.html",
                 "type": "embed"
               }
             ]
@@ -11234,20 +9950,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 2 من الموسم الخامس من الخيول البطيئة (Slow Horses) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Slow Horses — الخيول البطيئة الموسم الخامس الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "slow-horses-s5-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-mj3jfbjxxaco.html",
-                "type": "embed"
-              },
-              {
-                "id": "slow-horses-s5-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-od13fklaabz4.html",
                 "type": "embed"
               }
             ]
@@ -11257,20 +9966,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 3 من الموسم الخامس من الخيول البطيئة (Slow Horses) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Slow Horses — الخيول البطيئة الموسم الخامس الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "slow-horses-s5-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-j5f4d767s1n7.html",
-                "type": "embed"
-              },
-              {
-                "id": "slow-horses-s5-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-vq58pm88855v.html",
                 "type": "embed"
               }
             ]
@@ -11280,20 +9982,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 4 من الموسم الخامس من الخيول البطيئة (Slow Horses) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Slow Horses — الخيول البطيئة الموسم الخامس الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "slow-horses-s5-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-ap139sgnutta.html",
-                "type": "embed"
-              },
-              {
-                "id": "slow-horses-s5-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-dnbiouozrtv5.html",
                 "type": "embed"
               }
             ]
@@ -11303,20 +9998,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 5 من الموسم الخامس من الخيول البطيئة (Slow Horses) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Slow Horses — الخيول البطيئة الموسم الخامس الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "slow-horses-s5-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-fjjhvoqquu7t.html",
-                "type": "embed"
-              },
-              {
-                "id": "slow-horses-s5-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-c6m41grs71u5.html",
                 "type": "embed"
               }
             ]
@@ -11326,20 +10014,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 6 من الموسم الخامس من الخيول البطيئة (Slow Horses) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Slow Horses — الخيول البطيئة الموسم الخامس الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "slow-horses-s5-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-z717eil0un3k.html",
-                "type": "embed"
-              },
-              {
-                "id": "slow-horses-s5-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-pnze6y3jbvhx.html",
                 "type": "embed"
               }
             ]
@@ -11356,18 +10037,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 1 من الموسم السادس من الخيول البطيئة (Slow Horses) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Slow Horses — الخيول البطيئة الموسم السادس الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "slow-horses-s6-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-juhdj6m1gmor.html",
                 "type": "embed"
               },
               {
                 "id": "slow-horses-s6-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-nbsp621cafz1.html",
                 "type": "embed"
@@ -11379,18 +10060,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 2 من الموسم السادس من الخيول البطيئة (Slow Horses) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Slow Horses — الخيول البطيئة الموسم السادس الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "slow-horses-s6-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-vwz9lq2i4e6l.html",
                 "type": "embed"
               },
               {
                 "id": "slow-horses-s6-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-icdloe09bf2f.html",
                 "type": "embed"
@@ -11402,18 +10083,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 3 من الموسم السادس من الخيول البطيئة (Slow Horses) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Slow Horses — الخيول البطيئة الموسم السادس الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "slow-horses-s6-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-um9pn05gq6m3.html",
                 "type": "embed"
               },
               {
                 "id": "slow-horses-s6-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-5nw7k5zha0lx.html",
                 "type": "embed"
@@ -11425,18 +10106,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 4 من الموسم السادس من الخيول البطيئة (Slow Horses) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Slow Horses — الخيول البطيئة الموسم السادس الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "slow-horses-s6-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-sp5ftbpejx4z.html",
                 "type": "embed"
               },
               {
                 "id": "slow-horses-s6-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-d9dsh8z2oxgg.html",
                 "type": "embed"
@@ -11448,18 +10129,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 5 من الموسم السادس من الخيول البطيئة (Slow Horses) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Slow Horses — الخيول البطيئة الموسم السادس الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "slow-horses-s6-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-ofqqcehs6in2.html",
                 "type": "embed"
               },
               {
                 "id": "slow-horses-s6-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-29lafipybqlp.html",
                 "type": "embed"
@@ -11471,18 +10152,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 6 من الموسم السادس من الخيول البطيئة (Slow Horses) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Slow Horses — الخيول البطيئة الموسم السادس الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "slow-horses-s6-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-7eza2287ghad.html",
                 "type": "embed"
               },
               {
                 "id": "slow-horses-s6-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-ieuqg016e0s5.html",
                 "type": "embed"
@@ -11492,18 +10173,21 @@ export const INITIAL_CATALOG: MediaItem[] = [
         ]
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "andor",
     "type": "series",
     "categoryId": "foreign_scifi",
-    "title": "أندور (Andor)",
+    "title": "Andor — أندور",
     "originalTitle": "Andor",
     "keywords": [
-      "أندور",
-      "حرب النجوم",
       "Andor",
+      "أندور",
+      "Andor — أندور",
+      "Andor مترجم",
+      "watch Andor",
+      "حرب النجوم",
       "Star Wars"
     ],
     "year": 2025,
@@ -11544,20 +10228,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 1 من الموسم الثاني من أندور (Andor) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Andor — أندور الموسم الثاني الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "andor-s2-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-n5xttya9m192.html",
-                "type": "embed"
-              },
-              {
-                "id": "andor-s2-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-b7g1uv2o12x9.html",
                 "type": "embed"
               }
             ]
@@ -11567,20 +10244,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 2 من الموسم الثاني من أندور (Andor) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Andor — أندور الموسم الثاني الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "andor-s2-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-dfx0c3j8bicp.html",
-                "type": "embed"
-              },
-              {
-                "id": "andor-s2-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-ucf64tb0hdph.html",
                 "type": "embed"
               }
             ]
@@ -11590,20 +10260,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 3 من الموسم الثاني من أندور (Andor) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Andor — أندور الموسم الثاني الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "andor-s2-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-8ut1jlkq2cxp.html",
-                "type": "embed"
-              },
-              {
-                "id": "andor-s2-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-flsqjha6onj7.html",
                 "type": "embed"
               }
             ]
@@ -11613,20 +10276,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 4 من الموسم الثاني من أندور (Andor) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Andor — أندور الموسم الثاني الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "andor-s2-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-vu4wc5kzu10s.html",
-                "type": "embed"
-              },
-              {
-                "id": "andor-s2-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-awcjo4wyb1nn.html",
                 "type": "embed"
               }
             ]
@@ -11636,20 +10292,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 5 من الموسم الثاني من أندور (Andor) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Andor — أندور الموسم الثاني الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "andor-s2-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-ovqhvm2spz2l.html",
-                "type": "embed"
-              },
-              {
-                "id": "andor-s2-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-bo0wu301tmlk.html",
                 "type": "embed"
               }
             ]
@@ -11659,20 +10308,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 6 من الموسم الثاني من أندور (Andor) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Andor — أندور الموسم الثاني الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "andor-s2-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-lefcrwqul472.html",
-                "type": "embed"
-              },
-              {
-                "id": "andor-s2-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-h2g8cniuy46v.html",
                 "type": "embed"
               }
             ]
@@ -11682,20 +10324,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 7 من الموسم الثاني من أندور (Andor) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Andor — أندور الموسم الثاني الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "andor-s2-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-hrggaqnid5xz.html",
-                "type": "embed"
-              },
-              {
-                "id": "andor-s2-e7-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-hncg6dtbrjg6.html",
                 "type": "embed"
               }
             ]
@@ -11705,20 +10340,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 8 من الموسم الثاني من أندور (Andor) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Andor — أندور الموسم الثاني الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "andor-s2-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-ocrmbi3xadc4.html",
-                "type": "embed"
-              },
-              {
-                "id": "andor-s2-e8-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-h9p9hxy9o2sw.html",
                 "type": "embed"
               }
             ]
@@ -11728,20 +10356,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 9,
             "title": "الحلقة 9",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 9 من الموسم الثاني من أندور (Andor) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Andor — أندور الموسم الثاني الحلقة 9 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "andor-s2-e9-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-9gbxphy2b11d.html",
-                "type": "embed"
-              },
-              {
-                "id": "andor-s2-e9-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-qzhufzrln27p.html",
                 "type": "embed"
               }
             ]
@@ -11751,20 +10372,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 10,
             "title": "الحلقة 10",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 10 من الموسم الثاني من أندور (Andor) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Andor — أندور الموسم الثاني الحلقة 10 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "andor-s2-e10-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-9jegfqp747oi.html",
-                "type": "embed"
-              },
-              {
-                "id": "andor-s2-e10-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-ovx26gncxppw.html",
                 "type": "embed"
               }
             ]
@@ -11774,20 +10388,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 11,
             "title": "الحلقة 11",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 11 من الموسم الثاني من أندور (Andor) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Andor — أندور الموسم الثاني الحلقة 11 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "andor-s2-e11-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-4qmj3au8guni.html",
-                "type": "embed"
-              },
-              {
-                "id": "andor-s2-e11-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-7ut91expeecx.html",
                 "type": "embed"
               }
             ]
@@ -11797,20 +10404,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 12,
             "title": "الحلقة 12",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 12 من الموسم الثاني من أندور (Andor) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Andor — أندور الموسم الثاني الحلقة 12 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "andor-s2-e12-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-livdxzkdonm5.html",
-                "type": "embed"
-              },
-              {
-                "id": "andor-s2-e12-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-3le7mfx9klm2.html",
                 "type": "embed"
               }
             ]
@@ -11818,18 +10418,21 @@ export const INITIAL_CATALOG: MediaItem[] = [
         ]
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "dark-matter-2024",
     "type": "series",
     "categoryId": "foreign_scifi",
-    "title": "المادة المظلمة (Dark Matter)",
+    "title": "Dark Matter — المادة المظلمة",
     "originalTitle": "Dark Matter",
     "keywords": [
+      "Dark Matter",
       "المادة المظلمة",
-      "دارك ماتر",
-      "Dark Matter"
+      "Dark Matter — المادة المظلمة",
+      "Dark Matter مترجم",
+      "watch Dark Matter",
+      "دارك ماتر"
     ],
     "year": 2024,
     "rating": 7.8,
@@ -11868,18 +10471,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 1 من الموسم الأول من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Dark Matter — المادة المظلمة الموسم الأول الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "dark-matter-2024-s1-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-umena9hprspn.html",
                 "type": "embed"
               },
               {
                 "id": "dark-matter-2024-s1-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-qr1unaedc3l9.html",
                 "type": "embed"
@@ -11891,18 +10494,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 2 من الموسم الأول من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Dark Matter — المادة المظلمة الموسم الأول الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "dark-matter-2024-s1-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-zm2zu26q1kn6.html",
                 "type": "embed"
               },
               {
                 "id": "dark-matter-2024-s1-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-mejn0kouwef2.html",
                 "type": "embed"
@@ -11914,18 +10517,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 3 من الموسم الأول من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Dark Matter — المادة المظلمة الموسم الأول الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "dark-matter-2024-s1-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-6chvm6h2n1p5.html",
                 "type": "embed"
               },
               {
                 "id": "dark-matter-2024-s1-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-ceefe592am2p.html",
                 "type": "embed"
@@ -11937,18 +10540,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 4 من الموسم الأول من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Dark Matter — المادة المظلمة الموسم الأول الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "dark-matter-2024-s1-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-uae5e8o8mo4s.html",
                 "type": "embed"
               },
               {
                 "id": "dark-matter-2024-s1-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-jdpr4vssg5l4.html",
                 "type": "embed"
@@ -11960,18 +10563,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 5 من الموسم الأول من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Dark Matter — المادة المظلمة الموسم الأول الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "dark-matter-2024-s1-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-9ynopafi3l9t.html",
                 "type": "embed"
               },
               {
                 "id": "dark-matter-2024-s1-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-z3qsd9t6kdhg.html",
                 "type": "embed"
@@ -11983,18 +10586,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 6 من الموسم الأول من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Dark Matter — المادة المظلمة الموسم الأول الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "dark-matter-2024-s1-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-8buz1o4kpo1l.html",
                 "type": "embed"
               },
               {
                 "id": "dark-matter-2024-s1-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-kjqnr3kq4oe3.html",
                 "type": "embed"
@@ -12006,18 +10609,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 7 من الموسم الأول من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Dark Matter — المادة المظلمة الموسم الأول الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "dark-matter-2024-s1-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-9ouwhbnpb7zv.html",
                 "type": "embed"
               },
               {
                 "id": "dark-matter-2024-s1-e7-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-2mlh2cgo9iuw.html",
                 "type": "embed"
@@ -12029,18 +10632,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 8 من الموسم الأول من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Dark Matter — المادة المظلمة الموسم الأول الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "dark-matter-2024-s1-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-k0600lw615dm.html",
                 "type": "embed"
               },
               {
                 "id": "dark-matter-2024-s1-e8-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-jsqfjd63yy6i.html",
                 "type": "embed"
@@ -12052,18 +10655,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 9,
             "title": "الحلقة 9",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 9 من الموسم الأول من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Dark Matter — المادة المظلمة الموسم الأول الحلقة 9 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "dark-matter-2024-s1-e9-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-05rmag8mjtd9.html",
                 "type": "embed"
               },
               {
                 "id": "dark-matter-2024-s1-e9-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-5c4sehupuwp3.html",
                 "type": "embed"
@@ -12082,18 +10685,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 1 من الموسم الثاني من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Dark Matter — المادة المظلمة الموسم الثاني الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "dark-matter-2024-s2-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-tj1bl7vu1csn.html",
                 "type": "embed"
               },
               {
                 "id": "dark-matter-2024-s2-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-9onun6d4yojy.html",
                 "type": "embed"
@@ -12105,18 +10708,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 2 من الموسم الثاني من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Dark Matter — المادة المظلمة الموسم الثاني الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "dark-matter-2024-s2-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-ckw17yg265db.html",
                 "type": "embed"
               },
               {
                 "id": "dark-matter-2024-s2-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-5cm63qudnfgt.html",
                 "type": "embed"
@@ -12128,18 +10731,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 3 من الموسم الثاني من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Dark Matter — المادة المظلمة الموسم الثاني الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "dark-matter-2024-s2-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-4d7xz7ve5r6f.html",
                 "type": "embed"
               },
               {
                 "id": "dark-matter-2024-s2-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-l7qksz9axd3b.html",
                 "type": "embed"
@@ -12151,18 +10754,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 4 من الموسم الثاني من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Dark Matter — المادة المظلمة الموسم الثاني الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "dark-matter-2024-s2-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-w3d9xz20kt4q.html",
                 "type": "embed"
               },
               {
                 "id": "dark-matter-2024-s2-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-uncfl4d35njv.html",
                 "type": "embed"
@@ -12174,18 +10777,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 5 من الموسم الثاني من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Dark Matter — المادة المظلمة الموسم الثاني الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "dark-matter-2024-s2-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-e4ejgndfkwig.html",
                 "type": "embed"
               },
               {
                 "id": "dark-matter-2024-s2-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-xk4p7ee46rwx.html",
                 "type": "embed"
@@ -12197,18 +10800,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 6 من الموسم الثاني من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Dark Matter — المادة المظلمة الموسم الثاني الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "dark-matter-2024-s2-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-3fyh6h1g1r2q.html",
                 "type": "embed"
               },
               {
                 "id": "dark-matter-2024-s2-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-s4lsxaq2ijbx.html",
                 "type": "embed"
@@ -12220,18 +10823,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 7 من الموسم الثاني من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Dark Matter — المادة المظلمة الموسم الثاني الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "dark-matter-2024-s2-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-qqinbgr567mu.html",
                 "type": "embed"
               },
               {
                 "id": "dark-matter-2024-s2-e7-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-3fst59ca8kzu.html",
                 "type": "embed"
@@ -12243,18 +10846,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 8 من الموسم الثاني من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Dark Matter — المادة المظلمة الموسم الثاني الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "dark-matter-2024-s2-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-rikxu1bv8pj3.html",
                 "type": "embed"
               },
               {
                 "id": "dark-matter-2024-s2-e8-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-61fymyz6vd6s.html",
                 "type": "embed"
@@ -12266,18 +10869,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 9,
             "title": "الحلقة 9",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 9 من الموسم الثاني من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Dark Matter — المادة المظلمة الموسم الثاني الحلقة 9 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "dark-matter-2024-s2-e9-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-7imkjtpe6bcs.html",
                 "type": "embed"
               },
               {
                 "id": "dark-matter-2024-s2-e9-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-jnz1wi62rkw0.html",
                 "type": "embed"
@@ -12289,18 +10892,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 10,
             "title": "الحلقة 10",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 10 من الموسم الثاني من المادة المظلمة (Dark Matter) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Dark Matter — المادة المظلمة الموسم الثاني الحلقة 10 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "dark-matter-2024-s2-e10-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-3gy4nqfzib2m.html",
                 "type": "embed"
               },
               {
                 "id": "dark-matter-2024-s2-e10-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-qi5rsvuxbn91.html",
                 "type": "embed"
@@ -12310,18 +10913,21 @@ export const INITIAL_CATALOG: MediaItem[] = [
         ]
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "black-doves",
     "type": "series",
     "categoryId": "foreign_action",
-    "title": "الحمائم السوداء (Black Doves)",
+    "title": "Black Doves — الحمائم السوداء",
     "originalTitle": "Black Doves",
     "keywords": [
+      "Black Doves",
       "الحمائم السوداء",
-      "كيرا نايتلي",
-      "Black Doves"
+      "Black Doves — الحمائم السوداء",
+      "Black Doves مترجم",
+      "watch Black Doves",
+      "كيرا نايتلي"
     ],
     "year": 2024,
     "rating": 7.5,
@@ -12361,18 +10967,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 1 من الموسم الأول من الحمائم السوداء (Black Doves) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Black Doves — الحمائم السوداء الموسم الأول الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "black-doves-s1-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-ofcemb82tyax.html",
                 "type": "embed"
               },
               {
                 "id": "black-doves-s1-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-71adzhe0hk65.html",
                 "type": "embed"
@@ -12384,18 +10990,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 2 من الموسم الأول من الحمائم السوداء (Black Doves) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Black Doves — الحمائم السوداء الموسم الأول الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "black-doves-s1-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-qxt8t4vps1tk.html",
                 "type": "embed"
               },
               {
                 "id": "black-doves-s1-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-hokfkfstznm0.html",
                 "type": "embed"
@@ -12407,18 +11013,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 3 من الموسم الأول من الحمائم السوداء (Black Doves) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Black Doves — الحمائم السوداء الموسم الأول الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "black-doves-s1-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-3pqj644i65dp.html",
                 "type": "embed"
               },
               {
                 "id": "black-doves-s1-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-o98tvmbytulh.html",
                 "type": "embed"
@@ -12430,18 +11036,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 4 من الموسم الأول من الحمائم السوداء (Black Doves) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Black Doves — الحمائم السوداء الموسم الأول الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "black-doves-s1-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-fx1strz9oyas.html",
                 "type": "embed"
               },
               {
                 "id": "black-doves-s1-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-zp97umjj42tv.html",
                 "type": "embed"
@@ -12453,18 +11059,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 5 من الموسم الأول من الحمائم السوداء (Black Doves) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Black Doves — الحمائم السوداء الموسم الأول الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "black-doves-s1-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-aviniom4aln2.html",
                 "type": "embed"
               },
               {
                 "id": "black-doves-s1-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-nchjnn0usi5d.html",
                 "type": "embed"
@@ -12476,18 +11082,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 6 من الموسم الأول من الحمائم السوداء (Black Doves) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Black Doves — الحمائم السوداء الموسم الأول الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "black-doves-s1-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-6zcstmfy3vew.html",
                 "type": "embed"
               },
               {
                 "id": "black-doves-s1-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-k00z66cjj5em.html",
                 "type": "embed"
@@ -12506,20 +11112,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 1 من الموسم الثاني من الحمائم السوداء (Black Doves) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Black Doves — الحمائم السوداء الموسم الثاني الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "black-doves-s2-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-ly4skn6ngjx0.html",
-                "type": "embed"
-              },
-              {
-                "id": "black-doves-s2-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-ouipog0exw8r.html",
                 "type": "embed"
               }
             ]
@@ -12529,20 +11128,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 2 من الموسم الثاني من الحمائم السوداء (Black Doves) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Black Doves — الحمائم السوداء الموسم الثاني الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "black-doves-s2-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-ms54zsirtbji.html",
-                "type": "embed"
-              },
-              {
-                "id": "black-doves-s2-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-zmz52vknxro4.html",
                 "type": "embed"
               }
             ]
@@ -12552,20 +11144,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 3 من الموسم الثاني من الحمائم السوداء (Black Doves) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Black Doves — الحمائم السوداء الموسم الثاني الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "black-doves-s2-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-0kesi7m3fl3d.html",
-                "type": "embed"
-              },
-              {
-                "id": "black-doves-s2-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-xpo82ccwgilh.html",
                 "type": "embed"
               }
             ]
@@ -12575,20 +11160,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 4 من الموسم الثاني من الحمائم السوداء (Black Doves) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Black Doves — الحمائم السوداء الموسم الثاني الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "black-doves-s2-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-rpw684xdqosj.html",
-                "type": "embed"
-              },
-              {
-                "id": "black-doves-s2-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-oc5du9s2fpxx.html",
                 "type": "embed"
               }
             ]
@@ -12598,20 +11176,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 5 من الموسم الثاني من الحمائم السوداء (Black Doves) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Black Doves — الحمائم السوداء الموسم الثاني الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "black-doves-s2-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-twnt4or5lgy3.html",
-                "type": "embed"
-              },
-              {
-                "id": "black-doves-s2-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-oeg8o9ue64aw.html",
                 "type": "embed"
               }
             ]
@@ -12621,20 +11192,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 6 من الموسم الثاني من الحمائم السوداء (Black Doves) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Black Doves — الحمائم السوداء الموسم الثاني الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "black-doves-s2-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-k27clwu4qr7p.html",
-                "type": "embed"
-              },
-              {
-                "id": "black-doves-s2-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-c4vvgiakbhum.html",
                 "type": "embed"
               }
             ]
@@ -12642,18 +11206,22 @@ export const INITIAL_CATALOG: MediaItem[] = [
         ]
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "from-series",
     "type": "series",
     "categoryId": "foreign_horror",
-    "title": "من (From)",
+    "title": "From — من",
     "originalTitle": "From",
     "keywords": [
+      "From",
+      "من",
+      "From — من",
+      "From مترجم",
+      "watch From",
       "فروم",
       "مسلسل من",
-      "From",
       "رعب",
       "افلام رعب",
       "Horror"
@@ -12696,18 +11264,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 1 من الموسم الأول من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الأول الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s1-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-j52bs0xcpn3p.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s1-e1-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/vw43eyiu9wmn",
                 "type": "embed"
@@ -12719,18 +11287,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 2 من الموسم الأول من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الأول الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s1-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-o47t2irkn46i.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s1-e2-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/njyrs3mlus6g",
                 "type": "embed"
@@ -12742,18 +11310,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 3 من الموسم الأول من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الأول الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s1-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-smzmyo5zbmc4.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s1-e3-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/zquf4ip7p4y8",
                 "type": "embed"
@@ -12765,18 +11333,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 4 من الموسم الأول من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الأول الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s1-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-30sgh3q4ifkb.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s1-e4-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/ic7caesj5o3d",
                 "type": "embed"
@@ -12788,18 +11356,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 5 من الموسم الأول من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الأول الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s1-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-zuj4bygfy0je.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s1-e5-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/8si8v11527jh",
                 "type": "embed"
@@ -12811,18 +11379,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 6 من الموسم الأول من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الأول الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s1-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-j5p3fkic503i.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s1-e6-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/ytxrxuh9hvc5",
                 "type": "embed"
@@ -12834,18 +11402,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 7 من الموسم الأول من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الأول الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s1-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-9huh3herzl0e.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s1-e7-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/qm53tz989t36",
                 "type": "embed"
@@ -12857,18 +11425,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 8 من الموسم الأول من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الأول الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s1-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-0a0qh80qyozp.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s1-e8-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/a29tp7ugkybh",
                 "type": "embed"
@@ -12880,18 +11448,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 9,
             "title": "الحلقة 9",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 9 من الموسم الأول من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الأول الحلقة 9 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s1-e9-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-zmt3kkbel87q.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s1-e9-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/762c2on6afo2",
                 "type": "embed"
@@ -12903,18 +11471,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 10,
             "title": "الحلقة 10",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 10 من الموسم الأول من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الأول الحلقة 10 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s1-e10-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-0euo228viwn3.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s1-e10-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/z2va9fr5q7jv",
                 "type": "embed"
@@ -12933,18 +11501,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 1 من الموسم الثاني من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الثاني الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s2-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-gdcx14h2omof.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s2-e1-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/xoo1gd2v975l",
                 "type": "embed"
@@ -12956,18 +11524,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 2 من الموسم الثاني من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الثاني الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s2-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-r4rqp9tg00wo.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s2-e2-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/4yzedd65h4rk",
                 "type": "embed"
@@ -12979,18 +11547,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 3 من الموسم الثاني من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الثاني الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s2-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-4j66qqjej0jc.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s2-e3-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/xy5i3jl4p3we",
                 "type": "embed"
@@ -13002,18 +11570,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 4 من الموسم الثاني من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الثاني الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s2-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-xc7gio9gp1j6.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s2-e4-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/379m3jygm3m4",
                 "type": "embed"
@@ -13025,18 +11593,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 5 من الموسم الثاني من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الثاني الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s2-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-wf15zbxk1yze.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s2-e5-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/uhbi3qcfn5nh",
                 "type": "embed"
@@ -13048,18 +11616,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 6 من الموسم الثاني من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الثاني الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s2-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-ypbnlvtqnbbg.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s2-e6-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/4tv757hsuq10",
                 "type": "embed"
@@ -13071,18 +11639,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 7 من الموسم الثاني من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الثاني الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s2-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-sth88ypj0uds.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s2-e7-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/ij9r5nexdcpm",
                 "type": "embed"
@@ -13094,18 +11662,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 8 من الموسم الثاني من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الثاني الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s2-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-za1q74vzfcki.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s2-e8-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/5wupcfvr5i50",
                 "type": "embed"
@@ -13117,18 +11685,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 9,
             "title": "الحلقة 9",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 9 من الموسم الثاني من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الثاني الحلقة 9 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s2-e9-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-4jey5syao8c6.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s2-e9-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/hhbwqqsd5nmr",
                 "type": "embed"
@@ -13140,18 +11708,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 10,
             "title": "الحلقة 10",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 10 من الموسم الثاني من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الثاني الحلقة 10 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s2-e10-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-ug0khp7pfy2q.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s2-e10-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/7okn70md5fku",
                 "type": "embed"
@@ -13170,18 +11738,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 1 من الموسم الثالث من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الثالث الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s3-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-tbf8bd49yx49.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s3-e1-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/yppkv5g07g02",
                 "type": "embed"
@@ -13193,18 +11761,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 2 من الموسم الثالث من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الثالث الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s3-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-il1pl4hyuhgu.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s3-e2-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/9kuekgl5s9y6",
                 "type": "embed"
@@ -13216,18 +11784,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 3 من الموسم الثالث من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الثالث الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s3-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-dfcji87ftyy9.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s3-e3-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/aolvcdiqcgtc",
                 "type": "embed"
@@ -13239,18 +11807,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 4 من الموسم الثالث من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الثالث الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s3-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-2f356aevnxae.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s3-e4-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/zx3p7yzajhrv",
                 "type": "embed"
@@ -13262,18 +11830,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 5 من الموسم الثالث من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الثالث الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s3-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-yq0s3b3vvopo.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s3-e5-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/1p8ckft9qg95",
                 "type": "embed"
@@ -13285,18 +11853,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 6 من الموسم الثالث من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الثالث الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s3-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-5dpwy1gnx24p.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s3-e6-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/yln10k1mbnpq",
                 "type": "embed"
@@ -13308,18 +11876,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 7 من الموسم الثالث من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الثالث الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s3-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-lve89d2q1ysp.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s3-e7-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/p5mu31zfzcfp",
                 "type": "embed"
@@ -13331,18 +11899,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 8 من الموسم الثالث من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الثالث الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s3-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-nstmjh1im2ye.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s3-e8-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/fy0l5780fq7n",
                 "type": "embed"
@@ -13354,18 +11922,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 9,
             "title": "الحلقة 9",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 9 من الموسم الثالث من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الثالث الحلقة 9 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s3-e9-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-n8nf7lgs07nd.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s3-e9-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/oenzzkt04897",
                 "type": "embed"
@@ -13377,18 +11945,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 10,
             "title": "الحلقة 10",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 10 من الموسم الثالث من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الثالث الحلقة 10 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s3-e10-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-ilqeqhtut9bd.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s3-e10-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/z04g8urtjg0d",
                 "type": "embed"
@@ -13407,18 +11975,11 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 1 من الموسم الرابع من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الرابع الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
-                "id": "from-series-s4-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "1080p FHD",
-                "url": "https://vipserver.liiivideo.com/embed-3czpfzikjmpj.html",
-                "type": "embed"
-              },
-              {
                 "id": "from-series-s4-e1-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 1",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/m9f3xm66zsj6",
                 "type": "embed"
@@ -13430,18 +11991,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 2 من الموسم الرابع من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الرابع الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s4-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-nzhkc823xh6g.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s4-e2-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/o3grmiazpmhg",
                 "type": "embed"
@@ -13453,18 +12014,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 3 من الموسم الرابع من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الرابع الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s4-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-qf9w73h8c7hm.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s4-e3-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/0useuw75k6l7",
                 "type": "embed"
@@ -13476,18 +12037,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 4 من الموسم الرابع من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الرابع الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s4-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-gsx3d5vrd4kt.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s4-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-zn1fi8zp399s.html",
                 "type": "embed"
@@ -13499,18 +12060,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 5 من الموسم الرابع من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الرابع الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s4-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-qtnn3vx0gnil.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s4-e5-srv-2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://hgcloud.to/e/07uzb9b6p186",
                 "type": "embed"
@@ -13522,18 +12083,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 6 من الموسم الرابع من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الرابع الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s4-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-0tnimgbblxw8.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s4-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-67s120zhiyt2.html",
                 "type": "embed"
@@ -13545,18 +12106,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 7 من الموسم الرابع من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الرابع الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s4-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-hpqh14q9lcmd.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s4-e7-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-c9pf7vxtfmwf.html",
                 "type": "embed"
@@ -13568,18 +12129,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 8 من الموسم الرابع من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الرابع الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s4-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-e8w9dhulrcs7.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s4-e8-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-sefs9fbfqb5d.html",
                 "type": "embed"
@@ -13591,18 +12152,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 9,
             "title": "الحلقة 9",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 9 من الموسم الرابع من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الرابع الحلقة 9 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s4-e9-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-4jjqhcxwneze.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s4-e9-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-09sewc63hlef.html",
                 "type": "embed"
@@ -13614,18 +12175,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 10,
             "title": "الحلقة 10",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 10 من الموسم الرابع من من (From) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة From — من الموسم الرابع الحلقة 10 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "from-series-s4-e10-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-bntlcdhukioy.html",
                 "type": "embed"
               },
               {
                 "id": "from-series-s4-e10-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-xvf1famjjmw2.html",
                 "type": "embed"
@@ -13635,19 +12196,31 @@ export const INITIAL_CATALOG: MediaItem[] = [
         ]
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "invincible",
     "type": "series",
     "categoryId": "foreign_cartoons",
-    "title": "لا يقهر (Invincible)",
+    "title": "Invincible — لا يقهر",
     "originalTitle": "Invincible",
     "keywords": [
-      "انفنسبل",
+      "Invincible",
       "لا يقهر",
+      "Invincible — لا يقهر",
+      "Invincible مترجم",
+      "watch Invincible",
+      "انفنسبل",
       "كرتون",
-      "Invincible"
+      "Invincible animation",
+      "Invincible cartoon",
+      "Invincible انميشن",
+      "Invincible كرتون",
+      "Invincible مدبلج",
+      "انميشن لا يقهر",
+      "كرتون لا يقهر",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2025,
     "rating": 8.7,
@@ -13687,18 +12260,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 1 من الموسم الثالث من لا يقهر (Invincible) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Invincible — لا يقهر الموسم الثالث الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "invincible-s3-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-t3kyw8sgvpp6.html",
                 "type": "embed"
               },
               {
                 "id": "invincible-s3-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-mf2pd7kijzx7.html",
                 "type": "embed"
@@ -13710,18 +12283,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 2 من الموسم الثالث من لا يقهر (Invincible) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Invincible — لا يقهر الموسم الثالث الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "invincible-s3-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-loyqjd5rfc23.html",
                 "type": "embed"
               },
               {
                 "id": "invincible-s3-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-iazel8pzbpvk.html",
                 "type": "embed"
@@ -13733,18 +12306,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 3 من الموسم الثالث من لا يقهر (Invincible) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Invincible — لا يقهر الموسم الثالث الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "invincible-s3-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-2ipokbmsgnx3.html",
                 "type": "embed"
               },
               {
                 "id": "invincible-s3-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-b7ih9u3lnh87.html",
                 "type": "embed"
@@ -13756,18 +12329,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 4 من الموسم الثالث من لا يقهر (Invincible) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Invincible — لا يقهر الموسم الثالث الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "invincible-s3-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-69522m2msz6p.html",
                 "type": "embed"
               },
               {
                 "id": "invincible-s3-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-pqfmt52mcy60.html",
                 "type": "embed"
@@ -13779,18 +12352,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 5 من الموسم الثالث من لا يقهر (Invincible) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Invincible — لا يقهر الموسم الثالث الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "invincible-s3-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-xj27e585y6kr.html",
                 "type": "embed"
               },
               {
                 "id": "invincible-s3-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-1h5x3bos5tk7.html",
                 "type": "embed"
@@ -13802,18 +12375,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 6 من الموسم الثالث من لا يقهر (Invincible) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Invincible — لا يقهر الموسم الثالث الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "invincible-s3-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-0nqzriadwbhn.html",
                 "type": "embed"
               },
               {
                 "id": "invincible-s3-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-p42o5ag18jo0.html",
                 "type": "embed"
@@ -13825,18 +12398,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 7 من الموسم الثالث من لا يقهر (Invincible) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Invincible — لا يقهر الموسم الثالث الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "invincible-s3-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-061n0b859aaw.html",
                 "type": "embed"
               },
               {
                 "id": "invincible-s3-e7-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-1pmlnqurhu0k.html",
                 "type": "embed"
@@ -13848,18 +12421,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 8 من الموسم الثالث من لا يقهر (Invincible) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Invincible — لا يقهر الموسم الثالث الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "invincible-s3-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-3eiojfxeksg5.html",
                 "type": "embed"
               },
               {
                 "id": "invincible-s3-e8-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-y2tjk6g06j56.html",
                 "type": "embed"
@@ -13869,15 +12442,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
         ]
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "batman-caped-crusader",
     "type": "series",
     "categoryId": "foreign_cartoons",
-    "title": "باتمان: الفارس المقنع (Batman: Caped Crusader)",
+    "title": "Batman: Caped Crusader — باتمان: الفارس المقنع",
     "originalTitle": "Batman: Caped Crusader",
     "keywords": [
+      "Batman: Caped Crusader",
+      "باتمان: الفارس المقنع",
+      "Batman: Caped Crusader — باتمان: الفارس المقنع",
+      "Batman: Caped Crusader مترجم",
+      "watch Batman: Caped Crusader",
       "باتمان",
       "كرتون باتمان",
       "انمي باتمان",
@@ -13885,7 +12463,16 @@ export const INITIAL_CATALOG: MediaItem[] = [
       "كرتون",
       "أنيميشن",
       "انميشن",
-      "Cartoon"
+      "Cartoon",
+      "Batman: Caped Crusader animation",
+      "Batman: Caped Crusader cartoon",
+      "Batman: Caped Crusader انميشن",
+      "Batman: Caped Crusader كرتون",
+      "Batman: Caped Crusader مدبلج",
+      "انميشن باتمان: الفارس المقنع",
+      "كرتون باتمان: الفارس المقنع",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2024,
     "rating": 7.6,
@@ -13925,18 +12512,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 1 من الموسم الأول من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Batman: Caped Crusader — باتمان: الفارس المقنع الموسم الأول الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "batman-caped-crusader-s1-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-gqm9ojyf1hnm.html",
                 "type": "embed"
               },
               {
                 "id": "batman-caped-crusader-s1-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-feob3ixo79o4.html",
                 "type": "embed"
@@ -13948,18 +12535,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 2 من الموسم الأول من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Batman: Caped Crusader — باتمان: الفارس المقنع الموسم الأول الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "batman-caped-crusader-s1-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-xhxchvq0qqbu.html",
                 "type": "embed"
               },
               {
                 "id": "batman-caped-crusader-s1-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-pf444xv5ibm2.html",
                 "type": "embed"
@@ -13971,18 +12558,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 3 من الموسم الأول من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Batman: Caped Crusader — باتمان: الفارس المقنع الموسم الأول الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "batman-caped-crusader-s1-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-tj39dxyrdr7n.html",
                 "type": "embed"
               },
               {
                 "id": "batman-caped-crusader-s1-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-1mrcw6whg1ty.html",
                 "type": "embed"
@@ -13994,18 +12581,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 4 من الموسم الأول من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Batman: Caped Crusader — باتمان: الفارس المقنع الموسم الأول الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "batman-caped-crusader-s1-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-p5upwhbm4nli.html",
                 "type": "embed"
               },
               {
                 "id": "batman-caped-crusader-s1-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-hkf6vzkpaoed.html",
                 "type": "embed"
@@ -14017,18 +12604,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 5 من الموسم الأول من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Batman: Caped Crusader — باتمان: الفارس المقنع الموسم الأول الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "batman-caped-crusader-s1-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-hf3n3cnvtgbg.html",
                 "type": "embed"
               },
               {
                 "id": "batman-caped-crusader-s1-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-di2d1dr4rco9.html",
                 "type": "embed"
@@ -14040,18 +12627,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 6 من الموسم الأول من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Batman: Caped Crusader — باتمان: الفارس المقنع الموسم الأول الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "batman-caped-crusader-s1-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-816x41ae8t6u.html",
                 "type": "embed"
               },
               {
                 "id": "batman-caped-crusader-s1-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-6ixxqzcc6gu7.html",
                 "type": "embed"
@@ -14063,18 +12650,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 7 من الموسم الأول من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Batman: Caped Crusader — باتمان: الفارس المقنع الموسم الأول الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "batman-caped-crusader-s1-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-4kll9rpydi9n.html",
                 "type": "embed"
               },
               {
                 "id": "batman-caped-crusader-s1-e7-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-kijhfxf9tgsj.html",
                 "type": "embed"
@@ -14086,18 +12673,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 8 من الموسم الأول من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Batman: Caped Crusader — باتمان: الفارس المقنع الموسم الأول الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "batman-caped-crusader-s1-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-v035okx9ewff.html",
                 "type": "embed"
               },
               {
                 "id": "batman-caped-crusader-s1-e8-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-4c1lg6joulty.html",
                 "type": "embed"
@@ -14109,18 +12696,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 9,
             "title": "الحلقة 9",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 9 من الموسم الأول من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Batman: Caped Crusader — باتمان: الفارس المقنع الموسم الأول الحلقة 9 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "batman-caped-crusader-s1-e9-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-bvdc46zi12kp.html",
                 "type": "embed"
               },
               {
                 "id": "batman-caped-crusader-s1-e9-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-jtodmomelkif.html",
                 "type": "embed"
@@ -14132,18 +12719,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 10,
             "title": "الحلقة 10",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 10 من الموسم الأول من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Batman: Caped Crusader — باتمان: الفارس المقنع الموسم الأول الحلقة 10 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "batman-caped-crusader-s1-e10-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-yn3oozblyrl1.html",
                 "type": "embed"
               },
               {
                 "id": "batman-caped-crusader-s1-e10-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-y7af5fs0z4c2.html",
                 "type": "embed"
@@ -14162,18 +12749,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 1 من الموسم الثاني من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Batman: Caped Crusader — باتمان: الفارس المقنع الموسم الثاني الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "batman-caped-crusader-s2-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-k80703biydab.html",
                 "type": "embed"
               },
               {
                 "id": "batman-caped-crusader-s2-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-nbumupncwalq.html",
                 "type": "embed"
@@ -14185,20 +12772,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 2 من الموسم الثاني من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Batman: Caped Crusader — باتمان: الفارس المقنع الموسم الثاني الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "batman-caped-crusader-s2-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-wizmq6peyeod.html",
-                "type": "embed"
-              },
-              {
-                "id": "batman-caped-crusader-s2-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-ulr79kcz3mch.html",
                 "type": "embed"
               }
             ]
@@ -14208,20 +12788,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 3 من الموسم الثاني من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Batman: Caped Crusader — باتمان: الفارس المقنع الموسم الثاني الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "batman-caped-crusader-s2-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-7jom7olukll9.html",
-                "type": "embed"
-              },
-              {
-                "id": "batman-caped-crusader-s2-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-2wnbo86rmj2w.html",
                 "type": "embed"
               }
             ]
@@ -14231,20 +12804,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 4 من الموسم الثاني من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Batman: Caped Crusader — باتمان: الفارس المقنع الموسم الثاني الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "batman-caped-crusader-s2-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-c4aqbh3crklx.html",
-                "type": "embed"
-              },
-              {
-                "id": "batman-caped-crusader-s2-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-7hlt0tx42zwo.html",
                 "type": "embed"
               }
             ]
@@ -14254,20 +12820,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 5 من الموسم الثاني من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Batman: Caped Crusader — باتمان: الفارس المقنع الموسم الثاني الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "batman-caped-crusader-s2-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-g3b6xt51ybye.html",
-                "type": "embed"
-              },
-              {
-                "id": "batman-caped-crusader-s2-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-n36gxr9hvxsp.html",
                 "type": "embed"
               }
             ]
@@ -14277,20 +12836,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 6 من الموسم الثاني من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Batman: Caped Crusader — باتمان: الفارس المقنع الموسم الثاني الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "batman-caped-crusader-s2-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-y5dymqzl0mp5.html",
-                "type": "embed"
-              },
-              {
-                "id": "batman-caped-crusader-s2-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-98o3yhsllz42.html",
                 "type": "embed"
               }
             ]
@@ -14300,20 +12852,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 7 من الموسم الثاني من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Batman: Caped Crusader — باتمان: الفارس المقنع الموسم الثاني الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "batman-caped-crusader-s2-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-gwh1qzetx5i2.html",
-                "type": "embed"
-              },
-              {
-                "id": "batman-caped-crusader-s2-e7-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-cmnxk5p8lo5u.html",
                 "type": "embed"
               }
             ]
@@ -14323,20 +12868,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 8 من الموسم الثاني من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Batman: Caped Crusader — باتمان: الفارس المقنع الموسم الثاني الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "batman-caped-crusader-s2-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-b8pf7yt8j4ld.html",
-                "type": "embed"
-              },
-              {
-                "id": "batman-caped-crusader-s2-e8-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-u3enrypanfbz.html",
                 "type": "embed"
               }
             ]
@@ -14346,20 +12884,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 9,
             "title": "الحلقة 9",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 9 من الموسم الثاني من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Batman: Caped Crusader — باتمان: الفارس المقنع الموسم الثاني الحلقة 9 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "batman-caped-crusader-s2-e9-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-mnfj1ia0da5c.html",
-                "type": "embed"
-              },
-              {
-                "id": "batman-caped-crusader-s2-e9-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-qrpmk1dtzz84.html",
                 "type": "embed"
               }
             ]
@@ -14369,251 +12900,36 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 10,
             "title": "الحلقة 10",
             "duration": "46د",
-            "description": "مشاهدة الحلقة 10 من الموسم الثاني من باتمان: الفارس المقنع (Batman: Caped Crusader) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Batman: Caped Crusader — باتمان: الفارس المقنع الموسم الثاني الحلقة 10 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "batman-caped-crusader-s2-e10-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-z6ajczn020ft.html",
                 "type": "embed"
-              },
-              {
-                "id": "batman-caped-crusader-s2-e10-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-ojzoxedgh3uj.html",
-                "type": "embed"
               }
             ]
           }
         ]
       }
     ],
-    "updatedAt": "2026-12-03"
-  },
-  {
-    "id": "the-last-of-us",
-    "type": "series",
-    "categoryId": "foreign_drama",
-    "title": "ذا لاست أوف أس (The Last of Us)",
-    "originalTitle": "The Last of Us",
-    "keywords": [
-      "ذا لاست اوف اس",
-      "الناجي الاخير",
-      "The Last of Us",
-      "بيدرو باسكال",
-      "إيلي"
-    ],
-    "year": 2025,
-    "rating": 8.8,
-    "quality": "4K UHD",
-    "country": "الولايات المتحدة",
-    "genres": [
-      "دراما",
-      "أكشن",
-      "مغامرة",
-      "بقاء"
-    ],
-    "synopsis": "بعد خمس سنوات من رحلتهما الخطيرة عبر أمريكا المدمرة، يواجه جويل وإيلي صراعات نفسية ومخاطر أشد قسوة في عالم لا يزال يحكمه الوباء والفصائل المتناحرة.",
-    "cast": [
-      "بيدرو باسكال",
-      "بيلا رامزي",
-      "كايتلين ديفر"
-    ],
-    "posterUrl": "https://images.metahub.space/poster/medium/tt3581920/img",
-    "backdropUrl": "https://images.metahub.space/background/medium/tt3581920/img",
-    "posterTheme": {
-      "bgFrom": "#16130b",
-      "bgTo": "#09090d",
-      "accent": "#ca8a04",
-      "motif": "storm"
-    },
-    "isFeatured": true,
-    "isExclusive": false,
-    "views": 342800,
-    "seasons": [
-      {
-        "id": "the-last-of-us-s2",
-        "seasonNumber": 2,
-        "title": "الموسم الثاني",
-        "episodes": [
-          {
-            "id": "the-last-of-us-s2-ep-1",
-            "episodeNumber": 1,
-            "title": "الحلقة 1",
-            "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ذا لاست أوف أس (The Last of Us) الموسم الثاني الحلقة 1 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
-            "servers": [
-              {
-                "id": "the-last-of-us-s2-ep1-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "4K UHD",
-                "url": "https://vipserver.liiivideo.com/embed-ewrwds68pnv2.html",
-                "type": "embed"
-              },
-              {
-                "id": "the-last-of-us-s2-ep1-srv2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "4K UHD",
-                "url": "https://filemoon.sx/e/jsw1o96ti1pl",
-                "type": "embed"
-              }
-            ]
-          },
-          {
-            "id": "the-last-of-us-s2-ep-2",
-            "episodeNumber": 2,
-            "title": "الحلقة 2",
-            "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ذا لاست أوف أس (The Last of Us) الموسم الثاني الحلقة 2 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
-            "servers": [
-              {
-                "id": "the-last-of-us-s2-ep2-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "4K UHD",
-                "url": "https://vipserver.liiivideo.com/embed-wegmgm56m7b5.html",
-                "type": "embed"
-              },
-              {
-                "id": "the-last-of-us-s2-ep2-srv2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "4K UHD",
-                "url": "https://filemoon.sx/e/k0weeoeqtkpy",
-                "type": "embed"
-              }
-            ]
-          },
-          {
-            "id": "the-last-of-us-s2-ep-3",
-            "episodeNumber": 3,
-            "title": "الحلقة 3",
-            "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ذا لاست أوف أس (The Last of Us) الموسم الثاني الحلقة 3 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
-            "servers": [
-              {
-                "id": "the-last-of-us-s2-ep3-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "4K UHD",
-                "url": "https://vipserver.liiivideo.com/embed-qcepkpg2s8ef.html",
-                "type": "embed"
-              },
-              {
-                "id": "the-last-of-us-s2-ep3-srv2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "4K UHD",
-                "url": "https://filemoon.sx/e/e1ofg74t4d4p",
-                "type": "embed"
-              }
-            ]
-          },
-          {
-            "id": "the-last-of-us-s2-ep-4",
-            "episodeNumber": 4,
-            "title": "الحلقة 4",
-            "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ذا لاست أوف أس (The Last of Us) الموسم الثاني الحلقة 4 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
-            "servers": [
-              {
-                "id": "the-last-of-us-s2-ep4-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "4K UHD",
-                "url": "https://vipserver.liiivideo.com/embed-u7ftoxv2f7ss.html",
-                "type": "embed"
-              },
-              {
-                "id": "the-last-of-us-s2-ep4-srv2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "4K UHD",
-                "url": "https://filemoon.sx/e/pjkc3ol1blxd",
-                "type": "embed"
-              }
-            ]
-          },
-          {
-            "id": "the-last-of-us-s2-ep-5",
-            "episodeNumber": 5,
-            "title": "الحلقة 5",
-            "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ذا لاست أوف أس (The Last of Us) الموسم الثاني الحلقة 5 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
-            "servers": [
-              {
-                "id": "the-last-of-us-s2-ep5-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "4K UHD",
-                "url": "https://vipserver.liiivideo.com/embed-i4qg6dk5t4xg.html",
-                "type": "embed"
-              },
-              {
-                "id": "the-last-of-us-s2-ep5-srv2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "4K UHD",
-                "url": "https://filemoon.sx/e/sowfi655mr91",
-                "type": "embed"
-              }
-            ]
-          },
-          {
-            "id": "the-last-of-us-s2-ep-6",
-            "episodeNumber": 6,
-            "title": "الحلقة 6",
-            "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ذا لاست أوف أس (The Last of Us) الموسم الثاني الحلقة 6 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
-            "servers": [
-              {
-                "id": "the-last-of-us-s2-ep6-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "4K UHD",
-                "url": "https://vipserver.liiivideo.com/embed-g7imltu90heo.html",
-                "type": "embed"
-              },
-              {
-                "id": "the-last-of-us-s2-ep6-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-gzczdfa4wblk.html",
-                "type": "embed"
-              }
-            ]
-          },
-          {
-            "id": "the-last-of-us-s2-ep-7",
-            "episodeNumber": 7,
-            "title": "الحلقة 7",
-            "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ذا لاست أوف أس (The Last of Us) الموسم الثاني الحلقة 7 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
-            "servers": [
-              {
-                "id": "the-last-of-us-s2-ep7-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "4K UHD",
-                "url": "https://vipserver.liiivideo.com/embed-tmivgyiorf74.html",
-                "type": "embed"
-              },
-              {
-                "id": "the-last-of-us-s2-ep7-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-hvgm9thrhtke.html",
-                "type": "embed"
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "fallout",
     "type": "series",
     "categoryId": "foreign_scifi",
-    "title": "فول أوت (Fallout)",
+    "title": "Fallout — فول أوت",
     "originalTitle": "Fallout",
     "keywords": [
+      "Fallout",
+      "فول أوت",
+      "Fallout — فول أوت",
+      "Fallout مترجم",
+      "watch Fallout",
       "فول اوت",
       "فال اوت",
-      "Fallout",
       "نهاية العالم"
     ],
     "year": 2025,
@@ -14653,20 +12969,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فول أوت (Fallout) الموسم الأول الحلقة 1 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Fallout — فول أوت الموسم الأول الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "fallout-s1-ep1-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-5eao2ynfsogo.html",
-                "type": "embed"
-              },
-              {
-                "id": "fallout-s1-ep1-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-emtzjs70sllu.html",
                 "type": "embed"
               }
             ]
@@ -14676,18 +12985,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فول أوت (Fallout) الموسم الأول الحلقة 2 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Fallout — فول أوت الموسم الأول الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "fallout-s1-ep2-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-k6052er3ktj2.html",
                 "type": "embed"
               },
               {
                 "id": "fallout-s1-ep2-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://vidmoly.net/embed-a1kf91zkeolf.html",
                 "type": "embed"
@@ -14699,18 +13008,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فول أوت (Fallout) الموسم الأول الحلقة 3 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Fallout — فول أوت الموسم الأول الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "fallout-s1-ep3-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-arwuk0y35hfm.html",
                 "type": "embed"
               },
               {
                 "id": "fallout-s1-ep3-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://vidmoly.net/embed-cr64xn20lwun.html",
                 "type": "embed"
@@ -14722,18 +13031,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فول أوت (Fallout) الموسم الأول الحلقة 4 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Fallout — فول أوت الموسم الأول الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "fallout-s1-ep4-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-w56b6g6uywrh.html",
                 "type": "embed"
               },
               {
                 "id": "fallout-s1-ep4-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://vidmoly.net/embed-br0e1o31t7if.html",
                 "type": "embed"
@@ -14745,18 +13054,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فول أوت (Fallout) الموسم الأول الحلقة 5 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Fallout — فول أوت الموسم الأول الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "fallout-s1-ep5-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-0umpczcd07k7.html",
                 "type": "embed"
               },
               {
                 "id": "fallout-s1-ep5-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://vidmoly.net/embed-90c71qersqal.html",
                 "type": "embed"
@@ -14768,18 +13077,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فول أوت (Fallout) الموسم الأول الحلقة 6 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Fallout — فول أوت الموسم الأول الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "fallout-s1-ep6-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-g4awwahc3fc1.html",
                 "type": "embed"
               },
               {
                 "id": "fallout-s1-ep6-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://vidmoly.net/embed-pk7dcbuw2b0t.html",
                 "type": "embed"
@@ -14791,18 +13100,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فول أوت (Fallout) الموسم الأول الحلقة 7 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Fallout — فول أوت الموسم الأول الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "fallout-s1-ep7-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-gw5qosv9czcn.html",
                 "type": "embed"
               },
               {
                 "id": "fallout-s1-ep7-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://vidmoly.net/embed-vvqp3owz8g7s.html",
                 "type": "embed"
@@ -14814,18 +13123,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فول أوت (Fallout) الموسم الأول الحلقة 8 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Fallout — فول أوت الموسم الأول الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "fallout-s1-ep8-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-cki5jlxtu15t.html",
                 "type": "embed"
               },
               {
                 "id": "fallout-s1-ep8-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://vidmoly.net/embed-5krcljc4juoa.html",
                 "type": "embed"
@@ -14844,18 +13153,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فول أوت (Fallout) الموسم الثاني الحلقة 1 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Fallout — فول أوت الموسم الثاني الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "fallout-s2-ep1-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-iky4ot7y8yca.html",
                 "type": "embed"
               },
               {
                 "id": "fallout-s2-ep1-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://vidmoly.net/embed-imiz2w87y670.html",
                 "type": "embed"
@@ -14867,20 +13176,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فول أوت (Fallout) الموسم الثاني الحلقة 2 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Fallout — فول أوت الموسم الثاني الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "fallout-s2-ep2-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-bbnvxx5o7pie.html",
-                "type": "embed"
-              },
-              {
-                "id": "fallout-s2-ep2-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-4mrg5xhrkhon.html",
                 "type": "embed"
               }
             ]
@@ -14890,20 +13192,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فول أوت (Fallout) الموسم الثاني الحلقة 3 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Fallout — فول أوت الموسم الثاني الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "fallout-s2-ep3-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-fttv96nh0zaz.html",
-                "type": "embed"
-              },
-              {
-                "id": "fallout-s2-ep3-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-8x59p1jpurvc.html",
                 "type": "embed"
               }
             ]
@@ -14913,20 +13208,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فول أوت (Fallout) الموسم الثاني الحلقة 4 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Fallout — فول أوت الموسم الثاني الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "fallout-s2-ep4-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-yc6ikt0g37jh.html",
-                "type": "embed"
-              },
-              {
-                "id": "fallout-s2-ep4-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-j4oym8d7dd28.html",
                 "type": "embed"
               }
             ]
@@ -14936,20 +13224,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فول أوت (Fallout) الموسم الثاني الحلقة 5 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Fallout — فول أوت الموسم الثاني الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "fallout-s2-ep5-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-umy050bev0yq.html",
-                "type": "embed"
-              },
-              {
-                "id": "fallout-s2-ep5-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-wxs34h0cwg6a.html",
                 "type": "embed"
               }
             ]
@@ -14959,18 +13240,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فول أوت (Fallout) الموسم الثاني الحلقة 6 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Fallout — فول أوت الموسم الثاني الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "fallout-s2-ep6-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-8w7qpnbcv4af.html",
                 "type": "embed"
               },
               {
                 "id": "fallout-s2-ep6-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://vidmoly.net/embed-fqem6l8xye11.html",
                 "type": "embed"
@@ -14982,18 +13263,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فول أوت (Fallout) الموسم الثاني الحلقة 7 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Fallout — فول أوت الموسم الثاني الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "fallout-s2-ep7-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-k5r1olz5fwd1.html",
                 "type": "embed"
               },
               {
                 "id": "fallout-s2-ep7-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://vidmoly.net/embed-vzypw004s75i.html",
                 "type": "embed"
@@ -15005,20 +13286,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فول أوت (Fallout) الموسم الثاني الحلقة 8 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Fallout — فول أوت الموسم الثاني الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "fallout-s2-ep8-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-pq88l0vhrump.html",
-                "type": "embed"
-              },
-              {
-                "id": "fallout-s2-ep8-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-kt0nydea5y7m.html",
                 "type": "embed"
               }
             ]
@@ -15026,18 +13300,21 @@ export const INITIAL_CATALOG: MediaItem[] = [
         ]
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "severance",
     "type": "series",
     "categoryId": "foreign_drama",
-    "title": "فصل (Severance)",
+    "title": "Severance — فصل",
     "originalTitle": "Severance",
     "keywords": [
-      "سيفيرانس",
-      "فصل",
       "Severance",
+      "فصل",
+      "Severance — فصل",
+      "Severance مترجم",
+      "watch Severance",
+      "سيفيرانس",
       "غموض"
     ],
     "year": 2025,
@@ -15078,20 +13355,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فصل (Severance) الموسم الأول الحلقة 1 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Severance — فصل الموسم الأول الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "severance-s1-ep1-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-3hbw1s6a5ibr.html",
-                "type": "embed"
-              },
-              {
-                "id": "severance-s1-ep1-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "1080p FHD",
-                "url": "https://vidmoly.net/embed-z8066ny1hqbo.html",
                 "type": "embed"
               }
             ]
@@ -15101,20 +13371,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فصل (Severance) الموسم الأول الحلقة 2 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Severance — فصل الموسم الأول الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "severance-s1-ep2-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-0h0peiec2hjg.html",
-                "type": "embed"
-              },
-              {
-                "id": "severance-s1-ep2-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "1080p FHD",
-                "url": "https://vidmoly.net/embed-wphhthx2litp.html",
                 "type": "embed"
               }
             ]
@@ -15124,20 +13387,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فصل (Severance) الموسم الأول الحلقة 3 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Severance — فصل الموسم الأول الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "severance-s1-ep3-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-k5486nsooimu.html",
-                "type": "embed"
-              },
-              {
-                "id": "severance-s1-ep3-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "1080p FHD",
-                "url": "https://vidmoly.net/embed-nbe3cyoeh852.html",
                 "type": "embed"
               }
             ]
@@ -15147,20 +13403,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فصل (Severance) الموسم الأول الحلقة 4 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Severance — فصل الموسم الأول الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "severance-s1-ep4-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-fcfb6w2vlkfe.html",
-                "type": "embed"
-              },
-              {
-                "id": "severance-s1-ep4-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "1080p FHD",
-                "url": "https://vidmoly.net/embed-s2rx64m4g2ra.html",
                 "type": "embed"
               }
             ]
@@ -15170,20 +13419,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فصل (Severance) الموسم الأول الحلقة 5 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Severance — فصل الموسم الأول الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "severance-s1-ep5-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-tv6wpzw9a088.html",
-                "type": "embed"
-              },
-              {
-                "id": "severance-s1-ep5-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "1080p FHD",
-                "url": "https://vidmoly.net/embed-4bmafazyizy0.html",
                 "type": "embed"
               }
             ]
@@ -15193,20 +13435,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فصل (Severance) الموسم الأول الحلقة 6 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Severance — فصل الموسم الأول الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "severance-s1-ep6-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-opuj7vf0wbqj.html",
-                "type": "embed"
-              },
-              {
-                "id": "severance-s1-ep6-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "1080p FHD",
-                "url": "https://vidmoly.net/embed-qdo8xicbwum7.html",
                 "type": "embed"
               }
             ]
@@ -15216,20 +13451,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فصل (Severance) الموسم الأول الحلقة 7 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Severance — فصل الموسم الأول الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "severance-s1-ep7-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-poy8zo0nn6di.html",
-                "type": "embed"
-              },
-              {
-                "id": "severance-s1-ep7-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "1080p FHD",
-                "url": "https://vidmoly.net/embed-bv7yrkkytt8m.html",
                 "type": "embed"
               }
             ]
@@ -15239,20 +13467,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فصل (Severance) الموسم الأول الحلقة 8 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Severance — فصل الموسم الأول الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "severance-s1-ep8-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-1w0fftsd27zp.html",
-                "type": "embed"
-              },
-              {
-                "id": "severance-s1-ep8-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "1080p FHD",
-                "url": "https://vidmoly.net/embed-ad23azf5papp.html",
                 "type": "embed"
               }
             ]
@@ -15262,20 +13483,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 9,
             "title": "الحلقة 9",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فصل (Severance) الموسم الأول الحلقة 9 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Severance — فصل الموسم الأول الحلقة 9 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "severance-s1-ep9-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-34vrya9abhg3.html",
-                "type": "embed"
-              },
-              {
-                "id": "severance-s1-ep9-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "1080p FHD",
-                "url": "https://vidmoly.net/embed-rz1rau3ne5xd.html",
                 "type": "embed"
               }
             ]
@@ -15292,20 +13506,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فصل (Severance) الموسم الثاني الحلقة 1 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Severance — فصل الموسم الثاني الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "severance-s2-ep1-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-c6zf8vakpwlm.html",
-                "type": "embed"
-              },
-              {
-                "id": "severance-s2-ep1-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "1080p FHD",
-                "url": "https://vidmoly.net/embed-xuzp3v4ikdmd.html",
                 "type": "embed"
               }
             ]
@@ -15315,20 +13522,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فصل (Severance) الموسم الثاني الحلقة 2 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Severance — فصل الموسم الثاني الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "severance-s2-ep2-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-z83cy2p981to.html",
-                "type": "embed"
-              },
-              {
-                "id": "severance-s2-ep2-srv2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "1080p FHD",
-                "url": "https://filemoon.sx/e/v5wcruzj7ijm",
                 "type": "embed"
               }
             ]
@@ -15338,20 +13538,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فصل (Severance) الموسم الثاني الحلقة 3 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Severance — فصل الموسم الثاني الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "severance-s2-ep3-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-ityhxvvctabi.html",
-                "type": "embed"
-              },
-              {
-                "id": "severance-s2-ep3-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "1080p FHD",
-                "url": "https://vidmoly.net/embed-l9hddpb64r06.html",
                 "type": "embed"
               }
             ]
@@ -15361,20 +13554,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فصل (Severance) الموسم الثاني الحلقة 4 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Severance — فصل الموسم الثاني الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "severance-s2-ep4-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-ahbrtlrh6e6p.html",
-                "type": "embed"
-              },
-              {
-                "id": "severance-s2-ep4-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "1080p FHD",
-                "url": "https://vidmoly.net/embed-am8bv5doli20.html",
                 "type": "embed"
               }
             ]
@@ -15384,20 +13570,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فصل (Severance) الموسم الثاني الحلقة 5 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Severance — فصل الموسم الثاني الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "severance-s2-ep5-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-14tdfo9tkknd.html",
-                "type": "embed"
-              },
-              {
-                "id": "severance-s2-ep5-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "1080p FHD",
-                "url": "https://vidmoly.net/embed-01tkybj93pjh.html",
                 "type": "embed"
               }
             ]
@@ -15407,20 +13586,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فصل (Severance) الموسم الثاني الحلقة 6 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Severance — فصل الموسم الثاني الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "severance-s2-ep6-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-cbtwnz6xmrqv.html",
-                "type": "embed"
-              },
-              {
-                "id": "severance-s2-ep6-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "1080p FHD",
-                "url": "https://vidmoly.net/embed-3s20rcsncoo7.html",
                 "type": "embed"
               }
             ]
@@ -15430,20 +13602,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فصل (Severance) الموسم الثاني الحلقة 7 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Severance — فصل الموسم الثاني الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "severance-s2-ep7-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-p02vtqe6k6o3.html",
-                "type": "embed"
-              },
-              {
-                "id": "severance-s2-ep7-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "1080p FHD",
-                "url": "https://vidmoly.net/embed-3pt8x5rdt23y.html",
                 "type": "embed"
               }
             ]
@@ -15453,20 +13618,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فصل (Severance) الموسم الثاني الحلقة 8 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Severance — فصل الموسم الثاني الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "severance-s2-ep8-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-1uzj9qt49hl7.html",
-                "type": "embed"
-              },
-              {
-                "id": "severance-s2-ep8-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "1080p FHD",
-                "url": "https://vidmoly.net/embed-l07sn00mokd1.html",
                 "type": "embed"
               }
             ]
@@ -15476,20 +13634,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 9,
             "title": "الحلقة 9",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فصل (Severance) الموسم الثاني الحلقة 9 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Severance — فصل الموسم الثاني الحلقة 9 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "severance-s2-ep9-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-pkn406njv3xt.html",
-                "type": "embed"
-              },
-              {
-                "id": "severance-s2-ep9-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "1080p FHD",
-                "url": "https://vidmoly.net/embed-7vlg6bfcz46e.html",
                 "type": "embed"
               }
             ]
@@ -15499,20 +13650,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 10,
             "title": "الحلقة 10",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل فصل (Severance) الموسم الثاني الحلقة 10 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Severance — فصل الموسم الثاني الحلقة 10 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "severance-s2-ep10-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-vwurcy9p06w1.html",
-                "type": "embed"
-              },
-              {
-                "id": "severance-s2-ep10-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "1080p FHD",
-                "url": "https://vidmoly.net/embed-iovzdtxyj83n.html",
                 "type": "embed"
               }
             ]
@@ -15520,18 +13664,21 @@ export const INITIAL_CATALOG: MediaItem[] = [
         ]
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "wednesday",
     "type": "series",
     "categoryId": "foreign_scifi",
-    "title": "وينزداي (Wednesday)",
+    "title": "Wednesday — وينزداي",
     "originalTitle": "Wednesday",
     "keywords": [
-      "وينزداي",
-      "وينزداي ادامز",
       "Wednesday",
+      "وينزداي",
+      "Wednesday — وينزداي",
+      "Wednesday مترجم",
+      "watch Wednesday",
+      "وينزداي ادامز",
       "نتفلكس"
     ],
     "year": 2025,
@@ -15571,20 +13718,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل وينزداي (Wednesday) الموسم الأول الحلقة 1 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Wednesday — وينزداي الموسم الأول الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "wednesday-s1-ep1-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-gqrlcmnmi4ec.html",
-                "type": "embed"
-              },
-              {
-                "id": "wednesday-s1-ep1-srv2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "4K UHD",
-                "url": "https://filemoon.sx/e/vfla4a938a2j",
                 "type": "embed"
               }
             ]
@@ -15594,20 +13734,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل وينزداي (Wednesday) الموسم الأول الحلقة 2 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Wednesday — وينزداي الموسم الأول الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "wednesday-s1-ep2-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-adl3jz6qdi1k.html",
-                "type": "embed"
-              },
-              {
-                "id": "wednesday-s1-ep2-srv2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "4K UHD",
-                "url": "https://filemoon.sx/e/92xqlxjm4a22",
                 "type": "embed"
               }
             ]
@@ -15617,20 +13750,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل وينزداي (Wednesday) الموسم الأول الحلقة 3 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Wednesday — وينزداي الموسم الأول الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "wednesday-s1-ep3-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-lajza82bkipa.html",
-                "type": "embed"
-              },
-              {
-                "id": "wednesday-s1-ep3-srv2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "4K UHD",
-                "url": "https://filemoon.sx/e/s1aelbs2j477",
                 "type": "embed"
               }
             ]
@@ -15640,20 +13766,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل وينزداي (Wednesday) الموسم الأول الحلقة 4 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Wednesday — وينزداي الموسم الأول الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "wednesday-s1-ep4-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-uqz3k23d334a.html",
-                "type": "embed"
-              },
-              {
-                "id": "wednesday-s1-ep4-srv2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "4K UHD",
-                "url": "https://filemoon.sx/e/nn54doly8bgf",
                 "type": "embed"
               }
             ]
@@ -15663,20 +13782,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل وينزداي (Wednesday) الموسم الأول الحلقة 5 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Wednesday — وينزداي الموسم الأول الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "wednesday-s1-ep5-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-27w45x8xiqov.html",
-                "type": "embed"
-              },
-              {
-                "id": "wednesday-s1-ep5-srv2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "4K UHD",
-                "url": "https://filemoon.sx/e/swfpz57nsif5",
                 "type": "embed"
               }
             ]
@@ -15686,20 +13798,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل وينزداي (Wednesday) الموسم الأول الحلقة 6 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Wednesday — وينزداي الموسم الأول الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "wednesday-s1-ep6-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-wb8gx8xjbhkg.html",
-                "type": "embed"
-              },
-              {
-                "id": "wednesday-s1-ep6-srv2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "4K UHD",
-                "url": "https://filemoon.sx/e/w7w3vzbj3r11",
                 "type": "embed"
               }
             ]
@@ -15709,20 +13814,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل وينزداي (Wednesday) الموسم الأول الحلقة 7 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Wednesday — وينزداي الموسم الأول الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "wednesday-s1-ep7-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-kb40mn8umxjs.html",
-                "type": "embed"
-              },
-              {
-                "id": "wednesday-s1-ep7-srv2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "4K UHD",
-                "url": "https://filemoon.sx/e/ogx98uk4hmwg",
                 "type": "embed"
               }
             ]
@@ -15732,20 +13830,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل وينزداي (Wednesday) الموسم الأول الحلقة 8 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Wednesday — وينزداي الموسم الأول الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "wednesday-s1-ep8-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-6cj5ptplwz5z.html",
-                "type": "embed"
-              },
-              {
-                "id": "wednesday-s1-ep8-srv2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "4K UHD",
-                "url": "https://filemoon.sx/e/pccu7dv8hu4i",
                 "type": "embed"
               }
             ]
@@ -15762,18 +13853,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل وينزداي (Wednesday) الموسم الثاني الحلقة 1 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Wednesday — وينزداي الموسم الثاني الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "wednesday-s2-ep1-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-q1im6zku3nma.html",
                 "type": "embed"
               },
               {
                 "id": "wednesday-s2-ep1-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://vidmoly.net/embed-p5303sha12sx.html",
                 "type": "embed"
@@ -15785,18 +13876,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل وينزداي (Wednesday) الموسم الثاني الحلقة 2 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Wednesday — وينزداي الموسم الثاني الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "wednesday-s2-ep2-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-u447vngbbeha.html",
                 "type": "embed"
               },
               {
                 "id": "wednesday-s2-ep2-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://vidmoly.net/embed-n30xr9kzi8h8.html",
                 "type": "embed"
@@ -15808,18 +13899,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل وينزداي (Wednesday) الموسم الثاني الحلقة 3 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Wednesday — وينزداي الموسم الثاني الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "wednesday-s2-ep3-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-smnxsawuczqj.html",
                 "type": "embed"
               },
               {
                 "id": "wednesday-s2-ep3-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://vidmoly.net/embed-4el30whjalkp.html",
                 "type": "embed"
@@ -15831,18 +13922,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل وينزداي (Wednesday) الموسم الثاني الحلقة 4 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Wednesday — وينزداي الموسم الثاني الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "wednesday-s2-ep4-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-0fjdt3jk4ndp.html",
                 "type": "embed"
               },
               {
                 "id": "wednesday-s2-ep4-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://vidmoly.net/embed-ui5xjo3h5ych.html",
                 "type": "embed"
@@ -15854,18 +13945,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل وينزداي (Wednesday) الموسم الثاني الحلقة 5 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Wednesday — وينزداي الموسم الثاني الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "wednesday-s2-ep5-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-do9c6yos3riw.html",
                 "type": "embed"
               },
               {
                 "id": "wednesday-s2-ep5-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://vidmoly.net/embed-zoenlhb5xmeo.html",
                 "type": "embed"
@@ -15877,18 +13968,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل وينزداي (Wednesday) الموسم الثاني الحلقة 6 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Wednesday — وينزداي الموسم الثاني الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "wednesday-s2-ep6-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-rrae5l46iucd.html",
                 "type": "embed"
               },
               {
                 "id": "wednesday-s2-ep6-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://vidmoly.net/embed-a2l15gs9kciu.html",
                 "type": "embed"
@@ -15900,18 +13991,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل وينزداي (Wednesday) الموسم الثاني الحلقة 7 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Wednesday — وينزداي الموسم الثاني الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "wednesday-s2-ep7-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-wrhtzp7avc73.html",
                 "type": "embed"
               },
               {
                 "id": "wednesday-s2-ep7-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://vidmoly.net/embed-bc2adi8l7e56.html",
                 "type": "embed"
@@ -15923,18 +14014,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل وينزداي (Wednesday) الموسم الثاني الحلقة 8 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Wednesday — وينزداي الموسم الثاني الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "wednesday-s2-ep8-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-0onyzmjrg1xz.html",
                 "type": "embed"
               },
               {
                 "id": "wednesday-s2-ep8-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://vidmoly.net/embed-d85zqlbkw7qs.html",
                 "type": "embed"
@@ -15944,15 +14035,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
         ]
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "daredevil-born-again",
     "type": "series",
     "categoryId": "foreign_marvel",
-    "title": "ديرديفيل: يولد من جديد (Daredevil: Born Again)",
+    "title": "Daredevil: Born Again — ديرديفيل: يولد من جديد",
     "originalTitle": "Daredevil: Born Again",
     "keywords": [
+      "Daredevil: Born Again",
+      "ديرديفيل: يولد من جديد",
+      "Daredevil: Born Again — ديرديفيل: يولد من جديد",
+      "Daredevil: Born Again مترجم",
+      "watch Daredevil: Born Again",
       "ديرديفيل",
       "ديرديفل",
       "Daredevil",
@@ -15998,20 +14094,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ديرديفيل: يولد من جديد (Daredevil: Born Again) الموسم الأول الحلقة 1 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Daredevil: Born Again — ديرديفيل: يولد من جديد الموسم الأول الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "daredevil-born-again-s1-ep1-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-i8q1naq0pon9.html",
-                "type": "embed"
-              },
-              {
-                "id": "daredevil-born-again-s1-ep1-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-n20wh5c00foe.html",
                 "type": "embed"
               }
             ]
@@ -16021,20 +14110,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ديرديفيل: يولد من جديد (Daredevil: Born Again) الموسم الأول الحلقة 2 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Daredevil: Born Again — ديرديفيل: يولد من جديد الموسم الأول الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "daredevil-born-again-s1-ep2-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-9k9zu423qqas.html",
-                "type": "embed"
-              },
-              {
-                "id": "daredevil-born-again-s1-ep2-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-dvq52yz0zlu4.html",
                 "type": "embed"
               }
             ]
@@ -16044,20 +14126,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ديرديفيل: يولد من جديد (Daredevil: Born Again) الموسم الأول الحلقة 3 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Daredevil: Born Again — ديرديفيل: يولد من جديد الموسم الأول الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "daredevil-born-again-s1-ep3-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-6u5fqke23a5k.html",
-                "type": "embed"
-              },
-              {
-                "id": "daredevil-born-again-s1-ep3-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-128i0gmxbdkw.html",
                 "type": "embed"
               }
             ]
@@ -16067,20 +14142,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ديرديفيل: يولد من جديد (Daredevil: Born Again) الموسم الأول الحلقة 4 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Daredevil: Born Again — ديرديفيل: يولد من جديد الموسم الأول الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "daredevil-born-again-s1-ep4-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-mfxmkap223y3.html",
-                "type": "embed"
-              },
-              {
-                "id": "daredevil-born-again-s1-ep4-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-aflyln2jk1d3.html",
                 "type": "embed"
               }
             ]
@@ -16090,20 +14158,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ديرديفيل: يولد من جديد (Daredevil: Born Again) الموسم الأول الحلقة 5 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Daredevil: Born Again — ديرديفيل: يولد من جديد الموسم الأول الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "daredevil-born-again-s1-ep5-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-8xlftj0j3sak.html",
-                "type": "embed"
-              },
-              {
-                "id": "daredevil-born-again-s1-ep5-srv2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "4K UHD",
-                "url": "https://filemoon.sx/e/mxcmbzhclj7b",
                 "type": "embed"
               }
             ]
@@ -16113,20 +14174,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ديرديفيل: يولد من جديد (Daredevil: Born Again) الموسم الأول الحلقة 6 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Daredevil: Born Again — ديرديفيل: يولد من جديد الموسم الأول الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "daredevil-born-again-s1-ep6-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-dw9z15gwtya8.html",
-                "type": "embed"
-              },
-              {
-                "id": "daredevil-born-again-s1-ep6-srv2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "4K UHD",
-                "url": "https://filemoon.sx/e/wp0p4ic4l23a",
                 "type": "embed"
               }
             ]
@@ -16136,20 +14190,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ديرديفيل: يولد من جديد (Daredevil: Born Again) الموسم الأول الحلقة 7 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Daredevil: Born Again — ديرديفيل: يولد من جديد الموسم الأول الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "daredevil-born-again-s1-ep7-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-5dgccp8mr4xx.html",
-                "type": "embed"
-              },
-              {
-                "id": "daredevil-born-again-s1-ep7-srv2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "4K UHD",
-                "url": "https://filemoon.sx/e/lwpi0f932jdc",
                 "type": "embed"
               }
             ]
@@ -16159,20 +14206,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ديرديفيل: يولد من جديد (Daredevil: Born Again) الموسم الأول الحلقة 8 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Daredevil: Born Again — ديرديفيل: يولد من جديد الموسم الأول الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "daredevil-born-again-s1-ep8-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-a58i1l7fr5io.html",
-                "type": "embed"
-              },
-              {
-                "id": "daredevil-born-again-s1-ep8-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-yzyho5ppxqd2.html",
                 "type": "embed"
               }
             ]
@@ -16182,20 +14222,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 9,
             "title": "الحلقة 9",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ديرديفيل: يولد من جديد (Daredevil: Born Again) الموسم الأول الحلقة 9 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Daredevil: Born Again — ديرديفيل: يولد من جديد الموسم الأول الحلقة 9 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "daredevil-born-again-s1-ep9-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-e76fnim31u15.html",
-                "type": "embed"
-              },
-              {
-                "id": "daredevil-born-again-s1-ep9-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-lxjwhdw5vvj7.html",
                 "type": "embed"
               }
             ]
@@ -16212,18 +14245,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ديرديفيل: يولد من جديد (Daredevil: Born Again) الموسم الثاني الحلقة 1 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Daredevil: Born Again — ديرديفيل: يولد من جديد الموسم الثاني الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "daredevil-born-again-s2-ep1-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-r0a5pqw7mpir.html",
                 "type": "embed"
               },
               {
                 "id": "daredevil-born-again-s2-ep1-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://vidmoly.net/embed-snpbpeljlgbs.html",
                 "type": "embed"
@@ -16235,18 +14268,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ديرديفيل: يولد من جديد (Daredevil: Born Again) الموسم الثاني الحلقة 2 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Daredevil: Born Again — ديرديفيل: يولد من جديد الموسم الثاني الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "daredevil-born-again-s2-ep2-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-coj25aa68xp2.html",
                 "type": "embed"
               },
               {
                 "id": "daredevil-born-again-s2-ep2-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://vidmoly.net/embed-bxr3bnbr6jtw.html",
                 "type": "embed"
@@ -16258,18 +14291,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ديرديفيل: يولد من جديد (Daredevil: Born Again) الموسم الثاني الحلقة 3 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Daredevil: Born Again — ديرديفيل: يولد من جديد الموسم الثاني الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "daredevil-born-again-s2-ep3-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-pdtumm2gsqe4.html",
                 "type": "embed"
               },
               {
                 "id": "daredevil-born-again-s2-ep3-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://vidmoly.net/embed-gr2afon1w83e.html",
                 "type": "embed"
@@ -16281,18 +14314,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ديرديفيل: يولد من جديد (Daredevil: Born Again) الموسم الثاني الحلقة 4 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Daredevil: Born Again — ديرديفيل: يولد من جديد الموسم الثاني الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "daredevil-born-again-s2-ep4-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-5v6egyjp2kj0.html",
                 "type": "embed"
               },
               {
                 "id": "daredevil-born-again-s2-ep4-srv2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://hgcloud.to/e/2kt5lxcnxqa7",
                 "type": "embed"
@@ -16304,18 +14337,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ديرديفيل: يولد من جديد (Daredevil: Born Again) الموسم الثاني الحلقة 5 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Daredevil: Born Again — ديرديفيل: يولد من جديد الموسم الثاني الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "daredevil-born-again-s2-ep5-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-4scszb84b2nc.html",
                 "type": "embed"
               },
               {
                 "id": "daredevil-born-again-s2-ep5-srv2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://hgcloud.to/e/on0ljenaa6hq",
                 "type": "embed"
@@ -16327,18 +14360,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ديرديفيل: يولد من جديد (Daredevil: Born Again) الموسم الثاني الحلقة 6 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Daredevil: Born Again — ديرديفيل: يولد من جديد الموسم الثاني الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "daredevil-born-again-s2-ep6-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-74rh4wd4ye6p.html",
                 "type": "embed"
               },
               {
                 "id": "daredevil-born-again-s2-ep6-srv2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://hgcloud.to/e/bykjj24c877a",
                 "type": "embed"
@@ -16350,18 +14383,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ديرديفيل: يولد من جديد (Daredevil: Born Again) الموسم الثاني الحلقة 7 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Daredevil: Born Again — ديرديفيل: يولد من جديد الموسم الثاني الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "daredevil-born-again-s2-ep7-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-u4mlec9sghll.html",
                 "type": "embed"
               },
               {
                 "id": "daredevil-born-again-s2-ep7-srv2",
-                "name": "سيرفر 2 (HgCloud)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://hgcloud.to/e/i2d66s29vgxc",
                 "type": "embed"
@@ -16373,18 +14406,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ديرديفيل: يولد من جديد (Daredevil: Born Again) الموسم الثاني الحلقة 8 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Daredevil: Born Again — ديرديفيل: يولد من جديد الموسم الثاني الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "daredevil-born-again-s2-ep8-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-7h6z6nfk8r69.html",
                 "type": "embed"
               },
               {
                 "id": "daredevil-born-again-s2-ep8-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "4K UHD",
                 "url": "https://vidmoly.net/embed-92g8q3790aur.html",
                 "type": "embed"
@@ -16394,18 +14427,21 @@ export const INITIAL_CATALOG: MediaItem[] = [
         ]
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "reacher",
     "type": "series",
     "categoryId": "foreign_action",
-    "title": "ريتشر (Reacher)",
+    "title": "Reacher — ريتشر",
     "originalTitle": "Reacher",
     "keywords": [
-      "ريتشر",
-      "جاك ريتشر",
       "Reacher",
+      "ريتشر",
+      "Reacher — ريتشر",
+      "Reacher مترجم",
+      "watch Reacher",
+      "جاك ريتشر",
       "أكشن"
     ],
     "year": 2025,
@@ -16445,18 +14481,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ريتشر (Reacher) الموسم الأول الحلقة 1 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Reacher — ريتشر الموسم الأول الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "reacher-s1-ep1-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-u2yunbpn32pr.html",
                 "type": "embed"
               },
               {
                 "id": "reacher-s1-ep1-srv2",
-                "name": "سيرفر 2 (FileMoon)",
+                "name": "سيرفر 2",
                 "quality": "1080p FHD",
                 "url": "https://filemoon.sx/e/hfff7e4mwlbk",
                 "type": "embed"
@@ -16468,18 +14504,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ريتشر (Reacher) الموسم الأول الحلقة 2 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Reacher — ريتشر الموسم الأول الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "reacher-s1-ep2-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-ipoqc0psu20d.html",
                 "type": "embed"
               },
               {
                 "id": "reacher-s1-ep2-srv2",
-                "name": "سيرفر 2 (FileMoon)",
+                "name": "سيرفر 2",
                 "quality": "1080p FHD",
                 "url": "https://filemoon.sx/e/0h7pxmyjwz7r",
                 "type": "embed"
@@ -16491,18 +14527,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ريتشر (Reacher) الموسم الأول الحلقة 3 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Reacher — ريتشر الموسم الأول الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "reacher-s1-ep3-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-xkisq6pqwkwr.html",
                 "type": "embed"
               },
               {
                 "id": "reacher-s1-ep3-srv2",
-                "name": "سيرفر 2 (FileMoon)",
+                "name": "سيرفر 2",
                 "quality": "1080p FHD",
                 "url": "https://filemoon.sx/e/ughtbjlrlbhr",
                 "type": "embed"
@@ -16514,18 +14550,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ريتشر (Reacher) الموسم الأول الحلقة 4 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Reacher — ريتشر الموسم الأول الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "reacher-s1-ep4-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-zwaihh3qq3ds.html",
                 "type": "embed"
               },
               {
                 "id": "reacher-s1-ep4-srv2",
-                "name": "سيرفر 2 (FileMoon)",
+                "name": "سيرفر 2",
                 "quality": "1080p FHD",
                 "url": "https://filemoon.sx/e/alzj6q5cyrjy",
                 "type": "embed"
@@ -16537,20 +14573,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ريتشر (Reacher) الموسم الأول الحلقة 5 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Reacher — ريتشر الموسم الأول الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "reacher-s1-ep5-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-kgwpr9y5wzlb.html",
-                "type": "embed"
-              },
-              {
-                "id": "reacher-s1-ep5-srv2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "1080p FHD",
-                "url": "https://filemoon.sx/e/ckzurbcet9n1",
                 "type": "embed"
               }
             ]
@@ -16560,18 +14589,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ريتشر (Reacher) الموسم الأول الحلقة 6 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Reacher — ريتشر الموسم الأول الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "reacher-s1-ep6-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-bbspz6eiqi4d.html",
                 "type": "embed"
               },
               {
                 "id": "reacher-s1-ep6-srv2",
-                "name": "سيرفر 2 (FileMoon)",
+                "name": "سيرفر 2",
                 "quality": "1080p FHD",
                 "url": "https://filemoon.sx/e/m9ozdp7z8nh5",
                 "type": "embed"
@@ -16583,18 +14612,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ريتشر (Reacher) الموسم الأول الحلقة 7 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Reacher — ريتشر الموسم الأول الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "reacher-s1-ep7-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-qhgzuy1arkuc.html",
                 "type": "embed"
               },
               {
                 "id": "reacher-s1-ep7-srv2",
-                "name": "سيرفر 2 (FileMoon)",
+                "name": "سيرفر 2",
                 "quality": "1080p FHD",
                 "url": "https://filemoon.sx/e/qyvg4nv2jfom",
                 "type": "embed"
@@ -16606,18 +14635,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ريتشر (Reacher) الموسم الأول الحلقة 8 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Reacher — ريتشر الموسم الأول الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "reacher-s1-ep8-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-uvx7zxhrm3s0.html",
                 "type": "embed"
               },
               {
                 "id": "reacher-s1-ep8-srv2",
-                "name": "سيرفر 2 (FileMoon)",
+                "name": "سيرفر 2",
                 "quality": "1080p FHD",
                 "url": "https://filemoon.sx/e/lt39g5ghibti",
                 "type": "embed"
@@ -16636,20 +14665,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ريتشر (Reacher) الموسم الثاني الحلقة 1 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Reacher — ريتشر الموسم الثاني الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "reacher-s2-ep1-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-3ta08q819wlb.html",
-                "type": "embed"
-              },
-              {
-                "id": "reacher-s2-ep1-srv2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "1080p FHD",
-                "url": "https://filemoon.sx/e/4a89sdy7tn1p",
                 "type": "embed"
               }
             ]
@@ -16659,18 +14681,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ريتشر (Reacher) الموسم الثاني الحلقة 2 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Reacher — ريتشر الموسم الثاني الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "reacher-s2-ep2-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-et4eu0svvt09.html",
                 "type": "embed"
               },
               {
                 "id": "reacher-s2-ep2-srv2",
-                "name": "سيرفر 2 (FileMoon)",
+                "name": "سيرفر 2",
                 "quality": "1080p FHD",
                 "url": "https://filemoon.sx/e/s3nvm9uuivl2",
                 "type": "embed"
@@ -16682,18 +14704,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ريتشر (Reacher) الموسم الثاني الحلقة 3 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Reacher — ريتشر الموسم الثاني الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "reacher-s2-ep3-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-h06pw15o02br.html",
                 "type": "embed"
               },
               {
                 "id": "reacher-s2-ep3-srv2",
-                "name": "سيرفر 2 (FileMoon)",
+                "name": "سيرفر 2",
                 "quality": "1080p FHD",
                 "url": "https://filemoon.sx/e/h043rp3jm4bi",
                 "type": "embed"
@@ -16705,18 +14727,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ريتشر (Reacher) الموسم الثاني الحلقة 4 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Reacher — ريتشر الموسم الثاني الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "reacher-s2-ep4-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-jswxc59p0axs.html",
                 "type": "embed"
               },
               {
                 "id": "reacher-s2-ep4-srv2",
-                "name": "سيرفر 2 (FileMoon)",
+                "name": "سيرفر 2",
                 "quality": "1080p FHD",
                 "url": "https://filemoon.sx/e/9jrpry956c4u",
                 "type": "embed"
@@ -16728,18 +14750,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ريتشر (Reacher) الموسم الثاني الحلقة 5 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Reacher — ريتشر الموسم الثاني الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "reacher-s2-ep5-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-1uigbv77ae62.html",
                 "type": "embed"
               },
               {
                 "id": "reacher-s2-ep5-srv2",
-                "name": "سيرفر 2 (FileMoon)",
+                "name": "سيرفر 2",
                 "quality": "1080p FHD",
                 "url": "https://filemoon.sx/e/4frqf6ehf5f7",
                 "type": "embed"
@@ -16751,18 +14773,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ريتشر (Reacher) الموسم الثاني الحلقة 6 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Reacher — ريتشر الموسم الثاني الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "reacher-s2-ep6-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-kkgxda8lfqqf.html",
                 "type": "embed"
               },
               {
                 "id": "reacher-s2-ep6-srv2",
-                "name": "سيرفر 2 (FileMoon)",
+                "name": "سيرفر 2",
                 "quality": "1080p FHD",
                 "url": "https://filemoon.sx/e/3mqc042mv80r",
                 "type": "embed"
@@ -16774,18 +14796,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ريتشر (Reacher) الموسم الثاني الحلقة 7 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Reacher — ريتشر الموسم الثاني الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "reacher-s2-ep7-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-fskl5nhm7iiu.html",
                 "type": "embed"
               },
               {
                 "id": "reacher-s2-ep7-srv2",
-                "name": "سيرفر 2 (FileMoon)",
+                "name": "سيرفر 2",
                 "quality": "1080p FHD",
                 "url": "https://filemoon.sx/e/p19s0zwwojcz",
                 "type": "embed"
@@ -16797,18 +14819,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ريتشر (Reacher) الموسم الثاني الحلقة 8 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Reacher — ريتشر الموسم الثاني الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "reacher-s2-ep8-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-idb0okeeguid.html",
                 "type": "embed"
               },
               {
                 "id": "reacher-s2-ep8-srv2",
-                "name": "سيرفر 2 (FileMoon)",
+                "name": "سيرفر 2",
                 "quality": "1080p FHD",
                 "url": "https://filemoon.sx/e/agmbd0iizcmf",
                 "type": "embed"
@@ -16823,185 +14845,17 @@ export const INITIAL_CATALOG: MediaItem[] = [
         "title": "الموسم الثالث",
         "episodes": [
           {
-            "id": "reacher-s3-ep-1",
-            "episodeNumber": 1,
-            "title": "الحلقة 1",
-            "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ريتشر (Reacher) الموسم الثالث الحلقة 1 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
-            "servers": [
-              {
-                "id": "reacher-s3-ep1-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "1080p FHD",
-                "url": "https://vipserver.liiivideo.com/embed-boooe9bcr5yf.html",
-                "type": "embed"
-              },
-              {
-                "id": "reacher-s3-ep1-srv2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "1080p FHD",
-                "url": "https://filemoon.sx/e/f74kusn0xns9",
-                "type": "embed"
-              }
-            ]
-          },
-          {
             "id": "reacher-s3-ep-2",
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ريتشر (Reacher) الموسم الثالث الحلقة 2 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Reacher — ريتشر الموسم الثالث الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
-              {
-                "id": "reacher-s3-ep2-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "1080p FHD",
-                "url": "https://vipserver.liiivideo.com/embed-i6c15ml56cou.html",
-                "type": "embed"
-              },
               {
                 "id": "reacher-s3-ep2-srv2",
-                "name": "سيرفر 2 (FileMoon)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://filemoon.sx/e/g9rorhjmrwu4",
-                "type": "embed"
-              }
-            ]
-          },
-          {
-            "id": "reacher-s3-ep-3",
-            "episodeNumber": 3,
-            "title": "الحلقة 3",
-            "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ريتشر (Reacher) الموسم الثالث الحلقة 3 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
-            "servers": [
-              {
-                "id": "reacher-s3-ep3-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "1080p FHD",
-                "url": "https://vipserver.liiivideo.com/embed-euunjl3etepq.html",
-                "type": "embed"
-              },
-              {
-                "id": "reacher-s3-ep3-srv2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "1080p FHD",
-                "url": "https://filemoon.sx/e/0sslpktiwxjm",
-                "type": "embed"
-              }
-            ]
-          },
-          {
-            "id": "reacher-s3-ep-4",
-            "episodeNumber": 4,
-            "title": "الحلقة 4",
-            "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ريتشر (Reacher) الموسم الثالث الحلقة 4 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
-            "servers": [
-              {
-                "id": "reacher-s3-ep4-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "1080p FHD",
-                "url": "https://vipserver.liiivideo.com/embed-6m4vp132dviu.html",
-                "type": "embed"
-              },
-              {
-                "id": "reacher-s3-ep4-srv2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "1080p FHD",
-                "url": "https://filemoon.sx/e/jfc4kv975zm2",
-                "type": "embed"
-              }
-            ]
-          },
-          {
-            "id": "reacher-s3-ep-5",
-            "episodeNumber": 5,
-            "title": "الحلقة 5",
-            "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ريتشر (Reacher) الموسم الثالث الحلقة 5 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
-            "servers": [
-              {
-                "id": "reacher-s3-ep5-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "1080p FHD",
-                "url": "https://vipserver.liiivideo.com/embed-xn3n1tq6uylp.html",
-                "type": "embed"
-              },
-              {
-                "id": "reacher-s3-ep5-srv2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "1080p FHD",
-                "url": "https://filemoon.sx/e/qajqntihb0lo",
-                "type": "embed"
-              }
-            ]
-          },
-          {
-            "id": "reacher-s3-ep-6",
-            "episodeNumber": 6,
-            "title": "الحلقة 6",
-            "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ريتشر (Reacher) الموسم الثالث الحلقة 6 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
-            "servers": [
-              {
-                "id": "reacher-s3-ep6-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "1080p FHD",
-                "url": "https://vipserver.liiivideo.com/embed-kx50aakybgjb.html",
-                "type": "embed"
-              },
-              {
-                "id": "reacher-s3-ep6-srv2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "1080p FHD",
-                "url": "https://filemoon.sx/e/rdj84a49xqko",
-                "type": "embed"
-              }
-            ]
-          },
-          {
-            "id": "reacher-s3-ep-7",
-            "episodeNumber": 7,
-            "title": "الحلقة 7",
-            "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ريتشر (Reacher) الموسم الثالث الحلقة 7 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
-            "servers": [
-              {
-                "id": "reacher-s3-ep7-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "1080p FHD",
-                "url": "https://vipserver.liiivideo.com/embed-th3k54s0hpf3.html",
-                "type": "embed"
-              },
-              {
-                "id": "reacher-s3-ep7-srv2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "1080p FHD",
-                "url": "https://filemoon.sx/e/vhod6u2sd2le",
-                "type": "embed"
-              }
-            ]
-          },
-          {
-            "id": "reacher-s3-ep-8",
-            "episodeNumber": 8,
-            "title": "الحلقة 8",
-            "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ريتشر (Reacher) الموسم الثالث الحلقة 8 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
-            "servers": [
-              {
-                "id": "reacher-s3-ep8-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "1080p FHD",
-                "url": "https://vipserver.liiivideo.com/embed-tksjg2cre6f5.html",
-                "type": "embed"
-              },
-              {
-                "id": "reacher-s3-ep8-srv2",
-                "name": "سيرفر 2 (FileMoon)",
-                "quality": "1080p FHD",
-                "url": "https://filemoon.sx/e/49c3b64b8s7j",
                 "type": "embed"
               }
             ]
@@ -17018,20 +14872,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ريتشر (Reacher) الموسم الرابع الحلقة 1 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Reacher — ريتشر الموسم الرابع الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "reacher-s4-ep1-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-wm5b0s1lslbm.html",
-                "type": "embed"
-              },
-              {
-                "id": "reacher-s4-ep1-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "1080p FHD",
-                "url": "https://vidmoly.net/embed-8u7q2terrpu3.html",
                 "type": "embed"
               }
             ]
@@ -17041,20 +14888,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ريتشر (Reacher) الموسم الرابع الحلقة 2 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Reacher — ريتشر الموسم الرابع الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "reacher-s4-ep2-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-p4p78r2cmvzf.html",
-                "type": "embed"
-              },
-              {
-                "id": "reacher-s4-ep2-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "1080p FHD",
-                "url": "https://vidmoly.net/embed-a12benk2f1t7.html",
                 "type": "embed"
               }
             ]
@@ -17064,20 +14904,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ريتشر (Reacher) الموسم الرابع الحلقة 3 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Reacher — ريتشر الموسم الرابع الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "reacher-s4-ep3-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-9ei6215oo0n2.html",
-                "type": "embed"
-              },
-              {
-                "id": "reacher-s4-ep3-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "1080p FHD",
-                "url": "https://vidmoly.net/embed-bv4o7je6gazy.html",
                 "type": "embed"
               }
             ]
@@ -17087,20 +14920,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ريتشر (Reacher) الموسم الرابع الحلقة 4 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Reacher — ريتشر الموسم الرابع الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "reacher-s4-ep4-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-ekodsgjifkn5.html",
-                "type": "embed"
-              },
-              {
-                "id": "reacher-s4-ep4-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "1080p FHD",
-                "url": "https://vidmoly.net/embed-d4bjbjwprj8e.html",
                 "type": "embed"
               }
             ]
@@ -17110,20 +14936,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ريتشر (Reacher) الموسم الرابع الحلقة 5 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Reacher — ريتشر الموسم الرابع الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "reacher-s4-ep5-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-huyurcpzlsf1.html",
-                "type": "embed"
-              },
-              {
-                "id": "reacher-s4-ep5-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "1080p FHD",
-                "url": "https://vidmoly.net/embed-ftt90zujsorv.html",
                 "type": "embed"
               }
             ]
@@ -17133,20 +14952,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ريتشر (Reacher) الموسم الرابع الحلقة 6 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Reacher — ريتشر الموسم الرابع الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "reacher-s4-ep6-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-huyurcpzlsf1.html",
-                "type": "embed"
-              },
-              {
-                "id": "reacher-s4-ep6-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "1080p FHD",
-                "url": "https://vidmoly.net/embed-ftt90zujsorv.html",
                 "type": "embed"
               }
             ]
@@ -17156,20 +14968,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ريتشر (Reacher) الموسم الرابع الحلقة 7 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Reacher — ريتشر الموسم الرابع الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "reacher-s4-ep7-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-j0pi7e5vdtt1.html",
-                "type": "embed"
-              },
-              {
-                "id": "reacher-s4-ep7-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "1080p FHD",
-                "url": "https://vidmoly.net/embed-mdgt0of1v9qe.html",
                 "type": "embed"
               }
             ]
@@ -17179,20 +14984,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل ريتشر (Reacher) الموسم الرابع الحلقة 8 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Reacher — ريتشر الموسم الرابع الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "reacher-s4-ep8-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-pje32q24mo3l.html",
-                "type": "embed"
-              },
-              {
-                "id": "reacher-s4-ep8-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "1080p FHD",
-                "url": "https://vidmoly.net/embed-tkurot5ozu3i.html",
                 "type": "embed"
               }
             ]
@@ -17200,18 +14998,21 @@ export const INITIAL_CATALOG: MediaItem[] = [
         ]
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "the-penguin",
     "type": "series",
     "categoryId": "foreign_action",
-    "title": "البطريق (The Penguin)",
+    "title": "The Penguin — البطريق",
     "originalTitle": "The Penguin",
     "keywords": [
-      "البطريق",
-      "ذا بنغوين",
       "The Penguin",
+      "البطريق",
+      "The Penguin — البطريق",
+      "The Penguin مترجم",
+      "watch The Penguin",
+      "ذا بنغوين",
       "باتمان",
       "جوثام"
     ],
@@ -17252,20 +15053,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل البطريق (The Penguin) الموسم الأول الحلقة 1 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة The Penguin — البطريق الموسم الأول الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "the-penguin-s1-ep1-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-jtj6w33n5oxi.html",
-                "type": "embed"
-              },
-              {
-                "id": "the-penguin-s1-ep1-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-98emes9zitb2.html",
                 "type": "embed"
               }
             ]
@@ -17275,20 +15069,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل البطريق (The Penguin) الموسم الأول الحلقة 2 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة The Penguin — البطريق الموسم الأول الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "the-penguin-s1-ep2-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-v8nqq6hr57bh.html",
-                "type": "embed"
-              },
-              {
-                "id": "the-penguin-s1-ep2-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-n05wtik9ybdf.html",
                 "type": "embed"
               }
             ]
@@ -17298,18 +15085,11 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل البطريق (The Penguin) الموسم الأول الحلقة 3 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة The Penguin — البطريق الموسم الأول الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
-                "id": "the-penguin-s1-ep3-srv1",
-                "name": "سيرفر 1 (OK.ru)",
-                "quality": "4K UHD",
-                "url": "https://ok.ru/videoembed/8240371862193",
-                "type": "embed"
-              },
-              {
                 "id": "the-penguin-s1-ep3-srv2",
-                "name": "سيرفر 2 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-gxslf0r7xgic.html",
                 "type": "embed"
@@ -17321,18 +15101,11 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل البطريق (The Penguin) الموسم الأول الحلقة 4 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة The Penguin — البطريق الموسم الأول الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
-                "id": "the-penguin-s1-ep4-srv1",
-                "name": "سيرفر 1 (OK.ru)",
-                "quality": "4K UHD",
-                "url": "https://ok.ru/videoembed/8302693386929",
-                "type": "embed"
-              },
-              {
                 "id": "the-penguin-s1-ep4-srv2",
-                "name": "سيرفر 2 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-449jycx6qg1g.html",
                 "type": "embed"
@@ -17344,18 +15117,11 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل البطريق (The Penguin) الموسم الأول الحلقة 5 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة The Penguin — البطريق الموسم الأول الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
-                "id": "the-penguin-s1-ep5-srv1",
-                "name": "سيرفر 1 (OK.ru)",
-                "quality": "4K UHD",
-                "url": "https://ok.ru/videoembed/8329032501937",
-                "type": "embed"
-              },
-              {
                 "id": "the-penguin-s1-ep5-srv2",
-                "name": "سيرفر 2 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-2f9y2l7wo0o6.html",
                 "type": "embed"
@@ -17367,20 +15133,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل البطريق (The Penguin) الموسم الأول الحلقة 6 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة The Penguin — البطريق الموسم الأول الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "the-penguin-s1-ep6-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-xirmdtphmx6o.html",
-                "type": "embed"
-              },
-              {
-                "id": "the-penguin-s1-ep6-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-449jj1b9yy9p.html",
                 "type": "embed"
               }
             ]
@@ -17390,18 +15149,11 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل البطريق (The Penguin) الموسم الأول الحلقة 7 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة The Penguin — البطريق الموسم الأول الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
-                "id": "the-penguin-s1-ep7-srv1",
-                "name": "سيرفر 1 (OK.ru)",
-                "quality": "4K UHD",
-                "url": "https://ok.ru/videoembed/8534268906161",
-                "type": "embed"
-              },
-              {
                 "id": "the-penguin-s1-ep7-srv2",
-                "name": "سيرفر 2 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-cgfl8wv1mg6q.html",
                 "type": "embed"
@@ -17413,18 +15165,11 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل البطريق (The Penguin) الموسم الأول الحلقة 8 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة The Penguin — البطريق الموسم الأول الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
-                "id": "the-penguin-s1-ep8-srv1",
-                "name": "سيرفر 1 (OK.ru)",
-                "quality": "4K UHD",
-                "url": "https://ok.ru/videoembed/8714202254001",
-                "type": "embed"
-              },
-              {
                 "id": "the-penguin-s1-ep8-srv2",
-                "name": "سيرفر 2 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-b1batvcc3ycn.html",
                 "type": "embed"
@@ -17434,296 +15179,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
         ]
       }
     ],
-    "updatedAt": "2026-12-03"
-  },
-  {
-    "id": "shogun",
-    "type": "series",
-    "categoryId": "foreign_drama",
-    "title": "شوغون (Shōgun)",
-    "originalTitle": "Shogun",
-    "keywords": [
-      "شوغون",
-      "شوجون",
-      "Shogun",
-      "ساموراي",
-      "تاريخي"
-    ],
-    "year": 2024,
-    "rating": 8.9,
-    "quality": "4K UHD",
-    "country": "الولايات المتحدة / اليابان",
-    "genres": [
-      "دراما",
-      "تاريخي",
-      "مغامرة",
-      "حرب"
-    ],
-    "synopsis": "في اليابان الإقطاعية عام 1600، تنقلب موازين القوى بين أمراء الحرب بعد جنوح سفينة أوروبية غامضة على الشاطئ، ليبدأ صراع سياسي وعسكري مهيب على حكم البلاد.",
-    "cast": [
-      "هيرويوكي سانادا",
-      "كوزمو جارفيس",
-      "آنا ساواي"
-    ],
-    "posterUrl": "https://images.metahub.space/poster/medium/tt2788316/img",
-    "backdropUrl": "https://images.metahub.space/background/medium/tt2788316/img",
-    "posterTheme": {
-      "bgFrom": "#1f0e08",
-      "bgTo": "#09090d",
-      "accent": "#d97706",
-      "motif": "crown"
-    },
-    "isFeatured": false,
-    "isExclusive": false,
-    "views": 210500,
-    "seasons": [
-      {
-        "id": "shogun-s1",
-        "seasonNumber": 1,
-        "title": "الموسم الأول",
-        "episodes": [
-          {
-            "id": "shogun-s1-ep-1",
-            "episodeNumber": 1,
-            "title": "الحلقة 1",
-            "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل شوغون (Shōgun) الموسم الأول الحلقة 1 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
-            "servers": [
-              {
-                "id": "shogun-s1-ep1-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "4K UHD",
-                "url": "https://vipserver.liiivideo.com/embed-ozcip3mdbv4y.html",
-                "type": "embed"
-              },
-              {
-                "id": "shogun-s1-ep1-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-g0ar3wx6gycu.html",
-                "type": "embed"
-              }
-            ]
-          },
-          {
-            "id": "shogun-s1-ep-2",
-            "episodeNumber": 2,
-            "title": "الحلقة 2",
-            "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل شوغون (Shōgun) الموسم الأول الحلقة 2 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
-            "servers": [
-              {
-                "id": "shogun-s1-ep2-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "4K UHD",
-                "url": "https://vipserver.liiivideo.com/embed-r992wvbr70m8.html",
-                "type": "embed"
-              },
-              {
-                "id": "shogun-s1-ep2-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-1gdf0h3q3czc.html",
-                "type": "embed"
-              }
-            ]
-          },
-          {
-            "id": "shogun-s1-ep-3",
-            "episodeNumber": 3,
-            "title": "الحلقة 3",
-            "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل شوغون (Shōgun) الموسم الأول الحلقة 3 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
-            "servers": [
-              {
-                "id": "shogun-s1-ep3-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "4K UHD",
-                "url": "https://vipserver.liiivideo.com/embed-j4zubzxxtp03.html",
-                "type": "embed"
-              },
-              {
-                "id": "shogun-s1-ep3-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-8t8vzva5qu0a.html",
-                "type": "embed"
-              }
-            ]
-          },
-          {
-            "id": "shogun-s1-ep-4",
-            "episodeNumber": 4,
-            "title": "الحلقة 4",
-            "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل شوغون (Shōgun) الموسم الأول الحلقة 4 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
-            "servers": [
-              {
-                "id": "shogun-s1-ep4-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "4K UHD",
-                "url": "https://vipserver.liiivideo.com/embed-va628nr8632t.html",
-                "type": "embed"
-              },
-              {
-                "id": "shogun-s1-ep4-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-szd2tqlea325.html",
-                "type": "embed"
-              }
-            ]
-          },
-          {
-            "id": "shogun-s1-ep-5",
-            "episodeNumber": 5,
-            "title": "الحلقة 5",
-            "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل شوغون (Shōgun) الموسم الأول الحلقة 5 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
-            "servers": [
-              {
-                "id": "shogun-s1-ep5-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "4K UHD",
-                "url": "https://vipserver.liiivideo.com/embed-jspfm88jax5i.html",
-                "type": "embed"
-              },
-              {
-                "id": "shogun-s1-ep5-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-skgbbecjrg0x.html",
-                "type": "embed"
-              }
-            ]
-          },
-          {
-            "id": "shogun-s1-ep-6",
-            "episodeNumber": 6,
-            "title": "الحلقة 6",
-            "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل شوغون (Shōgun) الموسم الأول الحلقة 6 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
-            "servers": [
-              {
-                "id": "shogun-s1-ep6-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "4K UHD",
-                "url": "https://vipserver.liiivideo.com/embed-xk74yrol159d.html",
-                "type": "embed"
-              },
-              {
-                "id": "shogun-s1-ep6-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-9egqi0zzqpn3.html",
-                "type": "embed"
-              }
-            ]
-          },
-          {
-            "id": "shogun-s1-ep-7",
-            "episodeNumber": 7,
-            "title": "الحلقة 7",
-            "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل شوغون (Shōgun) الموسم الأول الحلقة 7 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
-            "servers": [
-              {
-                "id": "shogun-s1-ep7-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "4K UHD",
-                "url": "https://vipserver.liiivideo.com/embed-eu9fjfr5fjka.html",
-                "type": "embed"
-              },
-              {
-                "id": "shogun-s1-ep7-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-kw1a1b379sqj.html",
-                "type": "embed"
-              }
-            ]
-          },
-          {
-            "id": "shogun-s1-ep-8",
-            "episodeNumber": 8,
-            "title": "الحلقة 8",
-            "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل شوغون (Shōgun) الموسم الأول الحلقة 8 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
-            "servers": [
-              {
-                "id": "shogun-s1-ep8-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "4K UHD",
-                "url": "https://vipserver.liiivideo.com/embed-1wlrz3icj0kj.html",
-                "type": "embed"
-              },
-              {
-                "id": "shogun-s1-ep8-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-20lo0tx32nj8.html",
-                "type": "embed"
-              }
-            ]
-          },
-          {
-            "id": "shogun-s1-ep-9",
-            "episodeNumber": 9,
-            "title": "الحلقة 9",
-            "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل شوغون (Shōgun) الموسم الأول الحلقة 9 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
-            "servers": [
-              {
-                "id": "shogun-s1-ep9-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "4K UHD",
-                "url": "https://vipserver.liiivideo.com/embed-0qpb7t7i7usy.html",
-                "type": "embed"
-              },
-              {
-                "id": "shogun-s1-ep9-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-t9uybnquxpy9.html",
-                "type": "embed"
-              }
-            ]
-          },
-          {
-            "id": "shogun-s1-ep-10",
-            "episodeNumber": 10,
-            "title": "الحلقة 10",
-            "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل شوغون (Shōgun) الموسم الأول الحلقة 10 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
-            "servers": [
-              {
-                "id": "shogun-s1-ep10-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "4K UHD",
-                "url": "https://vipserver.liiivideo.com/embed-ouvozunpw3p6.html",
-                "type": "embed"
-              },
-              {
-                "id": "shogun-s1-ep10-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-1y3g99nsnhl4.html",
-                "type": "embed"
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "dune-prophecy",
     "type": "series",
     "categoryId": "foreign_scifi",
-    "title": "كثيب: النبوءة (Dune: Prophecy)",
+    "title": "Dune: Prophecy — كثيب: النبوءة",
     "originalTitle": "Dune: Prophecy",
     "keywords": [
+      "Dune: Prophecy",
+      "كثيب: النبوءة",
+      "Dune: Prophecy — كثيب: النبوءة",
+      "Dune: Prophecy مترجم",
+      "watch Dune: Prophecy",
       "كثيب",
       "ديون",
       "Dune Prophecy",
@@ -17767,20 +15236,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل كثيب: النبوءة (Dune: Prophecy) الموسم الأول الحلقة 1 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Dune: Prophecy — كثيب: النبوءة الموسم الأول الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "dune-prophecy-s1-ep1-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-jdcytr3wqkj7.html",
-                "type": "embed"
-              },
-              {
-                "id": "dune-prophecy-s1-ep1-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-zvjlt8t5l34e.html",
                 "type": "embed"
               }
             ]
@@ -17790,20 +15252,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل كثيب: النبوءة (Dune: Prophecy) الموسم الأول الحلقة 2 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Dune: Prophecy — كثيب: النبوءة الموسم الأول الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "dune-prophecy-s1-ep2-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-ox80p01qlk78.html",
-                "type": "embed"
-              },
-              {
-                "id": "dune-prophecy-s1-ep2-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-jc414y24kbyi.html",
                 "type": "embed"
               }
             ]
@@ -17813,20 +15268,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل كثيب: النبوءة (Dune: Prophecy) الموسم الأول الحلقة 3 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Dune: Prophecy — كثيب: النبوءة الموسم الأول الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "dune-prophecy-s1-ep3-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-mmb4gbm32s8f.html",
-                "type": "embed"
-              },
-              {
-                "id": "dune-prophecy-s1-ep3-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-xw7kxu8po5p1.html",
                 "type": "embed"
               }
             ]
@@ -17836,20 +15284,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل كثيب: النبوءة (Dune: Prophecy) الموسم الأول الحلقة 4 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Dune: Prophecy — كثيب: النبوءة الموسم الأول الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "dune-prophecy-s1-ep4-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-gywboeiv6fds.html",
-                "type": "embed"
-              },
-              {
-                "id": "dune-prophecy-s1-ep4-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-xvx5y6obpmyr.html",
                 "type": "embed"
               }
             ]
@@ -17859,20 +15300,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل كثيب: النبوءة (Dune: Prophecy) الموسم الأول الحلقة 5 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Dune: Prophecy — كثيب: النبوءة الموسم الأول الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "dune-prophecy-s1-ep5-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-ohwvle6p1wj9.html",
-                "type": "embed"
-              },
-              {
-                "id": "dune-prophecy-s1-ep5-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-4d80sbst6c2y.html",
                 "type": "embed"
               }
             ]
@@ -17882,20 +15316,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل كثيب: النبوءة (Dune: Prophecy) الموسم الأول الحلقة 6 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Dune: Prophecy — كثيب: النبوءة الموسم الأول الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "dune-prophecy-s1-ep6-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-oco9ev50o6jd.html",
-                "type": "embed"
-              },
-              {
-                "id": "dune-prophecy-s1-ep6-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-y2g1m5c64rn8.html",
                 "type": "embed"
               }
             ]
@@ -17903,18 +15330,22 @@ export const INITIAL_CATALOG: MediaItem[] = [
         ]
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "stranger-things",
     "type": "series",
     "categoryId": "foreign_scifi",
-    "title": "أشياء غريبة (Stranger Things)",
+    "title": "Stranger Things — أشياء غريبة",
     "originalTitle": "Stranger Things",
     "keywords": [
+      "Stranger Things",
+      "أشياء غريبة",
+      "Stranger Things — أشياء غريبة",
+      "Stranger Things مترجم",
+      "watch Stranger Things",
       "اشياء غريبة",
       "سترينجر ثينقز",
-      "Stranger Things",
       "الموسم الخامس"
     ],
     "year": 2025,
@@ -17954,20 +15385,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل أشياء غريبة (Stranger Things) الموسم الخامس الحلقة 1 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Stranger Things — أشياء غريبة الموسم الخامس الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "stranger-things-s5-ep1-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-5b5bc1vywc17.html",
-                "type": "embed"
-              },
-              {
-                "id": "stranger-things-s5-ep1-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-ukq8n1bff39j.html",
                 "type": "embed"
               }
             ]
@@ -17977,20 +15401,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل أشياء غريبة (Stranger Things) الموسم الخامس الحلقة 2 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Stranger Things — أشياء غريبة الموسم الخامس الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "stranger-things-s5-ep2-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-9t47px4v2wpz.html",
-                "type": "embed"
-              },
-              {
-                "id": "stranger-things-s5-ep2-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-hnds7dsgvwtn.html",
                 "type": "embed"
               }
             ]
@@ -18000,20 +15417,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل أشياء غريبة (Stranger Things) الموسم الخامس الحلقة 3 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Stranger Things — أشياء غريبة الموسم الخامس الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "stranger-things-s5-ep3-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-3sl2eju8n1r7.html",
-                "type": "embed"
-              },
-              {
-                "id": "stranger-things-s5-ep3-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-rty6023y886b.html",
                 "type": "embed"
               }
             ]
@@ -18023,20 +15433,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل أشياء غريبة (Stranger Things) الموسم الخامس الحلقة 4 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Stranger Things — أشياء غريبة الموسم الخامس الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "stranger-things-s5-ep4-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-5x5fk6p3292x.html",
-                "type": "embed"
-              },
-              {
-                "id": "stranger-things-s5-ep4-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-sbl1o47mg7ph.html",
                 "type": "embed"
               }
             ]
@@ -18046,20 +15449,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل أشياء غريبة (Stranger Things) الموسم الخامس الحلقة 5 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Stranger Things — أشياء غريبة الموسم الخامس الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "stranger-things-s5-ep5-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-5hlp92adyotz.html",
-                "type": "embed"
-              },
-              {
-                "id": "stranger-things-s5-ep5-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-6fhf79fhib32.html",
                 "type": "embed"
               }
             ]
@@ -18069,20 +15465,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل أشياء غريبة (Stranger Things) الموسم الخامس الحلقة 6 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Stranger Things — أشياء غريبة الموسم الخامس الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "stranger-things-s5-ep6-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-rk8ihhjf0icb.html",
-                "type": "embed"
-              },
-              {
-                "id": "stranger-things-s5-ep6-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-szsrpfaq9y4l.html",
                 "type": "embed"
               }
             ]
@@ -18092,20 +15481,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل أشياء غريبة (Stranger Things) الموسم الخامس الحلقة 7 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Stranger Things — أشياء غريبة الموسم الخامس الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "stranger-things-s5-ep7-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vipserver.liiivideo.com/embed-lotw8jccotr8.html",
-                "type": "embed"
-              },
-              {
-                "id": "stranger-things-s5-ep7-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "4K UHD",
-                "url": "https://vidmoly.net/embed-cxi2d9rix18n.html",
                 "type": "embed"
               }
             ]
@@ -18115,18 +15497,11 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "52 دقيقة",
-            "description": "مشاهدة مسلسل أشياء غريبة (Stranger Things) الموسم الخامس الحلقة 8 مترجمة كاملة بأعلى جودة على ايجي فليكس EGYFLIX.",
+            "description": "مشاهدة Stranger Things — أشياء غريبة الموسم الخامس الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
-                "id": "stranger-things-s5-ep8-srv1",
-                "name": "سيرفر 1 (LiiiVideo)",
-                "quality": "4K UHD",
-                "url": "https://vipserver.liiivideo.com/embed-icee1oqzt5za.html",
-                "type": "embed"
-              },
-              {
                 "id": "stranger-things-s5-ep8-srv2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 1",
                 "quality": "4K UHD",
                 "url": "https://vidmoly.net/embed-whwt08nsrrya.html",
                 "type": "embed"
@@ -18136,20 +15511,23 @@ export const INITIAL_CATALOG: MediaItem[] = [
         ]
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "gladiator-2",
     "type": "movie",
     "categoryId": "foreign_movies",
-    "title": "المصارع 2 (Gladiator II)",
+    "title": "Gladiator II — المصارع 2",
     "originalTitle": "Gladiator II",
     "keywords": [
+      "Gladiator II",
       "المصارع 2",
+      "Gladiator II — المصارع 2",
+      "Gladiator II مترجم",
+      "watch Gladiator II",
       "جلادياتور 2",
       "غلاديايتر",
-      "Gladiator 2",
-      "Gladiator II"
+      "Gladiator 2"
     ],
     "year": 2024,
     "rating": 7.5,
@@ -18182,37 +15560,43 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "gladiator-2-srv1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "4K UHD",
         "url": "https://vipserver.liiivideo.com/embed-mbvcesg6c82g.html",
         "type": "embed"
-      },
-      {
-        "id": "gladiator-2-srv2",
-        "name": "سيرفر 2 (Vidmoly)",
-        "quality": "4K UHD",
-        "url": "https://vidmoly.net/embed-acy80oqt49a1.html",
-        "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "inside-out-2",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "قلباً وقالباً 2 (Inside Out 2)",
+    "title": "Inside Out 2 — قلباً وقالباً 2",
     "originalTitle": "Inside Out 2",
     "keywords": [
+      "Inside Out 2",
+      "قلباً وقالباً 2",
+      "Inside Out 2 — قلباً وقالباً 2",
+      "Inside Out 2 مترجم",
+      "watch Inside Out 2",
       "قلبا وقالبا 2",
       "انسايد اوت 2",
-      "Inside Out 2",
       "انيميشن",
       "ديزني",
       "كرتون",
       "أنيميشن",
       "انميشن",
-      "Cartoon"
+      "Cartoon",
+      "Inside Out 2 animation",
+      "Inside Out 2 cartoon",
+      "Inside Out 2 انميشن",
+      "Inside Out 2 كرتون",
+      "Inside Out 2 مدبلج",
+      "انميشن قلباً وقالباً 2",
+      "كرتون قلباً وقالباً 2",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2024,
     "rating": 7.9,
@@ -18244,29 +15628,27 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "views": 338000,
     "servers": [
       {
-        "id": "inside-out-2-srv1",
-        "name": "سيرفر 1 (OK.ru)",
-        "quality": "4K UHD",
-        "url": "https://ok.ru/videoembed/16423952255605",
-        "type": "embed"
-      },
-      {
         "id": "inside-out-2-srv2",
-        "name": "سيرفر 2 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "4K UHD",
         "url": "https://liiivideo.com/embed-opclahxtnufh.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "venom-last-dance",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "فينوم: الرقصة الأخيرة (Venom: The Last Dance)",
+    "title": "Venom: The Last Dance — فينوم: الرقصة الأخيرة",
     "originalTitle": "Venom: The Last Dance",
     "keywords": [
+      "Venom: The Last Dance",
+      "فينوم: الرقصة الأخيرة",
+      "Venom: The Last Dance — فينوم: الرقصة الأخيرة",
+      "Venom: The Last Dance مترجم",
+      "watch Venom: The Last Dance",
       "فينوم 3",
       "Venom 3",
       "Venom The Last Dance",
@@ -18304,29 +15686,27 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "views": 289500,
     "servers": [
       {
-        "id": "venom-last-dance-srv1",
-        "name": "سيرفر 1 (OK.ru)",
-        "quality": "4K UHD",
-        "url": "https://ok.ru/videoembed/9434865339057",
-        "type": "embed"
-      },
-      {
         "id": "venom-last-dance-srv2",
-        "name": "سيرفر 2 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "4K UHD",
         "url": "https://vipserver.liiivideo.com/embed-dz0jwwpaxl3u.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "mufasa-lion-king",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "موفاسا: الأسد الملك (Mufasa: The Lion King)",
+    "title": "Mufasa: The Lion King — موفاسا: الأسد الملك",
     "originalTitle": "Mufasa: The Lion King",
     "keywords": [
+      "Mufasa: The Lion King",
+      "موفاسا: الأسد الملك",
+      "Mufasa: The Lion King — موفاسا: الأسد الملك",
+      "Mufasa: The Lion King مترجم",
+      "watch Mufasa: The Lion King",
       "موفاسا",
       "الاسد الملك",
       "Mufasa",
@@ -18334,7 +15714,16 @@ export const INITIAL_CATALOG: MediaItem[] = [
       "كرتون",
       "أنيميشن",
       "انميشن",
-      "Cartoon"
+      "Cartoon",
+      "Mufasa: The Lion King animation",
+      "Mufasa: The Lion King cartoon",
+      "Mufasa: The Lion King انميشن",
+      "Mufasa: The Lion King كرتون",
+      "Mufasa: The Lion King مدبلج",
+      "انميشن موفاسا: الأسد الملك",
+      "كرتون موفاسا: الأسد الملك",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2024,
     "rating": 7.3,
@@ -18367,36 +15756,42 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "mufasa-lion-king-srv1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "4K UHD",
         "url": "https://vipserver.liiivideo.com/embed-gk9eksutmark.html",
         "type": "embed"
-      },
-      {
-        "id": "mufasa-lion-king-srv2",
-        "name": "سيرفر 2 (Vidmoly)",
-        "quality": "4K UHD",
-        "url": "https://vidmoly.net/embed-th2plk1ysy5w.html",
-        "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "sonic-3",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "سونيك القنفذ 3 (Sonic the Hedgehog 3)",
+    "title": "Sonic the Hedgehog 3 — سونيك القنفذ 3",
     "originalTitle": "Sonic the Hedgehog 3",
     "keywords": [
+      "Sonic the Hedgehog 3",
+      "سونيك القنفذ 3",
+      "Sonic the Hedgehog 3 — سونيك القنفذ 3",
+      "Sonic the Hedgehog 3 مترجم",
+      "watch Sonic the Hedgehog 3",
       "سونيك 3",
       "Sonic 3",
-      "Sonic the Hedgehog 3",
       "جيم كاري",
       "كرتون",
       "أنيميشن",
       "انميشن",
-      "Cartoon"
+      "Cartoon",
+      "Sonic the Hedgehog 3 animation",
+      "Sonic the Hedgehog 3 cartoon",
+      "Sonic the Hedgehog 3 انميشن",
+      "Sonic the Hedgehog 3 كرتون",
+      "Sonic the Hedgehog 3 مدبلج",
+      "انميشن سونيك القنفذ 3",
+      "كرتون سونيك القنفذ 3",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2024,
     "rating": 7.6,
@@ -18430,36 +15825,48 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "sonic-3-srv1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "4K UHD",
         "url": "https://liiivideo.com/embed-20hsi01thbpc.html",
         "type": "embed"
       },
       {
         "id": "sonic-3-srv2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "4K UHD",
         "url": "https://vidspeeds.org/embed-cv4hohpysttt.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "moana-2",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "موانا 2 (Moana 2)",
+    "title": "Moana 2 — موانا 2",
     "originalTitle": "Moana 2",
     "keywords": [
-      "موانا 2",
       "Moana 2",
+      "موانا 2",
+      "Moana 2 — موانا 2",
+      "Moana 2 مترجم",
+      "watch Moana 2",
       "ديزني",
       "انيميشن",
       "كرتون",
       "أنيميشن",
       "انميشن",
-      "Cartoon"
+      "Cartoon",
+      "Moana 2 animation",
+      "Moana 2 cartoon",
+      "Moana 2 انميشن",
+      "Moana 2 كرتون",
+      "Moana 2 مدبلج",
+      "انميشن موانا 2",
+      "كرتون موانا 2",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2024,
     "rating": 7.2,
@@ -18491,28 +15898,33 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "moana-2-srv1",
-        "name": "سيرفر 1 (OK.ru)",
+        "name": "سيرفر 1",
         "quality": "4K UHD",
         "url": "https://ok.ru/videoembed/16147716967029",
         "type": "embed"
       },
       {
         "id": "moana-2-srv2",
-        "name": "سيرفر 2 (LiiiVideo)",
+        "name": "سيرفر 2",
         "quality": "4K UHD",
         "url": "https://liiivideo.com/embed-3x184poq0g8n.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "bad-boys-ride-or-die",
     "type": "movie",
     "categoryId": "foreign_action",
-    "title": "باد بويز: اركب أو مت (Bad Boys: Ride or Die)",
+    "title": "Bad Boys: Ride or Die — باد بويز: اركب أو مت",
     "originalTitle": "Bad Boys: Ride or Die",
     "keywords": [
+      "Bad Boys: Ride or Die",
+      "باد بويز: اركب أو مت",
+      "Bad Boys: Ride or Die — باد بويز: اركب أو مت",
+      "Bad Boys: Ride or Die مترجم",
+      "watch Bad Boys: Ride or Die",
       "باد بويز 4",
       "Bad Boys",
       "Ride or Die",
@@ -18548,28 +15960,33 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "bad-boys-ride-or-die-srv1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://liiivideo.com/embed-637pqarxvjyw.html",
         "type": "embed"
       },
       {
         "id": "bad-boys-ride-or-die-srv2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "1080p FHD",
         "url": "https://vidspeeds.org/embed-1fgn1vurled8.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "alien-romulus",
     "type": "movie",
     "categoryId": "foreign_horror",
-    "title": "إلين: رومولوس (Alien: Romulus)",
+    "title": "Alien: Romulus — إلين: رومولوس",
     "originalTitle": "Alien: Romulus",
     "keywords": [
+      "Alien: Romulus",
+      "إلين: رومولوس",
+      "Alien: Romulus — إلين: رومولوس",
+      "Alien: Romulus مترجم",
+      "watch Alien: Romulus",
       "الين رومولوس",
       "Alien Romulus",
       "فضاء",
@@ -18605,87 +16022,26 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "alien-romulus-srv1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "4K UHD",
         "url": "https://vipserver.liiivideo.com/embed-11b7j8huh9an.html",
         "type": "embed"
-      },
-      {
-        "id": "alien-romulus-srv2",
-        "name": "سيرفر 2 (Vidmoly)",
-        "quality": "4K UHD",
-        "url": "https://vidmoly.net/embed-bm9avub2i4jk.html",
-        "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
-  },
-  {
-    "id": "kingdom-planet-apes",
-    "type": "movie",
-    "categoryId": "foreign_scifi",
-    "title": "مملكة كوكب القردة (Kingdom of the Planet of the Apes)",
-    "originalTitle": "Kingdom of the Planet of the Apes",
-    "keywords": [
-      "مملكة كوكب القردة",
-      "كوكب القردة",
-      "Planet of the Apes",
-      "2024"
-    ],
-    "year": 2024,
-    "rating": 7.2,
-    "quality": "4K UHD",
-    "duration": "2س 25د",
-    "country": "الولايات المتحدة",
-    "genres": [
-      "خيال علمي",
-      "أكشن",
-      "مغامرة"
-    ],
-    "synopsis": "بعد أجيال من حكم سيزار، ينطلق قرد شاب في رحلة شاقة مع فتاة بشرية لمواجهة إمبراطورية طاغية وتحديد مصير القردة والبشر على حد سواء.",
-    "cast": [
-      "أوين تيج",
-      "فريا آلان",
-      "كيفن دوراند"
-    ],
-    "posterUrl": "https://images.metahub.space/poster/medium/tt11389872/img",
-    "backdropUrl": "https://images.metahub.space/background/medium/tt11389872/img",
-    "posterTheme": {
-      "bgFrom": "#121a0b",
-      "bgTo": "#09090d",
-      "accent": "#84cc16",
-      "motif": "storm"
-    },
-    "isFeatured": false,
-    "isExclusive": false,
-    "views": 198400,
-    "servers": [
-      {
-        "id": "kingdom-planet-apes-srv1",
-        "name": "سيرفر 1 (LiiiVideo)",
-        "quality": "4K UHD",
-        "url": "https://liiivideo.com/embed-ar35truuwa13.html",
-        "type": "embed"
-      },
-      {
-        "id": "kingdom-planet-apes-srv2",
-        "name": "سيرفر 2 (Filmey)",
-        "quality": "4K UHD",
-        "url": "https://filmey.cc/albaplayer/kingdom-of-the-planet-of-the-apes-2024/",
-        "type": "embed"
-      }
-    ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "wicked-2024",
     "type": "movie",
     "categoryId": "foreign_drama",
-    "title": "ويكيد (Wicked)",
+    "title": "Wicked — ويكيد",
     "originalTitle": "Wicked",
     "keywords": [
-      "ويكيد",
       "Wicked",
+      "ويكيد",
+      "Wicked — ويكيد",
+      "Wicked مترجم",
+      "watch Wicked",
       "أريانا غراندي",
       "فانتازيا"
     ],
@@ -18719,28 +16075,33 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "wicked-2024-srv1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "4K UHD",
         "url": "https://liiivideo.com/embed-ijvwfpkwt1q0.html",
         "type": "embed"
       },
       {
         "id": "wicked-2024-srv2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "4K UHD",
         "url": "https://vidspeeds.org/embed-9lmnao988z2b.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "wicked-for-good",
     "type": "movie",
     "categoryId": "foreign_drama",
-    "title": "ويكيد: من أجل الخير (Wicked: For Good)",
+    "title": "Wicked: For Good — ويكيد: من أجل الخير",
     "originalTitle": "Wicked: For Good",
     "keywords": [
+      "Wicked: For Good",
+      "ويكيد: من أجل الخير",
+      "Wicked: For Good — ويكيد: من أجل الخير",
+      "Wicked: For Good مترجم",
+      "watch Wicked: For Good",
       "ويكيد 2",
       "Wicked For Good",
       "Wicked Part 2",
@@ -18776,28 +16137,33 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "wicked-for-good-srv1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "4K UHD",
         "url": "https://liiivideo.com/embed-tq6jlmdaiagw.html",
         "type": "embed"
       },
       {
         "id": "wicked-for-good-srv2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "4K UHD",
         "url": "https://vidspeeds.org/embed-wcmac4cs735i.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "captain-america-brave-new-world",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "كابتن أمريكا: عالم جديد شجاع",
+    "title": "Captain America: Brave New World — كابتن أمريكا: عالم جديد شجاع",
     "originalTitle": "Captain America: Brave New World",
     "keywords": [
+      "Captain America: Brave New World",
+      "كابتن أمريكا: عالم جديد شجاع",
+      "Captain America: Brave New World — كابتن أمريكا: عالم جديد شجاع",
+      "Captain America: Brave New World مترجم",
+      "watch Captain America: Brave New World",
       "كابتن امريكا",
       "Captain America",
       "Brave New World",
@@ -18807,7 +16173,7 @@ export const INITIAL_CATALOG: MediaItem[] = [
       "Marvel"
     ],
     "year": 2025,
-    "rating": 7.0,
+    "rating": 7,
     "quality": "4K UHD",
     "duration": "1س 58د",
     "country": "الولايات المتحدة",
@@ -18836,28 +16202,33 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "captain-america-brave-new-world-srv1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "4K UHD",
         "url": "https://liiivideo.com/embed-uqwh1jdz6p0z.html",
         "type": "embed"
       },
       {
         "id": "captain-america-brave-new-world-srv2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "4K UHD",
         "url": "https://vidspeeds.org/embed-jdy481ub72r8.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "thunderbolts",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "ثاندربولتس* (Thunderbolts*)",
+    "title": "Thunderbolts* — ثاندربولتس*",
     "originalTitle": "Thunderbolts*",
     "keywords": [
+      "Thunderbolts*",
+      "ثاندربولتس*",
+      "Thunderbolts* — ثاندربولتس*",
+      "Thunderbolts* مترجم",
+      "watch Thunderbolts*",
       "ثاندربولتس",
       "Thunderbolts",
       "مارفل",
@@ -18895,30 +16266,33 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "thunderbolts-srv1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "4K UHD",
         "url": "https://liiivideo.com/embed-ce4smof8rb64.html",
         "type": "embed"
       },
       {
         "id": "thunderbolts-srv2",
-        "name": "سيرفر 2 (Vidmoly)",
+        "name": "سيرفر 2",
         "quality": "4K UHD",
         "url": "https://vidmoly.biz/embed-rihqlpj32hsk.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "superman-2025",
     "type": "movie",
     "categoryId": "foreign_scifi",
-    "title": "سوبرمان (Superman)",
+    "title": "Superman — سوبرمان",
     "originalTitle": "Superman",
     "keywords": [
-      "سوبرمان",
       "Superman",
+      "سوبرمان",
+      "Superman — سوبرمان",
+      "Superman مترجم",
+      "watch Superman",
       "2025",
       "دي سي"
     ],
@@ -18952,28 +16326,33 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "superman-2025-srv1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "4K UHD",
         "url": "https://liiivideo.com/embed-mw392xaiyp6a.html",
         "type": "embed"
       },
       {
         "id": "superman-2025-srv2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "4K UHD",
         "url": "https://vidspeeds.org/embed-mv5jtbtt4kjt.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "fantastic-four-first-steps",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "الأربعة المذهلون: الخطوات الأولى",
+    "title": "The Fantastic Four: First Steps — الأربعة المذهلون: الخطوات الأولى",
     "originalTitle": "The Fantastic Four: First Steps",
     "keywords": [
+      "The Fantastic Four: First Steps",
+      "الأربعة المذهلون: الخطوات الأولى",
+      "The Fantastic Four: First Steps — الأربعة المذهلون: الخطوات الأولى",
+      "The Fantastic Four: First Steps مترجم",
+      "watch The Fantastic Four: First Steps",
       "فانتاستيك فور",
       "الاربعة المذهلون",
       "Fantastic Four",
@@ -19012,28 +16391,33 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "fantastic-four-first-steps-srv1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "4K UHD",
         "url": "https://liiivideo.com/embed-og2s2ojo2jys.html",
         "type": "embed"
       },
       {
         "id": "fantastic-four-first-steps-srv2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "4K UHD",
         "url": "https://vidspeeds.org/embed-xfyw2rz4gmia.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "jurassic-world-rebirth",
     "type": "movie",
     "categoryId": "foreign_scifi",
-    "title": "العالم الجوراسي: الولادة الجديدة",
+    "title": "Jurassic World: Rebirth — العالم الجوراسي: الولادة الجديدة",
     "originalTitle": "Jurassic World: Rebirth",
     "keywords": [
+      "Jurassic World: Rebirth",
+      "العالم الجوراسي: الولادة الجديدة",
+      "Jurassic World: Rebirth — العالم الجوراسي: الولادة الجديدة",
+      "Jurassic World: Rebirth مترجم",
+      "watch Jurassic World: Rebirth",
       "العالم الجوراسي",
       "جوراسيك وورلد",
       "Jurassic World Rebirth",
@@ -19070,30 +16454,33 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "jurassic-world-rebirth-srv1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "4K UHD",
         "url": "https://liiivideo.com/embed-zhljm2k4xo4i.html",
         "type": "embed"
       },
       {
         "id": "jurassic-world-rebirth-srv2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "4K UHD",
         "url": "https://vidspeeds.org/embed-2gbum9le5qx5.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "how-to-train-your-dragon-2025",
     "type": "movie",
     "categoryId": "foreign_scifi",
-    "title": "كيف تروض تنينك (How to Train Your Dragon)",
+    "title": "How to Train Your Dragon — كيف تروض تنينك",
     "originalTitle": "How to Train Your Dragon",
     "keywords": [
-      "كيف تروض تنينك",
       "How to Train Your Dragon",
+      "كيف تروض تنينك",
+      "How to Train Your Dragon — كيف تروض تنينك",
+      "How to Train Your Dragon مترجم",
+      "watch How to Train Your Dragon",
       "2025",
       "تنانين"
     ],
@@ -19128,28 +16515,33 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "how-to-train-your-dragon-2025-srv1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "4K UHD",
         "url": "https://liiivideo.com/embed-nnatn6mlt292.html",
         "type": "embed"
       },
       {
         "id": "how-to-train-your-dragon-2025-srv2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "4K UHD",
         "url": "https://vidspeeds.org/embed-14k8l6loll6z.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "mission-impossible-final-reckoning",
     "type": "movie",
     "categoryId": "foreign_movies",
-    "title": "المهمة المستحيلة: الحساب النهائي",
+    "title": "Mission: Impossible - The Final Reckoning — المهمة المستحيلة: الحساب النهائي",
     "originalTitle": "Mission: Impossible - The Final Reckoning",
     "keywords": [
+      "Mission: Impossible - The Final Reckoning",
+      "المهمة المستحيلة: الحساب النهائي",
+      "Mission: Impossible - The Final Reckoning — المهمة المستحيلة: الحساب النهائي",
+      "Mission: Impossible - The Final Reckoning مترجم",
+      "watch Mission: Impossible - The Final Reckoning",
       "المهمة المستحيلة",
       "ميشن امبوسيبل",
       "Mission Impossible",
@@ -19187,28 +16579,33 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "mission-impossible-final-reckoning-srv1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "4K UHD",
         "url": "https://liiivideo.com/embed-7ywqzvblltdm.html",
         "type": "embed"
       },
       {
         "id": "mission-impossible-final-reckoning-srv2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "4K UHD",
         "url": "https://vidspeeds.org/embed-y89n20501qdk.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "avatar-fire-and-ash",
     "type": "movie",
     "categoryId": "foreign_scifi",
-    "title": "أفاتار: النار والرماد (Avatar: Fire and Ash)",
+    "title": "Avatar: Fire and Ash — أفاتار: النار والرماد",
     "originalTitle": "Avatar: Fire and Ash",
     "keywords": [
+      "Avatar: Fire and Ash",
+      "أفاتار: النار والرماد",
+      "Avatar: Fire and Ash — أفاتار: النار والرماد",
+      "Avatar: Fire and Ash مترجم",
+      "watch Avatar: Fire and Ash",
       "افاتار 3",
       "أفاتار النار والرماد",
       "Avatar Fire and Ash",
@@ -19246,28 +16643,33 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "avatar-fire-and-ash-srv1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "4K UHD",
         "url": "https://liiivideo.com/embed-kp6wi9aachoz.html",
         "type": "embed"
       },
       {
         "id": "avatar-fire-and-ash-srv2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "4K UHD",
         "url": "https://vidspeeds.org/embed-wce42lgpsbqa.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "spider-man-brand-new-day",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "سبايدرمان: يوم جديد كلياً (Spider-Man: Brand New Day)",
+    "title": "Spider-Man: Brand New Day — سبايدرمان: يوم جديد كلياً",
     "originalTitle": "Spider-Man: Brand New Day",
     "keywords": [
+      "Spider-Man: Brand New Day",
+      "سبايدرمان: يوم جديد كلياً",
+      "Spider-Man: Brand New Day — سبايدرمان: يوم جديد كلياً",
+      "Spider-Man: Brand New Day مترجم",
+      "watch Spider-Man: Brand New Day",
       "سبايدرمان",
       "سبايدر مان",
       "Spider-Man",
@@ -19308,35 +16710,39 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "spider-man-brand-new-day-srv1",
-        "name": "سيرفر 1 (OK.ru)",
+        "name": "سيرفر 1",
         "quality": "4K UHD",
         "url": "https://ok.ru/videoembed/16773571807861",
         "type": "embed"
       },
       {
         "id": "spider-man-brand-new-day-srv2",
-        "name": "سيرفر 2 (LiiiVideo)",
+        "name": "سيرفر 2",
         "quality": "4K UHD",
         "url": "https://liiivideo.com/embed-wwyqclxszpgg.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "dune-2021",
     "type": "movie",
     "categoryId": "foreign_scifi",
-    "title": "كثيب: الجزء الأول (Dune)",
+    "title": "Dune — كثيب: الجزء الأول",
     "originalTitle": "Dune",
     "keywords": [
+      "Dune",
+      "كثيب: الجزء الأول",
+      "Dune — كثيب: الجزء الأول",
+      "Dune مترجم",
+      "watch Dune",
       "كثيب 1",
       "ديون 1",
-      "Dune",
       "2021"
     ],
     "year": 2021,
-    "rating": 8.0,
+    "rating": 8,
     "quality": "4K UHD",
     "duration": "2س 35د",
     "country": "الولايات المتحدة",
@@ -19365,28 +16771,33 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "dune-2021-srv1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "4K UHD",
         "url": "https://liiivideo.com/embed-pziudsrwoo97.html",
         "type": "embed"
       },
       {
         "id": "dune-2021-srv2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "4K UHD",
         "url": "https://vidspeeds.org/embed-9bm1rhwdvugj.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "avatar-way-of-water",
     "type": "movie",
     "categoryId": "foreign_scifi",
-    "title": "أفاتار: طريق الماء (Avatar: The Way of Water)",
+    "title": "Avatar: The Way of Water — أفاتار: طريق الماء",
     "originalTitle": "Avatar: The Way of Water",
     "keywords": [
+      "Avatar: The Way of Water",
+      "أفاتار: طريق الماء",
+      "Avatar: The Way of Water — أفاتار: طريق الماء",
+      "Avatar: The Way of Water مترجم",
+      "watch Avatar: The Way of Water",
       "افاتار 2",
       "طريق الماء",
       "Avatar The Way of Water"
@@ -19421,33 +16832,37 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "avatar-way-of-water-srv1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "4K UHD",
         "url": "https://liiivideo.com/embed-irtzlv3og6rk.html",
         "type": "embed"
       },
       {
         "id": "avatar-way-of-water-srv2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "4K UHD",
         "url": "https://vidspeeds.org/embed-qeue8ifprmem.html",
         "type": "embed"
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "iron-man-2008",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "أيرون مان (Iron Man)",
+    "title": "Iron Man — أيرون مان",
     "originalTitle": "Iron Man",
     "keywords": [
+      "Iron Man",
+      "أيرون مان",
+      "Iron Man — أيرون مان",
+      "Iron Man مترجم",
+      "watch Iron Man",
       "ايرون مان",
       "الرجل الحديدي",
       "مارفل",
       "مارفيل",
-      "Iron Man",
       "Marvel"
     ],
     "year": 2008,
@@ -19480,16 +16895,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "iron-man-2008-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://liiivideo.com/embed-554ep5itc8z3.html",
-        "type": "embed"
-      },
-      {
-        "id": "iron-man-2008-srv-2",
-        "name": "سيرفر 2 (VidSpeeds)",
-        "quality": "720p HD",
-        "url": "https://vidspeeds.org/embed-97amlxacmpqg.html",
         "type": "embed"
       }
     ],
@@ -19499,9 +16907,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "thor-love-and-thunder-2022",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "ثور: الحب والرعد (Thor: Love and Thunder)",
+    "title": "Thor: Love and Thunder — ثور: الحب والرعد",
     "originalTitle": "Thor: Love and Thunder",
     "keywords": [
+      "Thor: Love and Thunder",
+      "ثور: الحب والرعد",
+      "Thor: Love and Thunder — ثور: الحب والرعد",
+      "Thor: Love and Thunder مترجم",
+      "watch Thor: Love and Thunder",
       "ثور 4",
       "مارفل",
       "مارفيل",
@@ -19537,16 +16950,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "thor-love-and-thunder-2022-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-7qrknqo1q0lu.html",
-        "type": "embed"
-      },
-      {
-        "id": "thor-love-and-thunder-2022-s2",
-        "name": "سيرفر 2 (Film77)",
-        "quality": "1080p HD",
-        "url": "https://rty1.film77.xyz/embed-wcsoz5odyiz2.html",
         "type": "embed"
       }
     ],
@@ -19556,16 +16962,21 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "captain-america-first-avenger-2011",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "كابتن أمريكا: المنتقم الأول",
+    "title": "Captain America: The First Avenger — كابتن أمريكا: المنتقم الأول",
     "originalTitle": "Captain America: The First Avenger",
     "keywords": [
+      "Captain America: The First Avenger",
+      "كابتن أمريكا: المنتقم الأول",
+      "Captain America: The First Avenger — كابتن أمريكا: المنتقم الأول",
+      "Captain America: The First Avenger مترجم",
+      "watch Captain America: The First Avenger",
       "كابتن امريكا",
       "مارفل",
       "مارفيل",
       "Captain America"
     ],
     "year": 2011,
-    "rating": 7.0,
+    "rating": 7,
     "quality": "1080p FHD",
     "duration": "2س 04د",
     "country": "الولايات المتحدة",
@@ -19594,14 +17005,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "captain-america-first-avenger-2011-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://liiivideo.com/embed-45c9guiu8bgs.html",
         "type": "embed"
       },
       {
         "id": "captain-america-first-avenger-2011-srv-2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://vidspeeds.org/embed-k5o5jkti7rlf.html",
         "type": "embed"
@@ -19613,9 +17024,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "captain-america-winter-soldier-2014",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "كابتن أمريكا: جندي الشتاء",
+    "title": "Captain America: The Winter Soldier — كابتن أمريكا: جندي الشتاء",
     "originalTitle": "Captain America: The Winter Soldier",
     "keywords": [
+      "Captain America: The Winter Soldier",
+      "كابتن أمريكا: جندي الشتاء",
+      "Captain America: The Winter Soldier — كابتن أمريكا: جندي الشتاء",
+      "Captain America: The Winter Soldier مترجم",
+      "watch Captain America: The Winter Soldier",
       "كابتن امريكا 2",
       "جندي الشتاء",
       "مارفل",
@@ -19654,14 +17070,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "captain-america-winter-soldier-2014-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://liiivideo.com/embed-q4lepsn5d5b7.html",
         "type": "embed"
       },
       {
         "id": "captain-america-winter-soldier-2014-srv-2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://vidspeeds.org/embed-96auiiamvghh.html",
         "type": "embed"
@@ -19673,9 +17089,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "captain-america-civil-war-2016",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "كابتن أمريكا: الحرب الأهلية",
+    "title": "Captain America: Civil War — كابتن أمريكا: الحرب الأهلية",
     "originalTitle": "Captain America: Civil War",
     "keywords": [
+      "Captain America: Civil War",
+      "كابتن أمريكا: الحرب الأهلية",
+      "Captain America: Civil War — كابتن أمريكا: الحرب الأهلية",
+      "Captain America: Civil War مترجم",
+      "watch Captain America: Civil War",
       "كابتن امريكا 3",
       "الحرب الاهلية",
       "مارفل",
@@ -19713,15 +17134,8 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "views": 326000,
     "servers": [
       {
-        "id": "captain-america-civil-war-2016-srv-1",
-        "name": "سيرفر 1 (OK.ru)",
-        "quality": "1080p FHD",
-        "url": "https://ok.ru/videoembed/8139815520945",
-        "type": "embed"
-      },
-      {
         "id": "captain-america-civil-war-2016-srv-2",
-        "name": "سيرفر 2 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "720p HD",
         "url": "https://vipserver.liiivideo.com/embed-uk7bl2hy2h2p.html",
         "type": "embed"
@@ -19733,17 +17147,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "the-avengers-2012",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "المنتقمون (The Avengers)",
+    "title": "The Avengers — المنتقمون",
     "originalTitle": "The Avengers",
     "keywords": [
-      "افنجرز",
+      "The Avengers",
       "المنتقمون",
+      "The Avengers — المنتقمون",
+      "The Avengers مترجم",
+      "watch The Avengers",
+      "افنجرز",
       "مارفل",
-      "مارفيل",
-      "The Avengers"
+      "مارفيل"
     ],
     "year": 2012,
-    "rating": 8.0,
+    "rating": 8,
     "quality": "1080p FHD",
     "duration": "2س 23د",
     "country": "الولايات المتحدة",
@@ -19773,23 +17190,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "the-avengers-2012-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-p02q3n1ck2iv.html",
-        "type": "embed"
-      },
-      {
-        "id": "the-avengers-2012-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-2xyv57n7nrzf.html",
-        "type": "embed"
-      },
-      {
-        "id": "the-avengers-2012-s3",
-        "name": "سيرفر 3 (VK Video)",
-        "quality": "720p HD",
-        "url": "https://vk.com/video_ext.php?oid=888426734&id=456241223",
         "type": "embed"
       }
     ],
@@ -19799,9 +17202,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "avengers-age-of-ultron-2015",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "المنتقمون: عصر ألترون (Age of Ultron)",
+    "title": "Avengers: Age of Ultron — المنتقمون: عصر ألترون",
     "originalTitle": "Avengers: Age of Ultron",
     "keywords": [
+      "Avengers: Age of Ultron",
+      "المنتقمون: عصر ألترون",
+      "Avengers: Age of Ultron — المنتقمون: عصر ألترون",
+      "Avengers: Age of Ultron مترجم",
+      "watch Avengers: Age of Ultron",
       "افنجرز 2",
       "عصر الترون",
       "مارفل",
@@ -19839,23 +17247,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "avengers-age-of-ultron-2015-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-2pubhsrupdii.html",
-        "type": "embed"
-      },
-      {
-        "id": "avengers-age-of-ultron-2015-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-jxgudnovtfs1.html",
-        "type": "embed"
-      },
-      {
-        "id": "avengers-age-of-ultron-2015-s3",
-        "name": "سيرفر 3 (VK Video)",
-        "quality": "720p HD",
-        "url": "https://vk.com/video_ext.php?oid=888426734&id=456241225",
         "type": "embed"
       }
     ],
@@ -19865,17 +17259,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "guardians-of-the-galaxy-2014",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "حراس المجرة (Guardians of the Galaxy)",
+    "title": "Guardians of the Galaxy — حراس المجرة",
     "originalTitle": "Guardians of the Galaxy",
     "keywords": [
-      "حراس المجرة",
-      "مارفل",
       "Guardians of the Galaxy",
+      "حراس المجرة",
+      "Guardians of the Galaxy — حراس المجرة",
+      "Guardians of the Galaxy مترجم",
+      "watch Guardians of the Galaxy",
+      "مارفل",
       "مارفيل",
       "Marvel"
     ],
     "year": 2014,
-    "rating": 8.0,
+    "rating": 8,
     "quality": "1080p FHD",
     "duration": "2س 01د",
     "country": "الولايات المتحدة",
@@ -19905,14 +17302,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "guardians-of-the-galaxy-2014-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://liiivideo.com/embed-hm8i5d13izig.html",
         "type": "embed"
       },
       {
         "id": "guardians-of-the-galaxy-2014-srv-2",
-        "name": "سيرفر 2 (Vidmoly)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://vidmoly.biz/embed-genaomnxaf6p.html",
         "type": "embed"
@@ -19924,10 +17321,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "guardians-of-the-galaxy-2-2017",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "حراس المجرة 2 (Guardians of the Galaxy Vol. 2)",
+    "title": "Guardians of the Galaxy Vol. 2 — حراس المجرة 2",
     "originalTitle": "Guardians of the Galaxy Vol. 2",
     "keywords": [
+      "Guardians of the Galaxy Vol. 2",
       "حراس المجرة 2",
+      "Guardians of the Galaxy Vol. 2 — حراس المجرة 2",
+      "Guardians of the Galaxy Vol. 2 مترجم",
+      "watch Guardians of the Galaxy Vol. 2",
       "مارفل",
       "Guardians Vol 2",
       "مارفيل",
@@ -19964,14 +17365,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "guardians-of-the-galaxy-2-2017-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://liiivideo.com/embed-wb682vex6hny.html",
         "type": "embed"
       },
       {
         "id": "guardians-of-the-galaxy-2-2017-srv-2",
-        "name": "سيرفر 2 (Vidmoly)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://vidmoly.biz/embed-4sf0yzklji6o.html",
         "type": "embed"
@@ -19983,10 +17384,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "guardians-of-the-galaxy-3-2023",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "حراس المجرة 3 (Guardians of the Galaxy Vol. 3)",
+    "title": "Guardians of the Galaxy Vol. 3 — حراس المجرة 3",
     "originalTitle": "Guardians of the Galaxy Vol. 3",
     "keywords": [
+      "Guardians of the Galaxy Vol. 3",
       "حراس المجرة 3",
+      "Guardians of the Galaxy Vol. 3 — حراس المجرة 3",
+      "Guardians of the Galaxy Vol. 3 مترجم",
+      "watch Guardians of the Galaxy Vol. 3",
       "مارفل",
       "Guardians Vol 3",
       "مارفيل",
@@ -20023,14 +17428,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "guardians-of-the-galaxy-3-2023-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://liiivideo.com/embed-otiyg45dajah.html",
         "type": "embed"
       },
       {
         "id": "guardians-of-the-galaxy-3-2023-srv-2",
-        "name": "سيرفر 2 (Vidmoly)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://vidmoly.biz/embed-s2lkw05fftyw.html",
         "type": "embed"
@@ -20042,9 +17447,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "doctor-strange-multiverse-2022",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "دكتور سترينج في الأكوان المتعددة (Multiverse of Madness)",
+    "title": "Doctor Strange in the Multiverse of Madness — دكتور سترينج في الأكوان المتعددة",
     "originalTitle": "Doctor Strange in the Multiverse of Madness",
     "keywords": [
+      "Doctor Strange in the Multiverse of Madness",
+      "دكتور سترينج في الأكوان المتعددة",
+      "Doctor Strange in the Multiverse of Madness — دكتور سترينج في الأكوان المتعددة",
+      "Doctor Strange in the Multiverse of Madness مترجم",
+      "watch Doctor Strange in the Multiverse of Madness",
       "دكتور سترينج 2",
       "مارفل",
       "Multiverse of Madness",
@@ -20052,7 +17462,7 @@ export const INITIAL_CATALOG: MediaItem[] = [
       "Marvel"
     ],
     "year": 2022,
-    "rating": 7.0,
+    "rating": 7,
     "quality": "1080p FHD",
     "duration": "2س 06د",
     "country": "الولايات المتحدة",
@@ -20082,23 +17492,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "doctor-strange-multiverse-2022-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-gxm0rqb1cxvo.html",
-        "type": "embed"
-      },
-      {
-        "id": "doctor-strange-multiverse-2022-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-ocmy00pqxorm.html",
-        "type": "embed"
-      },
-      {
-        "id": "doctor-strange-multiverse-2022-s3",
-        "name": "سيرفر 3 (Film77)",
-        "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-e127rwpnsql4.html",
         "type": "embed"
       }
     ],
@@ -20108,9 +17504,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "black-panther-wakanda-forever-2022",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "بلاك بانثر: واكاندا للأبد (Wakanda Forever)",
+    "title": "Black Panther: Wakanda Forever — بلاك بانثر: واكاندا للأبد",
     "originalTitle": "Black Panther: Wakanda Forever",
     "keywords": [
+      "Black Panther: Wakanda Forever",
+      "بلاك بانثر: واكاندا للأبد",
+      "Black Panther: Wakanda Forever — بلاك بانثر: واكاندا للأبد",
+      "Black Panther: Wakanda Forever مترجم",
+      "watch Black Panther: Wakanda Forever",
       "بلاك بانثر 2",
       "واكاندا للابد",
       "مارفل",
@@ -20149,23 +17550,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "black-panther-wakanda-forever-2022-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-6q9gnc47vcjs.html",
-        "type": "embed"
-      },
-      {
-        "id": "black-panther-wakanda-forever-2022-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-pby6xtafz1a1.html",
-        "type": "embed"
-      },
-      {
-        "id": "black-panther-wakanda-forever-2022-s3",
-        "name": "سيرفر 3 (Film77)",
-        "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-n99zvryjr0sh.html",
         "type": "embed"
       }
     ],
@@ -20175,12 +17562,15 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "captain-marvel-2019",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "كابتن مارفل (Captain Marvel)",
+    "title": "Captain Marvel — كابتن مارفل",
     "originalTitle": "Captain Marvel",
     "keywords": [
-      "كابتن مارفل",
-      "مارفل",
       "Captain Marvel",
+      "كابتن مارفل",
+      "Captain Marvel — كابتن مارفل",
+      "Captain Marvel مترجم",
+      "watch Captain Marvel",
+      "مارفل",
       "مارفيل",
       "Marvel"
     ],
@@ -20213,17 +17603,10 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "views": 351500,
     "servers": [
       {
-        "id": "captain-marvel-2019-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
-        "quality": "1080p FHD",
-        "url": "https://vipserver.liiivideo.com/embed-7nfwxuunsity.html",
-        "type": "embed"
-      },
-      {
         "id": "captain-marvel-2019-srv-2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 1",
         "quality": "720p HD",
-        "url": "https://www.vidspeeds.com:2053/embed-wq4ukdk9a13e.html",
+        "url": "https://vidspeed.space/embed-wq4ukdk9a13e.html",
         "type": "embed"
       }
     ],
@@ -20233,13 +17616,16 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "black-widow-2021",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "الأرملة السوداء (Black Widow)",
+    "title": "Black Widow — الأرملة السوداء",
     "originalTitle": "Black Widow",
     "keywords": [
-      "بلاك ويدو",
-      "الأرملة السوداء",
-      "مارفل",
       "Black Widow",
+      "الأرملة السوداء",
+      "Black Widow — الأرملة السوداء",
+      "Black Widow مترجم",
+      "watch Black Widow",
+      "بلاك ويدو",
+      "مارفل",
       "مارفيل",
       "Marvel"
     ],
@@ -20273,23 +17659,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "black-widow-2021-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-8tjmdnbk61ic.html",
-        "type": "embed"
-      },
-      {
-        "id": "black-widow-2021-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-kvmzefg4ii9z.html",
-        "type": "embed"
-      },
-      {
-        "id": "black-widow-2021-s3",
-        "name": "سيرفر 3 (بديل)",
-        "quality": "720p HD",
-        "url": "https://vk.com/video_ext.php?oid=889347337&id=456251896",
         "type": "embed"
       }
     ],
@@ -20299,9 +17671,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "shang-chi-2021",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "شانغ تشي وأسطورة الحلقات العشر (Shang-Chi)",
+    "title": "Shang-Chi and the Legend of the Ten Rings — شانغ تشي وأسطورة الحلقات العشر",
     "originalTitle": "Shang-Chi and the Legend of the Ten Rings",
     "keywords": [
+      "Shang-Chi and the Legend of the Ten Rings",
+      "شانغ تشي وأسطورة الحلقات العشر",
+      "Shang-Chi and the Legend of the Ten Rings — شانغ تشي وأسطورة الحلقات العشر",
+      "Shang-Chi and the Legend of the Ten Rings مترجم",
+      "watch Shang-Chi and the Legend of the Ten Rings",
       "شانغ تشي",
       "مارفل",
       "Shang-Chi",
@@ -20338,23 +17715,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "shang-chi-2021-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-zokuffqvqk6y.html",
-        "type": "embed"
-      },
-      {
-        "id": "shang-chi-2021-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-yr5rrvfvif87.html",
-        "type": "embed"
-      },
-      {
-        "id": "shang-chi-2021-s3",
-        "name": "سيرفر 3 (بديل)",
-        "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-ddzyv62rbudh.html",
         "type": "embed"
       }
     ],
@@ -20364,13 +17727,16 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "eternals-2021",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "الأبديون (Eternals)",
+    "title": "Eternals — الأبديون",
     "originalTitle": "Eternals",
     "keywords": [
+      "Eternals",
       "الأبديون",
+      "Eternals — الأبديون",
+      "Eternals مترجم",
+      "watch Eternals",
       "اتيرنالز",
       "مارفل",
-      "Eternals",
       "مارفيل",
       "Marvel"
     ],
@@ -20405,23 +17771,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "eternals-2021-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-b2wsqctawb4k.html",
-        "type": "embed"
-      },
-      {
-        "id": "eternals-2021-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-ie74t3lrag2p.html",
-        "type": "embed"
-      },
-      {
-        "id": "eternals-2021-s3",
-        "name": "سيرفر 3 (VK Video)",
-        "quality": "720p HD",
-        "url": "https://vk.com/video_ext.php?oid=760598098&id=456244554&hash=f05d3640824a09c7",
         "type": "embed"
       }
     ],
@@ -20431,12 +17783,15 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "the-marvels-2023",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "ذا مارفلز (The Marvels)",
+    "title": "The Marvels — ذا مارفلز",
     "originalTitle": "The Marvels",
     "keywords": [
-      "ذا مارفلز",
-      "مارفل",
       "The Marvels",
+      "ذا مارفلز",
+      "The Marvels — ذا مارفلز",
+      "The Marvels مترجم",
+      "watch The Marvels",
+      "مارفل",
       "مارفيل",
       "Marvel"
     ],
@@ -20470,16 +17825,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "the-marvels-2023-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-yo7wjduuvlv7.html",
-        "type": "embed"
-      },
-      {
-        "id": "the-marvels-2023-srv-2",
-        "name": "سيرفر 2 (VK Video)",
-        "quality": "720p HD",
-        "url": "https://vkvideo.ru/video_ext.php?oid=745497736&id=456241500&hash=6edf4d17a6a33d69",
         "type": "embed"
       }
     ],
@@ -20489,17 +17837,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "deadpool-2016",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "ديدبول (Deadpool)",
+    "title": "Deadpool — ديدبول",
     "originalTitle": "Deadpool",
     "keywords": [
-      "ديدبول",
-      "مارفل",
       "Deadpool",
+      "ديدبول",
+      "Deadpool — ديدبول",
+      "Deadpool مترجم",
+      "watch Deadpool",
+      "مارفل",
       "مارفيل",
       "Marvel"
     ],
     "year": 2016,
-    "rating": 8.0,
+    "rating": 8,
     "quality": "1080p FHD",
     "duration": "1س 48د",
     "country": "الولايات المتحدة",
@@ -20528,23 +17879,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "deadpool-2016-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-7roqkm5ndpea.html",
-        "type": "embed"
-      },
-      {
-        "id": "deadpool-2016-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-4thxpxy090tz.html",
-        "type": "embed"
-      },
-      {
-        "id": "deadpool-2016-s3",
-        "name": "سيرفر 3 (Film77)",
-        "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-mm4z2f02wznm.html",
         "type": "embed"
       }
     ],
@@ -20554,12 +17891,15 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "deadpool-2-2018",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "ديدبول 2 (Deadpool 2)",
+    "title": "Deadpool 2 — ديدبول 2",
     "originalTitle": "Deadpool 2",
     "keywords": [
-      "ديدبول 2",
-      "مارفل",
       "Deadpool 2",
+      "ديدبول 2",
+      "Deadpool 2 — ديدبول 2",
+      "Deadpool 2 مترجم",
+      "watch Deadpool 2",
+      "مارفل",
       "مارفيل",
       "Marvel"
     ],
@@ -20593,23 +17933,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "deadpool-2-2018-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-mtqaou1mib4d.html",
-        "type": "embed"
-      },
-      {
-        "id": "deadpool-2-2018-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-4thxpxy090tz.html",
-        "type": "embed"
-      },
-      {
-        "id": "deadpool-2-2018-s3",
-        "name": "سيرفر 3 (Film77)",
-        "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-mm4z2f02wznm.html",
         "type": "embed"
       }
     ],
@@ -20619,12 +17945,15 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "venom-2018",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "فينوم (Venom)",
+    "title": "Venom — فينوم",
     "originalTitle": "Venom",
     "keywords": [
-      "فينوم",
-      "مارفل",
       "Venom",
+      "فينوم",
+      "Venom — فينوم",
+      "Venom مترجم",
+      "watch Venom",
+      "مارفل",
       "مارفيل",
       "Marvel"
     ],
@@ -20658,23 +17987,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "venom-2018-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-0o6opdwr58lj.html",
-        "type": "embed"
-      },
-      {
-        "id": "venom-2018-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-cbdvdueqmiqs.html",
-        "type": "embed"
-      },
-      {
-        "id": "venom-2018-s3",
-        "name": "سيرفر 3 (Film77)",
-        "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-6mepmz24a0eh.html",
         "type": "embed"
       }
     ],
@@ -20684,9 +17999,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "venom-2-2021",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "فينوم 2: ليكن هناك مذبحة (Venom 2)",
+    "title": "Venom: Let There Be Carnage — فينوم 2: ليكن هناك مذبحة",
     "originalTitle": "Venom: Let There Be Carnage",
     "keywords": [
+      "Venom: Let There Be Carnage",
+      "فينوم 2: ليكن هناك مذبحة",
+      "Venom: Let There Be Carnage — فينوم 2: ليكن هناك مذبحة",
+      "Venom: Let There Be Carnage مترجم",
+      "watch Venom: Let There Be Carnage",
       "فينوم 2",
       "كارنيج",
       "مارفل",
@@ -20724,23 +18044,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "venom-2-2021-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-m274cj6cawzb.html",
-        "type": "embed"
-      },
-      {
-        "id": "venom-2-2021-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-cbdvdueqmiqs.html",
-        "type": "embed"
-      },
-      {
-        "id": "venom-2-2021-s3",
-        "name": "سيرفر 3 (Film77)",
-        "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-6mepmz24a0eh.html",
         "type": "embed"
       }
     ],
@@ -20750,14 +18056,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "spider-man-2002",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "سبايدرمان 1 (Spider-Man 2002)",
+    "title": "Spider-Man — سبايدرمان 1",
     "originalTitle": "Spider-Man",
     "keywords": [
+      "Spider-Man",
+      "سبايدرمان 1",
+      "Spider-Man — سبايدرمان 1",
+      "Spider-Man مترجم",
+      "watch Spider-Man",
       "سبايدر مان 1",
       "سبايدرمان",
       "اسبايدر مان",
       "توبي ماغواير",
-      "Spider-Man",
       "مارفيل",
       "مارفل",
       "Marvel"
@@ -20792,14 +18102,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "spider-man-2002-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://liiivideo.com/embed-1k823e6f7zii.html",
         "type": "embed"
       },
       {
         "id": "spider-man-2002-srv-2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://vidspeeds.org/embed-vus8ltf1imzn.html",
         "type": "embed"
@@ -20811,13 +18121,16 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "spider-man-2-2004",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "سبايدرمان 2 (Spider-Man 2)",
+    "title": "Spider-Man 2 — سبايدرمان 2",
     "originalTitle": "Spider-Man 2",
     "keywords": [
-      "سبايدر مان 2",
-      "سبايدرمان 2",
-      "اسبايدر مان",
       "Spider-Man 2",
+      "سبايدرمان 2",
+      "Spider-Man 2 — سبايدرمان 2",
+      "Spider-Man 2 مترجم",
+      "watch Spider-Man 2",
+      "سبايدر مان 2",
+      "اسبايدر مان",
       "مارفيل",
       "مارفل",
       "Marvel"
@@ -20852,14 +18165,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "spider-man-2-2004-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://liiivideo.com/embed-2adam67z1wjh.html",
         "type": "embed"
       },
       {
         "id": "spider-man-2-2004-srv-2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://vidspeeds.org/embed-7vvfoecuxib0.html",
         "type": "embed"
@@ -20871,13 +18184,16 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "spider-man-3-2007",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "سبايدرمان 3 (Spider-Man 3)",
+    "title": "Spider-Man 3 — سبايدرمان 3",
     "originalTitle": "Spider-Man 3",
     "keywords": [
-      "سبايدر مان 3",
-      "سبايدرمان 3",
-      "اسبايدر مان",
       "Spider-Man 3",
+      "سبايدرمان 3",
+      "Spider-Man 3 — سبايدرمان 3",
+      "Spider-Man 3 مترجم",
+      "watch Spider-Man 3",
+      "سبايدر مان 3",
+      "اسبايدر مان",
       "مارفيل",
       "مارفل",
       "Marvel"
@@ -20912,23 +18228,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "spider-man-3-2007-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-m87nfqm6222d.html",
-        "type": "embed"
-      },
-      {
-        "id": "spider-man-3-2007-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-9uc0g7neqi8m.html",
-        "type": "embed"
-      },
-      {
-        "id": "spider-man-3-2007-s3",
-        "name": "سيرفر 3 (Film77)",
-        "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-95217i91lxok.html",
         "type": "embed"
       }
     ],
@@ -20938,11 +18240,15 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "amazing-spider-man-2012",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "سبايدرمان المذهل (The Amazing Spider-Man)",
+    "title": "The Amazing Spider-Man — سبايدرمان المذهل",
     "originalTitle": "The Amazing Spider-Man",
     "keywords": [
-      "اميزنج سبايدر مان",
+      "The Amazing Spider-Man",
       "سبايدرمان المذهل",
+      "The Amazing Spider-Man — سبايدرمان المذهل",
+      "The Amazing Spider-Man مترجم",
+      "watch The Amazing Spider-Man",
+      "اميزنج سبايدر مان",
       "اسبايدر مان",
       "أندرو غارفيلد",
       "Amazing Spider-Man",
@@ -20951,7 +18257,7 @@ export const INITIAL_CATALOG: MediaItem[] = [
       "Marvel"
     ],
     "year": 2012,
-    "rating": 7.0,
+    "rating": 7,
     "quality": "1080p FHD",
     "duration": "2س 16د",
     "country": "الولايات المتحدة",
@@ -20980,14 +18286,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "amazing-spider-man-2012-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://liiivideo.com/embed-qjtcs8tjw509.html",
         "type": "embed"
       },
       {
         "id": "amazing-spider-man-2012-srv-2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://vidspeeds.org/embed-cgiew8r79a21.html",
         "type": "embed"
@@ -20999,11 +18305,15 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "amazing-spider-man-2-2014",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "سبايدرمان المذهل 2 (The Amazing Spider-Man 2)",
+    "title": "The Amazing Spider-Man 2 — سبايدرمان المذهل 2",
     "originalTitle": "The Amazing Spider-Man 2",
     "keywords": [
-      "اميزنج سبايدر مان 2",
+      "The Amazing Spider-Man 2",
       "سبايدرمان المذهل 2",
+      "The Amazing Spider-Man 2 — سبايدرمان المذهل 2",
+      "The Amazing Spider-Man 2 مترجم",
+      "watch The Amazing Spider-Man 2",
+      "اميزنج سبايدر مان 2",
       "اسبايدر مان",
       "Amazing Spider-Man 2",
       "مارفيل",
@@ -21040,14 +18350,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "amazing-spider-man-2-2014-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://liiivideo.com/embed-xw9c9wbi7sp1.html",
         "type": "embed"
       },
       {
         "id": "amazing-spider-man-2-2014-srv-2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://vidspeeds.org/embed-pvt107om08oi.html",
         "type": "embed"
@@ -21059,9 +18369,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "spider-man-homecoming-2017",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "سبايدرمان: العودة للوطن (Homecoming)",
+    "title": "Spider-Man: Homecoming — سبايدرمان: العودة للوطن",
     "originalTitle": "Spider-Man: Homecoming",
     "keywords": [
+      "Spider-Man: Homecoming",
+      "سبايدرمان: العودة للوطن",
+      "Spider-Man: Homecoming — سبايدرمان: العودة للوطن",
+      "Spider-Man: Homecoming مترجم",
+      "watch Spider-Man: Homecoming",
       "سبايدر مان هوم كامنج",
       "العودة للوطن",
       "توم هولاند",
@@ -21100,14 +18415,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "spider-man-homecoming-2017-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://liiivideo.com/embed-j14nehxjx8rd.html",
         "type": "embed"
       },
       {
         "id": "spider-man-homecoming-2017-srv-2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://vidspeeds.org/embed-168i4djp9ra6.html",
         "type": "embed"
@@ -21119,9 +18434,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "spider-man-far-from-home-2019",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "سبايدرمان: بعيداً عن الوطن (Far From Home)",
+    "title": "Spider-Man: Far from Home — سبايدرمان: بعيداً عن الوطن",
     "originalTitle": "Spider-Man: Far from Home",
     "keywords": [
+      "Spider-Man: Far from Home",
+      "سبايدرمان: بعيداً عن الوطن",
+      "Spider-Man: Far from Home — سبايدرمان: بعيداً عن الوطن",
+      "Spider-Man: Far from Home مترجم",
+      "watch Spider-Man: Far from Home",
       "سبايدر مان فار فروم هوم",
       "بعيدا عن الوطن",
       "مارفل",
@@ -21159,23 +18479,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "spider-man-far-from-home-2019-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-6lasx3sdeivr.html",
-        "type": "embed"
-      },
-      {
-        "id": "spider-man-far-from-home-2019-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-9uc0g7neqi8m.html",
-        "type": "embed"
-      },
-      {
-        "id": "spider-man-far-from-home-2019-s3",
-        "name": "سيرفر 3 (Film77)",
-        "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-95217i91lxok.html",
         "type": "embed"
       }
     ],
@@ -21185,14 +18491,28 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "spider-man-into-spider-verse-2018",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "سبايدرمان: في عالم العنكبوت (Into the Spider-Verse)",
+    "title": "Spider-Man: Into the Spider-Verse — سبايدرمان: في عالم العنكبوت",
     "originalTitle": "Spider-Man: Into the Spider-Verse",
     "keywords": [
+      "Spider-Man: Into the Spider-Verse",
+      "سبايدرمان: في عالم العنكبوت",
+      "Spider-Man: Into the Spider-Verse — سبايدرمان: في عالم العنكبوت",
+      "Spider-Man: Into the Spider-Verse مترجم",
+      "watch Spider-Man: Into the Spider-Verse",
       "سبايدر مان انميشن",
       "عالم العنكبوت",
       "كرتون",
       "مارفل",
-      "Spider-Verse"
+      "Spider-Verse",
+      "Spider-Man: Into the Spider-Verse animation",
+      "Spider-Man: Into the Spider-Verse cartoon",
+      "Spider-Man: Into the Spider-Verse انميشن",
+      "Spider-Man: Into the Spider-Verse كرتون",
+      "Spider-Man: Into the Spider-Verse مدبلج",
+      "انميشن سبايدرمان: في عالم العنكبوت",
+      "كرتون سبايدرمان: في عالم العنكبوت",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2018,
     "rating": 8.4,
@@ -21225,14 +18545,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "spider-man-into-spider-verse-2018-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://liiivideo.com/embed-ugye38v5euvf.html",
         "type": "embed"
       },
       {
         "id": "spider-man-into-spider-verse-2018-srv-2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://vidspeeds.org/embed-uchwbbelkief.html",
         "type": "embed"
@@ -21244,13 +18564,16 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "the-conjuring-2-2016",
     "type": "movie",
     "categoryId": "foreign_horror",
-    "title": "الشعوذة 2 (The Conjuring 2)",
+    "title": "The Conjuring 2 — الشعوذة 2",
     "originalTitle": "The Conjuring 2",
     "keywords": [
-      "كونجورينج 2",
+      "The Conjuring 2",
       "الشعوذة 2",
-      "رعب",
-      "The Conjuring 2"
+      "The Conjuring 2 — الشعوذة 2",
+      "The Conjuring 2 مترجم",
+      "watch The Conjuring 2",
+      "كونجورينج 2",
+      "رعب"
     ],
     "year": 2016,
     "rating": 7.3,
@@ -21282,23 +18605,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "the-conjuring-2-2016-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-ay06c90uw4io.html",
-        "type": "embed"
-      },
-      {
-        "id": "the-conjuring-2-2016-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-0m78ob15z9ww.html",
-        "type": "embed"
-      },
-      {
-        "id": "the-conjuring-2-2016-s3",
-        "name": "سيرفر 3 (Film77)",
-        "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-zf7ar37p9h7c.html",
         "type": "embed"
       }
     ],
@@ -21308,9 +18617,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "the-conjuring-3-2021",
     "type": "movie",
     "categoryId": "foreign_horror",
-    "title": "الشعوذة 3: الشيطان أجبرني على ذلك",
+    "title": "The Conjuring: The Devil Made Me Do It — الشعوذة 3: الشيطان أجبرني على ذلك",
     "originalTitle": "The Conjuring: The Devil Made Me Do It",
     "keywords": [
+      "The Conjuring: The Devil Made Me Do It",
+      "الشعوذة 3: الشيطان أجبرني على ذلك",
+      "The Conjuring: The Devil Made Me Do It — الشعوذة 3: الشيطان أجبرني على ذلك",
+      "The Conjuring: The Devil Made Me Do It مترجم",
+      "watch The Conjuring: The Devil Made Me Do It",
       "كونجورينج 3",
       "الشعوذة 3",
       "رعب",
@@ -21345,23 +18659,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "the-conjuring-3-2021-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-sjkyd95hoxqt.html",
-        "type": "embed"
-      },
-      {
-        "id": "the-conjuring-3-2021-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-0m78ob15z9ww.html",
-        "type": "embed"
-      },
-      {
-        "id": "the-conjuring-3-2021-s3",
-        "name": "سيرفر 3 (Film77)",
-        "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-zf7ar37p9h7c.html",
         "type": "embed"
       }
     ],
@@ -21371,16 +18671,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "annabelle-2014",
     "type": "movie",
     "categoryId": "foreign_horror",
-    "title": "أنابيل (Annabelle)",
+    "title": "Annabelle — أنابيل",
     "originalTitle": "Annabelle",
     "keywords": [
+      "Annabelle",
+      "أنابيل",
+      "Annabelle — أنابيل",
+      "Annabelle مترجم",
+      "watch Annabelle",
       "انابيل",
       "دمية انابيل",
-      "رعب",
-      "Annabelle"
+      "رعب"
     ],
     "year": 2014,
-    "rating": 6.0,
+    "rating": 6,
     "quality": "1080p FHD",
     "duration": "1س 39د",
     "country": "الولايات المتحدة",
@@ -21409,16 +18713,16 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "annabelle-2014-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-p337ia1ei6nk.html",
         "type": "embed"
       },
       {
         "id": "annabelle-2014-srv-2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
-        "url": "https://www.vidspeeds.com:2053/embed-w3qbja9z6kfr.html",
+        "url": "https://vidspeed.space/embed-w3qbja9z6kfr.html",
         "type": "embed"
       }
     ],
@@ -21428,13 +18732,17 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "insidious-2010",
     "type": "movie",
     "categoryId": "foreign_horror",
-    "title": "غادر 1 (Insidious)",
+    "title": "Insidious — غادر 1",
     "originalTitle": "Insidious",
     "keywords": [
+      "Insidious",
+      "غادر 1",
+      "Insidious — غادر 1",
+      "Insidious مترجم",
+      "watch Insidious",
       "انسيديوس",
       "غادر",
-      "رعب",
-      "Insidious"
+      "رعب"
     ],
     "year": 2010,
     "rating": 6.9,
@@ -21466,23 +18774,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "insidious-2010-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-ycy8aiouhmod.html",
-        "type": "embed"
-      },
-      {
-        "id": "insidious-2010-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-gnkqd29025g1.html",
-        "type": "embed"
-      },
-      {
-        "id": "insidious-2010-s3",
-        "name": "سيرفر 3 (Film77)",
-        "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-t02y0x1s7x1t.html",
         "type": "embed"
       }
     ],
@@ -21492,11 +18786,15 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "insidious-2-2013",
     "type": "movie",
     "categoryId": "foreign_horror",
-    "title": "غادر 2 (Insidious: Chapter 2)",
+    "title": "Insidious: Chapter 2 — غادر 2",
     "originalTitle": "Insidious: Chapter 2",
     "keywords": [
-      "انسيديوس 2",
+      "Insidious: Chapter 2",
       "غادر 2",
+      "Insidious: Chapter 2 — غادر 2",
+      "Insidious: Chapter 2 مترجم",
+      "watch Insidious: Chapter 2",
+      "انسيديوس 2",
       "رعب",
       "Insidious 2"
     ],
@@ -21529,16 +18827,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "insidious-2-2013-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://liiivideo.com/embed-noinyhi3ws7f.html",
-        "type": "embed"
-      },
-      {
-        "id": "insidious-2-2013-srv-2",
-        "name": "سيرفر 2 (Filmey)",
-        "quality": "720p HD",
-        "url": "https://filmey.cc/albaplayer/insidious-chapter-2-2013/",
         "type": "embed"
       }
     ],
@@ -21548,13 +18839,16 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "the-nun-2018",
     "type": "movie",
     "categoryId": "foreign_horror",
-    "title": "الراهبة (The Nun)",
+    "title": "The Nun — الراهبة",
     "originalTitle": "The Nun",
     "keywords": [
+      "The Nun",
       "الراهبة",
+      "The Nun — الراهبة",
+      "The Nun مترجم",
+      "watch The Nun",
       "ذا نون",
-      "رعب",
-      "The Nun"
+      "رعب"
     ],
     "year": 2018,
     "rating": 5.8,
@@ -21585,16 +18879,16 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "the-nun-2018-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-tvkudsm9k3jm.html",
         "type": "embed"
       },
       {
         "id": "the-nun-2018-srv-2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
-        "url": "https://www.vidspeeds.com:2053/embed-lq75wpfkv4xr.html",
+        "url": "https://vidspeed.space/embed-lq75wpfkv4xr.html",
         "type": "embed"
       }
     ],
@@ -21604,10 +18898,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "the-nun-2-2023",
     "type": "movie",
     "categoryId": "foreign_horror",
-    "title": "الراهبة 2 (The Nun II)",
+    "title": "The Nun II — الراهبة 2",
     "originalTitle": "The Nun II",
     "keywords": [
+      "The Nun II",
       "الراهبة 2",
+      "The Nun II — الراهبة 2",
+      "The Nun II مترجم",
+      "watch The Nun II",
       "ذا نون 2",
       "رعب",
       "The Nun 2"
@@ -21641,15 +18939,8 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "views": 385500,
     "servers": [
       {
-        "id": "the-nun-2-2023-srv-1",
-        "name": "سيرفر 1 (OK.ru)",
-        "quality": "1080p FHD",
-        "url": "https://www.ok.ru/videoembed/6325049494213",
-        "type": "embed"
-      },
-      {
         "id": "the-nun-2-2023-srv-2",
-        "name": "سيرفر 2 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "720p HD",
         "url": "https://vipserver.liiivideo.com/embed-mo5dylpafq2z.html",
         "type": "embed"
@@ -21661,13 +18952,17 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "it-chapter-two-2019",
     "type": "movie",
     "categoryId": "foreign_horror",
-    "title": "إت: الفصل الثاني (It Chapter Two)",
+    "title": "It Chapter Two — إت: الفصل الثاني",
     "originalTitle": "It Chapter Two",
     "keywords": [
+      "It Chapter Two",
+      "إت: الفصل الثاني",
+      "It Chapter Two — إت: الفصل الثاني",
+      "It Chapter Two مترجم",
+      "watch It Chapter Two",
       "ات 2",
       "بيني وايز",
-      "رعب",
-      "It Chapter Two"
+      "رعب"
     ],
     "year": 2019,
     "rating": 6.7,
@@ -21699,21 +18994,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "it-chapter-two-2019-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-0e99zyktanjx.html",
         "type": "embed"
       },
       {
-        "id": "it-chapter-two-2019-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-f6my93zrcvyh.html",
-        "type": "embed"
-      },
-      {
         "id": "it-chapter-two-2019-s3",
-        "name": "سيرفر 3 (VK Video)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://vk.com/video_ext.php?oid=889347337&id=456248529",
         "type": "embed"
@@ -21725,13 +19013,16 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "a-quiet-place-2018",
     "type": "movie",
     "categoryId": "foreign_horror",
-    "title": "مكان هادئ (A Quiet Place)",
+    "title": "A Quiet Place — مكان هادئ",
     "originalTitle": "A Quiet Place",
     "keywords": [
+      "A Quiet Place",
       "مكان هادئ",
+      "A Quiet Place — مكان هادئ",
+      "A Quiet Place مترجم",
+      "watch A Quiet Place",
       "كوايت بليس",
-      "رعب",
-      "A Quiet Place"
+      "رعب"
     ],
     "year": 2018,
     "rating": 7.5,
@@ -21763,23 +19054,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "a-quiet-place-2018-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-jr32vona027f.html",
-        "type": "embed"
-      },
-      {
-        "id": "a-quiet-place-2018-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-p5mkmo7p3c4z.html",
-        "type": "embed"
-      },
-      {
-        "id": "a-quiet-place-2018-s3",
-        "name": "سيرفر 3 (Film77)",
-        "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-otw5jp2ttdf2.html",
         "type": "embed"
       }
     ],
@@ -21789,10 +19066,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "a-quiet-place-2-2020",
     "type": "movie",
     "categoryId": "foreign_horror",
-    "title": "مكان هادئ 2 (A Quiet Place Part II)",
+    "title": "A Quiet Place Part II — مكان هادئ 2",
     "originalTitle": "A Quiet Place Part II",
     "keywords": [
+      "A Quiet Place Part II",
       "مكان هادئ 2",
+      "A Quiet Place Part II — مكان هادئ 2",
+      "A Quiet Place Part II مترجم",
+      "watch A Quiet Place Part II",
       "رعب",
       "A Quiet Place 2"
     ],
@@ -21826,16 +19107,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "a-quiet-place-2-2020-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-uvuubg0mdqdr.html",
-        "type": "embed"
-      },
-      {
-        "id": "a-quiet-place-2-2020-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-mixik3yo9nhi.html",
         "type": "embed"
       }
     ],
@@ -21845,13 +19119,16 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "smile-2022",
     "type": "movie",
     "categoryId": "foreign_horror",
-    "title": "ابتسم (Smile)",
+    "title": "Smile — ابتسم",
     "originalTitle": "Smile",
     "keywords": [
-      "سمايل",
+      "Smile",
       "ابتسم",
-      "رعب",
-      "Smile"
+      "Smile — ابتسم",
+      "Smile مترجم",
+      "watch Smile",
+      "سمايل",
+      "رعب"
     ],
     "year": 2022,
     "rating": 6.6,
@@ -21883,23 +19160,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "smile-2022-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-9pae38wesymf.html",
-        "type": "embed"
-      },
-      {
-        "id": "smile-2022-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-oh8bxvopdeoq.html",
-        "type": "embed"
-      },
-      {
-        "id": "smile-2022-s3",
-        "name": "سيرفر 3 (VK Video)",
-        "quality": "720p HD",
-        "url": "https://vk.com/video_ext.php?oid=764822321&id=456241207&hash=9279bf54a984355a",
         "type": "embed"
       }
     ],
@@ -21909,13 +19172,16 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "talk-to-me-2022",
     "type": "movie",
     "categoryId": "foreign_horror",
-    "title": "تحدث معي (Talk to Me)",
+    "title": "Talk to Me — تحدث معي",
     "originalTitle": "Talk to Me",
     "keywords": [
+      "Talk to Me",
       "تحدث معي",
+      "Talk to Me — تحدث معي",
+      "Talk to Me مترجم",
+      "watch Talk to Me",
       "توك تو مي",
-      "رعب",
-      "Talk to Me"
+      "رعب"
     ],
     "year": 2022,
     "rating": 7.1,
@@ -21946,15 +19212,8 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "views": 377000,
     "servers": [
       {
-        "id": "talk-to-me-2022-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
-        "quality": "1080p FHD",
-        "url": "https://vipserver.liiivideo.com/embed-6a5nrbokf1fd.html",
-        "type": "embed"
-      },
-      {
         "id": "talk-to-me-2022-srv-2",
-        "name": "سيرفر 2 (Uqload)",
+        "name": "سيرفر 1",
         "quality": "720p HD",
         "url": "https://www.uqload.io/embed-aew26z25rahm.html",
         "type": "embed"
@@ -21966,13 +19225,16 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "terrifier-2-2022",
     "type": "movie",
     "categoryId": "foreign_horror",
-    "title": "المرعب 2 (Terrifier 2)",
+    "title": "Terrifier 2 — المرعب 2",
     "originalTitle": "Terrifier 2",
     "keywords": [
-      "تيريفاير 2",
+      "Terrifier 2",
       "المرعب 2",
-      "رعب",
-      "Terrifier 2"
+      "Terrifier 2 — المرعب 2",
+      "Terrifier 2 مترجم",
+      "watch Terrifier 2",
+      "تيريفاير 2",
+      "رعب"
     ],
     "year": 2022,
     "rating": 6.2,
@@ -22002,23 +19264,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "terrifier-2-2022-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-vgl6nvu39qc8.html",
-        "type": "embed"
-      },
-      {
-        "id": "terrifier-2-2022-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-ykim3hu6qbhu.html",
-        "type": "embed"
-      },
-      {
-        "id": "terrifier-2-2022-s3",
-        "name": "سيرفر 3 (Film77)",
-        "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-hbjoa05bjr4y.html",
         "type": "embed"
       }
     ],
@@ -22028,13 +19276,16 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "terrifier-3-2024",
     "type": "movie",
     "categoryId": "foreign_horror",
-    "title": "المرعب 3 (Terrifier 3)",
+    "title": "Terrifier 3 — المرعب 3",
     "originalTitle": "Terrifier 3",
     "keywords": [
-      "تيريفاير 3",
+      "Terrifier 3",
       "المرعب 3",
-      "رعب",
-      "Terrifier 3"
+      "Terrifier 3 — المرعب 3",
+      "Terrifier 3 مترجم",
+      "watch Terrifier 3",
+      "تيريفاير 3",
+      "رعب"
     ],
     "year": 2024,
     "rating": 6.5,
@@ -22063,15 +19314,8 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "views": 394000,
     "servers": [
       {
-        "id": "terrifier-3-2024-srv-1",
-        "name": "سيرفر 1 (OK.ru)",
-        "quality": "1080p FHD",
-        "url": "https://ok.ru/videoembed/8357919066801",
-        "type": "embed"
-      },
-      {
         "id": "terrifier-3-2024-srv-2",
-        "name": "سيرفر 2 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "720p HD",
         "url": "https://vipserver.liiivideo.com/embed-1q7nq3vgpka3.html",
         "type": "embed"
@@ -22083,9 +19327,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "final-destination-5-2011",
     "type": "movie",
     "categoryId": "foreign_horror",
-    "title": "الوجهة النهائية 5 (Final Destination 5)",
+    "title": "Final Destination 5 — الوجهة النهائية 5",
     "originalTitle": "Final Destination 5",
     "keywords": [
+      "Final Destination 5",
+      "الوجهة النهائية 5",
+      "Final Destination 5 — الوجهة النهائية 5",
+      "Final Destination 5 مترجم",
+      "watch Final Destination 5",
       "الوجهة النهائية",
       "فاينل ديستينيشن",
       "رعب",
@@ -22121,16 +19370,16 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "final-destination-5-2011-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-6joinjl4qmc4.html",
         "type": "embed"
       },
       {
         "id": "final-destination-5-2011-srv-2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
-        "url": "https://www.vidspeeds.com:2053/embed-pquzmcoe89se.html",
+        "url": "https://vidspeed.space/embed-pquzmcoe89se.html",
         "type": "embed"
       }
     ],
@@ -22140,14 +19389,26 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "toy-story-1-1995",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "حكاية لعبة 1 (Toy Story)",
+    "title": "Toy Story — حكاية لعبة 1",
     "originalTitle": "Toy Story",
     "keywords": [
+      "Toy Story",
       "حكاية لعبة 1",
+      "Toy Story — حكاية لعبة 1",
+      "Toy Story مترجم",
+      "watch Toy Story",
       "توي ستوري",
       "كرتون",
       "وودي",
-      "Toy Story"
+      "Toy Story animation",
+      "Toy Story cartoon",
+      "Toy Story انميشن",
+      "Toy Story كرتون",
+      "Toy Story مدبلج",
+      "انميشن حكاية لعبة 1",
+      "كرتون حكاية لعبة 1",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 1995,
     "rating": 8.3,
@@ -22179,14 +19440,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "toy-story-1-1995-srv-1",
-        "name": "سيرفر 1 (OK.ru)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://ok.ru/videoembed/15802096355957",
         "type": "embed"
       },
       {
         "id": "toy-story-1-1995-srv-2",
-        "name": "سيرفر 2 (LiiiVideo)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://liiivideo.com/embed-b6x6u1pkzt4r.html",
         "type": "embed"
@@ -22198,13 +19459,25 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "toy-story-2-1999",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "حكاية لعبة 2 (Toy Story 2)",
+    "title": "Toy Story 2 — حكاية لعبة 2",
     "originalTitle": "Toy Story 2",
     "keywords": [
+      "Toy Story 2",
       "حكاية لعبة 2",
+      "Toy Story 2 — حكاية لعبة 2",
+      "Toy Story 2 مترجم",
+      "watch Toy Story 2",
       "توي ستوري 2",
       "كرتون",
-      "Toy Story 2"
+      "Toy Story 2 animation",
+      "Toy Story 2 cartoon",
+      "Toy Story 2 انميشن",
+      "Toy Story 2 كرتون",
+      "Toy Story 2 مدبلج",
+      "انميشن حكاية لعبة 2",
+      "كرتون حكاية لعبة 2",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 1999,
     "rating": 7.9,
@@ -22235,14 +19508,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "toy-story-2-1999-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://liiivideo.com/embed-vhmuu2x47v7t.html",
         "type": "embed"
       },
       {
         "id": "toy-story-2-1999-srv-2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://vidspeeds.org/embed-nnxzacuw3tj7.html",
         "type": "embed"
@@ -22254,13 +19527,25 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "toy-story-3-2010",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "حكاية لعبة 3 (Toy Story 3)",
+    "title": "Toy Story 3 — حكاية لعبة 3",
     "originalTitle": "Toy Story 3",
     "keywords": [
+      "Toy Story 3",
       "حكاية لعبة 3",
+      "Toy Story 3 — حكاية لعبة 3",
+      "Toy Story 3 مترجم",
+      "watch Toy Story 3",
       "توي ستوري 3",
       "كرتون",
-      "Toy Story 3"
+      "Toy Story 3 animation",
+      "Toy Story 3 cartoon",
+      "Toy Story 3 انميشن",
+      "Toy Story 3 كرتون",
+      "Toy Story 3 مدبلج",
+      "انميشن حكاية لعبة 3",
+      "كرتون حكاية لعبة 3",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2010,
     "rating": 8.3,
@@ -22292,14 +19577,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "toy-story-3-2010-srv-1",
-        "name": "سيرفر 1 (OK.ru)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://ok.ru/videoembed/15802096814709",
         "type": "embed"
       },
       {
         "id": "toy-story-3-2010-srv-2",
-        "name": "سيرفر 2 (LiiiVideo)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://liiivideo.com/embed-426wgr5uwxs0.html",
         "type": "embed"
@@ -22311,13 +19596,25 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "toy-story-4-2019",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "حكاية لعبة 4 (Toy Story 4)",
+    "title": "Toy Story 4 — حكاية لعبة 4",
     "originalTitle": "Toy Story 4",
     "keywords": [
+      "Toy Story 4",
       "حكاية لعبة 4",
+      "Toy Story 4 — حكاية لعبة 4",
+      "Toy Story 4 مترجم",
+      "watch Toy Story 4",
       "توي ستوري 4",
       "كرتون",
-      "Toy Story 4"
+      "Toy Story 4 animation",
+      "Toy Story 4 cartoon",
+      "Toy Story 4 انميشن",
+      "Toy Story 4 كرتون",
+      "Toy Story 4 مدبلج",
+      "انميشن حكاية لعبة 4",
+      "كرتون حكاية لعبة 4",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2019,
     "rating": 7.7,
@@ -22349,23 +19646,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "toy-story-4-2019-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-wo1rf8xd1tf1.html",
-        "type": "embed"
-      },
-      {
-        "id": "toy-story-4-2019-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-4f43qcd5dut7.html",
-        "type": "embed"
-      },
-      {
-        "id": "toy-story-4-2019-s3",
-        "name": "سيرفر 3 (Film77)",
-        "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-geofpkgff3ko.html",
         "type": "embed"
       }
     ],
@@ -22375,13 +19658,25 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "finding-dory-2016",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "البحث عن دوري (Finding Dory)",
+    "title": "Finding Dory — البحث عن دوري",
     "originalTitle": "Finding Dory",
     "keywords": [
+      "Finding Dory",
       "البحث عن دوري",
+      "Finding Dory — البحث عن دوري",
+      "Finding Dory مترجم",
+      "watch Finding Dory",
       "نيمو 2",
       "كرتون",
-      "Finding Dory"
+      "Finding Dory animation",
+      "Finding Dory cartoon",
+      "Finding Dory انميشن",
+      "Finding Dory كرتون",
+      "Finding Dory مدبلج",
+      "انميشن البحث عن دوري",
+      "كرتون البحث عن دوري",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2016,
     "rating": 7.3,
@@ -22411,81 +19706,10 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "views": 326000,
     "servers": [
       {
-        "id": "finding-dory-2016-srv-1",
-        "name": "سيرفر 1 (OK.ru)",
-        "quality": "1080p FHD",
-        "url": "https://ok.ru/videoembed/16375367469685",
-        "type": "embed"
-      },
-      {
         "id": "finding-dory-2016-srv-2",
-        "name": "سيرفر 2 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "720p HD",
         "url": "https://vipserver.liiivideo.com/embed-den2a37t2l7r.html",
-        "type": "embed"
-      }
-    ],
-    "updatedAt": "2026-12-04"
-  },
-  {
-    "id": "cars-2-2011",
-    "type": "movie",
-    "categoryId": "foreign_cartoons",
-    "title": "سيارات 2 (Cars 2)",
-    "originalTitle": "Cars 2",
-    "keywords": [
-      "سيارات 2",
-      "كارز 2",
-      "كرتون",
-      "Cars 2"
-    ],
-    "year": 2011,
-    "rating": 6.4,
-    "quality": "1080p FHD",
-    "duration": "1س 46د",
-    "country": "الولايات المتحدة",
-    "genres": [
-      "كرتون",
-      "أنيميشن",
-      "مغامرة",
-      "كوميديا"
-    ],
-    "synopsis": "يسافر برق بنزين وصديقه ماطر حول العالم للمشاركة في بطولة الجائزة الكبرى بينما يتورط ماطر في مهمة تجسس مضحكة.",
-    "cast": [
-      "أوين ويلسون",
-      "مايكل كين"
-    ],
-    "posterUrl": "https://images.metahub.space/poster/medium/tt1216475/img",
-    "backdropUrl": "https://images.metahub.space/background/medium/tt1216475/img",
-    "posterTheme": {
-      "bgFrom": "#0c1a2e",
-      "bgTo": "#09090d",
-      "accent": "#38bdf8",
-      "motif": "cyber"
-    },
-    "isFeatured": false,
-    "isExclusive": false,
-    "views": 283500,
-    "servers": [
-      {
-        "id": "cars-2-2011-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
-        "quality": "1080p FHD",
-        "url": "https://vipserver.liiivideo.com/embed-t843itnlz2r0.html",
-        "type": "embed"
-      },
-      {
-        "id": "cars-2-2011-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-vfzdans3jpyz.html",
-        "type": "embed"
-      },
-      {
-        "id": "cars-2-2011-s3",
-        "name": "سيرفر 3 (Film77)",
-        "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-xyfu3imqol38.html",
         "type": "embed"
       }
     ],
@@ -22495,14 +19719,27 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "frozen-1-2013",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "ملكة الثلج 1 (Frozen)",
+    "title": "Frozen — ملكة الثلج 1",
     "originalTitle": "Frozen",
     "keywords": [
+      "Frozen",
+      "ملكة الثلج 1",
+      "Frozen — ملكة الثلج 1",
+      "Frozen مترجم",
+      "watch Frozen",
       "فروزن",
       "ملكة الثلج",
       "إلسا",
       "كرتون",
-      "Frozen"
+      "Frozen animation",
+      "Frozen cartoon",
+      "Frozen انميشن",
+      "Frozen كرتون",
+      "Frozen مدبلج",
+      "انميشن ملكة الثلج 1",
+      "كرتون ملكة الثلج 1",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2013,
     "rating": 7.4,
@@ -22533,15 +19770,8 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "views": 300500,
     "servers": [
       {
-        "id": "frozen-1-2013-srv-1",
-        "name": "سيرفر 1 (OK.ru)",
-        "quality": "1080p FHD",
-        "url": "https://ok.ru/videoembed/16432527837813",
-        "type": "embed"
-      },
-      {
         "id": "frozen-1-2013-srv-2",
-        "name": "سيرفر 2 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "720p HD",
         "url": "https://liiivideo.com/embed-q85u0nax56h1.html",
         "type": "embed"
@@ -22553,9 +19783,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "frozen-2-dubbed-2019",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "ملكة الثلج 2 (Frozen II - مدبلج)",
+    "title": "Frozen II — ملكة الثلج 2 (مدبلج)",
     "originalTitle": "Frozen II",
     "keywords": [
+      "Frozen II",
+      "ملكة الثلج 2 (مدبلج)",
+      "Frozen II — ملكة الثلج 2 (مدبلج)",
+      "Frozen II مترجم",
+      "watch Frozen II",
       "فروزن 2",
       "ملكة الثلج 2",
       "مدبلج",
@@ -22564,7 +19799,15 @@ export const INITIAL_CATALOG: MediaItem[] = [
       "كرتون",
       "أنيميشن",
       "انميشن",
-      "Cartoon"
+      "Cartoon",
+      "Frozen II animation",
+      "Frozen II cartoon",
+      "Frozen II انميشن",
+      "Frozen II كرتون",
+      "Frozen II مدبلج",
+      "انميشن ملكة الثلج 2 (مدبلج)",
+      "كرتون ملكة الثلج 2 (مدبلج)",
+      "أفلام أنيميشن"
     ],
     "year": 2019,
     "rating": 6.9,
@@ -22596,16 +19839,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "frozen-2-dubbed-2019-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-zvw5c3ad88xs.html",
-        "type": "embed"
-      },
-      {
-        "id": "frozen-2-dubbed-2019-srv-2",
-        "name": "سيرفر 2 (Vidmoly)",
-        "quality": "720p HD",
-        "url": "https://vidmoly.net/embed-h6pzrv6mnojf.html",
         "type": "embed"
       }
     ],
@@ -22615,16 +19851,29 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "incredibles-1-2004",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "أبطال خارقون 1 (The Incredibles)",
+    "title": "The Incredibles — أبطال خارقون 1",
     "originalTitle": "The Incredibles",
     "keywords": [
+      "The Incredibles",
+      "أبطال خارقون 1",
+      "The Incredibles — أبطال خارقون 1",
+      "The Incredibles مترجم",
+      "watch The Incredibles",
       "أبطال خارقون",
       "الخارقون",
       "كرتون",
-      "The Incredibles"
+      "The Incredibles animation",
+      "The Incredibles cartoon",
+      "The Incredibles انميشن",
+      "The Incredibles كرتون",
+      "The Incredibles مدبلج",
+      "انميشن أبطال خارقون 1",
+      "كرتون أبطال خارقون 1",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2004,
-    "rating": 8.0,
+    "rating": 8,
     "quality": "1080p FHD",
     "duration": "1س 55د",
     "country": "الولايات المتحدة",
@@ -22653,14 +19902,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "incredibles-1-2004-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://liiivideo.com/embed-wriwdf4mclv1.html",
         "type": "embed"
       },
       {
         "id": "incredibles-1-2004-srv-2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://vidspeeds.org/embed-qjzti3zkyrd7.html",
         "type": "embed"
@@ -22672,13 +19921,25 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "incredibles-2-2018",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "أبطال خارقون 2 (Incredibles 2)",
+    "title": "Incredibles 2 — أبطال خارقون 2",
     "originalTitle": "Incredibles 2",
     "keywords": [
+      "Incredibles 2",
       "أبطال خارقون 2",
+      "Incredibles 2 — أبطال خارقون 2",
+      "Incredibles 2 مترجم",
+      "watch Incredibles 2",
       "الخارقون 2",
       "كرتون",
-      "Incredibles 2"
+      "Incredibles 2 animation",
+      "Incredibles 2 cartoon",
+      "Incredibles 2 انميشن",
+      "Incredibles 2 كرتون",
+      "Incredibles 2 مدبلج",
+      "انميشن أبطال خارقون 2",
+      "كرتون أبطال خارقون 2",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2018,
     "rating": 7.6,
@@ -22708,15 +19969,8 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "views": 343000,
     "servers": [
       {
-        "id": "incredibles-2-2018-srv-1",
-        "name": "سيرفر 1 (OK.ru)",
-        "quality": "1080p FHD",
-        "url": "https://ok.ru/videoembed/16435466996341",
-        "type": "embed"
-      },
-      {
         "id": "incredibles-2-2018-srv-2",
-        "name": "سيرفر 2 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "720p HD",
         "url": "https://liiivideo.com/embed-d61d1sb7o4sf.html",
         "type": "embed"
@@ -22728,14 +19982,26 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "coco-2017",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "كوكو (Coco)",
+    "title": "Coco — كوكو",
     "originalTitle": "Coco",
     "keywords": [
+      "Coco",
       "كوكو",
+      "Coco — كوكو",
+      "Coco مترجم",
+      "watch Coco",
       "كرتون",
       "ديزني",
       "بيكسار",
-      "Coco"
+      "Coco animation",
+      "Coco cartoon",
+      "Coco انميشن",
+      "Coco كرتون",
+      "Coco مدبلج",
+      "انميشن كوكو",
+      "كرتون كوكو",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2017,
     "rating": 8.4,
@@ -22767,14 +20033,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "coco-2017-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://liiivideo.com/embed-krfflvtghavd.html",
         "type": "embed"
       },
       {
         "id": "coco-2017-srv-2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://vidspeeds.org/embed-y9l5wpuvnbjp.html",
         "type": "embed"
@@ -22786,18 +20052,31 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "ratatouille-dubbed-2007",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "خلطبيطة بالصلصة (Ratatouille - مدبلج)",
+    "title": "Ratatouille — خلطبيطة بالصلصة (مدبلج)",
     "originalTitle": "Ratatouille",
     "keywords": [
+      "Ratatouille",
+      "خلطبيطة بالصلصة (مدبلج)",
+      "Ratatouille — خلطبيطة بالصلصة (مدبلج)",
+      "Ratatouille مترجم",
+      "watch Ratatouille",
       "خلطبيطة بالصلصة",
       "ريمي",
       "مدبلج",
       "كرتون مدبلج",
-      "Ratatouille",
       "كرتون",
       "أنيميشن",
       "انميشن",
-      "Cartoon"
+      "Cartoon",
+      "Ratatouille animation",
+      "Ratatouille cartoon",
+      "Ratatouille انميشن",
+      "Ratatouille كرتون",
+      "Ratatouille مدبلج",
+      "انميشن خلطبيطة بالصلصة (مدبلج)",
+      "كرتون خلطبيطة بالصلصة (مدبلج)",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2007,
     "rating": 8.1,
@@ -22829,14 +20108,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "ratatouille-dubbed-2007-srv-1",
-        "name": "سيرفر 1 (OK.ru)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://ok.ru/videoembed/16358019762805",
         "type": "embed"
       },
       {
         "id": "ratatouille-dubbed-2007-srv-2",
-        "name": "سيرفر 2 (LiiiVideo)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://vipserver.liiivideo.com/embed-57hfxkndoczg.html",
         "type": "embed"
@@ -22848,13 +20127,26 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "brave-2012",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "أسطورة ميريدا (Brave)",
+    "title": "Brave — أسطورة ميريدا",
     "originalTitle": "Brave",
     "keywords": [
+      "Brave",
+      "أسطورة ميريدا",
+      "Brave — أسطورة ميريدا",
+      "Brave مترجم",
+      "watch Brave",
       "ميريدا",
       "اسطورة ميريدا",
       "كرتون",
-      "Brave"
+      "Brave animation",
+      "Brave cartoon",
+      "Brave انميشن",
+      "Brave كرتون",
+      "Brave مدبلج",
+      "انميشن أسطورة ميريدا",
+      "كرتون أسطورة ميريدا",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2012,
     "rating": 7.1,
@@ -22886,14 +20178,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "brave-2012-srv-1",
-        "name": "سيرفر 1 (OK.ru)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://ok.ru/videoembed/16321466010229",
         "type": "embed"
       },
       {
         "id": "brave-2012-srv-2",
-        "name": "سيرفر 2 (LiiiVideo)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://liiivideo.com/embed-ny0r39jtxbm5.html",
         "type": "embed"
@@ -22905,13 +20197,26 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "inside-out-1-2015",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "قلباً وقالباً 1 (Inside Out)",
+    "title": "Inside Out — قلباً وقالباً 1",
     "originalTitle": "Inside Out",
     "keywords": [
+      "Inside Out",
+      "قلباً وقالباً 1",
+      "Inside Out — قلباً وقالباً 1",
+      "Inside Out مترجم",
+      "watch Inside Out",
       "قلبا وقالبا",
       "انسايد اوت",
       "كرتون",
-      "Inside Out"
+      "Inside Out animation",
+      "Inside Out cartoon",
+      "Inside Out انميشن",
+      "Inside Out كرتون",
+      "Inside Out مدبلج",
+      "انميشن قلباً وقالباً 1",
+      "كرتون قلباً وقالباً 1",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2015,
     "rating": 8.1,
@@ -22942,15 +20247,8 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "views": 317500,
     "servers": [
       {
-        "id": "inside-out-1-2015-srv-1",
-        "name": "سيرفر 1 (OK.ru)",
-        "quality": "1080p FHD",
-        "url": "https://ok.ru/videoembed/16423952321141",
-        "type": "embed"
-      },
-      {
         "id": "inside-out-1-2015-srv-2",
-        "name": "سيرفر 2 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "720p HD",
         "url": "https://liiivideo.com/embed-7yij0nx9ijhn.html",
         "type": "embed"
@@ -22962,13 +20260,25 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "lion-king-1994",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "الأسد الملك (The Lion King 1994)",
+    "title": "The Lion King — الأسد الملك",
     "originalTitle": "The Lion King",
     "keywords": [
+      "The Lion King",
       "الأسد الملك",
+      "The Lion King — الأسد الملك",
+      "The Lion King مترجم",
+      "watch The Lion King",
       "سيمبا",
       "كرتون",
-      "The Lion King"
+      "The Lion King animation",
+      "The Lion King cartoon",
+      "The Lion King انميشن",
+      "The Lion King كرتون",
+      "The Lion King مدبلج",
+      "انميشن الأسد الملك",
+      "كرتون الأسد الملك",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 1994,
     "rating": 8.5,
@@ -23001,23 +20311,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "lion-king-1994-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-9l54delbzhq6.html",
-        "type": "embed"
-      },
-      {
-        "id": "lion-king-1994-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-eqtxl4bn3720.html",
-        "type": "embed"
-      },
-      {
-        "id": "lion-king-1994-s3",
-        "name": "سيرفر 3 (Film77)",
-        "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-85f1865w1abv.html",
         "type": "embed"
       }
     ],
@@ -23027,18 +20323,31 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "moana-1-dubbed-2016",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "موانا 1 (Moana - مدبلج مصري)",
+    "title": "Moana — موانا 1 (مدبلج مصري)",
     "originalTitle": "Moana",
     "keywords": [
+      "Moana",
+      "موانا 1 (مدبلج مصري)",
+      "Moana — موانا 1 (مدبلج مصري)",
+      "Moana مترجم",
+      "watch Moana",
       "موانا",
       "موانا مدبلج",
       "مدبلج مصري",
       "كرتون مدبلج",
-      "Moana",
       "كرتون",
       "أنيميشن",
       "انميشن",
-      "Cartoon"
+      "Cartoon",
+      "Moana animation",
+      "Moana cartoon",
+      "Moana انميشن",
+      "Moana كرتون",
+      "Moana مدبلج",
+      "انميشن موانا 1 (مدبلج مصري)",
+      "كرتون موانا 1 (مدبلج مصري)",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2016,
     "rating": 7.6,
@@ -23070,14 +20379,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "moana-1-dubbed-2016-srv-1",
-        "name": "سيرفر 1 (OK.ru)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://ok.ru/videoembed/16286876174965",
         "type": "embed"
       },
       {
         "id": "moana-1-dubbed-2016-srv-2",
-        "name": "سيرفر 2 (LiiiVideo)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://vipserver.liiivideo.com/embed-6pt5xemp2ez7.html",
         "type": "embed"
@@ -23089,16 +20398,28 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "zootopia-1-2016",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "زوتوبيا 1 (Zootopia)",
+    "title": "Zootopia — زوتوبيا 1",
     "originalTitle": "Zootopia",
     "keywords": [
-      "زوتوبيا",
+      "Zootopia",
       "زوتوبيا 1",
+      "Zootopia — زوتوبيا 1",
+      "Zootopia مترجم",
+      "watch Zootopia",
+      "زوتوبيا",
       "كرتون",
-      "Zootopia"
+      "Zootopia animation",
+      "Zootopia cartoon",
+      "Zootopia انميشن",
+      "Zootopia كرتون",
+      "Zootopia مدبلج",
+      "انميشن زوتوبيا 1",
+      "كرتون زوتوبيا 1",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2016,
-    "rating": 8.0,
+    "rating": 8,
     "quality": "1080p FHD",
     "duration": "1س 48د",
     "country": "الولايات المتحدة",
@@ -23127,14 +20448,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "zootopia-1-2016-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://liiivideo.com/embed-9wyv2r8og35v.html",
         "type": "embed"
       },
       {
         "id": "zootopia-1-2016-srv-2",
-        "name": "سيرفر 2 (VidSpeeds)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://vidspeeds.org/embed-zs87p3kih7f5.html",
         "type": "embed"
@@ -23146,18 +20467,31 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "kung-fu-panda-1-dubbed-2008",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "كونغ فو باندا 1 (مدبلج)",
+    "title": "Kung Fu Panda — كونغ فو باندا 1 (مدبلج)",
     "originalTitle": "Kung Fu Panda",
     "keywords": [
+      "Kung Fu Panda",
+      "كونغ فو باندا 1 (مدبلج)",
+      "Kung Fu Panda — كونغ فو باندا 1 (مدبلج)",
+      "Kung Fu Panda مترجم",
+      "watch Kung Fu Panda",
       "كونغ فو باندا 1",
       "باندا",
       "مدبلج",
       "كرتون مدبلج",
-      "Kung Fu Panda",
       "كرتون",
       "أنيميشن",
       "انميشن",
-      "Cartoon"
+      "Cartoon",
+      "Kung Fu Panda animation",
+      "Kung Fu Panda cartoon",
+      "Kung Fu Panda انميشن",
+      "Kung Fu Panda كرتون",
+      "Kung Fu Panda مدبلج",
+      "انميشن كونغ فو باندا 1 (مدبلج)",
+      "كرتون كونغ فو باندا 1 (مدبلج)",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2008,
     "rating": 7.6,
@@ -23190,23 +20524,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "kung-fu-panda-1-dubbed-2008-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-52vscfj0vbcu.html",
-        "type": "embed"
-      },
-      {
-        "id": "kung-fu-panda-1-dubbed-2008-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-37vnm45nnziw.html",
-        "type": "embed"
-      },
-      {
-        "id": "kung-fu-panda-1-dubbed-2008-s3",
-        "name": "سيرفر 3 (Film77)",
-        "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-ucb8ksz161bs.html",
         "type": "embed"
       }
     ],
@@ -23216,13 +20536,25 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "kung-fu-panda-2-2011",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "كونغ فو باندا 2 (Kung Fu Panda 2)",
+    "title": "Kung Fu Panda 2 — كونغ فو باندا 2",
     "originalTitle": "Kung Fu Panda 2",
     "keywords": [
+      "Kung Fu Panda 2",
       "كونغ فو باندا 2",
+      "Kung Fu Panda 2 — كونغ فو باندا 2",
+      "Kung Fu Panda 2 مترجم",
+      "watch Kung Fu Panda 2",
       "باندا 2",
       "كرتون",
-      "Kung Fu Panda 2"
+      "Kung Fu Panda 2 animation",
+      "Kung Fu Panda 2 cartoon",
+      "Kung Fu Panda 2 انميشن",
+      "Kung Fu Panda 2 كرتون",
+      "Kung Fu Panda 2 مدبلج",
+      "انميشن كونغ فو باندا 2",
+      "كرتون كونغ فو باندا 2",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2011,
     "rating": 7.3,
@@ -23255,23 +20587,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "kung-fu-panda-2-2011-s1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-zia5g5wrjg7h.html",
-        "type": "embed"
-      },
-      {
-        "id": "kung-fu-panda-2-2011-s2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "1080p HD",
-        "url": "https://mp5.okhd.site/embed-37vnm45nnziw.html",
-        "type": "embed"
-      },
-      {
-        "id": "kung-fu-panda-2-2011-s3",
-        "name": "سيرفر 3 (Film77)",
-        "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-ucb8ksz161bs.html",
         "type": "embed"
       }
     ],
@@ -23281,17 +20599,30 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "kung-fu-panda-3-dubbed-2016",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "كونغ فو باندا 3 (مدبلج)",
+    "title": "Kung Fu Panda 3 — كونغ فو باندا 3 (مدبلج)",
     "originalTitle": "Kung Fu Panda 3",
     "keywords": [
+      "Kung Fu Panda 3",
+      "كونغ فو باندا 3 (مدبلج)",
+      "Kung Fu Panda 3 — كونغ فو باندا 3 (مدبلج)",
+      "Kung Fu Panda 3 مترجم",
+      "watch Kung Fu Panda 3",
       "كونغ فو باندا 3",
       "مدبلج",
       "كرتون مدبلج",
-      "Kung Fu Panda 3",
       "كرتون",
       "أنيميشن",
       "انميشن",
-      "Cartoon"
+      "Cartoon",
+      "Kung Fu Panda 3 animation",
+      "Kung Fu Panda 3 cartoon",
+      "Kung Fu Panda 3 انميشن",
+      "Kung Fu Panda 3 كرتون",
+      "Kung Fu Panda 3 مدبلج",
+      "انميشن كونغ فو باندا 3 (مدبلج)",
+      "كرتون كونغ فو باندا 3 (مدبلج)",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2016,
     "rating": 7.1,
@@ -23323,14 +20654,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "kung-fu-panda-3-dubbed-2016-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-p1ss21t6ejwi.html",
         "type": "embed"
       },
       {
         "id": "kung-fu-panda-3-dubbed-2016-srv-2",
-        "name": "سيرفر 2 (Vidmoly)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://vidmoly.net/embed-aarrp2gsmumb.html",
         "type": "embed"
@@ -23342,17 +20673,30 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "moana-2-dubbed-2024",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "موانا 2 (Moana 2 - مدبلج)",
+    "title": "Moana 2 — موانا 2 (مدبلج)",
     "originalTitle": "Moana 2",
     "keywords": [
+      "Moana 2",
+      "موانا 2 (مدبلج)",
+      "Moana 2 — موانا 2 (مدبلج)",
+      "Moana 2 مترجم",
+      "watch Moana 2",
       "موانا 2 مدبلج",
       "موانا مدبلج",
       "كرتون مدبلج",
-      "Moana 2",
       "كرتون",
       "أنيميشن",
       "انميشن",
-      "Cartoon"
+      "Cartoon",
+      "Moana 2 animation",
+      "Moana 2 cartoon",
+      "Moana 2 انميشن",
+      "Moana 2 كرتون",
+      "Moana 2 مدبلج",
+      "انميشن موانا 2 (مدبلج)",
+      "كرتون موانا 2 (مدبلج)",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2024,
     "rating": 7.2,
@@ -23384,16 +20728,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "moana-2-dubbed-2024-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-gz32jqgckorj.html",
-        "type": "embed"
-      },
-      {
-        "id": "moana-2-dubbed-2024-srv-2",
-        "name": "سيرفر 2 (FileMoon)",
-        "quality": "720p HD",
-        "url": "https://filemoon.sx/e/k6al5ebu7im9",
         "type": "embed"
       }
     ],
@@ -23403,20 +20740,33 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "zootopia-2-dubbed-2025",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "زوتوبيا 2 (Zootopia 2 - مدبلج)",
+    "title": "Zootopia 2 — زوتوبيا 2 (مدبلج)",
     "originalTitle": "Zootopia 2",
     "keywords": [
+      "Zootopia 2",
+      "زوتوبيا 2 (مدبلج)",
+      "Zootopia 2 — زوتوبيا 2 (مدبلج)",
+      "Zootopia 2 مترجم",
+      "watch Zootopia 2",
       "زوتوبيا 2 مدبلج",
       "مدبلج",
       "كرتون مدبلج",
-      "Zootopia 2",
       "كرتون",
       "أنيميشن",
       "انميشن",
-      "Cartoon"
+      "Cartoon",
+      "Zootopia 2 animation",
+      "Zootopia 2 cartoon",
+      "Zootopia 2 انميشن",
+      "Zootopia 2 كرتون",
+      "Zootopia 2 مدبلج",
+      "انميشن زوتوبيا 2 (مدبلج)",
+      "كرتون زوتوبيا 2 (مدبلج)",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2025,
-    "rating": 8.0,
+    "rating": 8,
     "quality": "4K UHD",
     "duration": "1س 48د",
     "country": "الولايات المتحدة",
@@ -23444,15 +20794,8 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "views": 402500,
     "servers": [
       {
-        "id": "zootopia-2-dubbed-2025-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
-        "quality": "1080p FHD",
-        "url": "https://vipserver.liiivideo.com/embed-d9hjdaq9w6da.html",
-        "type": "embed"
-      },
-      {
         "id": "zootopia-2-dubbed-2025-srv-2",
-        "name": "سيرفر 2 (Vidmoly)",
+        "name": "سيرفر 1",
         "quality": "720p HD",
         "url": "https://vidmoly.net/embed-8zorseg1t2ir.html",
         "type": "embed"
@@ -23464,17 +20807,30 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "the-wild-robot-dubbed-2024",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "الروبوت البري (The Wild Robot - مدبلج)",
+    "title": "The Wild Robot — الروبوت البري (مدبلج)",
     "originalTitle": "The Wild Robot",
     "keywords": [
+      "The Wild Robot",
+      "الروبوت البري (مدبلج)",
+      "The Wild Robot — الروبوت البري (مدبلج)",
+      "The Wild Robot مترجم",
+      "watch The Wild Robot",
       "الروبوت البري مدبلج",
       "مدبلج",
       "كرتون مدبلج",
-      "The Wild Robot",
       "كرتون",
       "أنيميشن",
       "انميشن",
-      "Cartoon"
+      "Cartoon",
+      "The Wild Robot animation",
+      "The Wild Robot cartoon",
+      "The Wild Robot انميشن",
+      "The Wild Robot كرتون",
+      "The Wild Robot مدبلج",
+      "انميشن الروبوت البري (مدبلج)",
+      "كرتون الروبوت البري (مدبلج)",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2024,
     "rating": 8.4,
@@ -23506,16 +20862,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "the-wild-robot-dubbed-2024-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://vipserver.liiivideo.com/embed-mn0iki7rzpap.html",
-        "type": "embed"
-      },
-      {
-        "id": "the-wild-robot-dubbed-2024-srv-2",
-        "name": "سيرفر 2 (Vidmoly)",
-        "quality": "720p HD",
-        "url": "https://vidmoly.net/embed-rjko571t0k3y.html",
         "type": "embed"
       }
     ],
@@ -23525,13 +20874,16 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "prison-break",
     "type": "series",
     "categoryId": "foreign_action",
-    "title": "الهروب من السجن (Prison Break)",
+    "title": "Prison Break — الهروب من السجن",
     "originalTitle": "Prison Break",
     "keywords": [
-      "بريزون بريك",
+      "Prison Break",
       "الهروب من السجن",
-      "مايكل سكوفيلد",
-      "Prison Break"
+      "Prison Break — الهروب من السجن",
+      "Prison Break مترجم",
+      "watch Prison Break",
+      "بريزون بريك",
+      "مايكل سكوفيلد"
     ],
     "year": 2017,
     "rating": 8.4,
@@ -23571,18 +20923,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 1 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الأول الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s1-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-o0tf35wiusvo.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s1-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-hlproedu83iw.html",
                 "type": "embed"
@@ -23594,18 +20946,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 2 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الأول الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s1-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-o628qhjn6kut.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s1-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-0446bnhmn29w.html",
                 "type": "embed"
@@ -23617,18 +20969,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 3 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الأول الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s1-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-hghuh0pwnbts.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s1-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-nezg3dnhivit.html",
                 "type": "embed"
@@ -23640,18 +20992,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 4 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الأول الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s1-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-2253wm07s409.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s1-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-hhupq67rnzqx.html",
                 "type": "embed"
@@ -23663,18 +21015,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 5 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الأول الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s1-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-jx0ltjobrcak.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s1-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-2oeqwsd8izxn.html",
                 "type": "embed"
@@ -23686,18 +21038,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 6 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الأول الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s1-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-4l0744hsth1h.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s1-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-d43k1u6dvhfb.html",
                 "type": "embed"
@@ -23709,20 +21061,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 7 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الأول الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s1-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-80ccka1vw3d2.html",
-                "type": "embed"
-              },
-              {
-                "id": "prison-break-s1-e7-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-z7ev4x3yznum.html",
                 "type": "embed"
               }
             ]
@@ -23732,18 +21077,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 8 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الأول الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s1-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-lozkff7kjs88.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s1-e8-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-92m8r87lobw6.html",
                 "type": "embed"
@@ -23755,18 +21100,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 9,
             "title": "الحلقة 9",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 9 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الأول الحلقة 9 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s1-e9-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-5drqzijoh7fo.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s1-e9-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-2hnkm7lu3knz.html",
                 "type": "embed"
@@ -23778,18 +21123,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 10,
             "title": "الحلقة 10",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 10 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الأول الحلقة 10 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s1-e10-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-xg9ny86zqpik.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s1-e10-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-8tohk2wie1rq.html",
                 "type": "embed"
@@ -23801,18 +21146,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 11,
             "title": "الحلقة 11",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 11 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الأول الحلقة 11 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s1-e11-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-cqef7snyjzwz.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s1-e11-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-ywix18lg7kfu.html",
                 "type": "embed"
@@ -23824,18 +21169,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 12,
             "title": "الحلقة 12",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 12 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الأول الحلقة 12 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s1-e12-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-ljdiensjxir7.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s1-e12-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-ktwsz8zi9le1.html",
                 "type": "embed"
@@ -23847,18 +21192,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 13,
             "title": "الحلقة 13",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 13 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الأول الحلقة 13 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s1-e13-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-csu6ul2abjrg.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s1-e13-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-thecvy9c92is.html",
                 "type": "embed"
@@ -23870,18 +21215,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 14,
             "title": "الحلقة 14",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 14 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الأول الحلقة 14 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s1-e14-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-rrfytsly7lmi.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s1-e14-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-8d2dbkt76zf7.html",
                 "type": "embed"
@@ -23893,18 +21238,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 15,
             "title": "الحلقة 15",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 15 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الأول الحلقة 15 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s1-e15-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-xdpm85ktfco1.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s1-e15-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-mm23jmoacb8o.html",
                 "type": "embed"
@@ -23916,18 +21261,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 16,
             "title": "الحلقة 16",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 16 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الأول الحلقة 16 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s1-e16-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-25f0wylotu2o.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s1-e16-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-tqvcwqgum5vo.html",
                 "type": "embed"
@@ -23939,18 +21284,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 17,
             "title": "الحلقة 17",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 17 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الأول الحلقة 17 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s1-e17-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-h0kcsk1bws60.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s1-e17-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-04zc93doy2qm.html",
                 "type": "embed"
@@ -23962,18 +21307,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 18,
             "title": "الحلقة 18",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 18 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الأول الحلقة 18 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s1-e18-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-92gxu5skq2do.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s1-e18-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-939z2v1aon2h.html",
                 "type": "embed"
@@ -23985,18 +21330,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 19,
             "title": "الحلقة 19",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 19 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الأول الحلقة 19 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s1-e19-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-gb6y3q6iz9gp.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s1-e19-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-x26b878drp5g.html",
                 "type": "embed"
@@ -24008,18 +21353,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 20,
             "title": "الحلقة 20",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 20 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الأول الحلقة 20 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s1-e20-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-2ey3x8erkmy1.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s1-e20-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-pzl9rvyrc8tg.html",
                 "type": "embed"
@@ -24031,18 +21376,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 21,
             "title": "الحلقة 21",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 21 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الأول الحلقة 21 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s1-e21-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-aiiuw7ddkcsp.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s1-e21-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-4jn5t5knopxh.html",
                 "type": "embed"
@@ -24054,18 +21399,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 22,
             "title": "الحلقة 22",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 22 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الأول الحلقة 22 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s1-e22-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-h9jvkpqhu1xl.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s1-e22-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-71rtslhjm60w.html",
                 "type": "embed"
@@ -24084,18 +21429,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 1 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثاني الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s2-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-cp0m0yf3o9ur.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s2-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-we7w9vkvhf5e.html",
                 "type": "embed"
@@ -24107,18 +21452,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 2 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثاني الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s2-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-8eufc281bm7f.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s2-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-vmulpm673jvc.html",
                 "type": "embed"
@@ -24130,18 +21475,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 3 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثاني الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s2-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-4tniecqcb3aa.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s2-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-mo1tqeqaulha.html",
                 "type": "embed"
@@ -24153,18 +21498,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 4 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثاني الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s2-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-nh96tyeluieq.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s2-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-3ulolxltdvdf.html",
                 "type": "embed"
@@ -24176,18 +21521,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 5 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثاني الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s2-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-2dgl5t8w2f4x.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s2-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-9be3x3amy06s.html",
                 "type": "embed"
@@ -24199,18 +21544,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 6 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثاني الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s2-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-s6oo5kjwpat2.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s2-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-9rroan1vu04r.html",
                 "type": "embed"
@@ -24222,18 +21567,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 7 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثاني الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s2-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-xyvvg42g6gqp.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s2-e7-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-7bqne88duc1k.html",
                 "type": "embed"
@@ -24245,18 +21590,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 8 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثاني الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s2-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-rr1wtg5eo7g8.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s2-e8-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-xzo3h7rt5zan.html",
                 "type": "embed"
@@ -24268,18 +21613,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 9,
             "title": "الحلقة 9",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 9 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثاني الحلقة 9 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s2-e9-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-3roskvzyul9r.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s2-e9-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-nof2vs9c0hn1.html",
                 "type": "embed"
@@ -24291,18 +21636,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 10,
             "title": "الحلقة 10",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 10 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثاني الحلقة 10 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s2-e10-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-olxjcaied98g.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s2-e10-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-b28rot126u2q.html",
                 "type": "embed"
@@ -24314,18 +21659,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 11,
             "title": "الحلقة 11",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 11 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثاني الحلقة 11 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s2-e11-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-t5avx5ffrp98.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s2-e11-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-wxstkqeh0nvs.html",
                 "type": "embed"
@@ -24337,18 +21682,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 12,
             "title": "الحلقة 12",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 12 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثاني الحلقة 12 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s2-e12-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-83fnywmrec94.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s2-e12-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-mg6i1o4089ww.html",
                 "type": "embed"
@@ -24360,18 +21705,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 13,
             "title": "الحلقة 13",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 13 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثاني الحلقة 13 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s2-e13-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-6qfzbue5ndqc.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s2-e13-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-vbzbbpscfkh2.html",
                 "type": "embed"
@@ -24383,18 +21728,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 14,
             "title": "الحلقة 14",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 14 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثاني الحلقة 14 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s2-e14-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-vg7zgo9jes2j.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s2-e14-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-0fqzyxmnmm9q.html",
                 "type": "embed"
@@ -24406,18 +21751,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 15,
             "title": "الحلقة 15",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 15 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثاني الحلقة 15 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s2-e15-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-aq4q6wc15eoz.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s2-e15-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-n6gyz9jpl64s.html",
                 "type": "embed"
@@ -24429,18 +21774,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 16,
             "title": "الحلقة 16",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 16 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثاني الحلقة 16 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s2-e16-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-sw91c3ub32v6.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s2-e16-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-bznuzzuirtkg.html",
                 "type": "embed"
@@ -24452,18 +21797,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 17,
             "title": "الحلقة 17",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 17 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثاني الحلقة 17 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s2-e17-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-njh262z75t8g.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s2-e17-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-5a8yumgwjnn9.html",
                 "type": "embed"
@@ -24475,18 +21820,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 18,
             "title": "الحلقة 18",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 18 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثاني الحلقة 18 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s2-e18-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-xwz30dooh51a.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s2-e18-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-5at2mx0gn2lp.html",
                 "type": "embed"
@@ -24498,18 +21843,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 19,
             "title": "الحلقة 19",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 19 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثاني الحلقة 19 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s2-e19-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-dcqu5n1yy08l.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s2-e19-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-98sm13arl3mi.html",
                 "type": "embed"
@@ -24521,18 +21866,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 20,
             "title": "الحلقة 20",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 20 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثاني الحلقة 20 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s2-e20-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-qfzphoimtyb1.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s2-e20-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-7iq02bjygyrh.html",
                 "type": "embed"
@@ -24544,18 +21889,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 21,
             "title": "الحلقة 21",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 21 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثاني الحلقة 21 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s2-e21-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-4e57mq9y7z33.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s2-e21-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-cveu1qsdc5h1.html",
                 "type": "embed"
@@ -24567,18 +21912,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 22,
             "title": "الحلقة 22",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 22 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثاني الحلقة 22 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s2-e22-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-k0jmi2y2wnz0.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s2-e22-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-grsefzdxxmff.html",
                 "type": "embed"
@@ -24597,18 +21942,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 1 من الموسم الثالث من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثالث الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s3-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-1fvd23qqwris.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s3-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-qovkl184qp7m.html",
                 "type": "embed"
@@ -24620,18 +21965,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 2 من الموسم الثالث من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثالث الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s3-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-ontc4jymb89d.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s3-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-05mye0ny2wdx.html",
                 "type": "embed"
@@ -24643,18 +21988,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 3 من الموسم الثالث من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثالث الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s3-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-nn9e41yvwihn.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s3-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-5yqj5257udu0.html",
                 "type": "embed"
@@ -24666,18 +22011,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 4 من الموسم الثالث من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثالث الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s3-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-iq5juy8rd1k4.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s3-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-i82copb7zquq.html",
                 "type": "embed"
@@ -24689,18 +22034,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 5 من الموسم الثالث من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثالث الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s3-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-eihf9620ply4.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s3-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-4wup4ii4o6q9.html",
                 "type": "embed"
@@ -24712,18 +22057,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 6 من الموسم الثالث من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثالث الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s3-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-fzgikld21kbb.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s3-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-2602knnuxyei.html",
                 "type": "embed"
@@ -24735,18 +22080,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 7 من الموسم الثالث من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثالث الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s3-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-sx4lhfmsvr80.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s3-e7-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-p214gnpdhoc5.html",
                 "type": "embed"
@@ -24758,18 +22103,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 8 من الموسم الثالث من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثالث الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s3-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-csq9ms1tsjya.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s3-e8-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-yi6mllcdieih.html",
                 "type": "embed"
@@ -24781,18 +22126,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 9,
             "title": "الحلقة 9",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 9 من الموسم الثالث من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثالث الحلقة 9 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s3-e9-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-mndigch7ahvs.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s3-e9-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-zp7aapmurhun.html",
                 "type": "embed"
@@ -24804,18 +22149,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 10,
             "title": "الحلقة 10",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 10 من الموسم الثالث من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثالث الحلقة 10 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s3-e10-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-wfl42zotkg1c.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s3-e10-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-g5y3cuso81fw.html",
                 "type": "embed"
@@ -24827,18 +22172,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 11,
             "title": "الحلقة 11",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 11 من الموسم الثالث من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثالث الحلقة 11 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s3-e11-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-2qtp9f9kb29l.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s3-e11-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-colywi9j09pt.html",
                 "type": "embed"
@@ -24850,18 +22195,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 12,
             "title": "الحلقة 12",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 12 من الموسم الثالث من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثالث الحلقة 12 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s3-e12-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-h73z1nm04ql7.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s3-e12-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-nuctqi4wjt42.html",
                 "type": "embed"
@@ -24873,18 +22218,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 13,
             "title": "الحلقة 13",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 13 من الموسم الثالث من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الثالث الحلقة 13 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s3-e13-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-8onrqh1nmt5l.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s3-e13-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-ig20n8cjtd6u.html",
                 "type": "embed"
@@ -24903,18 +22248,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 1 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الرابع الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s4-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-hvc3set6936r.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s4-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-l3rgdj5ppor4.html",
                 "type": "embed"
@@ -24926,18 +22271,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 3 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الرابع الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s4-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-wv67efuv5o56.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s4-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-822jt7meeqv5.html",
                 "type": "embed"
@@ -24949,18 +22294,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 4 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الرابع الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s4-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-54zbo5ei118x.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s4-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-kafpm33lk5mw.html",
                 "type": "embed"
@@ -24972,18 +22317,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 5 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الرابع الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s4-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-qjl3fdcnjgtu.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s4-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-ol83xcxkskzb.html",
                 "type": "embed"
@@ -24995,18 +22340,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 6 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الرابع الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s4-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-5lwweid6n3rq.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s4-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-bpt8qtmygzwe.html",
                 "type": "embed"
@@ -25018,18 +22363,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 7 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الرابع الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s4-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-1r7798ukxuc7.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s4-e7-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-wv5xowe0h60f.html",
                 "type": "embed"
@@ -25041,18 +22386,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 8 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الرابع الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s4-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-c47v1df1rqzw.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s4-e8-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-q1wur63t6n2u.html",
                 "type": "embed"
@@ -25064,18 +22409,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 9,
             "title": "الحلقة 9",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 9 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الرابع الحلقة 9 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s4-e9-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-7ac12wr457b7.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s4-e9-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-17km1qimmupq.html",
                 "type": "embed"
@@ -25087,18 +22432,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 10,
             "title": "الحلقة 10",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 10 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الرابع الحلقة 10 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s4-e10-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-1po7oymrzpwl.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s4-e10-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-q0at7uq6lpyq.html",
                 "type": "embed"
@@ -25110,18 +22455,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 11,
             "title": "الحلقة 11",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 11 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الرابع الحلقة 11 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s4-e11-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-apkyr5dufgjq.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s4-e11-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-wx0esmzly6uw.html",
                 "type": "embed"
@@ -25133,18 +22478,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 12,
             "title": "الحلقة 12",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 12 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الرابع الحلقة 12 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s4-e12-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-8q81ofaio6lk.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s4-e12-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-8mc9zqnqcdt8.html",
                 "type": "embed"
@@ -25156,18 +22501,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 13,
             "title": "الحلقة 13",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 13 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الرابع الحلقة 13 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s4-e13-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-bo0wyye1btn8.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s4-e13-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-pvdzztgc87ll.html",
                 "type": "embed"
@@ -25179,18 +22524,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 14,
             "title": "الحلقة 14",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 14 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الرابع الحلقة 14 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s4-e14-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-xwois4jadlwj.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s4-e14-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-lmjddmma1gzo.html",
                 "type": "embed"
@@ -25202,18 +22547,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 15,
             "title": "الحلقة 15",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 15 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الرابع الحلقة 15 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s4-e15-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-vt2k23e0hoxi.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s4-e15-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-0e2xw2va8v5f.html",
                 "type": "embed"
@@ -25225,18 +22570,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 16,
             "title": "الحلقة 16",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 16 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الرابع الحلقة 16 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s4-e16-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-hta07gbftew5.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s4-e16-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-dxxvf71o7hpy.html",
                 "type": "embed"
@@ -25248,18 +22593,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 17,
             "title": "الحلقة 17",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 17 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الرابع الحلقة 17 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s4-e17-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-gic4jxi8vxxw.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s4-e17-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-sessivdy8wc5.html",
                 "type": "embed"
@@ -25271,18 +22616,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 18,
             "title": "الحلقة 18",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 18 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الرابع الحلقة 18 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s4-e18-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-2u4yu6i0wj5y.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s4-e18-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-o18ft6sfeuqf.html",
                 "type": "embed"
@@ -25294,18 +22639,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 19,
             "title": "الحلقة 19",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 19 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الرابع الحلقة 19 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s4-e19-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-jh95sulmoar3.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s4-e19-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-pkpctp1wfsmn.html",
                 "type": "embed"
@@ -25317,18 +22662,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 20,
             "title": "الحلقة 20",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 20 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الرابع الحلقة 20 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s4-e20-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-tobz13lodlnb.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s4-e20-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-nqb0f51zirsl.html",
                 "type": "embed"
@@ -25340,18 +22685,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 21,
             "title": "الحلقة 21",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 21 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الرابع الحلقة 21 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s4-e21-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-8ntmh5gewv06.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s4-e21-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-jr44gqnzuuyr.html",
                 "type": "embed"
@@ -25363,18 +22708,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 22,
             "title": "الحلقة 22",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 22 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الرابع الحلقة 22 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s4-e22-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-uzxy0vpoc4pa.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s4-e22-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-9q96pzvyl0j7.html",
                 "type": "embed"
@@ -25386,18 +22731,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 23,
             "title": "الحلقة 23",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 23 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الرابع الحلقة 23 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s4-e23-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-iznq2c7bmz0u.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s4-e23-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-1dlp1aqqtt0l.html",
                 "type": "embed"
@@ -25416,18 +22761,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 1 من الموسم الخامس من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الخامس الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s5-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-dqt0ixcmlcom.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s5-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-tsieplw5zwzx.html",
                 "type": "embed"
@@ -25439,18 +22784,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 2 من الموسم الخامس من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الخامس الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s5-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-d2iheehcuam9.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s5-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-ypbuf43i8n0i.html",
                 "type": "embed"
@@ -25462,18 +22807,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 3 من الموسم الخامس من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الخامس الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s5-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-e69hdqdxmnph.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s5-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-32ou9ccu0ylv.html",
                 "type": "embed"
@@ -25485,18 +22830,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 4 من الموسم الخامس من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الخامس الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s5-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-g2pyt7e0oi7u.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s5-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-e2h4slfwun2o.html",
                 "type": "embed"
@@ -25508,18 +22853,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 5 من الموسم الخامس من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الخامس الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s5-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-e1t0bksphhol.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s5-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-sa0r703n3qje.html",
                 "type": "embed"
@@ -25531,18 +22876,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 6 من الموسم الخامس من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الخامس الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s5-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-clnar161oitg.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s5-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-xsrst6wj738h.html",
                 "type": "embed"
@@ -25554,18 +22899,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 7 من الموسم الخامس من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الخامس الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s5-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-1ncl9kzvj99y.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s5-e7-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-f99pirgarrjj.html",
                 "type": "embed"
@@ -25577,18 +22922,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 8 من الموسم الخامس من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الخامس الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s5-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-xx6vxdotqqo6.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s5-e8-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-02brcnkicaqs.html",
                 "type": "embed"
@@ -25600,18 +22945,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 9,
             "title": "الحلقة 9",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 9 من الموسم الخامس من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Prison Break — الهروب من السجن الموسم الخامس الحلقة 9 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "prison-break-s5-e9-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-5t2mrt0cxow8.html",
                 "type": "embed"
               },
               {
                 "id": "prison-break-s5-e9-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
                 "url": "https://vidmoly.net/embed-p8iby1yovw1y.html",
                 "type": "embed"
@@ -25627,13 +22972,16 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "vikings",
     "type": "series",
     "categoryId": "foreign_action",
-    "title": "الفايكينغ (Vikings)",
+    "title": "Vikings — الفايكينغ",
     "originalTitle": "Vikings",
     "keywords": [
-      "فايكينج",
+      "Vikings",
       "الفايكينغ",
-      "راغنار لوثبروك",
-      "Vikings"
+      "Vikings — الفايكينغ",
+      "Vikings مترجم",
+      "watch Vikings",
+      "فايكينج",
+      "راغنار لوثبروك"
     ],
     "year": 2020,
     "rating": 8.5,
@@ -25673,20 +23021,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 1 من الموسم الأول من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Vikings — الفايكينغ الموسم الأول الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "vikings-s1-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-o3r0vuxf009i.html",
-                "type": "embed"
-              },
-              {
-                "id": "vikings-s1-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-k5z411un6rmk.html",
                 "type": "embed"
               }
             ]
@@ -25696,20 +23037,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 2 من الموسم الأول من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Vikings — الفايكينغ الموسم الأول الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "vikings-s1-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-is8w4r3uxmmx.html",
-                "type": "embed"
-              },
-              {
-                "id": "vikings-s1-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-vy0q7vf0og8z.html",
                 "type": "embed"
               }
             ]
@@ -25719,20 +23053,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 3 من الموسم الأول من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Vikings — الفايكينغ الموسم الأول الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "vikings-s1-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-utf1gagr8cr3.html",
-                "type": "embed"
-              },
-              {
-                "id": "vikings-s1-e3-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-f093c5wlgh5d.html",
                 "type": "embed"
               }
             ]
@@ -25742,20 +23069,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 4 من الموسم الأول من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Vikings — الفايكينغ الموسم الأول الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "vikings-s1-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-wlmqsouby62d.html",
-                "type": "embed"
-              },
-              {
-                "id": "vikings-s1-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-ca707fo5rw7i.html",
                 "type": "embed"
               }
             ]
@@ -25765,20 +23085,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 5 من الموسم الأول من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Vikings — الفايكينغ الموسم الأول الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "vikings-s1-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-bwprif0nj4cn.html",
-                "type": "embed"
-              },
-              {
-                "id": "vikings-s1-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-wyift3x4xdab.html",
                 "type": "embed"
               }
             ]
@@ -25788,20 +23101,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 6 من الموسم الأول من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Vikings — الفايكينغ الموسم الأول الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "vikings-s1-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-585i6l7mcnq3.html",
-                "type": "embed"
-              },
-              {
-                "id": "vikings-s1-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-4rurybh7rh49.html",
                 "type": "embed"
               }
             ]
@@ -25811,20 +23117,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 7 من الموسم الأول من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Vikings — الفايكينغ الموسم الأول الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "vikings-s1-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-4vdajmbhr85h.html",
-                "type": "embed"
-              },
-              {
-                "id": "vikings-s1-e7-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-t5z6mtkfetk8.html",
                 "type": "embed"
               }
             ]
@@ -25834,20 +23133,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 8 من الموسم الأول من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Vikings — الفايكينغ الموسم الأول الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "vikings-s1-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-jjahxorvanu3.html",
-                "type": "embed"
-              },
-              {
-                "id": "vikings-s1-e8-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-ad4d6qoplwnp.html",
                 "type": "embed"
               }
             ]
@@ -25857,20 +23149,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 9,
             "title": "الحلقة 9",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 9 من الموسم الأول من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Vikings — الفايكينغ الموسم الأول الحلقة 9 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "vikings-s1-e9-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-to2ayve5ttu9.html",
-                "type": "embed"
-              },
-              {
-                "id": "vikings-s1-e9-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-vh2ja42fkv9v.html",
                 "type": "embed"
               }
             ]
@@ -25887,20 +23172,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 1,
             "title": "الحلقة 1",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 1 من الموسم الثاني من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Vikings — الفايكينغ الموسم الثاني الحلقة 1 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "vikings-s2-e1-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-xaxk51i2i5kl.html",
-                "type": "embed"
-              },
-              {
-                "id": "vikings-s2-e1-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-qgik3cpbokyd.html",
                 "type": "embed"
               }
             ]
@@ -25910,20 +23188,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 2,
             "title": "الحلقة 2",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 2 من الموسم الثاني من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Vikings — الفايكينغ الموسم الثاني الحلقة 2 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "vikings-s2-e2-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-8969etsvlyq4.html",
-                "type": "embed"
-              },
-              {
-                "id": "vikings-s2-e2-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-8j168idqnsli.html",
                 "type": "embed"
               }
             ]
@@ -25933,20 +23204,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 3,
             "title": "الحلقة 3",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 3 من الموسم الثاني من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Vikings — الفايكينغ الموسم الثاني الحلقة 3 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "vikings-s2-e3-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-1li80kthz1hz.html",
                 "type": "embed"
               },
               {
                 "id": "vikings-s2-e3-srv-2",
-                "name": "سيرفر 2 (VidSpeeds)",
+                "name": "سيرفر 2",
                 "quality": "720p HD",
-                "url": "https://www.vidspeeds.com:2053/embed-jm14v2cou8ri.html",
+                "url": "https://vidspeed.space/embed-jm14v2cou8ri.html",
                 "type": "embed"
               }
             ]
@@ -25956,20 +23227,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 4,
             "title": "الحلقة 4",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 4 من الموسم الثاني من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Vikings — الفايكينغ الموسم الثاني الحلقة 4 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "vikings-s2-e4-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-2mvkrtgq7tez.html",
-                "type": "embed"
-              },
-              {
-                "id": "vikings-s2-e4-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-by70u40vjnrw.html",
                 "type": "embed"
               }
             ]
@@ -25979,20 +23243,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 5,
             "title": "الحلقة 5",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 5 من الموسم الثاني من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Vikings — الفايكينغ الموسم الثاني الحلقة 5 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "vikings-s2-e5-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-2jlce8vrbvbv.html",
-                "type": "embed"
-              },
-              {
-                "id": "vikings-s2-e5-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-cla6hoakljuc.html",
                 "type": "embed"
               }
             ]
@@ -26002,20 +23259,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 6,
             "title": "الحلقة 6",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 6 من الموسم الثاني من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Vikings — الفايكينغ الموسم الثاني الحلقة 6 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "vikings-s2-e6-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-6c92yumiss2k.html",
-                "type": "embed"
-              },
-              {
-                "id": "vikings-s2-e6-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-9oka1jfbpon2.html",
                 "type": "embed"
               }
             ]
@@ -26025,20 +23275,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 7,
             "title": "الحلقة 7",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 7 من الموسم الثاني من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Vikings — الفايكينغ الموسم الثاني الحلقة 7 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "vikings-s2-e7-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-axy65y8xlf9p.html",
-                "type": "embed"
-              },
-              {
-                "id": "vikings-s2-e7-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-9kg0qy4ijfi0.html",
                 "type": "embed"
               }
             ]
@@ -26048,20 +23291,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 8,
             "title": "الحلقة 8",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 8 من الموسم الثاني من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Vikings — الفايكينغ الموسم الثاني الحلقة 8 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "vikings-s2-e8-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-ch1xq2tcdblv.html",
-                "type": "embed"
-              },
-              {
-                "id": "vikings-s2-e8-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-xbja19mxluqa.html",
                 "type": "embed"
               }
             ]
@@ -26071,20 +23307,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 9,
             "title": "الحلقة 9",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 9 من الموسم الثاني من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Vikings — الفايكينغ الموسم الثاني الحلقة 9 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "vikings-s2-e9-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-im7zx1o2iqxz.html",
-                "type": "embed"
-              },
-              {
-                "id": "vikings-s2-e9-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-up6utyrie247.html",
                 "type": "embed"
               }
             ]
@@ -26094,20 +23323,13 @@ export const INITIAL_CATALOG: MediaItem[] = [
             "episodeNumber": 10,
             "title": "الحلقة 10",
             "duration": "52د",
-            "description": "مشاهدة الحلقة 10 من الموسم الثاني من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "description": "مشاهدة Vikings — الفايكينغ الموسم الثاني الحلقة 10 مترجمة HD على ايجي فليكس EGYFLIX.",
             "servers": [
               {
                 "id": "vikings-s2-e10-srv-1",
-                "name": "سيرفر 1 (LiiiVideo)",
+                "name": "سيرفر 1",
                 "quality": "1080p FHD",
                 "url": "https://vipserver.liiivideo.com/embed-og2hdopjvd52.html",
-                "type": "embed"
-              },
-              {
-                "id": "vikings-s2-e10-srv-2",
-                "name": "سيرفر 2 (Vidmoly)",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-3efgihvzrw46.html",
                 "type": "embed"
               }
             ]
@@ -26121,9 +23343,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "thor-ragnarok-2017",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "ثور: راغناروك (Thor: Ragnarok)",
+    "title": "Thor: Ragnarok — ثور: راغناروك",
     "originalTitle": "Thor: Ragnarok",
     "keywords": [
+      "Thor: Ragnarok",
+      "ثور: راغناروك",
+      "Thor: Ragnarok — ثور: راغناروك",
+      "Thor: Ragnarok مترجم",
+      "watch Thor: Ragnarok",
       "ثور 3",
       "مارفل",
       "Thor Ragnarok",
@@ -26159,16 +23386,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "thor-ragnarok-2017-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://liiivideo.com/embed-h8fo27qxdbhd.html",
-        "type": "embed"
-      },
-      {
-        "id": "thor-ragnarok-2017-srv-2",
-        "name": "سيرفر 2 (Film77)",
-        "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-wcsoz5odyiz2.html",
         "type": "embed"
       }
     ],
@@ -26178,17 +23398,20 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "thor-2011",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "ثور (Thor)",
+    "title": "Thor — ثور",
     "originalTitle": "Thor",
     "keywords": [
-      "ثور",
-      "مارفل",
       "Thor",
+      "ثور",
+      "Thor — ثور",
+      "Thor مترجم",
+      "watch Thor",
+      "مارفل",
       "مارفيل",
       "Marvel"
     ],
     "year": 2011,
-    "rating": 7.0,
+    "rating": 7,
     "quality": "1080p FHD",
     "duration": "1س 55د",
     "country": "الولايات المتحدة",
@@ -26216,16 +23439,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "thor-2011-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://liiivideo.com/embed-xcnabnxujygx.html",
-        "type": "embed"
-      },
-      {
-        "id": "thor-2011-srv-2",
-        "name": "سيرفر 2 (Film77)",
-        "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-wcsoz5odyiz2.html",
         "type": "embed"
       }
     ],
@@ -26235,9 +23451,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "thor-dark-world-2013",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "ثور: العالم المظلم (Thor: The Dark World)",
+    "title": "Thor: The Dark World — ثور: العالم المظلم",
     "originalTitle": "Thor: The Dark World",
     "keywords": [
+      "Thor: The Dark World",
+      "ثور: العالم المظلم",
+      "Thor: The Dark World — ثور: العالم المظلم",
+      "Thor: The Dark World مترجم",
+      "watch Thor: The Dark World",
       "ثور 2",
       "مارفل",
       "Thor The Dark World",
@@ -26273,16 +23494,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "thor-dark-world-2013-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://liiivideo.com/embed-7wov2j2uc1pt.html",
-        "type": "embed"
-      },
-      {
-        "id": "thor-dark-world-2013-srv-2",
-        "name": "سيرفر 2 (Film77)",
-        "quality": "720p HD",
-        "url": "https://rty1.film77.xyz/embed-wcsoz5odyiz2.html",
         "type": "embed"
       }
     ],
@@ -26292,12 +23506,16 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "iron-man-2-2010",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "أيرون مان 2 (Iron Man 2)",
+    "title": "Iron Man 2 — أيرون مان 2",
     "originalTitle": "Iron Man 2",
     "keywords": [
+      "Iron Man 2",
+      "أيرون مان 2",
+      "Iron Man 2 — أيرون مان 2",
+      "Iron Man 2 مترجم",
+      "watch Iron Man 2",
       "ايرون مان 2",
       "مارفل",
-      "Iron Man 2",
       "مارفيل",
       "Marvel"
     ],
@@ -26330,16 +23548,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "iron-man-2-2010-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://liiivideo.com/embed-sritsqao9qdm.html",
-        "type": "embed"
-      },
-      {
-        "id": "iron-man-2-2010-srv-2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "720p HD",
-        "url": "https://mp5.okhd.site/embed-k8yvf47mw5dy.html",
         "type": "embed"
       }
     ],
@@ -26349,12 +23560,16 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "iron-man-3-2013",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "أيرون مان 3 (Iron Man 3)",
+    "title": "Iron Man 3 — أيرون مان 3",
     "originalTitle": "Iron Man 3",
     "keywords": [
+      "Iron Man 3",
+      "أيرون مان 3",
+      "Iron Man 3 — أيرون مان 3",
+      "Iron Man 3 مترجم",
+      "watch Iron Man 3",
       "ايرون مان 3",
       "مارفل",
-      "Iron Man 3",
       "مارفيل",
       "Marvel"
     ],
@@ -26387,16 +23602,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "iron-man-3-2013-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://liiivideo.com/embed-mxh5ohx8z2md.html",
-        "type": "embed"
-      },
-      {
-        "id": "iron-man-3-2013-srv-2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "720p HD",
-        "url": "https://mp5.okhd.site/embed-k8yvf47mw5dy.html",
         "type": "embed"
       }
     ],
@@ -26406,12 +23614,16 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "ant-man-2015",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "الرجل النملة (Ant-Man)",
+    "title": "Ant-Man — الرجل النملة",
     "originalTitle": "Ant-Man",
     "keywords": [
+      "Ant-Man",
+      "الرجل النملة",
+      "Ant-Man — الرجل النملة",
+      "Ant-Man مترجم",
+      "watch Ant-Man",
       "انت مان",
       "مارفل",
-      "Ant-Man",
       "مارفيل",
       "Marvel"
     ],
@@ -26444,16 +23656,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "ant-man-2015-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://liiivideo.com/embed-hnzqveuzyqjb.html",
-        "type": "embed"
-      },
-      {
-        "id": "ant-man-2015-srv-2",
-        "name": "سيرفر 2 (Uqload)",
-        "quality": "720p HD",
-        "url": "https://uqload.is/7bcjowl57wrk.html",
         "type": "embed"
       }
     ],
@@ -26463,12 +23668,16 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "ant-man-and-the-wasp-2018",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "الرجل النملة والدبورة (Ant-Man and the Wasp)",
+    "title": "Ant-Man and the Wasp — الرجل النملة والدبورة",
     "originalTitle": "Ant-Man and the Wasp",
     "keywords": [
+      "Ant-Man and the Wasp",
+      "الرجل النملة والدبورة",
+      "Ant-Man and the Wasp — الرجل النملة والدبورة",
+      "Ant-Man and the Wasp مترجم",
+      "watch Ant-Man and the Wasp",
       "انت مان 2",
       "مارفل",
-      "Ant-Man and the Wasp",
       "مارفيل",
       "Marvel"
     ],
@@ -26501,14 +23710,14 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "ant-man-and-the-wasp-2018-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://liiivideo.com/embed-vphuhz52wcft.html",
         "type": "embed"
       },
       {
         "id": "ant-man-and-the-wasp-2018-srv-2",
-        "name": "سيرفر 2 (AnaFast)",
+        "name": "سيرفر 2",
         "quality": "720p HD",
         "url": "https://anafast.org/embed-oxbb5r3p2kdr.html",
         "type": "embed"
@@ -26520,12 +23729,16 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "black-panther-2018",
     "type": "movie",
     "categoryId": "foreign_marvel",
-    "title": "الفهد الأسود (Black Panther)",
+    "title": "Black Panther — الفهد الأسود",
     "originalTitle": "Black Panther",
     "keywords": [
+      "Black Panther",
+      "الفهد الأسود",
+      "Black Panther — الفهد الأسود",
+      "Black Panther مترجم",
+      "watch Black Panther",
       "بلاك بانثر",
       "مارفل",
-      "Black Panther",
       "مارفيل",
       "Marvel"
     ],
@@ -26558,73 +23771,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "servers": [
       {
         "id": "black-panther-2018-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
+        "name": "سيرفر 1",
         "quality": "1080p FHD",
         "url": "https://liiivideo.com/embed-8w26ttuhza4e.html",
-        "type": "embed"
-      },
-      {
-        "id": "black-panther-2018-srv-2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "720p HD",
-        "url": "https://mp5.okhd.site/embed-zf74b5hshlxr.html",
-        "type": "embed"
-      }
-    ],
-    "updatedAt": "2026-12-04"
-  },
-  {
-    "id": "doctor-strange-2016",
-    "type": "movie",
-    "categoryId": "foreign_marvel",
-    "title": "دكتور سترينج (Doctor Strange)",
-    "originalTitle": "Doctor Strange",
-    "keywords": [
-      "دكتور سترينج",
-      "مارفل",
-      "Doctor Strange",
-      "مارفيل",
-      "Marvel"
-    ],
-    "year": 2016,
-    "rating": 7.5,
-    "quality": "1080p FHD",
-    "duration": "1س 55د",
-    "country": "الولايات المتحدة",
-    "genres": [
-      "مارفيل",
-      "فانتازيا",
-      "أكشن"
-    ],
-    "synopsis": "يكتشف جراح أعصاب عالماً خفياً من السحر والأبعاد الموازية.",
-    "cast": [
-      "بنديكت كومبرباتش",
-      "تيلدا سوينتون"
-    ],
-    "posterUrl": "https://images.metahub.space/poster/medium/tt1211837/img",
-    "backdropUrl": "https://images.metahub.space/background/medium/tt1211837/img",
-    "posterTheme": {
-      "bgFrom": "#26070d",
-      "bgTo": "#09090d",
-      "accent": "#e11d48",
-      "motif": "storm"
-    },
-    "isFeatured": false,
-    "isExclusive": false,
-    "views": 323000,
-    "servers": [
-      {
-        "id": "doctor-strange-2016-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
-        "quality": "1080p FHD",
-        "url": "https://liiivideo.com/embed-IDofTheMovie.html",
-        "type": "embed"
-      },
-      {
-        "id": "doctor-strange-2016-srv-2",
-        "name": "سيرفر 2 (OKHD)",
-        "quality": "720p HD",
-        "url": "https://mp5.okhd.site/embed-ocmy00pqxorm.html",
         "type": "embed"
       }
     ],
@@ -26634,13 +23783,25 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "id": "big-hero-6-2014",
     "type": "movie",
     "categoryId": "foreign_cartoons",
-    "title": "الأبطال الستة (Big Hero 6)",
+    "title": "Big Hero 6 — الأبطال الستة",
     "originalTitle": "Big Hero 6",
     "keywords": [
+      "Big Hero 6",
       "الأبطال الستة",
+      "Big Hero 6 — الأبطال الستة",
+      "Big Hero 6 مترجم",
+      "watch Big Hero 6",
       "بيماكس",
       "كرتون",
-      "Big Hero 6"
+      "Big Hero 6 animation",
+      "Big Hero 6 cartoon",
+      "Big Hero 6 انميشن",
+      "Big Hero 6 كرتون",
+      "Big Hero 6 مدبلج",
+      "انميشن الأبطال الستة",
+      "كرتون الأبطال الستة",
+      "أفلام أنيميشن",
+      "Animation Movies"
     ],
     "year": 2014,
     "rating": 7.8,
@@ -26669,15 +23830,8 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "views": 307000,
     "servers": [
       {
-        "id": "big-hero-6-2014-srv-1",
-        "name": "سيرفر 1 (LiiiVideo)",
-        "quality": "1080p FHD",
-        "url": "https://liiivideo.com/embed-IDofTheMovie.html",
-        "type": "embed"
-      },
-      {
         "id": "big-hero-6-2014-srv-2",
-        "name": "سيرفر 2 (Mixdrop)",
+        "name": "سيرفر 1",
         "quality": "720p HD",
         "url": "https://mixdrop.top/e/vkl16pd7iqwg460",
         "type": "embed"
