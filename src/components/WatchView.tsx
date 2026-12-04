@@ -340,7 +340,7 @@ export const WatchView: React.FC<WatchViewProps> = ({
         <div className="flex flex-wrap items-center gap-2.5">
           {servers.map((srv, idx) => {
             const active = serverIdx === idx;
-            const label = srv.name?.trim() || `سيرفر ${idx + 1}`;
+            const label = `سيرفر ${idx + 1}`;
             const activeStyle =
               idx === 0
                 ? 'bg-gradient-to-r from-[#dc2626] to-[#991b1b] border-rose-400/80 text-white shadow-lg shadow-red-950/60 ring-1 ring-rose-400/30 scale-[1.02]'
@@ -430,7 +430,7 @@ export const WatchView: React.FC<WatchViewProps> = ({
                   اضغط لبدء المشاهدة الآن (1080p FHD)
                 </p>
                 <p className="text-[11px] sm:text-xs text-rose-200/90 font-medium">
-                  {activeServer.name || `سيرفر ${serverIdx + 1}`} · جودة عالية{' '}
+                  سيرفر {serverIdx + 1} · جودة عالية{' '}
                   {activeServer.quality || '1080p FHD'} · بث مباشر سريع
                 </p>
               </div>
@@ -442,7 +442,7 @@ export const WatchView: React.FC<WatchViewProps> = ({
               <div className="absolute inset-0 z-20 flex flex-col items-center justify-center bg-black/80 pointer-events-none">
                 <div className="w-10 h-10 border-4 border-[#881337]/30 border-t-[#dc2626] rounded-full animate-spin mb-3" />
                 <span className="text-sm text-rose-200 font-medium">
-                  جاري تشغيل {activeServer.name || `سيرفر ${serverIdx + 1}`}...
+                  جاري تشغيل سيرفر {serverIdx + 1}...
                 </span>
               </div>
             )}
@@ -451,7 +451,7 @@ export const WatchView: React.FC<WatchViewProps> = ({
               <iframe
                 key={activeServer.url}
                 src={activeServer.url}
-                title={`${item.title} - ${activeServer.name || `سيرفر ${serverIdx + 1}`}`}
+                title={`${item.title} - سيرفر ${serverIdx + 1}`}
                 loading="eager"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen"
                 allowFullScreen

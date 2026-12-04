@@ -41,29 +41,8 @@ interface AdminModalProps {
   onClose: () => void;
 }
 
-function inferServerLabel(url: string, idx: number): string {
-  const num = idx + 1;
-  try {
-    const host = new URL(url).hostname
-      .replace(/^vipserver\./i, '')
-      .replace(/^www\./i, '')
-      .toLowerCase();
-    if (host.includes('liiivideo')) return `سيرفر ${num} (LiiiVideo)`;
-    if (host.includes('vidmoly')) return `سيرفر ${num} (Vidmoly)`;
-    if (host.includes('okhd')) return `سيرفر ${num} (OKHD)`;
-    if (host.includes('ok.ru')) return `سيرفر ${num} (OK.ru)`;
-    if (host.includes('vk.com') || host.includes('vkvideo')) return `سيرفر ${num} (VK Video)`;
-    if (host.includes('hgcloud')) return `سيرفر ${num} (HgCloud)`;
-    if (host.includes('filemoon')) return `سيرفر ${num} (FileMoon)`;
-    if (host.includes('vidspeeds')) return `سيرفر ${num} (VidSpeeds)`;
-    if (host.includes('vidspeed')) return `سيرفر ${num} (VidSpeed)`;
-    if (host.includes('uqload')) return `سيرفر ${num} (Uqload)`;
-    if (host.includes('film77')) return `سيرفر ${num} (Film77)`;
-    const short = host.split('.')[0];
-    return short ? `سيرفر ${num} (${short.toUpperCase()})` : `سيرفر ${num}`;
-  } catch {
-    return `سيرفر ${num}`;
-  }
+function inferServerLabel(_url: string, idx: number): string {
+  return `سيرفر ${idx + 1}`;
 }
 
 export const AdminModal: React.FC<AdminModalProps> = ({
