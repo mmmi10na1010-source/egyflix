@@ -24,6 +24,7 @@ import {
 } from 'lucide-react';
 import { CATEGORIES } from '../data/catalog';
 import { AdSettings, MediaItem, NavTab, StreamServer } from '../types/media';
+import { buildWatchPath } from '../utils/seo';
 import { MediaCard } from './MediaCard';
 import { PosterArtwork } from './PosterArtwork';
 import { PromoBanner } from './PromoBanner';
@@ -1066,17 +1067,24 @@ export const WatchView: React.FC<WatchViewProps> = ({
                 isEpisodeWatchMode &&
                 activeEpisode?.episodeNumber === ep.episodeNumber &&
                 activeRouteSeason?.seasonNumber === currentSeason.seasonNumber;
+              const epHref = buildWatchPath(
+                item,
+                true,
+                currentSeason.seasonNumber,
+                ep.episodeNumber
+              );
               return (
-                <button
+                <a
                   key={ep.id}
-                  type="button"
-                  onClick={() =>
+                  href={epHref}
+                  onClick={(e) => {
+                    e.preventDefault();
                     onSelectEpisode(
                       item,
                       ep.episodeNumber,
                       currentSeason.seasonNumber
-                    )
-                  }
+                    );
+                  }}
                   title={`مشاهدة مسلسل ${item.title} الحلقة ${ep.episodeNumber} مترجمة HD كاملة`}
                   className={`flex flex-col items-center justify-center p-3 rounded-xl border transition-all duration-200 group cursor-pointer ${
                     isCurrent
@@ -1092,7 +1100,7 @@ export const WatchView: React.FC<WatchViewProps> = ({
                     <Play className="w-2.5 h-2.5 fill-current" />
                     <span>{isCurrent ? 'قيد التشغيل' : 'مشاهدة'}</span>
                   </span>
-                </button>
+                </a>
               );
             })}
           </div>

@@ -11,7 +11,7 @@ interface MediaCardProps {
   onToggleList: (id: string) => void;
 }
 
-export const MediaCard: React.FC<MediaCardProps> = ({
+export const MediaCard: React.FC<MediaCardProps> = React.memo(({
   item,
   onPlay,
   onOpenDetails,
@@ -19,6 +19,7 @@ export const MediaCard: React.FC<MediaCardProps> = ({
   onToggleList,
 }) => {
   const [hovered, setHovered] = useState(false);
+  const detailsHref = `/watch/${encodeURIComponent(item.id)}`;
 
   const latestEpisodeNum =
     item.type === 'series' && item.seasons?.length
@@ -38,8 +39,12 @@ export const MediaCard: React.FC<MediaCardProps> = ({
       className="group relative flex flex-col rounded-2xl overflow-hidden bg-[#101016] border border-zinc-800/90 hover:border-[#b91c1c]/80 transition-all duration-300 hover:shadow-xl hover:-translate-y-1"
     >
       {/* Poster Container */}
-      <div
-        onClick={() => onOpenDetails(item)}
+      <a
+        href={detailsHref}
+        onClick={(e) => {
+          e.preventDefault();
+          onOpenDetails(item);
+        }}
         className="relative aspect-[2/3] w-full overflow-hidden cursor-pointer bg-gradient-to-b from-[#171720] to-[#0a0a0e] block"
         title={`مشاهدة ${item.title} مترجم`}
       >
@@ -114,7 +119,7 @@ export const MediaCard: React.FC<MediaCardProps> = ({
               e.stopPropagation();
               onOpenDetails(item);
             }}
-            className="w-8 h-8 rounded-xl bg-black/80 backdrop-blur-sm border border-zinc-700 text-zinc-300 hover:border-[#b91c1c] hover:text-white flex items-center justify-center transition-all active:scale-90 shadow-md shrink-0 cursor-pointer"
+            className="w-8 h-8 rounded-xl bg-black/85 border border-zinc-700 text-zinc-300 hover:border-[#b91c1c] hover:text-white flex items-center justify-center transition-all active:scale-90 shadow-md shrink-0 cursor-pointer"
             title="تفاصيل الحلقات"
           >
             <Info className="w-4 h-4" />
@@ -127,10 +132,10 @@ export const MediaCard: React.FC<MediaCardProps> = ({
               e.stopPropagation();
               onToggleList(item.id);
             }}
-            className={`w-8 h-8 rounded-xl backdrop-blur-sm border flex items-center justify-center transition-all active:scale-90 shadow-md shrink-0 cursor-pointer ${
+            className={`w-8 h-8 rounded-xl border flex items-center justify-center transition-all active:scale-90 shadow-md shrink-0 cursor-pointer ${
               isSavedInList
                 ? 'bg-[#881337] border-rose-400 text-white'
-                : 'bg-black/80 border-zinc-700 text-zinc-300 hover:border-[#b91c1c] hover:text-white'
+                : 'bg-black/85 border-zinc-700 text-zinc-300 hover:border-[#b91c1c] hover:text-white'
             }`}
             title={isSavedInList ? 'إزالة من قائمتي' : 'إضافة لقائمتي'}
           >
@@ -141,16 +146,19 @@ export const MediaCard: React.FC<MediaCardProps> = ({
             )}
           </button>
         </div>
-      </div>
+      </a>
 
       {/* Exact B3 Card Footer */}
       <div className="p-3 flex flex-col justify-between flex-1 bg-[#101016]">
         <div>
           <h3 className="text-xs sm:text-sm font-black line-clamp-1">
-            <button
-              type="button"
-              onClick={() => onOpenDetails(item)}
-              className="text-white hover:text-rose-300 transition-colors cursor-pointer text-right"
+            <a
+              href={detailsHref}
+              onClick={(e) => {
+                e.preventDefault();
+                onOpenDetails(item);
+              }}
+              className="block text-white hover:text-rose-300 transition-colors cursor-pointer text-right truncate"
               title={item.title}
             >
               {item.title}
@@ -159,7 +167,7 @@ export const MediaCard: React.FC<MediaCardProps> = ({
                   - الحلقة {latestEpisodeNum}
                 </span>
               )}
-            </button>
+            </a>
           </h3>
 
           <div className="flex flex-wrap items-center gap-1.5 text-[11px] text-zinc-400 mt-1 font-medium">
@@ -190,4 +198,5 @@ export const MediaCard: React.FC<MediaCardProps> = ({
       </div>
     </div>
   );
-};
+});
+MediaCard.displayName = 'MediaCard';

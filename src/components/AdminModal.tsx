@@ -418,6 +418,9 @@ export const AdminModal: React.FC<AdminModalProps> = ({
                   onChange={(e) => setCategoryId(e.target.value as CategoryId)}
                   className="w-full bg-[#161620] border border-zinc-700 rounded-xl px-3.5 py-2 text-sm text-white outline-none"
                 >
+                  <option value="foreign_marvel">عالم مارفيل وسبايدرمان</option>
+                  <option value="foreign_horror">أفلام ومسلسلات الرعب</option>
+                  <option value="foreign_cartoons">كرتون وأنيميشن (مترجم ومدبلج)</option>
                   <option value="foreign_action">أكشن وإثارة</option>
                   <option value="foreign_drama">دراما أجنبية</option>
                   <option value="foreign_scifi">خيال علمي وفانتازيا</option>
@@ -689,7 +692,11 @@ export const AdminModal: React.FC<AdminModalProps> = ({
                 </div>
               </div>
             ) : (
-            <div className="divide-y divide-zinc-800/80 border border-zinc-800 rounded-2xl overflow-hidden">
+            <div className="space-y-3">
+              <div className="rounded-xl bg-amber-950/30 border border-amber-700/40 px-3.5 py-2.5 text-[11px] text-amber-200/90 leading-relaxed">
+                ملاحظة: أي تعديلات أو إضافات من لوحة التحكم تحفظ محلياً في هذا المتصفح فقط. لنشر أي عمل جديد لجميع الزوار وأرشفته في بحث جوجل يتم إضافته في كتالوج الموقع الرئيسي ورفعه.
+              </div>
+              <div className="divide-y divide-zinc-800/80 border border-zinc-800 rounded-2xl overflow-hidden">
               {items.map((item) => (
                 <div
                   key={item.id}
@@ -730,6 +737,7 @@ export const AdminModal: React.FC<AdminModalProps> = ({
                   </div>
                 </div>
               ))}
+              </div>
             </div>
             )}
           </div>

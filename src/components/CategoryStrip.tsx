@@ -1,5 +1,5 @@
 import React from 'react';
-import { Clapperboard, Film, Flame, Sparkles } from 'lucide-react';
+import { Clapperboard, Film, Flame, Ghost, Shield, Smile, Sparkles } from 'lucide-react';
 import { CATEGORIES } from '../data/catalog';
 import { CategoryId, NavTab } from '../types/media';
 
@@ -10,6 +10,18 @@ interface CategoryStripProps {
 export const CategoryStrip: React.FC<CategoryStripProps> = ({ onSelectCategory }) => {
   const renderIcon = (id: CategoryId) => {
     switch (id) {
+      case 'foreign_marvel':
+        return (
+          <Shield className="w-5 h-5 text-rose-500 group-hover:scale-105 transition-transform" />
+        );
+      case 'foreign_horror':
+        return (
+          <Ghost className="w-5 h-5 text-red-500 group-hover:scale-105 transition-transform" />
+        );
+      case 'foreign_cartoons':
+        return (
+          <Smile className="w-5 h-5 text-sky-400 group-hover:scale-105 transition-transform" />
+        );
       case 'foreign_drama':
         return (
           <Clapperboard className="w-5 h-5 text-red-400 group-hover:scale-105 transition-transform" />
@@ -32,7 +44,7 @@ export const CategoryStrip: React.FC<CategoryStripProps> = ({ onSelectCategory }
 
   return (
     <section className="max-w-7xl mx-auto px-4 md:px-8 py-5">
-      <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+      <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3.5">
         {CATEGORIES.map((cat) => (
           <div
             key={cat.id}

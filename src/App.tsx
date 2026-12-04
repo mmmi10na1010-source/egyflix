@@ -16,7 +16,8 @@ import { CATEGORIES, INITIAL_CATALOG } from './data/catalog';
 import { AdSettings, MediaItem, NavTab } from './types/media';
 import { buildWatchPath, updateSeoMetadata } from './utils/seo';
 
-const STORAGE_CATALOG_KEY = 'egyflix_b4_catalog_v5';
+const STORAGE_CATALOG_KEY = 'egyflix_b4_catalog_v6';
+const STORAGE_VIEWS_KEY = 'egyflix_b4_views_v1';
 const STORAGE_MYLIST_KEY = 'egyflix_b4_mylist_v1';
 const STORAGE_ADS_KEY = 'egyflix_b4_ads_v2';
 
@@ -31,6 +32,9 @@ const DEFAULT_AD_SETTINGS: AdSettings = {
 
 const VALID_TABS: NavTab[] = [
   'home',
+  'marvel',
+  'horror',
+  'cartoons',
   'action',
   'drama',
   'scifi',
@@ -51,10 +55,14 @@ interface ViewRoute {
 function normalizeSearchText(str: string): string {
   return str
     .toLowerCase()
-    .replace(/[\u064B-\u065F\u0670]/g, '')
-    .replace(/[أإآ]/g, 'ا')
+    .replace(/[\u064B-\u065F\u0670\u0640]/g, '')
+    .replace(/[أإآٱ]/g, 'ا')
     .replace(/ة/g, 'ه')
-    .replace(/ى/g, 'ي')
+    .replace(/[ىيئ]/g, 'ي')
+    .replace(/ؤ/g, 'و')
+    .replace(/ڤ/g, 'ف')
+    .replace(/پ/g, 'ب')
+    .replace(/گ/g, 'ك')
     .replace(/[^\p{L}\p{N}\s]/gu, ' ')
     .replace(/\s+/g, ' ')
     .trim();
@@ -121,16 +129,30 @@ function parseRouteFromLocation(): { route: ViewRoute; search: string } {
 
 export default function App() {
   const [items, setItems] = useState<MediaItem[]>(() => {
+    let base: MediaItem[] = INITIAL_CATALOG;
     try {
       const saved = localStorage.getItem(STORAGE_CATALOG_KEY);
       if (saved) {
         const parsed = JSON.parse(saved);
-        if (Array.isArray(parsed) && parsed.length > 0) return parsed;
+        if (Array.isArray(parsed) && parsed.length > 0) {
+          base = parsed;
+        }
+      }
+      const savedViews = localStorage.getItem(STORAGE_VIEWS_KEY);
+      if (savedViews) {
+        const viewsMap = JSON.parse(savedViews) as Record<string, number>;
+        if (viewsMap && typeof viewsMap === 'object') {
+          base = base.map((item) =>
+            typeof viewsMap[item.id] === 'number' && viewsMap[item.id] > item.views
+              ? { ...item, views: viewsMap[item.id] }
+              : item
+          );
+        }
       }
     } catch {
       // ignore storage errors
     }
-    return INITIAL_CATALOG;
+    return base;
   });
 
   const [myList, setMyList] = useState<string[]>(() => {
@@ -168,6 +190,7 @@ export default function App() {
   const initialParsed = useMemo(() => parseRouteFromLocation(), []);
   const [route, setRoute] = useState<ViewRoute>(initialParsed.route);
   const [searchQuery, setSearchQuery] = useState(initialParsed.search);
+  const [visibleGridCount, setVisibleGridCount] = useState(36);
   const [adminOpen, setAdminOpen] = useState(false);
   const [splashOpen, setSplashOpen] = useState(false);
 
@@ -183,12 +206,8 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    try {
-      localStorage.setItem(STORAGE_CATALOG_KEY, JSON.stringify(items));
-    } catch {
-      // ignore
-    }
-  }, [items]);
+    setVisibleGridCount(36);
+  }, [route.tab, searchQuery]);
 
   useEffect(() => {
     try {
@@ -235,13 +254,23 @@ export default function App() {
 
   const incrementViews = useCallback((id: string) => {
     setItems((prev) =>
-      prev.map((item) =>
-        item.id === id ? { ...item, views: (item.views || 0) + 1 } : item
-      )
+      prev.map((item) => {
+        if (item.id !== id) return item;
+        const nextViews = (item.views || 0) + 1;
+        try {
+          const raw = localStorage.getItem(STORAGE_VIEWS_KEY);
+          const map = raw ? (JSON.parse(raw) as Record<string, number>) : {};
+          map[id] = nextViews;
+          localStorage.setItem(STORAGE_VIEWS_KEY, JSON.stringify(map));
+        } catch {
+          // ignore storage quota errors
+        }
+        return { ...item, views: nextViews };
+      })
     );
   }, []);
 
-  const pushUrl = (url: string, replace = false) => {
+  const pushUrl = useCallback((url: string, replace = false) => {
     if (typeof window === 'undefined') return;
     if (window.location.pathname + window.location.search === url) return;
     if (replace) {
@@ -249,9 +278,9 @@ export default function App() {
     } else {
       window.history.pushState(null, '', url);
     }
-  };
+  }, []);
 
-  const navigateTab = (tab: NavTab) => {
+  const navigateTab = useCallback((tab: NavTab) => {
     setSearchQuery('');
     setRoute({
       mode: 'home',
@@ -263,9 +292,9 @@ export default function App() {
     });
     pushUrl(tab === 'home' ? '/' : `/?tab=${tab}`);
     window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
+  }, [pushUrl]);
 
-  const openWatch = (
+  const openWatch = useCallback((
     item: MediaItem,
     autoplay = false,
     episodeNum: number | null = null,
@@ -300,7 +329,7 @@ export default function App() {
       autoplay,
     }));
     window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
+  }, [pushUrl]);
 
   const activeWatchItem = useMemo(
     () =>
@@ -331,7 +360,7 @@ export default function App() {
   ]);
 
   const filteredItems = useMemo(() => {
-    let list = [...items];
+    let list = items;
 
     if (searchQuery.trim()) {
       const rawQ = searchQuery.trim().toLowerCase();
@@ -339,10 +368,14 @@ export default function App() {
       const tokens = normQ.split(' ').filter(Boolean);
 
       list = list.filter((i) => {
+        const catTitle =
+          CATEGORIES.find((c) => c.id === i.categoryId)?.titleAr || '';
         const haystack = normalizeSearchText(
           [
             i.title,
             i.originalTitle,
+            catTitle,
+            i.type === 'series' ? 'مسلسل مسلسلات' : 'فيلم افلام',
             ...(i.keywords || []),
             ...i.genres,
             ...i.cast,
@@ -359,6 +392,12 @@ export default function App() {
         }
         return tokens.length > 0 && tokens.every((t) => haystack.includes(t));
       });
+    } else if (route.tab === 'marvel') {
+      list = list.filter((i) => i.categoryId === 'foreign_marvel');
+    } else if (route.tab === 'horror') {
+      list = list.filter((i) => i.categoryId === 'foreign_horror');
+    } else if (route.tab === 'cartoons') {
+      list = list.filter((i) => i.categoryId === 'foreign_cartoons');
     } else if (route.tab === 'action') {
       list = list.filter((i) => i.categoryId === 'foreign_action');
     } else if (route.tab === 'drama') {
@@ -378,6 +417,9 @@ export default function App() {
 
   const tabHeading: Record<NavTab, string> = {
     home: 'الرئيسية',
+    marvel: 'عالم مارفيل وسبايدرمان والمعاقب',
+    horror: 'أفلام ومسلسلات الرعب الأجنبية المترجمة',
+    cartoons: 'كرتون وأنيميشن (مترجم ومدبلج للعربية)',
     action: 'أفلام ومسلسلات الأكشن والإثارة الأجنبية',
     drama: 'مسلسلات وأفلام الدراما الأجنبية المترجمة',
     scifi: 'أعمال الخيال العلمي والفانتازيا الأجنبية',
@@ -386,9 +428,23 @@ export default function App() {
     mylist: 'قائمتي الخاصة',
   };
 
+  const handleSaveCatalog = (nextItems: MediaItem[]) => {
+    setItems(nextItems);
+    try {
+      localStorage.setItem(STORAGE_CATALOG_KEY, JSON.stringify(nextItems));
+    } catch {
+      // ignore storage quota errors
+    }
+  };
+
   const handleResetCatalog = () => {
     setItems(INITIAL_CATALOG);
-    localStorage.setItem(STORAGE_CATALOG_KEY, JSON.stringify(INITIAL_CATALOG));
+    try {
+      localStorage.removeItem(STORAGE_CATALOG_KEY);
+      localStorage.removeItem(STORAGE_VIEWS_KEY);
+    } catch {
+      // ignore
+    }
   };
 
   const handleAdminClose = () => {
@@ -495,18 +551,32 @@ export default function App() {
                 )}
               </div>
             ) : (
-              <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
-                {filteredItems.map((item) => (
-                  <MediaCard
-                    key={item.id}
-                    item={item}
-                    onPlay={(x) => openWatch(x, true)}
-                    onOpenDetails={(x) => openWatch(x, false)}
-                    isSavedInList={isSavedInList(item.id)}
-                    onToggleList={toggleMyList}
-                  />
-                ))}
-              </div>
+              <>
+                <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+                  {filteredItems.slice(0, visibleGridCount).map((item) => (
+                    <div key={item.id} className="perf-grid-card">
+                      <MediaCard
+                        item={item}
+                        onPlay={(x) => openWatch(x, true)}
+                        onOpenDetails={(x) => openWatch(x, false)}
+                        isSavedInList={isSavedInList(item.id)}
+                        onToggleList={toggleMyList}
+                      />
+                    </div>
+                  ))}
+                </div>
+                {filteredItems.length > visibleGridCount && (
+                  <div className="mt-8 flex justify-center">
+                    <button
+                      type="button"
+                      onClick={() => setVisibleGridCount((c) => c + 36)}
+                      className="px-6 py-2.5 rounded-xl bg-gradient-to-r from-[#b91c1c] to-[#881337] hover:from-[#dc2626] hover:to-[#9F1239] text-white text-sm font-black shadow-lg cursor-pointer transition-transform active:scale-95"
+                    >
+                      عرض المزيد ({filteredItems.length - visibleGridCount} عمل متبقي)
+                    </button>
+                  </div>
+                )}
+              </>
             )}
           </div>
         ) : (
@@ -557,29 +627,26 @@ export default function App() {
                   onOpenDetails={(item) => openWatch(item, false)}
                 />
 
-                <div id="section-foreign_drama">
-                  <CategoryRow
-                    category={CATEGORIES[1]}
-                    items={items.filter((i) => i.categoryId === 'foreign_drama')}
-                    onPlay={(x) => openWatch(x, true)}
-                    onOpenDetails={(x) => openWatch(x, false)}
-                    isSavedInList={isSavedInList}
-                    onToggleList={toggleMyList}
-                    onViewAll={navigateTab}
-                  />
-                </div>
-
-                <div id="section-foreign_action">
-                  <CategoryRow
-                    category={CATEGORIES[0]}
-                    items={items.filter((i) => i.categoryId === 'foreign_action')}
-                    onPlay={(x) => openWatch(x, true)}
-                    onOpenDetails={(x) => openWatch(x, false)}
-                    isSavedInList={isSavedInList}
-                    onToggleList={toggleMyList}
-                    onViewAll={navigateTab}
-                  />
-                </div>
+                {[
+                  { id: 'foreign_marvel', list: items.filter((i) => i.categoryId === 'foreign_marvel') },
+                  { id: 'foreign_horror', list: items.filter((i) => i.categoryId === 'foreign_horror') },
+                ].map(({ id, list }) => {
+                  const cat = CATEGORIES.find((c) => c.id === id);
+                  if (!cat || list.length === 0) return null;
+                  return (
+                    <div key={id} id={`section-${id}`}>
+                      <CategoryRow
+                        category={cat}
+                        items={list}
+                        onPlay={(x) => openWatch(x, true)}
+                        onOpenDetails={(x) => openWatch(x, false)}
+                        isSavedInList={isSavedInList}
+                        onToggleList={toggleMyList}
+                        onViewAll={navigateTab}
+                      />
+                    </div>
+                  );
+                })}
 
                 <div className="max-w-7xl mx-auto px-4 md:px-8 my-5">
                   <PromoBanner
@@ -588,29 +655,34 @@ export default function App() {
                   />
                 </div>
 
-                <div id="section-foreign_scifi">
-                  <CategoryRow
-                    category={CATEGORIES[2]}
-                    items={items.filter((i) => i.categoryId === 'foreign_scifi')}
-                    onPlay={(x) => openWatch(x, true)}
-                    onOpenDetails={(x) => openWatch(x, false)}
-                    isSavedInList={isSavedInList}
-                    onToggleList={toggleMyList}
-                    onViewAll={navigateTab}
-                  />
-                </div>
-
-                <div id="section-foreign_movies">
-                  <CategoryRow
-                    category={CATEGORIES[3]}
-                    items={items.filter((i) => i.categoryId === 'foreign_movies')}
-                    onPlay={(x) => openWatch(x, true)}
-                    onOpenDetails={(x) => openWatch(x, false)}
-                    isSavedInList={isSavedInList}
-                    onToggleList={toggleMyList}
-                    onViewAll={navigateTab}
-                  />
-                </div>
+                {[
+                  { id: 'foreign_cartoons', list: items.filter((i) => i.categoryId === 'foreign_cartoons') },
+                  { id: 'foreign_action', list: items.filter((i) => i.categoryId === 'foreign_action') },
+                  { id: 'foreign_drama', list: items.filter((i) => i.categoryId === 'foreign_drama') },
+                  { id: 'foreign_scifi', list: items.filter((i) => i.categoryId === 'foreign_scifi') },
+                  {
+                    id: 'foreign_movies',
+                    list: items.filter(
+                      (i) => i.type === 'movie' && i.categoryId !== 'foreign_cartoons'
+                    ),
+                  },
+                ].map(({ id, list }) => {
+                  const cat = CATEGORIES.find((c) => c.id === id);
+                  if (!cat || list.length === 0) return null;
+                  return (
+                    <div key={id} id={`section-${id}`}>
+                      <CategoryRow
+                        category={cat}
+                        items={list}
+                        onPlay={(x) => openWatch(x, true)}
+                        onOpenDetails={(x) => openWatch(x, false)}
+                        isSavedInList={isSavedInList}
+                        onToggleList={toggleMyList}
+                        onViewAll={navigateTab}
+                      />
+                    </div>
+                  );
+                })}
               </>
             )}
           </div>
@@ -641,7 +713,7 @@ export default function App() {
         isOpen={adminOpen}
         items={items}
         adSettings={adSettings}
-        onSaveItems={setItems}
+        onSaveItems={handleSaveCatalog}
         onSaveAdSettings={setAdSettings}
         onResetCatalog={handleResetCatalog}
         onClose={handleAdminClose}

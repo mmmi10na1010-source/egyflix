@@ -29,11 +29,14 @@ export const Navbar: React.FC<NavbarProps> = ({
 
   const navItems: { id: NavTab; label: string }[] = [
     { id: 'home', label: 'الرئيسية' },
-    { id: 'drama', label: 'دراما أجنبية' },
-    { id: 'action', label: 'أكشن وإثارة' },
+    { id: 'marvel', label: 'مارفيل' },
+    { id: 'horror', label: 'رعب' },
+    { id: 'cartoons', label: 'كرتون' },
+    { id: 'action', label: 'أكشن' },
+    { id: 'drama', label: 'دراما' },
     { id: 'scifi', label: 'خيال علمي' },
-    { id: 'movies', label: 'أفلام أجنبية' },
-    { id: 'series', label: 'مسلسلات أجنبية' },
+    { id: 'movies', label: 'أفلام' },
+    { id: 'series', label: 'مسلسلات' },
     { id: 'mylist', label: myListCount > 0 ? `قائمتي (${myListCount})` : 'قائمتي' },
   ];
 
@@ -43,13 +46,13 @@ export const Navbar: React.FC<NavbarProps> = ({
   };
 
   return (
-    <header className="sticky top-0 z-40 w-full bg-[#060608]/95 backdrop-blur-md border-b border-zinc-800/80 transition-colors">
+    <header className="sticky top-0 z-40 w-full bg-[#060608]/[0.97] border-b border-zinc-800/80 transition-colors">
       <div className="max-w-7xl mx-auto px-4 md:px-8 h-16 flex items-center justify-between gap-4">
         <div className="flex items-center gap-6 shrink-0">
           <EgyflixLogo size="md" onClick={() => handleSelect('home')} />
         </div>
 
-        <nav className="hidden lg:flex items-center gap-5 text-sm font-semibold">
+        <nav className="hidden lg:flex items-center gap-3.5 xl:gap-4 text-xs xl:text-sm font-semibold">
           {navItems.map((item) => {
             const isActive = activeTab === item.id;
             return (

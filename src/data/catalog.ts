@@ -2,29 +2,47 @@ import { CategoryMeta, MediaItem } from '../types/media';
 
 export const CATEGORIES: CategoryMeta[] = [
   {
-    id: 'foreign_action',
-    tab: 'action',
-    titleAr: 'أكشن وإثارة أجنبية',
-    subtitleAr: 'أقوى مسلسلات وأفلام الأكشن والجريمة والغموض الأجنبية المترجمة',
+    "id": "foreign_marvel",
+    "tab": "marvel",
+    "titleAr": "عالم مارفيل وسبايدرمان",
+    "subtitleAr": "جميع أفلام مارفيل MCU وسبايدرمان بجميع نسخه والمعاقب Punisher كاملة مترجمة"
   },
   {
-    id: 'foreign_drama',
-    tab: 'drama',
-    titleAr: 'دراما أجنبية مترجمة',
-    subtitleAr: 'أحدث المسلسلات الدرامية العالمية المترجمة بجودة عالية FHD',
+    "id": "foreign_horror",
+    "tab": "horror",
+    "titleAr": "أفلام ومسلسلات الرعب",
+    "subtitleAr": "أقوى أفلام ومسلسلات الرعب والغموض والإثارة المرعبة مترجمة بجودة FHD"
   },
   {
-    id: 'foreign_scifi',
-    tab: 'scifi',
-    titleAr: 'خيال علمي وفانتازيا',
-    subtitleAr: 'أضخم مسلسلات وأفلام الخيال العلمي والملاحم العالمية المترجمة',
+    "id": "foreign_cartoons",
+    "tab": "cartoons",
+    "titleAr": "كرتون وأنيميشن (مترجم ومدبلج)",
+    "subtitleAr": "أجمل أفلام ومسلسلات الكرتون والأنيميشن العالمية المترجمة والمدبلجة للعربية"
   },
   {
-    id: 'foreign_movies',
-    tab: 'movies',
-    titleAr: 'أفلام أجنبية مترجمة',
-    subtitleAr: 'أحدث أفلام هوليوود والسينما العالمية المترجمة بأعلى جودة 1080p FHD',
+    "id": "foreign_action",
+    "tab": "action",
+    "titleAr": "أكشن وإثارة أجنبية",
+    "subtitleAr": "أقوى مسلسلات وأفلام الأكشن والجريمة والغموض الأجنبية المترجمة"
   },
+  {
+    "id": "foreign_drama",
+    "tab": "drama",
+    "titleAr": "دراما أجنبية مترجمة",
+    "subtitleAr": "أحدث المسلسلات الدرامية العالمية المترجمة بجودة عالية FHD"
+  },
+  {
+    "id": "foreign_scifi",
+    "tab": "scifi",
+    "titleAr": "خيال علمي وفانتازيا",
+    "subtitleAr": "أضخم مسلسلات وأفلام الخيال العلمي والملاحم العالمية المترجمة"
+  },
+  {
+    "id": "foreign_movies",
+    "tab": "movies",
+    "titleAr": "أفلام أجنبية مترجمة",
+    "subtitleAr": "أحدث أفلام هوليوود والسينما العالمية المترجمة بأعلى جودة 1080p FHD"
+  }
 ];
 
 export const INITIAL_CATALOG: MediaItem[] = [
@@ -696,6 +714,1044 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "updatedAt": "2026-12-03"
   },
   {
+    "id": "peaky-blinders",
+    "type": "series",
+    "categoryId": "foreign_action",
+    "title": "بيكي بلايندرز (Peaky Blinders)",
+    "originalTitle": "Peaky Blinders",
+    "keywords": [
+      "بيكي بلايندرز",
+      "بيكي بليندر",
+      "توماس شيلبي",
+      "Peaky Blinders"
+    ],
+    "year": 2022,
+    "rating": 8.8,
+    "quality": "1080p FHD",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "جريمة",
+      "دراما",
+      "تاريخي",
+      "أكشن"
+    ],
+    "synopsis": "ملحمة جريمة وتاريخ كاملة المواسم تتبع صعود عائلة شيلبي وعصابة البيكي بلايندرز في شوارع برمنغهام بعد الحرب العالمية الأولى بقيادة توماس شيلبي.",
+    "cast": [
+      "كيليان مورفي",
+      "بول أندرسون",
+      "هيلين ماكروري",
+      "توم هاردي"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt2442560/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt2442560/img",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": true,
+    "isExclusive": false,
+    "views": 482000,
+    "seasons": [
+      {
+        "id": "peaky-blinders-s1",
+        "seasonNumber": 1,
+        "title": "الموسم الأول",
+        "episodes": [
+          {
+            "id": "peaky-blinders-s1-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 1 من الموسم الأول من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s1-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-qj73xusoww63.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s1-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-565jr4porjal.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "peaky-blinders-s1-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 2 من الموسم الأول من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s1-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-674zeucnn047.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s1-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-5ag4wuxjqj1t.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "peaky-blinders-s1-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 3 من الموسم الأول من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s1-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-al5eb9k72x8m.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s1-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-zt8l8jffv40k.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "peaky-blinders-s1-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 4 من الموسم الأول من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s1-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-wvs0uu6r6aoi.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s1-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-bcivkyzqvh3l.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "peaky-blinders-s1-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 5 من الموسم الأول من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s1-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-o2h7defz2eip.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s1-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-3ls9be6lr20b.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "peaky-blinders-s1-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 6 من الموسم الأول من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s1-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-e27c25dbm2zd.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s1-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-e3vos6q32c3f.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "peaky-blinders-s2",
+        "seasonNumber": 2,
+        "title": "الموسم الثاني",
+        "episodes": [
+          {
+            "id": "peaky-blinders-s2-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 1 من الموسم الثاني من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s2-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-qehbadr89s75.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s2-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-2doo4hq1n37v.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "peaky-blinders-s2-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 2 من الموسم الثاني من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s2-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-24f29f0yyn3a.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s2-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-4tajdibuxemd.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "peaky-blinders-s2-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 3 من الموسم الثاني من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s2-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-uh0ghuaqvv3h.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s2-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-8urpvt0j3wj5.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "peaky-blinders-s2-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 4 من الموسم الثاني من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s2-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-2obvz5yvebon.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s2-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-fss8gpa3eflc.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "peaky-blinders-s2-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 5 من الموسم الثاني من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s2-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-6yfmk4h8y0ur.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s2-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-vvelj78wc6jj.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "peaky-blinders-s2-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 6 من الموسم الثاني من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s2-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-uezb9ow28y9r.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s2-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-2pq4frvrpwed.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "peaky-blinders-s3",
+        "seasonNumber": 3,
+        "title": "الموسم الثالث",
+        "episodes": [
+          {
+            "id": "peaky-blinders-s3-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 1 من الموسم الثالث من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s3-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-iqu8jj9onhbo.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s3-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-e1vg2qw2ez2s.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "peaky-blinders-s3-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 2 من الموسم الثالث من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s3-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-nlt8o4hx4hjw.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s3-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-lcrjgmgdgrxa.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "peaky-blinders-s3-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 3 من الموسم الثالث من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s3-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-2mkn9rryj54a.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s3-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-ywpd8h3nmwvs.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "peaky-blinders-s3-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 4 من الموسم الثالث من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s3-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-pwvpcj7lin90.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s3-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-1wzepjxpi940.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "peaky-blinders-s3-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 5 من الموسم الثالث من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s3-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-5bxgxo6u370o.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s3-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-bt5pyxo7ute1.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "peaky-blinders-s3-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 6 من الموسم الثالث من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s3-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-yzpb5bc2vb97.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s3-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-a3hlcu26usaj.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "peaky-blinders-s4",
+        "seasonNumber": 4,
+        "title": "الموسم الرابع",
+        "episodes": [
+          {
+            "id": "peaky-blinders-s4-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 1 من الموسم الرابع من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s4-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-sf0q8toca984.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s4-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-sx7qum9puxmt.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "peaky-blinders-s4-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 2 من الموسم الرابع من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s4-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-py6b3dpwqv45.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s4-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-2m3fc819o0re.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "peaky-blinders-s4-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 3 من الموسم الرابع من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s4-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-wcx9547camxa.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s4-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-rzo0hq6wbiye.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "peaky-blinders-s4-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 4 من الموسم الرابع من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s4-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-vbyvrmyu8cvc.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s4-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-ulsh6moky080.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "peaky-blinders-s4-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 5 من الموسم الرابع من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s4-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-fezr7gcgy227.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s4-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-n52g2u8dvdfw.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "peaky-blinders-s4-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 6 من الموسم الرابع من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s4-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-uchw93vf64vw.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s4-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-j9zfu0yd2ot2.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "peaky-blinders-s5",
+        "seasonNumber": 5,
+        "title": "الموسم الخامس",
+        "episodes": [
+          {
+            "id": "peaky-blinders-s5-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 1 من الموسم الخامس من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s5-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-015b74y4mv7b.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s5-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-hedsi1dmyl64.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "peaky-blinders-s5-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 2 من الموسم الخامس من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s5-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-fa3ggrnpgteu.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s5-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-n1e09xn9aljv.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "peaky-blinders-s5-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 3 من الموسم الخامس من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s5-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-zml1102ft7be.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s5-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-9wbafx6hr4pk.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "peaky-blinders-s5-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 4 من الموسم الخامس من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s5-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-cq5yr5sqowgq.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s5-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-9p2syo63bx8q.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "peaky-blinders-s5-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 5 من الموسم الخامس من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s5-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-ukyg6283h9jl.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s5-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-5zt7r8zs29ma.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "peaky-blinders-s5-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 6 من الموسم الخامس من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s5-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-c4k6jvr8pks5.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s5-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-hv5f7zqilgnl.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "peaky-blinders-s6",
+        "seasonNumber": 6,
+        "title": "الموسم السادس",
+        "episodes": [
+          {
+            "id": "peaky-blinders-s6-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 1 من الموسم السادس من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s6-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-lj704d512xhw.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s6-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-icsbg9qfa9b2.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "peaky-blinders-s6-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 2 من الموسم السادس من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s6-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-2kkllq0i8jlu.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s6-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-f1fh3b96egm1.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "peaky-blinders-s6-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 3 من الموسم السادس من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s6-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-tui8rgupb7dl.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s6-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-697xe2274sgm.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "peaky-blinders-s6-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 4 من الموسم السادس من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s6-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-zvcdoisnij03.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s6-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-1nnll2k46sfv.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "peaky-blinders-s6-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 5 من الموسم السادس من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s6-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-o4m6xosgz4ej.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s6-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-wzcyk00jkarn.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "peaky-blinders-s6-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 6 من الموسم السادس من بيكي بلايندرز (Peaky Blinders) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "peaky-blinders-s6-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-vpfml060qj8h.html",
+                "type": "embed"
+              },
+              {
+                "id": "peaky-blinders-s6-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-0qe01xhxvuok.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "avengers-endgame-2019",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "المنتقمون: نهاية اللعبة (Avengers: Endgame)",
+    "originalTitle": "Avengers: Endgame",
+    "keywords": [
+      "افنجرز 4",
+      "اند جيم",
+      "نهاية اللعبة",
+      "مارفل",
+      "Avengers Endgame",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2019,
+    "rating": 8.5,
+    "quality": "1080p FHD",
+    "duration": "3س 01د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "خيال علمي",
+      "ملحمي"
+    ],
+    "synopsis": "بعد الكارثة المدمرة التي أحدثها ثانوس، يجمع الناجون من المنتقمين قواهم في خطة سفر عبر الزمن لإصلاح الكون واستعادة من فقدوهم.",
+    "cast": [
+      "روبرت داوني جونيور",
+      "كريس إيفانز",
+      "سكارليت جوهانسون",
+      "مارك رافالو"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt4154796/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt4154796/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": true,
+    "isExclusive": false,
+    "views": 351500,
+    "servers": [
+      {
+        "id": "avengers-endgame-2019-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-79edu6yxyagr.html",
+        "type": "embed"
+      },
+      {
+        "id": "avengers-endgame-2019-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-79edu6xxyagr.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "spider-man-no-way-home-2021",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "سبايدرمان: لا عودة إلى الديار (No Way Home)",
+    "originalTitle": "Spider-Man: No Way Home",
+    "keywords": [
+      "سبايدر مان نو واي هوم",
+      "لا عودة الى الديار",
+      "اسبايدر مان",
+      "مارفل",
+      "No Way Home",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2021,
+    "rating": 8.3,
+    "quality": "1080p FHD",
+    "duration": "2س 28د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "فانتازيا",
+      "مغامرة"
+    ],
+    "synopsis": "بعد انكشاف هويته، يلجأ بيتر إلى تعويذة سحرية من دكتور سترينج تنفتح بسببها الأكوان المتعددة وتجلب أخطر أعدائه ونسخه الأخرى.",
+    "cast": [
+      "توم هولاند",
+      "توبي ماغواير",
+      "أندرو غارفيلد",
+      "زندايا"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt10872600/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt10872600/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": true,
+    "isExclusive": false,
+    "views": 368500,
+    "servers": [
+      {
+        "id": "spider-man-no-way-home-2021-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-7hiw1289noko.html",
+        "type": "embed"
+      },
+      {
+        "id": "spider-man-no-way-home-2021-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-ee8w1byc6l6h.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
     "id": "ballerina-2025",
     "type": "movie",
     "categoryId": "foreign_action",
@@ -1331,63 +2387,1623 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "updatedAt": "2026-12-03"
   },
   {
-    "id": "dune-part-two",
+    "id": "zootopia-2-2025",
     "type": "movie",
-    "categoryId": "foreign_movies",
-    "title": "كثيب: الجزء الثاني (Dune: Part Two)",
-    "originalTitle": "Dune: Part Two",
+    "categoryId": "foreign_cartoons",
+    "title": "زوتوبيا 2 (Zootopia 2)",
+    "originalTitle": "Zootopia 2",
     "keywords": [
-      "كثيب 2",
-      "ديون 2",
-      "Dune Part Two",
-      "Dune 2",
-      "تيموثي شالاميه"
+      "زوتوبيا 2",
+      "زوتوبيا",
+      "كرتون",
+      "Zootopia 2",
+      "ديزني"
     ],
-    "year": 2024,
-    "rating": 8.6,
+    "year": 2025,
+    "rating": 8.0,
     "quality": "4K UHD",
-    "duration": "2س 46د",
+    "duration": "1س 48د",
     "country": "الولايات المتحدة",
     "genres": [
-      "خيال علمي",
-      "مغامرة",
-      "ملحمي"
+      "أنيميشن",
+      "كرتون",
+      "كوميديا",
+      "مغامرة"
     ],
-    "synopsis": "يتحد بول أتريديس مع تشاني وشعب الفريمن في حرب انتقام ضد المتآمرين الذين دمروا عائلته، ليواجه خياراً مصيرياً بين حب حياته ومستقبل الكون.",
+    "synopsis": "تعود المحققة جودي هوبس والثعلب نيك وايلد في قضية غامضة جديدة تقلب مدينة الحيوانات زوتوبيا رأساً على عقب.",
     "cast": [
-      "تيموثي شالاميه",
-      "زيندايا",
-      "ريبيكا فيرغسون",
-      "خافيير بارديم"
+      "جينيفر غودوين",
+      "جيسون بيتمان",
+      "كي هوي كوان"
     ],
-    "posterUrl": "https://images.metahub.space/poster/medium/tt15239678/img",
-    "backdropUrl": "https://images.metahub.space/background/medium/tt15239678/img",
+    "posterUrl": "https://images.metahub.space/poster/medium/tt26443597/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt26443597/img",
     "posterTheme": {
-      "bgFrom": "#1f1308",
+      "bgFrom": "#1c0f0a",
       "bgTo": "#09090d",
-      "accent": "#d97706",
+      "accent": "#e11d48",
       "motif": "storm"
     },
     "isFeatured": true,
     "isExclusive": true,
-    "views": 415000,
+    "views": 341200,
     "servers": [
       {
-        "id": "dune-part-two-srv1",
-        "name": "سيرفر 1 (VIP فائق السرعة)",
-        "quality": "4K UHD",
-        "url": "https://liiivideo.com/embed-3qw0lhmmwehm.html",
+        "id": "zootopia-2-2025-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-b0yfq0qgy408.html",
         "type": "embed"
       },
       {
-        "id": "dune-part-two-srv2",
-        "name": "سيرفر 2 (سريع HD)",
-        "quality": "4K UHD",
-        "url": "https://vidspeeds.org/embed-ar2owblvaztm.html",
+        "id": "zootopia-2-2025-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-nrhto6bwyepo.html",
         "type": "embed"
       }
     ],
     "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "the-conjuring-2013",
+    "type": "movie",
+    "categoryId": "foreign_horror",
+    "title": "الشعوذة 1 (The Conjuring)",
+    "originalTitle": "The Conjuring",
+    "keywords": [
+      "كونجورينج",
+      "الشعوذة",
+      "رعب",
+      "The Conjuring"
+    ],
+    "year": 2013,
+    "rating": 7.5,
+    "quality": "1080p FHD",
+    "duration": "1س 52د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "رعب",
+      "غموض",
+      "إثارة"
+    ],
+    "synopsis": "يساعد المحققان إد ولورين وارين عائلة تعيش الرعب في مزرعة معزولة تطاردها قوى شيطانية مظلمة.",
+    "cast": [
+      "فيرا فارميغا",
+      "باتريك ويلسون",
+      "ليلي تايلور"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt1457767/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt1457767/img",
+    "posterTheme": {
+      "bgFrom": "#16060a",
+      "bgTo": "#050507",
+      "accent": "#991b1b",
+      "motif": "mystery"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 300500,
+    "servers": [
+      {
+        "id": "the-conjuring-2013-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-anqctd97jnfe.html",
+        "type": "embed"
+      },
+      {
+        "id": "the-conjuring-2013-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-27qw5fg775bo.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "breaking-bad",
+    "type": "series",
+    "categoryId": "foreign_drama",
+    "title": "اختلال ضال (Breaking Bad)",
+    "originalTitle": "Breaking Bad",
+    "keywords": [
+      "بريكنج باد",
+      "اختلال ضال",
+      "والتر وايت",
+      "Breaking Bad"
+    ],
+    "year": 2013,
+    "rating": 9.5,
+    "quality": "1080p FHD",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "جريمة",
+      "دراما",
+      "إثارة"
+    ],
+    "synopsis": "مدرس كيمياء هادئ يكتشف إصابته بالسرطان، فيتعاون مع طالب سابق لبناء إمبراطورية لتأمين مستقبل عائلته في واحدة من أعظم المسلسلات في التاريخ.",
+    "cast": [
+      "براين كرانستون",
+      "آرون بول",
+      "آنا غان"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt0903747/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt0903747/img",
+    "posterTheme": {
+      "bgFrom": "#121324",
+      "bgTo": "#09090d",
+      "accent": "#6366f1",
+      "motif": "crown"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 599000,
+    "seasons": [
+      {
+        "id": "breaking-bad-s1",
+        "seasonNumber": 1,
+        "title": "الموسم الأول",
+        "episodes": [
+          {
+            "id": "breaking-bad-s1-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 1 من الموسم الأول من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s1-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-fu4i89mbjikq.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s1-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://www.vidspeeds.com/embed-o7ffcej3eogq.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s1-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 2 من الموسم الأول من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s1-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-aqbmz6r4cyxl.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s1-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://www.vidspeeds.com/embed-bwgseoqdz4yx.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s1-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 3 من الموسم الأول من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s1-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-1vifahqvbwjb.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s1-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://www.vidspeeds.com/embed-ib2gsi8xvhla.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s1-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 4 من الموسم الأول من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s1-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-rjrzt8x0s4gq.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s1-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://www.vidspeeds.com/embed-457bkf35oftw.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s1-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 5 من الموسم الأول من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s1-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-awuuchmlhdb5.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s1-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://www.vidspeeds.com/embed-b138pkmcsn79.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s1-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 6 من الموسم الأول من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s1-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-ij4uooymd3aw.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s1-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://www.vidspeeds.com/embed-fb53srfpkrv1.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s1-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 7 من الموسم الأول من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s1-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-0scrnb5htoj1.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s1-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://www.vidspeeds.com/embed-7ux5qj7o4ftv.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "breaking-bad-s2",
+        "seasonNumber": 2,
+        "title": "الموسم الثاني",
+        "episodes": [
+          {
+            "id": "breaking-bad-s2-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 1 من الموسم الثاني من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s2-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-6yzapshnei2a.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s2-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://www.vidspeeds.com:2096/embed-4vu3rdmvpuao.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s2-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 2 من الموسم الثاني من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s2-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-upmzmrhxmcda.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s2-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://www.vidspeeds.com:2096/embed-6qvoeqwcq4kj.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s2-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 3 من الموسم الثاني من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s2-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-xgm064r4tfgj.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s2-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://www.vidspeeds.com:2096/embed-xlv7nvouc1k5.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s2-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 4 من الموسم الثاني من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s2-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-du0gtdd9o5cx.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s2-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://www.vidspeeds.com:2096/embed-eu6tawhks7f3.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s2-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 5 من الموسم الثاني من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s2-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-q25sk9i3352n.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s2-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://www.vidspeeds.com:2096/embed-p6jnqv7lnmt6.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s2-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 6 من الموسم الثاني من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s2-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-ayjvds4g3k4y.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s2-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://www.vidspeeds.com:2096/embed-c9c63b2s20ay.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s2-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 7 من الموسم الثاني من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s2-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-hoa5scp68jvq.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s2-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://www.vidspeeds.com:2096/embed-ljdsehh9ekpk.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s2-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 8 من الموسم الثاني من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s2-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-mpwstp6dutj7.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s2-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://www.vidspeeds.com:2096/embed-wtdszmgps0pn.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s2-ep-9",
+            "episodeNumber": 9,
+            "title": "الحلقة 9",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 9 من الموسم الثاني من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s2-e9-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-huwyr4ucrysp.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s2-e9-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://www.vidspeeds.com:2096/embed-f9s4ekcyyx9k.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s2-ep-10",
+            "episodeNumber": 10,
+            "title": "الحلقة 10",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 10 من الموسم الثاني من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s2-e10-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-v0m0ax6yhfwm.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s2-e10-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://www.vidspeeds.com:2096/embed-59nhr5wlyvz6.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s2-ep-11",
+            "episodeNumber": 11,
+            "title": "الحلقة 11",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 11 من الموسم الثاني من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s2-e11-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-nxtl0la47g6n.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s2-e11-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://www.vidspeeds.com:2096/embed-1qnqi5j4r8o9.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s2-ep-12",
+            "episodeNumber": 12,
+            "title": "الحلقة 12",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 12 من الموسم الثاني من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s2-e12-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-g7qc5wbphfkl.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s2-e12-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://www.vidspeeds.com:2096/embed-569zza0ysoum.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s2-ep-13",
+            "episodeNumber": 13,
+            "title": "الحلقة 13",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 13 من الموسم الثاني من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s2-e13-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-uwcovelwhdke.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s2-e13-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://www.vidspeeds.com:2096/embed-fqjnf6kefouk.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "breaking-bad-s3",
+        "seasonNumber": 3,
+        "title": "الموسم الثالث",
+        "episodes": [
+          {
+            "id": "breaking-bad-s3-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 1 من الموسم الثالث من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s3-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-pev8m18u2p8u.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s3-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.to/embed-zx1q4qvdyd72.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s3-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 2 من الموسم الثالث من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s3-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-c77gqwej4zqj.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s3-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.to/embed-lqqdw81q5ydz.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s3-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 3 من الموسم الثالث من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s3-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-z6b1h3h2j1tp.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s3-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.to/embed-lb8eeep8yulv.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s3-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 4 من الموسم الثالث من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s3-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-jwmy4wc5asl5.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s3-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.to/embed-ugytqa3ht9p8.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s3-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 5 من الموسم الثالث من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s3-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-5648ux8pto1m.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s3-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.to/embed-2ln0awbay6vo.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s3-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 6 من الموسم الثالث من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s3-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-uanjdrot750l.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s3-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.to/embed-80er5ez5h3iq.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s3-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 7 من الموسم الثالث من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s3-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-wo4acga804i4.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s3-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.to/embed-63r8zjv4dkx8.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s3-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 8 من الموسم الثالث من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s3-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-f4qu5ax32n3g.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s3-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.to/embed-a61comepm4b8.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s3-ep-9",
+            "episodeNumber": 9,
+            "title": "الحلقة 9",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 9 من الموسم الثالث من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s3-e9-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-sricb4tide2z.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s3-e9-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.to/embed-t7x3pao5ltw8.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s3-ep-10",
+            "episodeNumber": 10,
+            "title": "الحلقة 10",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 10 من الموسم الثالث من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s3-e10-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-p06aabiomrcp.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s3-e10-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.to/embed-6o3ksduk8guc.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s3-ep-11",
+            "episodeNumber": 11,
+            "title": "الحلقة 11",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 11 من الموسم الثالث من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s3-e11-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-epotv8qs63pc.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s3-e11-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.to/embed-c47or9h8wsc6.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s3-ep-12",
+            "episodeNumber": 12,
+            "title": "الحلقة 12",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 12 من الموسم الثالث من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s3-e12-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-mu6ntpxehu6m.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s3-e12-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.to/embed-xaghkxpsw7fh.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s3-ep-13",
+            "episodeNumber": 13,
+            "title": "الحلقة 13",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 13 من الموسم الثالث من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s3-e13-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-ehn0us1mw0hf.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s3-e13-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.to/embed-ix8iyf4sruhz.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "breaking-bad-s4",
+        "seasonNumber": 4,
+        "title": "الموسم الرابع",
+        "episodes": [
+          {
+            "id": "breaking-bad-s4-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 1 من الموسم الرابع من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s4-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-8wtc2fg392b9.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s4-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.to/embed-igmjdhlgl7tz.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s4-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 2 من الموسم الرابع من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s4-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-bervyr8ksmqs.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s4-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.to/embed-95zqyv87d23b.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s4-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 3 من الموسم الرابع من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s4-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-onmjx3f3i1i3.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s4-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.to/embed-wmn03n5zc5aa.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s4-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 4 من الموسم الرابع من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s4-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-7tjyymruvwht.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s4-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-jaz54kcfjf9c.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s4-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 5 من الموسم الرابع من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s4-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-tg38rpb2tn9x.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s4-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-km0m0gewv0hk.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s4-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 6 من الموسم الرابع من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s4-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-adedi2zb1clr.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s4-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-e3mi84gm03tt.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s4-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 7 من الموسم الرابع من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s4-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-3g4zcm7edkcz.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s4-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-2olk8fn5u72a.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s4-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 8 من الموسم الرابع من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s4-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-44eg64gp2t9k.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s4-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-624jva7jcycl.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s4-ep-9",
+            "episodeNumber": 9,
+            "title": "الحلقة 9",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 9 من الموسم الرابع من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s4-e9-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-quzsdbhmju3v.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s4-e9-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-8wrdv7ztcl1n.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s4-ep-10",
+            "episodeNumber": 10,
+            "title": "الحلقة 10",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 10 من الموسم الرابع من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s4-e10-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-57sghcvh39gb.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s4-e10-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-01ir9402d9q8.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s4-ep-11",
+            "episodeNumber": 11,
+            "title": "الحلقة 11",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 11 من الموسم الرابع من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s4-e11-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-kfeglhsuig88.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s4-e11-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-33ad2up7vw4w.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s4-ep-12",
+            "episodeNumber": 12,
+            "title": "الحلقة 12",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 12 من الموسم الرابع من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s4-e12-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-2vd8nggddmpr.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s4-e12-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-wz54zjkadrks.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s4-ep-13",
+            "episodeNumber": 13,
+            "title": "الحلقة 13",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 13 من الموسم الرابع من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s4-e13-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-bmsus3yte91a.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s4-e13-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-frpoe5jzt9qr.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "breaking-bad-s5",
+        "seasonNumber": 5,
+        "title": "الموسم الخامس",
+        "episodes": [
+          {
+            "id": "breaking-bad-s5-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 1 من الموسم الخامس من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s5-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-sbujdjdu5pmf.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s5-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-b79x02rt5lr3.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s5-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 2 من الموسم الخامس من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s5-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-i4xn1ci18oj2.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s5-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-ssjrk71tjute.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s5-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 3 من الموسم الخامس من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s5-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-tcut9cils46p.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s5-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-ke1mqe6ncq46.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s5-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 4 من الموسم الخامس من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s5-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-fvo3xc25cur3.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s5-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-xn6p60jk8wuw.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s5-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 5 من الموسم الخامس من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s5-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-ylm17nnarj4t.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s5-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-1almif46fu2i.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s5-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 6 من الموسم الخامس من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s5-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-wf3t71eoxlib.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s5-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-qrqotugtjc2q.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s5-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 7 من الموسم الخامس من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s5-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-ucob296bi01q.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s5-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-dvtgv2ipmy8j.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s5-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 8 من الموسم الخامس من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s5-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-yvn61o6mntgi.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s5-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-ac2d2swd9h25.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s5-ep-9",
+            "episodeNumber": 9,
+            "title": "الحلقة 9",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 9 من الموسم الخامس من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s5-e9-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-cc0153h2wvx9.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s5-e9-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-vgny6i0xdkl9.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s5-ep-10",
+            "episodeNumber": 10,
+            "title": "الحلقة 10",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 10 من الموسم الخامس من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s5-e10-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-1dxzbtpjwhjw.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s5-e10-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-ell8e39rx197.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s5-ep-11",
+            "episodeNumber": 11,
+            "title": "الحلقة 11",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 11 من الموسم الخامس من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s5-e11-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-y4dudzeolmzn.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s5-e11-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-rumeeafnq100.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s5-ep-12",
+            "episodeNumber": 12,
+            "title": "الحلقة 12",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 12 من الموسم الخامس من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s5-e12-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-n39jl8zf09tn.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s5-e12-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-t4evj5bs8lsk.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s5-ep-13",
+            "episodeNumber": 13,
+            "title": "الحلقة 13",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 13 من الموسم الخامس من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s5-e13-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-1mh42ehobgnf.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s5-e13-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-xyv5xpmk1xgf.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s5-ep-14",
+            "episodeNumber": 14,
+            "title": "الحلقة 14",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 14 من الموسم الخامس من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s5-e14-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-g426z6zs8rm2.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s5-e14-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-whcxo7vnxqpc.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s5-ep-15",
+            "episodeNumber": 15,
+            "title": "الحلقة 15",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 15 من الموسم الخامس من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s5-e15-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-450ttyj8al98.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s5-e15-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-e7nbp28bigew.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "breaking-bad-s5-ep-16",
+            "episodeNumber": 16,
+            "title": "الحلقة 16",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 16 من الموسم الخامس من اختلال ضال (Breaking Bad) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "breaking-bad-s5-e16-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-dilxp2kn5jay.html",
+                "type": "embed"
+              },
+              {
+                "id": "breaking-bad-s5-e16-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-dbhjwssvi6l6.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "squid-game",
@@ -1961,393 +4577,351 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "updatedAt": "2026-12-03"
   },
   {
-    "id": "zootopia-2-2025",
+    "id": "dune-part-two",
     "type": "movie",
     "categoryId": "foreign_movies",
-    "title": "زوتوبيا 2 (Zootopia 2)",
-    "originalTitle": "Zootopia 2",
+    "title": "كثيب: الجزء الثاني (Dune: Part Two)",
+    "originalTitle": "Dune: Part Two",
     "keywords": [
-      "زوتوبيا 2",
-      "زوتوبيا",
-      "كرتون",
-      "Zootopia 2",
-      "ديزني"
+      "كثيب 2",
+      "ديون 2",
+      "Dune Part Two",
+      "Dune 2",
+      "تيموثي شالاميه"
     ],
-    "year": 2025,
-    "rating": 8.0,
+    "year": 2024,
+    "rating": 8.6,
     "quality": "4K UHD",
-    "duration": "1س 48د",
+    "duration": "2س 46د",
     "country": "الولايات المتحدة",
     "genres": [
-      "أنيميشن",
-      "كرتون",
-      "كوميديا",
-      "مغامرة"
+      "خيال علمي",
+      "مغامرة",
+      "ملحمي"
     ],
-    "synopsis": "تعود المحققة جودي هوبس والثعلب نيك وايلد في قضية غامضة جديدة تقلب مدينة الحيوانات زوتوبيا رأساً على عقب.",
+    "synopsis": "يتحد بول أتريديس مع تشاني وشعب الفريمن في حرب انتقام ضد المتآمرين الذين دمروا عائلته، ليواجه خياراً مصيرياً بين حب حياته ومستقبل الكون.",
     "cast": [
-      "جينيفر غودوين",
-      "جيسون بيتمان",
-      "كي هوي كوان"
+      "تيموثي شالاميه",
+      "زيندايا",
+      "ريبيكا فيرغسون",
+      "خافيير بارديم"
     ],
-    "posterUrl": "https://images.metahub.space/poster/medium/tt26443597/img",
-    "backdropUrl": "https://images.metahub.space/background/medium/tt26443597/img",
+    "posterUrl": "https://images.metahub.space/poster/medium/tt15239678/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt15239678/img",
     "posterTheme": {
-      "bgFrom": "#1c0f0a",
+      "bgFrom": "#1f1308",
+      "bgTo": "#09090d",
+      "accent": "#d97706",
+      "motif": "storm"
+    },
+    "isFeatured": true,
+    "isExclusive": true,
+    "views": 415000,
+    "servers": [
+      {
+        "id": "dune-part-two-srv1",
+        "name": "سيرفر 1 (VIP فائق السرعة)",
+        "quality": "4K UHD",
+        "url": "https://liiivideo.com/embed-3qw0lhmmwehm.html",
+        "type": "embed"
+      },
+      {
+        "id": "dune-part-two-srv2",
+        "name": "سيرفر 2 (سريع HD)",
+        "quality": "4K UHD",
+        "url": "https://vidspeeds.org/embed-ar2owblvaztm.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "peaky-blinders-immortal-man-2026",
+    "type": "movie",
+    "categoryId": "foreign_action",
+    "title": "بيكي بلايندرز: الرجل الخالد (Peaky Blinders Movie)",
+    "originalTitle": "Peaky Blinders: The Immortal Man",
+    "keywords": [
+      "بيكي بلايندرز",
+      "بيكي بليندر",
+      "توماس شيلبي",
+      "Peaky Blinders",
+      "Immortal Man"
+    ],
+    "year": 2026,
+    "rating": 8.2,
+    "quality": "4K UHD",
+    "duration": "2س 05د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "جريمة",
+      "دراما",
+      "أكشن"
+    ],
+    "synopsis": "في خضم الحرب العالمية الثانية، يعود توماس شيلبي إلى برمنغهام لمواجهة أخطر أعدائه في فيلم ملحمي يكمل أسطورة بيكي بلايندرز.",
+    "cast": [
+      "كيليان مورفي",
+      "ريبيكا فيرغسون",
+      "باري كيوغان"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt32642706/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt32642706/img",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": true,
+    "isExclusive": true,
+    "views": 411000,
+    "servers": [
+      {
+        "id": "peaky-blinders-immortal-man-2026-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-e9kb7wyn8t0u.html",
+        "type": "embed"
+      },
+      {
+        "id": "peaky-blinders-immortal-man-2026-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidspeeds.org/embed-shcpaunggq9d.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "spider-noir-2026",
+    "type": "series",
+    "categoryId": "foreign_marvel",
+    "title": "سبايدر نوار (Spider-Noir)",
+    "originalTitle": "Spider-Noir",
+    "keywords": [
+      "سبايدر نوار",
+      "نيكولاس كيج",
+      "سبايدرمان",
+      "اسبايدر مان",
+      "مارفل",
+      "Spider-Noir",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2026,
+    "rating": 8.1,
+    "quality": "1080p FHD",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "غموض",
+      "جريمة"
+    ],
+    "synopsis": "في أجواء نيويورك الثلاثينيات المظلمة، محقق خاص عجوز ومحبط يضطر لمواجهة ماضيه كالبطل الخارق الوحيد في المدينة.",
+    "cast": [
+      "نيكولاس كيج",
+      "لامورن موريس",
+      "بريندان غليسون"
+    ],
+    "posterUrl": "https://static.tvmaze.com/uploads/images/original_untouched/626/1566111.jpg",
+    "backdropUrl": "https://static.tvmaze.com/uploads/images/original_untouched/626/1566791.jpg",
+    "posterTheme": {
+      "bgFrom": "#26070d",
       "bgTo": "#09090d",
       "accent": "#e11d48",
       "motif": "storm"
     },
     "isFeatured": true,
     "isExclusive": true,
-    "views": 341200,
-    "servers": [
-      {
-        "id": "zootopia-2-2025-srv-1",
-        "name": "سيرفر 1",
-        "quality": "1080p FHD",
-        "url": "https://vipserver.liiivideo.com/embed-b0yfq0qgy408.html",
-        "type": "embed"
-      },
-      {
-        "id": "zootopia-2-2025-srv-2",
-        "name": "سيرفر 2",
-        "quality": "720p HD",
-        "url": "https://liiivideo.com/embed-nrhto6bwyepo.html",
-        "type": "embed"
-      }
-    ],
-    "updatedAt": "2026-12-03"
-  },
-  {
-    "id": "a-working-man-2025",
-    "type": "movie",
-    "categoryId": "foreign_action",
-    "title": "رجل عامل (A Working Man)",
-    "originalTitle": "A Working Man",
-    "keywords": [
-      "رجل عامل",
-      "جيسون ستاثام",
-      "A Working Man",
-      "Jason Statham"
-    ],
-    "year": 2025,
-    "rating": 7.2,
-    "quality": "4K UHD",
-    "duration": "1س 56د",
-    "country": "الولايات المتحدة",
-    "genres": [
-      "أكشن",
-      "إثارة",
-      "جريمة"
-    ],
-    "synopsis": "يترك ليفون كيد ماضيه في العمليات العسكرية الخاصة ليعمل في البناء، لكنه يعود لاستخدام مهاراته القتالية لإنقاذ ابنة رئيسه من شبكة خطف خطيرة.",
-    "cast": [
-      "جيسون ستاثام",
-      "ديفيد هاربر",
-      "مايكل بينيا",
-      "جيسون فليمينغ"
-    ],
-    "posterUrl": "https://images.metahub.space/poster/medium/tt9150192/img",
-    "backdropUrl": "https://images.metahub.space/background/medium/tt9150192/img",
-    "posterTheme": {
-      "bgFrom": "#1a0a0d",
-      "bgTo": "#09090d",
-      "accent": "#dc2626",
-      "motif": "noir"
-    },
-    "isFeatured": false,
-    "isExclusive": true,
-    "views": 341200,
-    "servers": [
-      {
-        "id": "a-working-man-2025-srv-1",
-        "name": "سيرفر 1",
-        "quality": "1080p FHD",
-        "url": "https://vipserver.liiivideo.com/embed-8abdz5gdb1ch.html",
-        "type": "embed"
-      },
-      {
-        "id": "a-working-man-2025-srv-2",
-        "name": "سيرفر 2",
-        "quality": "720p HD",
-        "url": "https://filemoon.sx/e/d08yoc3l88t4",
-        "type": "embed"
-      }
-    ],
-    "updatedAt": "2026-12-03"
-  },
-  {
-    "id": "the-day-of-the-jackal",
-    "type": "series",
-    "categoryId": "foreign_action",
-    "title": "يوم ابن آوى (The Day of the Jackal)",
-    "originalTitle": "The Day of the Jackal",
-    "keywords": [
-      "يوم ابن آوى",
-      "ذا جاكال",
-      "إيدي ريدماين",
-      "Day of the Jackal"
-    ],
-    "year": 2024,
-    "rating": 8.2,
-    "quality": "1080p FHD",
-    "country": "الولايات المتحدة",
-    "genres": [
-      "إثارة",
-      "أكشن",
-      "غموض",
-      "جريمة"
-    ],
-    "synopsis": "قاتل مأجور بارع ومتخفٍ ينفذ عمليات اغتيال مستحيلة مقابل مبالغ طائلة بينما تطارده ضابطة استخبارات بريطانية عنيدة عبر أوروبا.",
-    "cast": [
-      "إيدي ريدماين",
-      "لاشانا لينش",
-      "أورسولا كوربيرو"
-    ],
-    "posterUrl": "https://images.metahub.space/poster/medium/tt24053860/img",
-    "backdropUrl": "https://images.metahub.space/background/medium/tt24053860/img",
-    "posterTheme": {
-      "bgFrom": "#1a0a0d",
-      "bgTo": "#09090d",
-      "accent": "#dc2626",
-      "motif": "noir"
-    },
-    "isFeatured": false,
-    "isExclusive": false,
-    "views": 281000,
+    "views": 356000,
     "seasons": [
       {
-        "id": "the-day-of-the-jackal-s1",
+        "id": "spider-noir-2026-s1",
         "seasonNumber": 1,
         "title": "الموسم الأول",
         "episodes": [
           {
-            "id": "the-day-of-the-jackal-s1-ep-1",
+            "id": "spider-noir-2026-s1-ep-1",
             "episodeNumber": 1,
             "title": "الحلقة 1",
-            "duration": "46د",
-            "description": "مشاهدة الحلقة 1 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 1 من الموسم الأول من سبايدر نوار (Spider-Noir) مترجمة كاملة بجودة عالية.",
             "servers": [
               {
-                "id": "the-day-of-the-jackal-s1-e1-srv-1",
+                "id": "spider-noir-2026-s1-e1-srv-1",
                 "name": "سيرفر 1",
                 "quality": "1080p FHD",
-                "url": "https://vipserver.liiivideo.com/embed-5v8c1m7kum6i.html",
+                "url": "https://vipserver.liiivideo.com/embed-ulgwx6tzalb6.html",
                 "type": "embed"
               },
               {
-                "id": "the-day-of-the-jackal-s1-e1-srv-2",
+                "id": "spider-noir-2026-s1-e1-srv-2",
                 "name": "سيرفر 2",
                 "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-wwx0hia48yjm.html",
+                "url": "https://vidmoly.net/embed-tpfc9n6xnz86.html",
                 "type": "embed"
               }
             ]
           },
           {
-            "id": "the-day-of-the-jackal-s1-ep-2",
+            "id": "spider-noir-2026-s1-ep-2",
             "episodeNumber": 2,
             "title": "الحلقة 2",
-            "duration": "46د",
-            "description": "مشاهدة الحلقة 2 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 2 من الموسم الأول من سبايدر نوار (Spider-Noir) مترجمة كاملة بجودة عالية.",
             "servers": [
               {
-                "id": "the-day-of-the-jackal-s1-e2-srv-1",
+                "id": "spider-noir-2026-s1-e2-srv-1",
                 "name": "سيرفر 1",
                 "quality": "1080p FHD",
-                "url": "https://vipserver.liiivideo.com/embed-7218ufysx31j.html",
+                "url": "https://vipserver.liiivideo.com/embed-sv7bqdpefuox.html",
                 "type": "embed"
               },
               {
-                "id": "the-day-of-the-jackal-s1-e2-srv-2",
+                "id": "spider-noir-2026-s1-e2-srv-2",
                 "name": "سيرفر 2",
                 "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-rdwycbp8xg4a.html",
+                "url": "https://vidmoly.net/embed-xprvaz6a7ca7.html",
                 "type": "embed"
               }
             ]
           },
           {
-            "id": "the-day-of-the-jackal-s1-ep-3",
+            "id": "spider-noir-2026-s1-ep-3",
             "episodeNumber": 3,
             "title": "الحلقة 3",
-            "duration": "46د",
-            "description": "مشاهدة الحلقة 3 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 3 من الموسم الأول من سبايدر نوار (Spider-Noir) مترجمة كاملة بجودة عالية.",
             "servers": [
               {
-                "id": "the-day-of-the-jackal-s1-e3-srv-1",
+                "id": "spider-noir-2026-s1-e3-srv-1",
                 "name": "سيرفر 1",
                 "quality": "1080p FHD",
-                "url": "https://vipserver.liiivideo.com/embed-iudi77yvy5bn.html",
+                "url": "https://vipserver.liiivideo.com/embed-itecm8sg3pyy.html",
                 "type": "embed"
               },
               {
-                "id": "the-day-of-the-jackal-s1-e3-srv-2",
+                "id": "spider-noir-2026-s1-e3-srv-2",
                 "name": "سيرفر 2",
                 "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-z2j7la9p1kwn.html",
+                "url": "https://vidmoly.net/embed-zuntvwwkjfj5.html",
                 "type": "embed"
               }
             ]
           },
           {
-            "id": "the-day-of-the-jackal-s1-ep-4",
+            "id": "spider-noir-2026-s1-ep-4",
             "episodeNumber": 4,
             "title": "الحلقة 4",
-            "duration": "46د",
-            "description": "مشاهدة الحلقة 4 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 4 من الموسم الأول من سبايدر نوار (Spider-Noir) مترجمة كاملة بجودة عالية.",
             "servers": [
               {
-                "id": "the-day-of-the-jackal-s1-e4-srv-1",
+                "id": "spider-noir-2026-s1-e4-srv-1",
                 "name": "سيرفر 1",
                 "quality": "1080p FHD",
-                "url": "https://vipserver.liiivideo.com/embed-07uiqu6331v9.html",
+                "url": "https://vipserver.liiivideo.com/embed-4gviajczibp8.html",
                 "type": "embed"
               },
               {
-                "id": "the-day-of-the-jackal-s1-e4-srv-2",
+                "id": "spider-noir-2026-s1-e4-srv-2",
                 "name": "سيرفر 2",
                 "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-wqx5dj23mp6v.html",
+                "url": "https://vidmoly.net/embed-nux5q50b30yv.html",
                 "type": "embed"
               }
             ]
           },
           {
-            "id": "the-day-of-the-jackal-s1-ep-5",
+            "id": "spider-noir-2026-s1-ep-5",
             "episodeNumber": 5,
             "title": "الحلقة 5",
-            "duration": "46د",
-            "description": "مشاهدة الحلقة 5 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 5 من الموسم الأول من سبايدر نوار (Spider-Noir) مترجمة كاملة بجودة عالية.",
             "servers": [
               {
-                "id": "the-day-of-the-jackal-s1-e5-srv-1",
+                "id": "spider-noir-2026-s1-e5-srv-1",
                 "name": "سيرفر 1",
                 "quality": "1080p FHD",
-                "url": "https://vipserver.liiivideo.com/embed-ok7umnei96qv.html",
+                "url": "https://vipserver.liiivideo.com/embed-nfq0nqo3zew4.html",
                 "type": "embed"
               },
               {
-                "id": "the-day-of-the-jackal-s1-e5-srv-2",
+                "id": "spider-noir-2026-s1-e5-srv-2",
                 "name": "سيرفر 2",
                 "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-wlazadh72ezm.html",
+                "url": "https://vidmoly.net/embed-db0scrbthiri.html",
                 "type": "embed"
               }
             ]
           },
           {
-            "id": "the-day-of-the-jackal-s1-ep-6",
+            "id": "spider-noir-2026-s1-ep-6",
             "episodeNumber": 6,
             "title": "الحلقة 6",
-            "duration": "46د",
-            "description": "مشاهدة الحلقة 6 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 6 من الموسم الأول من سبايدر نوار (Spider-Noir) مترجمة كاملة بجودة عالية.",
             "servers": [
               {
-                "id": "the-day-of-the-jackal-s1-e6-srv-1",
+                "id": "spider-noir-2026-s1-e6-srv-1",
                 "name": "سيرفر 1",
                 "quality": "1080p FHD",
-                "url": "https://vipserver.liiivideo.com/embed-myfjbsejh6mr.html",
+                "url": "https://vipserver.liiivideo.com/embed-qrycdy5imsvy.html",
                 "type": "embed"
               },
               {
-                "id": "the-day-of-the-jackal-s1-e6-srv-2",
+                "id": "spider-noir-2026-s1-e6-srv-2",
                 "name": "سيرفر 2",
                 "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-lwclnth3an5c.html",
+                "url": "https://vidmoly.net/embed-mvjyaxzakyu4.html",
                 "type": "embed"
               }
             ]
           },
           {
-            "id": "the-day-of-the-jackal-s1-ep-7",
+            "id": "spider-noir-2026-s1-ep-7",
             "episodeNumber": 7,
             "title": "الحلقة 7",
-            "duration": "46د",
-            "description": "مشاهدة الحلقة 7 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 7 من الموسم الأول من سبايدر نوار (Spider-Noir) مترجمة كاملة بجودة عالية.",
             "servers": [
               {
-                "id": "the-day-of-the-jackal-s1-e7-srv-1",
+                "id": "spider-noir-2026-s1-e7-srv-1",
                 "name": "سيرفر 1",
                 "quality": "1080p FHD",
-                "url": "https://vipserver.liiivideo.com/embed-dcato9x72p6w.html",
+                "url": "https://vipserver.liiivideo.com/embed-yskx4y2kmt3t.html",
                 "type": "embed"
               },
               {
-                "id": "the-day-of-the-jackal-s1-e7-srv-2",
+                "id": "spider-noir-2026-s1-e7-srv-2",
                 "name": "سيرفر 2",
                 "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-3x89o5dtfprm.html",
+                "url": "https://vidmoly.net/embed-h6b8l0mfyz6t.html",
                 "type": "embed"
               }
             ]
           },
           {
-            "id": "the-day-of-the-jackal-s1-ep-8",
+            "id": "spider-noir-2026-s1-ep-8",
             "episodeNumber": 8,
             "title": "الحلقة 8",
-            "duration": "46د",
-            "description": "مشاهدة الحلقة 8 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 8 من الموسم الأول من سبايدر نوار (Spider-Noir) مترجمة كاملة بجودة عالية.",
             "servers": [
               {
-                "id": "the-day-of-the-jackal-s1-e8-srv-1",
+                "id": "spider-noir-2026-s1-e8-srv-1",
                 "name": "سيرفر 1",
                 "quality": "1080p FHD",
-                "url": "https://vipserver.liiivideo.com/embed-3fxpp5q1z43b.html",
+                "url": "https://vipserver.liiivideo.com/embed-g3uq9piqdkyj.html",
                 "type": "embed"
               },
               {
-                "id": "the-day-of-the-jackal-s1-e8-srv-2",
+                "id": "spider-noir-2026-s1-e8-srv-2",
                 "name": "سيرفر 2",
                 "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-b2b9kut0kev5.html",
-                "type": "embed"
-              }
-            ]
-          },
-          {
-            "id": "the-day-of-the-jackal-s1-ep-9",
-            "episodeNumber": 9,
-            "title": "الحلقة 9",
-            "duration": "46د",
-            "description": "مشاهدة الحلقة 9 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
-            "servers": [
-              {
-                "id": "the-day-of-the-jackal-s1-e9-srv-1",
-                "name": "سيرفر 1",
-                "quality": "1080p FHD",
-                "url": "https://vipserver.liiivideo.com/embed-q9vdcot29ygt.html",
-                "type": "embed"
-              },
-              {
-                "id": "the-day-of-the-jackal-s1-e9-srv-2",
-                "name": "سيرفر 2",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-kebagm03heqv.html",
-                "type": "embed"
-              }
-            ]
-          },
-          {
-            "id": "the-day-of-the-jackal-s1-ep-10",
-            "episodeNumber": 10,
-            "title": "الحلقة 10",
-            "duration": "46د",
-            "description": "مشاهدة الحلقة 10 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
-            "servers": [
-              {
-                "id": "the-day-of-the-jackal-s1-e10-srv-1",
-                "name": "سيرفر 1",
-                "quality": "1080p FHD",
-                "url": "https://vipserver.liiivideo.com/embed-cdiugax63npx.html",
-                "type": "embed"
-              },
-              {
-                "id": "the-day-of-the-jackal-s1-e10-srv-2",
-                "name": "سيرفر 2",
-                "quality": "720p HD",
-                "url": "https://vidmoly.net/embed-t30594kle96c.html",
+                "url": "https://vidmoly.net/embed-rukahumno042.html",
                 "type": "embed"
               }
             ]
@@ -2355,62 +4929,246 @@ export const INITIAL_CATALOG: MediaItem[] = [
         ]
       }
     ],
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
-    "id": "the-amateur-2025",
+    "id": "the-punisher-2004",
     "type": "movie",
-    "categoryId": "foreign_action",
-    "title": "الهاوي (The Amateur)",
-    "originalTitle": "The Amateur",
+    "categoryId": "foreign_marvel",
+    "title": "المعاقب (The Punisher 2004)",
+    "originalTitle": "The Punisher",
     "keywords": [
-      "الهاوي",
-      "رامي مالك",
-      "The Amateur",
-      "Rami Malek"
+      "بانشر",
+      "بانيشر",
+      "المعاقب",
+      "Punisher",
+      "مارفيل",
+      "مارفل",
+      "Marvel"
     ],
-    "year": 2025,
-    "rating": 7.3,
-    "quality": "4K UHD",
-    "duration": "2س 03د",
+    "year": 2004,
+    "rating": 6.6,
+    "quality": "1080p FHD",
+    "duration": "2س 04د",
     "country": "الولايات المتحدة",
     "genres": [
-      "غموض",
-      "إثارة",
+      "مارفيل",
       "أكشن",
-      "جاسوسية"
+      "جريمة"
     ],
-    "synopsis": "محلل شفرات عبقري في وكالة الاستخبارات الأمريكية تنقلب حياته بعد مقتل زوجته في هجوم إرهابي، فيقرر مطاردة المسؤولين بنفسه عبر أوروبا.",
+    "synopsis": "يتحول فرانك كاسل إلى المعاقب للانتقام من زعيم المافيا الذي قتل عائلته.",
     "cast": [
-      "رامي مالك",
-      "لورانس فيشبورن",
-      "ريتشل بروسناهان",
-      "جون بيرنثال"
+      "توماس جين",
+      "جون ترافولتا"
     ],
-    "posterUrl": "https://images.metahub.space/poster/medium/tt0899043/img",
-    "backdropUrl": "https://images.metahub.space/background/medium/tt0899043/img",
+    "posterUrl": "https://images.metahub.space/poster/medium/tt0330793/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt0330793/img",
     "posterTheme": {
-      "bgFrom": "#1a0a0d",
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 227000,
+    "servers": [
+      {
+        "id": "the-punisher-2004-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-nrkcgg00vabw.html",
+        "type": "embed"
+      },
+      {
+        "id": "the-punisher-2004-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://mp5.okhd.site/embed-r57cnkqfpslq.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "punisher-war-zone-2008",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "المعاقب: منطقة الحرب (Punisher: War Zone)",
+    "originalTitle": "Punisher: War Zone",
+    "keywords": [
+      "بانشر",
+      "بانيشر",
+      "المعاقب",
+      "Punisher War Zone",
+      "Punisher",
+      "مارفيل",
+      "مارفل",
+      "Marvel"
+    ],
+    "year": 2008,
+    "rating": 6.1,
+    "quality": "1080p FHD",
+    "duration": "1س 43د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "جريمة"
+    ],
+    "synopsis": "يشن فرانك كاسل حرباً بلا رحمة ضد العالم السفلي في نيويورك ويواجه مجرماً مشوهاً يُدعى جيغسو.",
+    "cast": [
+      "راي ستيفنسون",
+      "دومينيك ويست",
+      "دوغ هاتشيسون"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt0450314/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt0450314/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 258000,
+    "servers": [
+      {
+        "id": "punisher-war-zone-2008-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-yg33lch6761b.html",
+        "type": "embed"
+      },
+      {
+        "id": "punisher-war-zone-2008-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-5i5mkt6zb8ft.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "avengers-infinity-war-2018",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "المنتقمون: الحرب اللانهائية (Infinity War)",
+    "originalTitle": "Avengers: Infinity War",
+    "keywords": [
+      "افنجرز 3",
+      "انفينيتي وور",
+      "ثانوس",
+      "مارفل",
+      "Infinity War",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2018,
+    "rating": 8.4,
+    "quality": "1080p FHD",
+    "duration": "2س 29د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "خيال علمي",
+      "ملحمي"
+    ],
+    "synopsis": "يتحد المنتقمون وحراس المجرة في معركة يائسة لمنع الطاغية ثانوس من جمع أحجار اللانهاية الستة ومحو نصف الكون.",
+    "cast": [
+      "روبرت داوني جونيور",
+      "كريس هيمسورث",
+      "جوش برولين",
+      "توم هولاند"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt4154756/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt4154756/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 343000,
+    "servers": [
+      {
+        "id": "avengers-infinity-war-2018-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-8du1ev1c96xp.html",
+        "type": "embed"
+      },
+      {
+        "id": "avengers-infinity-war-2018-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-zqhug0ff6n6y.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "deadpool-and-wolverine",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "ديدبول وولفيرين (Deadpool & Wolverine)",
+    "originalTitle": "Deadpool & Wolverine",
+    "keywords": [
+      "ديدبول",
+      "وولفيرين",
+      "Deadpool",
+      "Wolverine",
+      "مارفل",
+      "2024",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2024,
+    "rating": 8.0,
+    "quality": "4K UHD",
+    "duration": "2س 08د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أكشن",
+      "مغامرة",
+      "كوميديا"
+    ],
+    "synopsis": "ينطلق ويد ويلسون في مغامرة مجنونة عبر الأكوان المتعددة برفقة نسخة مترددة من وولفيرين لإنقاذ عالمهما من خطر وجودي يهدد بمحو كل شيء.",
+    "cast": [
+      "رايان رينولدز",
+      "هيو جاكمان",
+      "إيما كورين"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt6263850/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt6263850/img",
+    "posterTheme": {
+      "bgFrom": "#240709",
       "bgTo": "#09090d",
       "accent": "#dc2626",
       "motif": "noir"
     },
-    "isFeatured": false,
+    "isFeatured": true,
     "isExclusive": true,
-    "views": 341200,
+    "views": 392400,
     "servers": [
       {
-        "id": "the-amateur-2025-srv-1",
-        "name": "سيرفر 1",
-        "quality": "1080p FHD",
-        "url": "https://vipserver.liiivideo.com/embed-ckfiko7j7l09.html",
+        "id": "deadpool-and-wolverine-srv1",
+        "name": "سيرفر 1 (VIP فائق السرعة)",
+        "quality": "4K UHD",
+        "url": "https://vipserver.liiivideo.com/embed-jf6wxuv7ciaf.html",
         "type": "embed"
       },
       {
-        "id": "the-amateur-2025-srv-2",
-        "name": "سيرفر 2",
-        "quality": "720p HD",
-        "url": "https://liiivideo.com/embed-rkfglpdl59jw.html",
+        "id": "deadpool-and-wolverine-srv2",
+        "name": "سيرفر 2 (احتياطي HD)",
+        "quality": "4K UHD",
+        "url": "https://vidmoly.net/embed-mrq52b7varqz.html",
         "type": "embed"
       }
     ],
@@ -3170,9 +5928,710 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "updatedAt": "2026-12-03"
   },
   {
+    "id": "the-day-of-the-jackal",
+    "type": "series",
+    "categoryId": "foreign_action",
+    "title": "يوم ابن آوى (The Day of the Jackal)",
+    "originalTitle": "The Day of the Jackal",
+    "keywords": [
+      "يوم ابن آوى",
+      "ذا جاكال",
+      "إيدي ريدماين",
+      "Day of the Jackal"
+    ],
+    "year": 2024,
+    "rating": 8.2,
+    "quality": "1080p FHD",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "إثارة",
+      "أكشن",
+      "غموض",
+      "جريمة"
+    ],
+    "synopsis": "قاتل مأجور بارع ومتخفٍ ينفذ عمليات اغتيال مستحيلة مقابل مبالغ طائلة بينما تطارده ضابطة استخبارات بريطانية عنيدة عبر أوروبا.",
+    "cast": [
+      "إيدي ريدماين",
+      "لاشانا لينش",
+      "أورسولا كوربيرو"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt24053860/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt24053860/img",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 281000,
+    "seasons": [
+      {
+        "id": "the-day-of-the-jackal-s1",
+        "seasonNumber": 1,
+        "title": "الموسم الأول",
+        "episodes": [
+          {
+            "id": "the-day-of-the-jackal-s1-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 1 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "the-day-of-the-jackal-s1-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-5v8c1m7kum6i.html",
+                "type": "embed"
+              },
+              {
+                "id": "the-day-of-the-jackal-s1-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-wwx0hia48yjm.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "the-day-of-the-jackal-s1-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 2 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "the-day-of-the-jackal-s1-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-7218ufysx31j.html",
+                "type": "embed"
+              },
+              {
+                "id": "the-day-of-the-jackal-s1-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-rdwycbp8xg4a.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "the-day-of-the-jackal-s1-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 3 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "the-day-of-the-jackal-s1-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-iudi77yvy5bn.html",
+                "type": "embed"
+              },
+              {
+                "id": "the-day-of-the-jackal-s1-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-z2j7la9p1kwn.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "the-day-of-the-jackal-s1-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 4 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "the-day-of-the-jackal-s1-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-07uiqu6331v9.html",
+                "type": "embed"
+              },
+              {
+                "id": "the-day-of-the-jackal-s1-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-wqx5dj23mp6v.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "the-day-of-the-jackal-s1-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 5 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "the-day-of-the-jackal-s1-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-ok7umnei96qv.html",
+                "type": "embed"
+              },
+              {
+                "id": "the-day-of-the-jackal-s1-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-wlazadh72ezm.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "the-day-of-the-jackal-s1-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 6 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "the-day-of-the-jackal-s1-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-myfjbsejh6mr.html",
+                "type": "embed"
+              },
+              {
+                "id": "the-day-of-the-jackal-s1-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-lwclnth3an5c.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "the-day-of-the-jackal-s1-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 7 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "the-day-of-the-jackal-s1-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-dcato9x72p6w.html",
+                "type": "embed"
+              },
+              {
+                "id": "the-day-of-the-jackal-s1-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-3x89o5dtfprm.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "the-day-of-the-jackal-s1-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 8 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "the-day-of-the-jackal-s1-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-3fxpp5q1z43b.html",
+                "type": "embed"
+              },
+              {
+                "id": "the-day-of-the-jackal-s1-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-b2b9kut0kev5.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "the-day-of-the-jackal-s1-ep-9",
+            "episodeNumber": 9,
+            "title": "الحلقة 9",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 9 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "the-day-of-the-jackal-s1-e9-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-q9vdcot29ygt.html",
+                "type": "embed"
+              },
+              {
+                "id": "the-day-of-the-jackal-s1-e9-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-kebagm03heqv.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "the-day-of-the-jackal-s1-ep-10",
+            "episodeNumber": 10,
+            "title": "الحلقة 10",
+            "duration": "46د",
+            "description": "مشاهدة الحلقة 10 من الموسم الأول من يوم ابن آوى (The Day of the Jackal) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "the-day-of-the-jackal-s1-e10-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-cdiugax63npx.html",
+                "type": "embed"
+              },
+              {
+                "id": "the-day-of-the-jackal-s1-e10-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-t30594kle96c.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "smile-2-2024",
+    "type": "movie",
+    "categoryId": "foreign_horror",
+    "title": "ابتسم 2 (Smile 2)",
+    "originalTitle": "Smile 2",
+    "keywords": [
+      "سمايل 2",
+      "ابتسم 2",
+      "رعب",
+      "Smile 2"
+    ],
+    "year": 2024,
+    "rating": 6.9,
+    "quality": "4K UHD",
+    "duration": "2س 07د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "رعب",
+      "غموض",
+      "إثارة"
+    ],
+    "synopsis": "نجمة بوب عالمية تستعد لجولتها الغنائية فتلاحقها لعنة الابتسامة المرعبة وتدفعها نحو حافة الجنون.",
+    "cast": [
+      "نعومي سكوت",
+      "روزماري ديويت",
+      "لوكاس غيج"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt29268110/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt29268110/img",
+    "posterTheme": {
+      "bgFrom": "#16060a",
+      "bgTo": "#050507",
+      "accent": "#991b1b",
+      "motif": "mystery"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 394000,
+    "servers": [
+      {
+        "id": "smile-2-2024-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-w9ue3mfyvo08.html",
+        "type": "embed"
+      },
+      {
+        "id": "smile-2-2024-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidmoly.net/embed-ki58wxytu3b6.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "nosferatu-2024",
+    "type": "movie",
+    "categoryId": "foreign_horror",
+    "title": "نوسفيراتو (Nosferatu)",
+    "originalTitle": "Nosferatu",
+    "keywords": [
+      "نوسفيراتو",
+      "مصاص دماء",
+      "رعب",
+      "Nosferatu"
+    ],
+    "year": 2024,
+    "rating": 7.4,
+    "quality": "4K UHD",
+    "duration": "2س 12د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "رعب",
+      "فانتازيا",
+      "غموض"
+    ],
+    "synopsis": "حكاية قوطية مرعبة عن هوس مصاص دماء قديم بفتاة شابة تطاردها الكوابيس والرعب في القرن التاسع عشر.",
+    "cast": [
+      "ليلي روز ديب",
+      "بيل سكارسغارد",
+      "نيكولاس هولت",
+      "ويليم دافو"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt5040012/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt5040012/img",
+    "posterTheme": {
+      "bgFrom": "#16060a",
+      "bgTo": "#050507",
+      "accent": "#991b1b",
+      "motif": "mystery"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 394000,
+    "servers": [
+      {
+        "id": "nosferatu-2024-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-i5160zimc7tr.html",
+        "type": "embed"
+      },
+      {
+        "id": "nosferatu-2024-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidmoly.net/embed-cjwtkjsl5kj5.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "monsters-inc-dubbed-2001",
+    "type": "movie",
+    "categoryId": "foreign_cartoons",
+    "title": "شركة المرعبين المحدودة (مدبلج)",
+    "originalTitle": "Monsters, Inc.",
+    "keywords": [
+      "شركة المرعبين المحدودة",
+      "مدبلج",
+      "كرتون مدبلج",
+      "مارد وشوشني",
+      "Monsters Inc",
+      "كرتون",
+      "أنيميشن",
+      "انميشن",
+      "Cartoon"
+    ],
+    "year": 2001,
+    "rating": 8.1,
+    "quality": "1080p FHD",
+    "duration": "1س 32د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "كرتون",
+      "أنيميشن",
+      "مدبلج",
+      "كوميديا"
+    ],
+    "synopsis": "أشهر وأطرف فيلم كرتون مدبلج بالمصرية عن شلبي سلوفان ومارد وشوشني في مصنع توليد الطاقة من صرخات الأطفال عندما تتسلل طفلة لعالمهم.",
+    "cast": [
+      "جون غودمان",
+      "بيلي كريستال"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt0198781/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt0198781/img",
+    "posterTheme": {
+      "bgFrom": "#0c1a2e",
+      "bgTo": "#09090d",
+      "accent": "#38bdf8",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 198500,
+    "servers": [
+      {
+        "id": "monsters-inc-dubbed-2001-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-o8xhornra0og.html",
+        "type": "embed"
+      },
+      {
+        "id": "monsters-inc-dubbed-2001-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://www.vidspeeds.com:2053/embed-xd7qqwfdux4e.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "finding-nemo-dubbed-2003",
+    "type": "movie",
+    "categoryId": "foreign_cartoons",
+    "title": "البحث عن نيمو (مدبلج)",
+    "originalTitle": "Finding Nemo",
+    "keywords": [
+      "البحث عن نيمو",
+      "نيمو",
+      "مدبلج",
+      "كرتون مدبلج",
+      "Finding Nemo",
+      "كرتون",
+      "أنيميشن",
+      "انميشن",
+      "Cartoon"
+    ],
+    "year": 2003,
+    "rating": 8.2,
+    "quality": "1080p FHD",
+    "duration": "1س 40د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "كرتون",
+      "أنيميشن",
+      "مدبلج",
+      "مغامرة"
+    ],
+    "synopsis": "رحلة الأب الخائف مرهف برفقة السمكة دورى عبر المحيط الكبير للعثور على ابنه الصغير نيمو بعد اختطافه.",
+    "cast": [
+      "ألبيرت بروكس",
+      "إلين ديجينيريس"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt0266543/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt0266543/img",
+    "posterTheme": {
+      "bgFrom": "#0c1a2e",
+      "bgTo": "#09090d",
+      "accent": "#38bdf8",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 215500,
+    "servers": [
+      {
+        "id": "finding-nemo-dubbed-2003-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://ok.ru/videoembed/16375398664821",
+        "type": "embed"
+      },
+      {
+        "id": "finding-nemo-dubbed-2003-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vipserver.liiivideo.com/embed-oani8gdplt47.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "cars-1-dubbed-2006",
+    "type": "movie",
+    "categoryId": "foreign_cartoons",
+    "title": "سيارات 1 (Cars - مدبلج)",
+    "originalTitle": "Cars",
+    "keywords": [
+      "سيارات",
+      "برق بنزين",
+      "كارز",
+      "مدبلج",
+      "كرتون مدبلج",
+      "Cars",
+      "كرتون",
+      "أنيميشن",
+      "انميشن",
+      "Cartoon"
+    ],
+    "year": 2006,
+    "rating": 7.3,
+    "quality": "1080p FHD",
+    "duration": "1س 57د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "كرتون",
+      "أنيميشن",
+      "مدبلج",
+      "مغامرة"
+    ],
+    "synopsis": "يضل متسابق السيارات المغرور برق بنزين طريقه إلى بلدة مهجورة على الطريق السريع حيث يتعلم قيمة الصداقة الحقيقية.",
+    "cast": [
+      "أوين ويلسون",
+      "بول نيومان"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt0317219/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt0317219/img",
+    "posterTheme": {
+      "bgFrom": "#0c1a2e",
+      "bgTo": "#09090d",
+      "accent": "#38bdf8",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 241000,
+    "servers": [
+      {
+        "id": "cars-1-dubbed-2006-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-rg2y4iu7nxjj.html",
+        "type": "embed"
+      },
+      {
+        "id": "cars-1-dubbed-2006-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-nh1gy8xiaehq.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "shrek-1-dubbed-2001",
+    "type": "movie",
+    "categoryId": "foreign_cartoons",
+    "title": "شريك 1 (Shrek - مدبلج)",
+    "originalTitle": "Shrek",
+    "keywords": [
+      "شريك",
+      "مدبلج",
+      "كرتون مدبلج",
+      "Shrek",
+      "كرتون",
+      "أنيميشن",
+      "انميشن",
+      "Cartoon"
+    ],
+    "year": 2001,
+    "rating": 7.9,
+    "quality": "1080p FHD",
+    "duration": "1س 30د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "كرتون",
+      "أنيميشن",
+      "مدبلج",
+      "كوميديا"
+    ],
+    "synopsis": "ينطلق شريك برفقة الحمار لإنقاذ الأميرة فيونا واستعادة مستنقعه.",
+    "cast": [
+      "مايك مايرز",
+      "إيدي ميرفي"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt0126029/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt0126029/img",
+    "posterTheme": {
+      "bgFrom": "#0c1a2e",
+      "bgTo": "#09090d",
+      "accent": "#38bdf8",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 203000,
+    "servers": [
+      {
+        "id": "shrek-1-dubbed-2001-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-IDofTheMovie.html",
+        "type": "embed"
+      },
+      {
+        "id": "shrek-1-dubbed-2001-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://mp5.okhd.site/embed-w6341y9ynle7.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "toy-story-5-2026",
+    "type": "movie",
+    "categoryId": "foreign_cartoons",
+    "title": "حكاية لعبة 5 (Toy Story 5)",
+    "originalTitle": "Toy Story 5",
+    "keywords": [
+      "حكاية لعبة 5",
+      "توي ستوري 5",
+      "كرتون",
+      "Toy Story 5"
+    ],
+    "year": 2026,
+    "rating": 7.9,
+    "quality": "4K UHD",
+    "duration": "1س 40د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أنيميشن",
+      "كرتون",
+      "مغامرة",
+      "كوميديا"
+    ],
+    "synopsis": "يعود وودي وباز يطير وبقية الألعاب في مواجهة تحدٍ جديد مع عالم التكنولوجيا والأجهزة الذكية التي تهدد وقت اللعب التقليدي.",
+    "cast": [
+      "توم هانكس",
+      "تيم ألين",
+      "جوان كوزاك"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt29355505/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt29355505/img",
+    "posterTheme": {
+      "bgFrom": "#1c0f0a",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": true,
+    "views": 355400,
+    "servers": [
+      {
+        "id": "toy-story-5-2026-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://ok.ru/videoembed/15898137070197",
+        "type": "embed"
+      },
+      {
+        "id": "toy-story-5-2026-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vipserver.liiivideo.com/embed-6rchn7r17wwi.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
     "id": "the-wild-robot-2024",
     "type": "movie",
-    "categoryId": "foreign_scifi",
+    "categoryId": "foreign_cartoons",
     "title": "الروبوت البري (The Wild Robot)",
     "originalTitle": "The Wild Robot",
     "keywords": [
@@ -3231,7 +6690,7 @@ export const INITIAL_CATALOG: MediaItem[] = [
   {
     "id": "arcane",
     "type": "series",
-    "categoryId": "foreign_scifi",
+    "categoryId": "foreign_cartoons",
     "title": "أركين (Arcane)",
     "originalTitle": "Arcane",
     "keywords": [
@@ -3482,6 +6941,123 @@ export const INITIAL_CATALOG: MediaItem[] = [
             ]
           }
         ]
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "a-working-man-2025",
+    "type": "movie",
+    "categoryId": "foreign_action",
+    "title": "رجل عامل (A Working Man)",
+    "originalTitle": "A Working Man",
+    "keywords": [
+      "رجل عامل",
+      "جيسون ستاثام",
+      "A Working Man",
+      "Jason Statham"
+    ],
+    "year": 2025,
+    "rating": 7.2,
+    "quality": "4K UHD",
+    "duration": "1س 56د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أكشن",
+      "إثارة",
+      "جريمة"
+    ],
+    "synopsis": "يترك ليفون كيد ماضيه في العمليات العسكرية الخاصة ليعمل في البناء، لكنه يعود لاستخدام مهاراته القتالية لإنقاذ ابنة رئيسه من شبكة خطف خطيرة.",
+    "cast": [
+      "جيسون ستاثام",
+      "ديفيد هاربر",
+      "مايكل بينيا",
+      "جيسون فليمينغ"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt9150192/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt9150192/img",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": true,
+    "views": 341200,
+    "servers": [
+      {
+        "id": "a-working-man-2025-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-8abdz5gdb1ch.html",
+        "type": "embed"
+      },
+      {
+        "id": "a-working-man-2025-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://filemoon.sx/e/d08yoc3l88t4",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "the-amateur-2025",
+    "type": "movie",
+    "categoryId": "foreign_action",
+    "title": "الهاوي (The Amateur)",
+    "originalTitle": "The Amateur",
+    "keywords": [
+      "الهاوي",
+      "رامي مالك",
+      "The Amateur",
+      "Rami Malek"
+    ],
+    "year": 2025,
+    "rating": 7.3,
+    "quality": "4K UHD",
+    "duration": "2س 03د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "غموض",
+      "إثارة",
+      "أكشن",
+      "جاسوسية"
+    ],
+    "synopsis": "محلل شفرات عبقري في وكالة الاستخبارات الأمريكية تنقلب حياته بعد مقتل زوجته في هجوم إرهابي، فيقرر مطاردة المسؤولين بنفسه عبر أوروبا.",
+    "cast": [
+      "رامي مالك",
+      "لورانس فيشبورن",
+      "ريتشل بروسناهان",
+      "جون بيرنثال"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt0899043/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt0899043/img",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": true,
+    "views": 341200,
+    "servers": [
+      {
+        "id": "the-amateur-2025-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-ckfiko7j7l09.html",
+        "type": "embed"
+      },
+      {
+        "id": "the-amateur-2025-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-rkfglpdl59jw.html",
+        "type": "embed"
       }
     ],
     "updatedAt": "2026-12-03"
@@ -4065,13 +7641,16 @@ export const INITIAL_CATALOG: MediaItem[] = [
   {
     "id": "sinners-2025",
     "type": "movie",
-    "categoryId": "foreign_movies",
+    "categoryId": "foreign_horror",
     "title": "الخطاة (Sinners)",
     "originalTitle": "Sinners",
     "keywords": [
       "الخطاة",
       "مايكل بي جوردان",
-      "Sinners"
+      "Sinners",
+      "رعب",
+      "افلام رعب",
+      "Horror"
     ],
     "year": 2025,
     "rating": 8.1,
@@ -5017,7 +8596,7 @@ export const INITIAL_CATALOG: MediaItem[] = [
   {
     "id": "super-mario-galaxy-2026",
     "type": "movie",
-    "categoryId": "foreign_movies",
+    "categoryId": "foreign_cartoons",
     "title": "فيلم سوبر ماريو جالاكسي (Super Mario Galaxy)",
     "originalTitle": "The Super Mario Galaxy Movie",
     "keywords": [
@@ -5074,73 +8653,19 @@ export const INITIAL_CATALOG: MediaItem[] = [
     "updatedAt": "2026-12-03"
   },
   {
-    "id": "toy-story-5-2026",
-    "type": "movie",
-    "categoryId": "foreign_movies",
-    "title": "حكاية لعبة 5 (Toy Story 5)",
-    "originalTitle": "Toy Story 5",
-    "keywords": [
-      "حكاية لعبة 5",
-      "توي ستوري 5",
-      "كرتون",
-      "Toy Story 5"
-    ],
-    "year": 2026,
-    "rating": 7.9,
-    "quality": "4K UHD",
-    "duration": "1س 40د",
-    "country": "الولايات المتحدة",
-    "genres": [
-      "أنيميشن",
-      "كرتون",
-      "مغامرة",
-      "كوميديا"
-    ],
-    "synopsis": "يعود وودي وباز يطير وبقية الألعاب في مواجهة تحدٍ جديد مع عالم التكنولوجيا والأجهزة الذكية التي تهدد وقت اللعب التقليدي.",
-    "cast": [
-      "توم هانكس",
-      "تيم ألين",
-      "جوان كوزاك"
-    ],
-    "posterUrl": "https://images.metahub.space/poster/medium/tt29355505/img",
-    "backdropUrl": "https://images.metahub.space/background/medium/tt29355505/img",
-    "posterTheme": {
-      "bgFrom": "#1c0f0a",
-      "bgTo": "#09090d",
-      "accent": "#e11d48",
-      "motif": "storm"
-    },
-    "isFeatured": false,
-    "isExclusive": true,
-    "views": 355400,
-    "servers": [
-      {
-        "id": "toy-story-5-2026-srv-1",
-        "name": "سيرفر 1",
-        "quality": "1080p FHD",
-        "url": "https://ok.ru/videoembed/15898137070197",
-        "type": "embed"
-      },
-      {
-        "id": "toy-story-5-2026-srv-2",
-        "name": "سيرفر 2",
-        "quality": "720p HD",
-        "url": "https://vipserver.liiivideo.com/embed-6rchn7r17wwi.html",
-        "type": "embed"
-      }
-    ],
-    "updatedAt": "2026-12-03"
-  },
-  {
     "id": "a-minecraft-movie-2025",
     "type": "movie",
-    "categoryId": "foreign_scifi",
+    "categoryId": "foreign_cartoons",
     "title": "فيلم ماينكرافت (A Minecraft Movie)",
     "originalTitle": "A Minecraft Movie",
     "keywords": [
       "ماينكرافت",
       "Minecraft",
-      "A Minecraft Movie"
+      "A Minecraft Movie",
+      "كرتون",
+      "أنيميشن",
+      "انميشن",
+      "Cartoon"
     ],
     "year": 2025,
     "rating": 7.1,
@@ -5191,7 +8716,7 @@ export const INITIAL_CATALOG: MediaItem[] = [
   {
     "id": "elio-2025",
     "type": "movie",
-    "categoryId": "foreign_scifi",
+    "categoryId": "foreign_cartoons",
     "title": "إليو (Elio)",
     "originalTitle": "Elio",
     "keywords": [
@@ -5537,12 +9062,15 @@ export const INITIAL_CATALOG: MediaItem[] = [
   {
     "id": "28-years-later-2025",
     "type": "movie",
-    "categoryId": "foreign_scifi",
+    "categoryId": "foreign_horror",
     "title": "بعد 28 عاماً (28 Years Later)",
     "originalTitle": "28 Years Later",
     "keywords": [
       "بعد 28 عاما",
-      "28 Years Later"
+      "28 Years Later",
+      "رعب",
+      "افلام رعب",
+      "Horror"
     ],
     "year": 2025,
     "rating": 7.5,
@@ -6504,7 +10032,7 @@ export const INITIAL_CATALOG: MediaItem[] = [
   {
     "id": "minions-and-monsters-2026",
     "type": "movie",
-    "categoryId": "foreign_movies",
+    "categoryId": "foreign_cartoons",
     "title": "المينيونز والوحوش (Minions & Monsters)",
     "originalTitle": "Minions & Monsters",
     "keywords": [
@@ -6560,7 +10088,7 @@ export const INITIAL_CATALOG: MediaItem[] = [
   {
     "id": "lilo-and-stitch-2025",
     "type": "movie",
-    "categoryId": "foreign_movies",
+    "categoryId": "foreign_cartoons",
     "title": "ليلو وستيتش (Lilo & Stitch)",
     "originalTitle": "Lilo & Stitch",
     "keywords": [
@@ -6618,7 +10146,7 @@ export const INITIAL_CATALOG: MediaItem[] = [
   {
     "id": "kung-fu-panda-4-2024",
     "type": "movie",
-    "categoryId": "foreign_movies",
+    "categoryId": "foreign_cartoons",
     "title": "كونغ فو باندا 4 (Kung Fu Panda 4)",
     "originalTitle": "Kung Fu Panda 4",
     "keywords": [
@@ -6677,7 +10205,7 @@ export const INITIAL_CATALOG: MediaItem[] = [
   {
     "id": "spider-man-across-spider-verse-2023",
     "type": "movie",
-    "categoryId": "foreign_scifi",
+    "categoryId": "foreign_cartoons",
     "title": "سبايدرمان: عبر عالم العنكبوت (Across the Spider-Verse)",
     "originalTitle": "Spider-Man: Across the Spider-Verse",
     "keywords": [
@@ -6735,7 +10263,7 @@ export const INITIAL_CATALOG: MediaItem[] = [
   {
     "id": "elemental-2023",
     "type": "movie",
-    "categoryId": "foreign_movies",
+    "categoryId": "foreign_cartoons",
     "title": "مدينة العناصر (Elemental)",
     "originalTitle": "Elemental",
     "keywords": [
@@ -8930,13 +12458,16 @@ export const INITIAL_CATALOG: MediaItem[] = [
   {
     "id": "from-series",
     "type": "series",
-    "categoryId": "foreign_scifi",
+    "categoryId": "foreign_horror",
     "title": "من (From)",
     "originalTitle": "From",
     "keywords": [
       "فروم",
       "مسلسل من",
-      "From"
+      "From",
+      "رعب",
+      "افلام رعب",
+      "Horror"
     ],
     "year": 2025,
     "rating": 7.9,
@@ -9920,7 +13451,7 @@ export const INITIAL_CATALOG: MediaItem[] = [
   {
     "id": "invincible",
     "type": "series",
-    "categoryId": "foreign_action",
+    "categoryId": "foreign_cartoons",
     "title": "لا يقهر (Invincible)",
     "originalTitle": "Invincible",
     "keywords": [
@@ -10154,14 +13685,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
   {
     "id": "batman-caped-crusader",
     "type": "series",
-    "categoryId": "foreign_action",
+    "categoryId": "foreign_cartoons",
     "title": "باتمان: الفارس المقنع (Batman: Caped Crusader)",
     "originalTitle": "Batman: Caped Crusader",
     "keywords": [
       "باتمان",
       "كرتون باتمان",
       "انمي باتمان",
-      "Batman Caped Crusader"
+      "Batman Caped Crusader",
+      "كرتون",
+      "أنيميشن",
+      "انميشن",
+      "Cartoon"
     ],
     "year": 2024,
     "rating": 7.6,
@@ -10664,65 +14199,6 @@ export const INITIAL_CATALOG: MediaItem[] = [
             ]
           }
         ]
-      }
-    ],
-    "updatedAt": "2026-12-03"
-  },
-  {
-    "id": "deadpool-and-wolverine",
-    "type": "movie",
-    "categoryId": "foreign_movies",
-    "title": "ديدبول وولفيرين (Deadpool & Wolverine)",
-    "originalTitle": "Deadpool & Wolverine",
-    "keywords": [
-      "ديدبول",
-      "وولفيرين",
-      "Deadpool",
-      "Wolverine",
-      "مارفل",
-      "2024"
-    ],
-    "year": 2024,
-    "rating": 8.0,
-    "quality": "4K UHD",
-    "duration": "2س 08د",
-    "country": "الولايات المتحدة",
-    "genres": [
-      "أكشن",
-      "مغامرة",
-      "كوميديا"
-    ],
-    "synopsis": "ينطلق ويد ويلسون في مغامرة مجنونة عبر الأكوان المتعددة برفقة نسخة مترددة من وولفيرين لإنقاذ عالمهما من خطر وجودي يهدد بمحو كل شيء.",
-    "cast": [
-      "رايان رينولدز",
-      "هيو جاكمان",
-      "إيما كورين"
-    ],
-    "posterUrl": "https://images.metahub.space/poster/medium/tt6263850/img",
-    "backdropUrl": "https://images.metahub.space/background/medium/tt6263850/img",
-    "posterTheme": {
-      "bgFrom": "#240709",
-      "bgTo": "#09090d",
-      "accent": "#dc2626",
-      "motif": "noir"
-    },
-    "isFeatured": true,
-    "isExclusive": true,
-    "views": 392400,
-    "servers": [
-      {
-        "id": "deadpool-and-wolverine-srv1",
-        "name": "سيرفر 1 (VIP فائق السرعة)",
-        "quality": "4K UHD",
-        "url": "https://vipserver.liiivideo.com/embed-jf6wxuv7ciaf.html",
-        "type": "embed"
-      },
-      {
-        "id": "deadpool-and-wolverine-srv2",
-        "name": "سيرفر 2 (احتياطي HD)",
-        "quality": "4K UHD",
-        "url": "https://vidmoly.net/embed-mrq52b7varqz.html",
-        "type": "embed"
       }
     ],
     "updatedAt": "2026-12-03"
@@ -12284,7 +15760,7 @@ export const INITIAL_CATALOG: MediaItem[] = [
   {
     "id": "daredevil-born-again",
     "type": "series",
-    "categoryId": "foreign_action",
+    "categoryId": "foreign_marvel",
     "title": "ديرديفيل: يولد من جديد (Daredevil: Born Again)",
     "originalTitle": "Daredevil: Born Again",
     "keywords": [
@@ -12292,7 +15768,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
       "ديرديفل",
       "Daredevil",
       "Born Again",
-      "مارفل"
+      "مارفل",
+      "مارفيل",
+      "Marvel"
     ],
     "year": 2025,
     "rating": 8.4,
@@ -14533,7 +18011,7 @@ export const INITIAL_CATALOG: MediaItem[] = [
   {
     "id": "inside-out-2",
     "type": "movie",
-    "categoryId": "foreign_movies",
+    "categoryId": "foreign_cartoons",
     "title": "قلباً وقالباً 2 (Inside Out 2)",
     "originalTitle": "Inside Out 2",
     "keywords": [
@@ -14541,7 +18019,11 @@ export const INITIAL_CATALOG: MediaItem[] = [
       "انسايد اوت 2",
       "Inside Out 2",
       "انيميشن",
-      "ديزني"
+      "ديزني",
+      "كرتون",
+      "أنيميشن",
+      "انميشن",
+      "Cartoon"
     ],
     "year": 2024,
     "rating": 7.9,
@@ -14592,14 +18074,17 @@ export const INITIAL_CATALOG: MediaItem[] = [
   {
     "id": "venom-last-dance",
     "type": "movie",
-    "categoryId": "foreign_movies",
+    "categoryId": "foreign_marvel",
     "title": "فينوم: الرقصة الأخيرة (Venom: The Last Dance)",
     "originalTitle": "Venom: The Last Dance",
     "keywords": [
       "فينوم 3",
       "Venom 3",
       "Venom The Last Dance",
-      "توم هاردي"
+      "توم هاردي",
+      "مارفيل",
+      "مارفل",
+      "Marvel"
     ],
     "year": 2024,
     "rating": 7.1,
@@ -14649,14 +18134,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
   {
     "id": "mufasa-lion-king",
     "type": "movie",
-    "categoryId": "foreign_movies",
+    "categoryId": "foreign_cartoons",
     "title": "موفاسا: الأسد الملك (Mufasa: The Lion King)",
     "originalTitle": "Mufasa: The Lion King",
     "keywords": [
       "موفاسا",
       "الاسد الملك",
       "Mufasa",
-      "The Lion King"
+      "The Lion King",
+      "كرتون",
+      "أنيميشن",
+      "انميشن",
+      "Cartoon"
     ],
     "year": 2024,
     "rating": 7.3,
@@ -14707,14 +18196,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
   {
     "id": "sonic-3",
     "type": "movie",
-    "categoryId": "foreign_movies",
+    "categoryId": "foreign_cartoons",
     "title": "سونيك القنفذ 3 (Sonic the Hedgehog 3)",
     "originalTitle": "Sonic the Hedgehog 3",
     "keywords": [
       "سونيك 3",
       "Sonic 3",
       "Sonic the Hedgehog 3",
-      "جيم كاري"
+      "جيم كاري",
+      "كرتون",
+      "أنيميشن",
+      "انميشن",
+      "Cartoon"
     ],
     "year": 2024,
     "rating": 7.6,
@@ -14766,14 +18259,18 @@ export const INITIAL_CATALOG: MediaItem[] = [
   {
     "id": "moana-2",
     "type": "movie",
-    "categoryId": "foreign_movies",
+    "categoryId": "foreign_cartoons",
     "title": "موانا 2 (Moana 2)",
     "originalTitle": "Moana 2",
     "keywords": [
       "موانا 2",
       "Moana 2",
       "ديزني",
-      "انيميشن"
+      "انيميشن",
+      "كرتون",
+      "أنيميشن",
+      "انميشن",
+      "Cartoon"
     ],
     "year": 2024,
     "rating": 7.2,
@@ -14880,7 +18377,7 @@ export const INITIAL_CATALOG: MediaItem[] = [
   {
     "id": "alien-romulus",
     "type": "movie",
-    "categoryId": "foreign_scifi",
+    "categoryId": "foreign_horror",
     "title": "إلين: رومولوس (Alien: Romulus)",
     "originalTitle": "Alien: Romulus",
     "keywords": [
@@ -15108,7 +18605,7 @@ export const INITIAL_CATALOG: MediaItem[] = [
   {
     "id": "captain-america-brave-new-world",
     "type": "movie",
-    "categoryId": "foreign_action",
+    "categoryId": "foreign_marvel",
     "title": "كابتن أمريكا: عالم جديد شجاع",
     "originalTitle": "Captain America: Brave New World",
     "keywords": [
@@ -15116,7 +18613,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
       "Captain America",
       "Brave New World",
       "مارفل",
-      "2025"
+      "2025",
+      "مارفيل",
+      "Marvel"
     ],
     "year": 2025,
     "rating": 7.0,
@@ -15166,14 +18665,16 @@ export const INITIAL_CATALOG: MediaItem[] = [
   {
     "id": "thunderbolts",
     "type": "movie",
-    "categoryId": "foreign_action",
+    "categoryId": "foreign_marvel",
     "title": "ثاندربولتس* (Thunderbolts*)",
     "originalTitle": "Thunderbolts*",
     "keywords": [
       "ثاندربولتس",
       "Thunderbolts",
       "مارفل",
-      "2025"
+      "2025",
+      "مارفيل",
+      "Marvel"
     ],
     "year": 2025,
     "rating": 7.5,
@@ -15280,7 +18781,7 @@ export const INITIAL_CATALOG: MediaItem[] = [
   {
     "id": "fantastic-four-first-steps",
     "type": "movie",
-    "categoryId": "foreign_scifi",
+    "categoryId": "foreign_marvel",
     "title": "الأربعة المذهلون: الخطوات الأولى",
     "originalTitle": "The Fantastic Four: First Steps",
     "keywords": [
@@ -15288,7 +18789,9 @@ export const INITIAL_CATALOG: MediaItem[] = [
       "الاربعة المذهلون",
       "Fantastic Four",
       "2025",
-      "مارفل"
+      "مارفل",
+      "مارفيل",
+      "Marvel"
     ],
     "year": 2025,
     "rating": 7.6,
@@ -15572,7 +19075,7 @@ export const INITIAL_CATALOG: MediaItem[] = [
   {
     "id": "spider-man-brand-new-day",
     "type": "movie",
-    "categoryId": "foreign_movies",
+    "categoryId": "foreign_marvel",
     "title": "سبايدرمان: يوم جديد كلياً (Spider-Man: Brand New Day)",
     "originalTitle": "Spider-Man: Brand New Day",
     "keywords": [
@@ -15581,7 +19084,10 @@ export const INITIAL_CATALOG: MediaItem[] = [
       "Spider-Man",
       "Brand New Day",
       "توم هولاند",
-      "2026"
+      "2026",
+      "مارفيل",
+      "مارفل",
+      "Marvel"
     ],
     "year": 2026,
     "rating": 8.3,
@@ -15740,5 +19246,7079 @@ export const INITIAL_CATALOG: MediaItem[] = [
       }
     ],
     "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "iron-man-2008",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "أيرون مان (Iron Man)",
+    "originalTitle": "Iron Man",
+    "keywords": [
+      "ايرون مان",
+      "الرجل الحديدي",
+      "مارفل",
+      "مارفيل",
+      "Iron Man",
+      "Marvel"
+    ],
+    "year": 2008,
+    "rating": 7.9,
+    "quality": "1080p FHD",
+    "duration": "2س 06د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "خيال علمي"
+    ],
+    "synopsis": "بعد اختطافه في أفغانستان، يصنع الملياردير العبقري توني ستارك بدلة قتالية مدرعة فائقة التطور ويستخدمها لمحاربة الشر بصفته أيرون مان.",
+    "cast": [
+      "روبرت داوني جونيور",
+      "غوينيث بالترو",
+      "جيف بريدجز"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt0371746/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt0371746/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 258000,
+    "servers": [
+      {
+        "id": "iron-man-2008-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-554ep5itc8z3.html",
+        "type": "embed"
+      },
+      {
+        "id": "iron-man-2008-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidspeeds.org/embed-97amlxacmpqg.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "thor-love-and-thunder-2022",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "ثور: الحب والرعد (Thor: Love and Thunder)",
+    "originalTitle": "Thor: Love and Thunder",
+    "keywords": [
+      "ثور 4",
+      "مارفل",
+      "مارفيل",
+      "Thor Love and Thunder"
+    ],
+    "year": 2022,
+    "rating": 6.5,
+    "quality": "1080p FHD",
+    "duration": "1س 59د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "فانتازيا"
+    ],
+    "synopsis": "يستعين ثور بفالكيري وجين فوستر التي تحمل مطرقته السحرية لإيقاف غور جزار الآلهة الذي يسعى لإبادة جميع الآلهة.",
+    "cast": [
+      "كريس هيمسورث",
+      "ناتالي بورتمان",
+      "كريستيان بيل"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt10648342/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt10648342/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 377000,
+    "servers": [
+      {
+        "id": "thor-love-and-thunder-2022-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-7qrknqo1q0lu.html",
+        "type": "embed"
+      },
+      {
+        "id": "thor-love-and-thunder-2022-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-yuadrrgipct5.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "captain-america-first-avenger-2011",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "كابتن أمريكا: المنتقم الأول",
+    "originalTitle": "Captain America: The First Avenger",
+    "keywords": [
+      "كابتن امريكا",
+      "مارفل",
+      "مارفيل",
+      "Captain America"
+    ],
+    "year": 2011,
+    "rating": 7.0,
+    "quality": "1080p FHD",
+    "duration": "2س 04د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "مغامرة"
+    ],
+    "synopsis": "يتحول الجندي النحيل ستيف روجرز عبر مصل الجندي الخارق إلى كابتن أمريكا لمحاربة منظمة هيدرا الشريرة خلال الحرب العالمية الثانية.",
+    "cast": [
+      "كريس إيفانز",
+      "هايلي أتويل",
+      "سيباستيان ستان"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt0458339/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt0458339/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 283500,
+    "servers": [
+      {
+        "id": "captain-america-first-avenger-2011-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-45c9guiu8bgs.html",
+        "type": "embed"
+      },
+      {
+        "id": "captain-america-first-avenger-2011-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidspeeds.org/embed-k5o5jkti7rlf.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "captain-america-winter-soldier-2014",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "كابتن أمريكا: جندي الشتاء",
+    "originalTitle": "Captain America: The Winter Soldier",
+    "keywords": [
+      "كابتن امريكا 2",
+      "جندي الشتاء",
+      "مارفل",
+      "Winter Soldier",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2014,
+    "rating": 7.8,
+    "quality": "1080p FHD",
+    "duration": "2س 16د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "إثارة",
+      "جاسوسية"
+    ],
+    "synopsis": "بينما يكافح ستيف روجرز للتأقلم مع العالم الحديث، يكتشف مؤامرة ضخمة داخل وكالة شيلد ويواجه قاتلاً غامضاً يُعرف بجندي الشتاء.",
+    "cast": [
+      "كريس إيفانز",
+      "سكارليت جوهانسون",
+      "سيباستيان ستان"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt1843866/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt1843866/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 309000,
+    "servers": [
+      {
+        "id": "captain-america-winter-soldier-2014-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-q4lepsn5d5b7.html",
+        "type": "embed"
+      },
+      {
+        "id": "captain-america-winter-soldier-2014-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidspeeds.org/embed-96auiiamvghh.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "captain-america-civil-war-2016",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "كابتن أمريكا: الحرب الأهلية",
+    "originalTitle": "Captain America: Civil War",
+    "keywords": [
+      "كابتن امريكا 3",
+      "الحرب الاهلية",
+      "مارفل",
+      "Civil War",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2016,
+    "rating": 7.8,
+    "quality": "1080p FHD",
+    "duration": "2س 27د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "خيال علمي"
+    ],
+    "synopsis": "يؤدي التدخل السياسي في شؤون المنتقمين إلى انقسام حاد بين معسكر كابتن أمريكا ومعسكر أيرون مان في مواجهة ملحمية كبرى.",
+    "cast": [
+      "كريس إيفانز",
+      "روبرت داوني جونيور",
+      "سكارليت جوهانسون",
+      "توم هولاند"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt3498820/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt3498820/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 326000,
+    "servers": [
+      {
+        "id": "captain-america-civil-war-2016-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://ok.ru/videoembed/8139815520945",
+        "type": "embed"
+      },
+      {
+        "id": "captain-america-civil-war-2016-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vipserver.liiivideo.com/embed-uk7bl2hy2h2p.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "the-avengers-2012",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "المنتقمون (The Avengers)",
+    "originalTitle": "The Avengers",
+    "keywords": [
+      "افنجرز",
+      "المنتقمون",
+      "مارفل",
+      "مارفيل",
+      "The Avengers"
+    ],
+    "year": 2012,
+    "rating": 8.0,
+    "quality": "1080p FHD",
+    "duration": "2س 23د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "خيال علمي"
+    ],
+    "synopsis": "يجمع نيك فيوري أعظم أبطال الأرض الخارقين معاً لأول مرة لإيقاف لوكي وجيشه الفضائي من غزو كوكب الأرض.",
+    "cast": [
+      "روبرت داوني جونيور",
+      "كريس إيفانز",
+      "سكارليت جوهانسون",
+      "مارك رافالو"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt0848228/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt0848228/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 292000,
+    "servers": [
+      {
+        "id": "the-avengers-2012-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-p02q3n1ck2iv.html",
+        "type": "embed"
+      },
+      {
+        "id": "the-avengers-2012-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-5r0mx64u6ehg.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "avengers-age-of-ultron-2015",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "المنتقمون: عصر ألترون (Age of Ultron)",
+    "originalTitle": "Avengers: Age of Ultron",
+    "keywords": [
+      "افنجرز 2",
+      "عصر الترون",
+      "مارفل",
+      "Age of Ultron",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2015,
+    "rating": 7.3,
+    "quality": "1080p FHD",
+    "duration": "2س 21د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "خيال علمي"
+    ],
+    "synopsis": "عندما ينحرف برنامج ذكاء اصطناعي دفاعي ابتكره توني ستارك ويقرر إبادة البشرية، يتحد المنتقمون مجدداً لإيقاف ألترون.",
+    "cast": [
+      "روبرت داوني جونيور",
+      "كريس هيمسورث",
+      "إليزابيث أولسن"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt2395427/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt2395427/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 317500,
+    "servers": [
+      {
+        "id": "avengers-age-of-ultron-2015-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-2pubhsrupdii.html",
+        "type": "embed"
+      },
+      {
+        "id": "avengers-age-of-ultron-2015-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-kmn28vhkjb2h.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "guardians-of-the-galaxy-2014",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "حراس المجرة (Guardians of the Galaxy)",
+    "originalTitle": "Guardians of the Galaxy",
+    "keywords": [
+      "حراس المجرة",
+      "مارفل",
+      "Guardians of the Galaxy",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2014,
+    "rating": 8.0,
+    "quality": "1080p FHD",
+    "duration": "2س 01د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "خيال علمي",
+      "أكشن",
+      "مغامرة"
+    ],
+    "synopsis": "مجموعة من الخارجين عن القانون في الفضاء يتحدون بالصدفة لحماية كرة كونية خارقة القوة من الوقوع في يد متعصب مجري مدمر.",
+    "cast": [
+      "كريس برات",
+      "زوي سالدانا",
+      "ديف باتيستا"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt2015381/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt2015381/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 309000,
+    "servers": [
+      {
+        "id": "guardians-of-the-galaxy-2014-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-hm8i5d13izig.html",
+        "type": "embed"
+      },
+      {
+        "id": "guardians-of-the-galaxy-2014-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidmoly.biz/embed-genaomnxaf6p.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "guardians-of-the-galaxy-2-2017",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "حراس المجرة 2 (Guardians of the Galaxy Vol. 2)",
+    "originalTitle": "Guardians of the Galaxy Vol. 2",
+    "keywords": [
+      "حراس المجرة 2",
+      "مارفل",
+      "Guardians Vol 2",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2017,
+    "rating": 7.6,
+    "quality": "1080p FHD",
+    "duration": "2س 16د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "خيال علمي",
+      "أكشن",
+      "كوميديا"
+    ],
+    "synopsis": "يواصل حراس المجرة رحلتهم عبر الفضاء بينما يكتشف بيتر كويل الحقيقة الصادمة خلف نسبه الغامض وقواه السماوية.",
+    "cast": [
+      "كريس برات",
+      "زوي سالدانا",
+      "كيرت راسل"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt3896198/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt3896198/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 334500,
+    "servers": [
+      {
+        "id": "guardians-of-the-galaxy-2-2017-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-wb682vex6hny.html",
+        "type": "embed"
+      },
+      {
+        "id": "guardians-of-the-galaxy-2-2017-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidmoly.biz/embed-4sf0yzklji6o.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "guardians-of-the-galaxy-3-2023",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "حراس المجرة 3 (Guardians of the Galaxy Vol. 3)",
+    "originalTitle": "Guardians of the Galaxy Vol. 3",
+    "keywords": [
+      "حراس المجرة 3",
+      "مارفل",
+      "Guardians Vol 3",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2023,
+    "rating": 7.9,
+    "quality": "1080p FHD",
+    "duration": "2س 30د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "خيال علمي",
+      "أكشن",
+      "دراما"
+    ],
+    "synopsis": "ينطلق بيتر كويل وفريقه في مهمة أخيرة خطيرة عبر المجرة لإنقاذ حياة صديقهم روكيت وكشف أسرار ماضيه المؤلم.",
+    "cast": [
+      "كريس برات",
+      "برادلي كوبر",
+      "تشوكوودي إيووجي"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt6791350/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt6791350/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 385500,
+    "servers": [
+      {
+        "id": "guardians-of-the-galaxy-3-2023-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-otiyg45dajah.html",
+        "type": "embed"
+      },
+      {
+        "id": "guardians-of-the-galaxy-3-2023-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidmoly.biz/embed-s2lkw05fftyw.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "doctor-strange-multiverse-2022",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "دكتور سترينج في الأكوان المتعددة (Multiverse of Madness)",
+    "originalTitle": "Doctor Strange in the Multiverse of Madness",
+    "keywords": [
+      "دكتور سترينج 2",
+      "مارفل",
+      "Multiverse of Madness",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2022,
+    "rating": 7.0,
+    "quality": "1080p FHD",
+    "duration": "2س 06د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "فانتازيا",
+      "أكشن",
+      "رعب"
+    ],
+    "synopsis": "يفتح دكتور سترينج أبواب الأكوان المتعددة لحماية فتاة تملك قدرة التنقل بين الأبعاد، ليصطدم بقوى غامضة وخطيرة.",
+    "cast": [
+      "بنديكت كومبرباتش",
+      "إليزابيث أولسن",
+      "شوتشيتل غوميز"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt9419884/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt9419884/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 377000,
+    "servers": [
+      {
+        "id": "doctor-strange-multiverse-2022-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-gxm0rqb1cxvo.html",
+        "type": "embed"
+      },
+      {
+        "id": "doctor-strange-multiverse-2022-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-a00gqm13nmji.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "black-panther-wakanda-forever-2022",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "بلاك بانثر: واكاندا للأبد (Wakanda Forever)",
+    "originalTitle": "Black Panther: Wakanda Forever",
+    "keywords": [
+      "بلاك بانثر 2",
+      "واكاندا للابد",
+      "مارفل",
+      "Wakanda Forever",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2022,
+    "rating": 6.8,
+    "quality": "1080p FHD",
+    "duration": "2س 41د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "دراما",
+      "خيال علمي"
+    ],
+    "synopsis": "بعد رحيل الملك تشالا، تقاتل قيادات واكاندا لحماية أمتهم من التدخلات العالمية ومن تهديد مملكة تالوكان المائية الخفية.",
+    "cast": [
+      "ليتيتيا رايت",
+      "أنجيلا باسيت",
+      "تينوك هويرتا"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt9114286/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt9114286/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 377000,
+    "servers": [
+      {
+        "id": "black-panther-wakanda-forever-2022-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-6q9gnc47vcjs.html",
+        "type": "embed"
+      },
+      {
+        "id": "black-panther-wakanda-forever-2022-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-l62byehgdyph.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "captain-marvel-2019",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "كابتن مارفل (Captain Marvel)",
+    "originalTitle": "Captain Marvel",
+    "keywords": [
+      "كابتن مارفل",
+      "مارفل",
+      "Captain Marvel",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2019,
+    "rating": 6.8,
+    "quality": "1080p FHD",
+    "duration": "2س 03د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "خيال علمي"
+    ],
+    "synopsis": "تجد كارول دانفرز نفسها وسط حرب مجرية بين جنسين فضائيين في تسعينيات القرن الماضي، فتستعيد ذكرياتها لتصبح إحدى أقوى أبطال الكون.",
+    "cast": [
+      "بري لارسون",
+      "صامويل جاكسون",
+      "جود لو"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt4154664/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt4154664/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 351500,
+    "servers": [
+      {
+        "id": "captain-marvel-2019-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-7nfwxuunsity.html",
+        "type": "embed"
+      },
+      {
+        "id": "captain-marvel-2019-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://www.vidspeeds.com:2053/embed-wq4ukdk9a13e.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "black-widow-2021",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "الأرملة السوداء (Black Widow)",
+    "originalTitle": "Black Widow",
+    "keywords": [
+      "بلاك ويدو",
+      "الأرملة السوداء",
+      "مارفل",
+      "Black Widow",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2021,
+    "rating": 6.7,
+    "quality": "1080p FHD",
+    "duration": "2س 14د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "جاسوسية"
+    ],
+    "synopsis": "تضطر ناتاشا رومانوف لمواجهة أسرار ماضيها المظلم ومؤامرة خطيرة مرتبطة ببرنامج الغرفة الحمراء قبل انضمامها للمنتقمين.",
+    "cast": [
+      "سكارليت جوهانسون",
+      "فلورنس بيو",
+      "ديفيد هاربر"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt3480822/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt3480822/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 368500,
+    "servers": [
+      {
+        "id": "black-widow-2021-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-8tjmdnbk61ic.html",
+        "type": "embed"
+      },
+      {
+        "id": "black-widow-2021-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-IDofTheMovie.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "shang-chi-2021",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "شانغ تشي وأسطورة الحلقات العشر (Shang-Chi)",
+    "originalTitle": "Shang-Chi and the Legend of the Ten Rings",
+    "keywords": [
+      "شانغ تشي",
+      "مارفل",
+      "Shang-Chi",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2021,
+    "rating": 7.4,
+    "quality": "1080p FHD",
+    "duration": "2س 12د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "فانتازيا"
+    ],
+    "synopsis": "يُجبر شانغ تشي على مواجهة الماضي الذي ظن أنه هرب منه عندما ينجذب إلى شبكة منظمة الحلقات العشر الغامضة التي يقودها والده.",
+    "cast": [
+      "سيمو ليو",
+      "أوكوافينا",
+      "توني ليونغ"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt9376612/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt9376612/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 368500,
+    "servers": [
+      {
+        "id": "shang-chi-2021-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-zokuffqvqk6y.html",
+        "type": "embed"
+      },
+      {
+        "id": "shang-chi-2021-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-IDofTheMovie.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "eternals-2021",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "الأبديون (Eternals)",
+    "originalTitle": "Eternals",
+    "keywords": [
+      "الأبديون",
+      "اتيرنالز",
+      "مارفل",
+      "Eternals",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2021,
+    "rating": 6.4,
+    "quality": "1080p FHD",
+    "duration": "2س 36د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "خيال علمي",
+      "فانتازيا",
+      "أكشن"
+    ],
+    "synopsis": "مجموعة من الكائنات الخالدة التي عاشت في الظل على الأرض لآلاف السنين تجتمع مجدداً لحماية البشرية من عودة المنحرفين.",
+    "cast": [
+      "جيما تشان",
+      "ريتشارد مادن",
+      "أنجلينا جولي"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt9032400/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt9032400/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 368500,
+    "servers": [
+      {
+        "id": "eternals-2021-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-b2wsqctawb4k.html",
+        "type": "embed"
+      },
+      {
+        "id": "eternals-2021-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-IDofTheMovie.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "the-marvels-2023",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "ذا مارفلز (The Marvels)",
+    "originalTitle": "The Marvels",
+    "keywords": [
+      "ذا مارفلز",
+      "مارفل",
+      "The Marvels",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2023,
+    "rating": 6.1,
+    "quality": "1080p FHD",
+    "duration": "1س 45د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "خيال علمي"
+    ],
+    "synopsis": "تتشابك قدرات كابتن مارفل ومونيكا رامبو وكامالا خان في الفضاء، فيضطررن لتوحيد قواهن لإنقاذ المجرة من تهديد مدمر.",
+    "cast": [
+      "بري لارسون",
+      "تيونا باريس",
+      "إيمان فيلاني"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt10676048/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt10676048/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 385500,
+    "servers": [
+      {
+        "id": "the-marvels-2023-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-yo7wjduuvlv7.html",
+        "type": "embed"
+      },
+      {
+        "id": "the-marvels-2023-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vkvideo.ru/video_ext.php?oid=745497736&id=456241500&hash=6edf4d17a6a33d69",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "deadpool-2016",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "ديدبول (Deadpool)",
+    "originalTitle": "Deadpool",
+    "keywords": [
+      "ديدبول",
+      "مارفل",
+      "Deadpool",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2016,
+    "rating": 8.0,
+    "quality": "1080p FHD",
+    "duration": "1س 48د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "كوميديا"
+    ],
+    "synopsis": "مرتزق ساخر يخضع لتجربة سرية تمنحه قدرة شفاء خارقة وتشوه مظهره، فينطلق لمطاردة الرجل الذي كاد يدمر حياته.",
+    "cast": [
+      "رايان رينولدز",
+      "مورينا باكارين",
+      "إد سكرين"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt1431045/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt1431045/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 326000,
+    "servers": [
+      {
+        "id": "deadpool-2016-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-7roqkm5ndpea.html",
+        "type": "embed"
+      },
+      {
+        "id": "deadpool-2016-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-4962qxlt3s8l.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "deadpool-2-2018",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "ديدبول 2 (Deadpool 2)",
+    "originalTitle": "Deadpool 2",
+    "keywords": [
+      "ديدبول 2",
+      "مارفل",
+      "Deadpool 2",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2018,
+    "rating": 7.6,
+    "quality": "1080p FHD",
+    "duration": "1س 59د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "كوميديا"
+    ],
+    "synopsis": "يشكل ديدبول فريق إكس فورس الغريب لحماية طفل متحول من جندي آلي قادم من المستقبل يُدعى كيبل.",
+    "cast": [
+      "رايان رينولدز",
+      "جوش برولين",
+      "زازي بيتز"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt5463162/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt5463162/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 343000,
+    "servers": [
+      {
+        "id": "deadpool-2-2018-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-mtqaou1mib4d.html",
+        "type": "embed"
+      },
+      {
+        "id": "deadpool-2-2018-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-s8s9x7r2d9ed.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "venom-2018",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "فينوم (Venom)",
+    "originalTitle": "Venom",
+    "keywords": [
+      "فينوم",
+      "مارفل",
+      "Venom",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2018,
+    "rating": 6.7,
+    "quality": "1080p FHD",
+    "duration": "1س 52د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "خيال علمي"
+    ],
+    "synopsis": "صحفي استقصائي يندمج بالخطأ مع كائن طفيلي فضائي يمنحه قوى مذهلة وشخصية مزدوجة خطيرة تدعى فينوم.",
+    "cast": [
+      "توم هاردي",
+      "ميشيل ويليامز",
+      "ريز أحمد"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt1270797/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt1270797/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 343000,
+    "servers": [
+      {
+        "id": "venom-2018-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-0o6opdwr58lj.html",
+        "type": "embed"
+      },
+      {
+        "id": "venom-2018-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-bxxz2b39pqyg.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "venom-2-2021",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "فينوم 2: ليكن هناك مذبحة (Venom 2)",
+    "originalTitle": "Venom: Let There Be Carnage",
+    "keywords": [
+      "فينوم 2",
+      "كارنيج",
+      "مارفل",
+      "Venom 2",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2021,
+    "rating": 6.2,
+    "quality": "1080p FHD",
+    "duration": "1س 37د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "خيال علمي"
+    ],
+    "synopsis": "يحاول إيدي بروك التكيف مع وجود فينوم بداخله بينما يهرب القاتل المتسلسل كليتوس كاسادي بعد اندماجه مع الطفيلي الدموي كارنيج.",
+    "cast": [
+      "توم هاردي",
+      "وودي هارلسون",
+      "ناومي هاريس"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt7097896/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt7097896/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 368500,
+    "servers": [
+      {
+        "id": "venom-2-2021-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-m274cj6cawzb.html",
+        "type": "embed"
+      },
+      {
+        "id": "venom-2-2021-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-hyq2rz2yaz6j.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "spider-man-2002",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "سبايدرمان 1 (Spider-Man 2002)",
+    "originalTitle": "Spider-Man",
+    "keywords": [
+      "سبايدر مان 1",
+      "سبايدرمان",
+      "اسبايدر مان",
+      "توبي ماغواير",
+      "Spider-Man",
+      "مارفيل",
+      "مارفل",
+      "Marvel"
+    ],
+    "year": 2002,
+    "rating": 7.4,
+    "quality": "1080p FHD",
+    "duration": "2س 01د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "مغامرة"
+    ],
+    "synopsis": "بعد لدغة عنكبوت معدل وراثياً، يكتسب الطالب الخجول بيتر باركر قدرات خارقة ويستخدمها لحماية نيويورك من العفريت الأخضر.",
+    "cast": [
+      "توبي ماغواير",
+      "كيرستن دانست",
+      "ويليم دافو"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt0145487/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt0145487/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 207000,
+    "servers": [
+      {
+        "id": "spider-man-2002-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-1k823e6f7zii.html",
+        "type": "embed"
+      },
+      {
+        "id": "spider-man-2002-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidspeeds.org/embed-vus8ltf1imzn.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "spider-man-2-2004",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "سبايدرمان 2 (Spider-Man 2)",
+    "originalTitle": "Spider-Man 2",
+    "keywords": [
+      "سبايدر مان 2",
+      "سبايدرمان 2",
+      "اسبايدر مان",
+      "Spider-Man 2",
+      "مارفيل",
+      "مارفل",
+      "Marvel"
+    ],
+    "year": 2004,
+    "rating": 7.6,
+    "quality": "1080p FHD",
+    "duration": "2س 07د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "مغامرة"
+    ],
+    "synopsis": "يمزق الصراع النفسي بيتر باركر بين حياته الشخصية وهويته كسبايدرمان عندما يهدد العالم العبقري دكتور أوكتوبوس المدينة.",
+    "cast": [
+      "توبي ماغواير",
+      "ألفريد مولينا",
+      "كيرستن دانست"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt0316654/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt0316654/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 224000,
+    "servers": [
+      {
+        "id": "spider-man-2-2004-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-2adam67z1wjh.html",
+        "type": "embed"
+      },
+      {
+        "id": "spider-man-2-2004-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidspeeds.org/embed-7vvfoecuxib0.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "spider-man-3-2007",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "سبايدرمان 3 (Spider-Man 3)",
+    "originalTitle": "Spider-Man 3",
+    "keywords": [
+      "سبايدر مان 3",
+      "سبايدرمان 3",
+      "اسبايدر مان",
+      "Spider-Man 3",
+      "مارفيل",
+      "مارفل",
+      "Marvel"
+    ],
+    "year": 2007,
+    "rating": 6.5,
+    "quality": "1080p FHD",
+    "duration": "2س 19د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "مغامرة"
+    ],
+    "synopsis": "يلتحم كائن أسود فضائي ببدلة بيتر باركر مخرجاً جانبه المظلم في وقت يواجه فيه ساندمان وفينوم وهاري أوزبورن معاً.",
+    "cast": [
+      "توبي ماغواير",
+      "توماس هادن تشيرش",
+      "توفر غريس"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt0413300/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt0413300/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 249500,
+    "servers": [
+      {
+        "id": "spider-man-3-2007-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-m87nfqm6222d.html",
+        "type": "embed"
+      },
+      {
+        "id": "spider-man-3-2007-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-kmtewlskkbcv.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "amazing-spider-man-2012",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "سبايدرمان المذهل (The Amazing Spider-Man)",
+    "originalTitle": "The Amazing Spider-Man",
+    "keywords": [
+      "اميزنج سبايدر مان",
+      "سبايدرمان المذهل",
+      "اسبايدر مان",
+      "أندرو غارفيلد",
+      "Amazing Spider-Man",
+      "مارفيل",
+      "مارفل",
+      "Marvel"
+    ],
+    "year": 2012,
+    "rating": 7.0,
+    "quality": "1080p FHD",
+    "duration": "2س 16د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "مغامرة"
+    ],
+    "synopsis": "يعثر بيتر باركر على حقيبة غامضة تخص والده وتقوده إلى مختبرات أوسكورب والدكتور كونرز الذي يتحول إلى السحلية المفترسة.",
+    "cast": [
+      "أندرو غارفيلد",
+      "إيما ستون",
+      "ريس إيفانز"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt0948470/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt0948470/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 292000,
+    "servers": [
+      {
+        "id": "amazing-spider-man-2012-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-qjtcs8tjw509.html",
+        "type": "embed"
+      },
+      {
+        "id": "amazing-spider-man-2012-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidspeeds.org/embed-cgiew8r79a21.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "amazing-spider-man-2-2014",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "سبايدرمان المذهل 2 (The Amazing Spider-Man 2)",
+    "originalTitle": "The Amazing Spider-Man 2",
+    "keywords": [
+      "اميزنج سبايدر مان 2",
+      "سبايدرمان المذهل 2",
+      "اسبايدر مان",
+      "Amazing Spider-Man 2",
+      "مارفيل",
+      "مارفل",
+      "Marvel"
+    ],
+    "year": 2014,
+    "rating": 6.7,
+    "quality": "1080p FHD",
+    "duration": "2س 22د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "مغامرة"
+    ],
+    "synopsis": "يواجه سبايدرمان تهديداً مضاعفاً مع ظهور إلكترو وعودة صديقه القديم هاري أوزبورن بينما تتكشف أسرار ماضي عائلته.",
+    "cast": [
+      "أندرو غارفيلد",
+      "إيما ستون",
+      "جيمي فوكس"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt1872181/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt1872181/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 309000,
+    "servers": [
+      {
+        "id": "amazing-spider-man-2-2014-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-xw9c9wbi7sp1.html",
+        "type": "embed"
+      },
+      {
+        "id": "amazing-spider-man-2-2014-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidspeeds.org/embed-pvt107om08oi.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "spider-man-homecoming-2017",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "سبايدرمان: العودة للوطن (Homecoming)",
+    "originalTitle": "Spider-Man: Homecoming",
+    "keywords": [
+      "سبايدر مان هوم كامنج",
+      "العودة للوطن",
+      "توم هولاند",
+      "مارفل",
+      "Spider-Man Homecoming",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2017,
+    "rating": 7.4,
+    "quality": "1080p FHD",
+    "duration": "2س 13د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "مغامرة"
+    ],
+    "synopsis": "يحاول بيتر باركر إثبات نفسه لتوني ستارك كعضو جدير في المنتقمين أثناء تصديه لزعيم عصابة أسلحة فضائية يُدعى النسر.",
+    "cast": [
+      "توم هولاند",
+      "مايكل كيتون",
+      "روبرت داوني جونيور"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt2250912/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt2250912/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 334500,
+    "servers": [
+      {
+        "id": "spider-man-homecoming-2017-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-j14nehxjx8rd.html",
+        "type": "embed"
+      },
+      {
+        "id": "spider-man-homecoming-2017-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidspeeds.org/embed-168i4djp9ra6.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "spider-man-far-from-home-2019",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "سبايدرمان: بعيداً عن الوطن (Far From Home)",
+    "originalTitle": "Spider-Man: Far from Home",
+    "keywords": [
+      "سبايدر مان فار فروم هوم",
+      "بعيدا عن الوطن",
+      "مارفل",
+      "Far From Home",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2019,
+    "rating": 7.4,
+    "quality": "1080p FHD",
+    "duration": "2س 09د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "خيال علمي"
+    ],
+    "synopsis": "أثناء رحلة مدرسية في أوروبا، يُستدعى بيتر باركر للتعاون مع نيك فيوري وميستيريو لإيقاف مخلوقات عملاقة تهدد القارة.",
+    "cast": [
+      "توم هولاند",
+      "جيك جيلنهال",
+      "زندايا"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt6320628/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt6320628/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 351500,
+    "servers": [
+      {
+        "id": "spider-man-far-from-home-2019-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-6lasx3sdeivr.html",
+        "type": "embed"
+      },
+      {
+        "id": "spider-man-far-from-home-2019-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-b5t92tmmpko5.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "spider-man-into-spider-verse-2018",
+    "type": "movie",
+    "categoryId": "foreign_cartoons",
+    "title": "سبايدرمان: في عالم العنكبوت (Into the Spider-Verse)",
+    "originalTitle": "Spider-Man: Into the Spider-Verse",
+    "keywords": [
+      "سبايدر مان انميشن",
+      "عالم العنكبوت",
+      "كرتون",
+      "مارفل",
+      "Spider-Verse"
+    ],
+    "year": 2018,
+    "rating": 8.4,
+    "quality": "1080p FHD",
+    "duration": "1س 57د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أنيميشن",
+      "كرتون",
+      "مارفيل",
+      "أكشن"
+    ],
+    "synopsis": "يكتسب المراهق مايلز موراليس قوى سبايدرمان ويلتقي بأبطال عنكبوتيين من أبعاد موازية لإيقاف تهديد كوني يدمر الواقع.",
+    "cast": [
+      "شاميك مور",
+      "جيك جونسون",
+      "هايلي ستاينفيلد"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt4633694/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt4633694/img",
+    "posterTheme": {
+      "bgFrom": "#0c1a2e",
+      "bgTo": "#09090d",
+      "accent": "#38bdf8",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 343000,
+    "servers": [
+      {
+        "id": "spider-man-into-spider-verse-2018-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-ugye38v5euvf.html",
+        "type": "embed"
+      },
+      {
+        "id": "spider-man-into-spider-verse-2018-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidspeeds.org/embed-uchwbbelkief.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "the-conjuring-2-2016",
+    "type": "movie",
+    "categoryId": "foreign_horror",
+    "title": "الشعوذة 2 (The Conjuring 2)",
+    "originalTitle": "The Conjuring 2",
+    "keywords": [
+      "كونجورينج 2",
+      "الشعوذة 2",
+      "رعب",
+      "The Conjuring 2"
+    ],
+    "year": 2016,
+    "rating": 7.3,
+    "quality": "1080p FHD",
+    "duration": "2س 14د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "رعب",
+      "غموض",
+      "إثارة"
+    ],
+    "synopsis": "يسافر الزوجان وارين إلى شمال لندن لمساعدة أم عزباء وأطفالها الأربعة في منزل مسكون بأرواح شريرة مرعبة.",
+    "cast": [
+      "فيرا فارميغا",
+      "باتريك ويلسون",
+      "ماديسون وولف"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt3065204/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt3065204/img",
+    "posterTheme": {
+      "bgFrom": "#16060a",
+      "bgTo": "#050507",
+      "accent": "#991b1b",
+      "motif": "mystery"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 326000,
+    "servers": [
+      {
+        "id": "the-conjuring-2-2016-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-ay06c90uw4io.html",
+        "type": "embed"
+      },
+      {
+        "id": "the-conjuring-2-2016-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-5gz3areq3g80.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "the-conjuring-3-2021",
+    "type": "movie",
+    "categoryId": "foreign_horror",
+    "title": "الشعوذة 3: الشيطان أجبرني على ذلك",
+    "originalTitle": "The Conjuring: The Devil Made Me Do It",
+    "keywords": [
+      "كونجورينج 3",
+      "الشعوذة 3",
+      "رعب",
+      "The Conjuring 3"
+    ],
+    "year": 2021,
+    "rating": 6.4,
+    "quality": "1080p FHD",
+    "duration": "1س 52د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "رعب",
+      "غموض",
+      "جريمة"
+    ],
+    "synopsis": "يكشف إد ولورين وارين قضية مرعبة هي الأولى في تاريخ القضاء الأمريكي يدعي فيها متهم بالقتل أنه كان مسكوناً بالشيطان.",
+    "cast": [
+      "باتريك ويلسون",
+      "فيرا فارميغا"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt7069210/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt7069210/img",
+    "posterTheme": {
+      "bgFrom": "#16060a",
+      "bgTo": "#050507",
+      "accent": "#991b1b",
+      "motif": "mystery"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 368500,
+    "servers": [
+      {
+        "id": "the-conjuring-3-2021-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-sjkyd95hoxqt.html",
+        "type": "embed"
+      },
+      {
+        "id": "the-conjuring-3-2021-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-oqyckmth9f6i.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "annabelle-2014",
+    "type": "movie",
+    "categoryId": "foreign_horror",
+    "title": "أنابيل (Annabelle)",
+    "originalTitle": "Annabelle",
+    "keywords": [
+      "انابيل",
+      "دمية انابيل",
+      "رعب",
+      "Annabelle"
+    ],
+    "year": 2014,
+    "rating": 6.0,
+    "quality": "1080p FHD",
+    "duration": "1س 39د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "رعب",
+      "غموض",
+      "إثارة"
+    ],
+    "synopsis": "يهدي زوج لزوجته الحامل دمية قديمة نادرة، لكنها سرعان ما تصبح بوابة لأحداث خارقة مرعبة بعد اقتحام طائفة شريرة لمنزلهما.",
+    "cast": [
+      "أنابيل واليس",
+      "وارد هورتون",
+      "ألفري وودارد"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt3322940/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt3322940/img",
+    "posterTheme": {
+      "bgFrom": "#16060a",
+      "bgTo": "#050507",
+      "accent": "#991b1b",
+      "motif": "mystery"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 309000,
+    "servers": [
+      {
+        "id": "annabelle-2014-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-p337ia1ei6nk.html",
+        "type": "embed"
+      },
+      {
+        "id": "annabelle-2014-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://www.vidspeeds.com:2053/embed-w3qbja9z6kfr.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "insidious-2010",
+    "type": "movie",
+    "categoryId": "foreign_horror",
+    "title": "غادر 1 (Insidious)",
+    "originalTitle": "Insidious",
+    "keywords": [
+      "انسيديوس",
+      "غادر",
+      "رعب",
+      "Insidious"
+    ],
+    "year": 2010,
+    "rating": 6.9,
+    "quality": "1080p FHD",
+    "duration": "1س 43د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "رعب",
+      "غموض",
+      "إثارة"
+    ],
+    "synopsis": "عائلة تحاول إنقاذ ابنها الغارق في غيبوبة غامضة بعدما يتحول جسده إلى وعاء تجذبه أرواح العالم الآخر المظلم.",
+    "cast": [
+      "باتريك ويلسون",
+      "روز بيرن",
+      "لين شاي"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt1591095/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt1591095/img",
+    "posterTheme": {
+      "bgFrom": "#16060a",
+      "bgTo": "#050507",
+      "accent": "#991b1b",
+      "motif": "mystery"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 275000,
+    "servers": [
+      {
+        "id": "insidious-2010-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-ycy8aiouhmod.html",
+        "type": "embed"
+      },
+      {
+        "id": "insidious-2010-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-i9bvy3ehgab2.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "insidious-2-2013",
+    "type": "movie",
+    "categoryId": "foreign_horror",
+    "title": "غادر 2 (Insidious: Chapter 2)",
+    "originalTitle": "Insidious: Chapter 2",
+    "keywords": [
+      "انسيديوس 2",
+      "غادر 2",
+      "رعب",
+      "Insidious 2"
+    ],
+    "year": 2013,
+    "rating": 6.6,
+    "quality": "1080p FHD",
+    "duration": "1س 46د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "رعب",
+      "غموض",
+      "إثارة"
+    ],
+    "synopsis": "تحاول عائلة لامبرت كشف السر المرعب الذي ما زال يربطها بعالم الأرواح بعد نجاتها من أزمة ابنها الأولى.",
+    "cast": [
+      "باتريك ويلسون",
+      "روز بيرن"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt2226417/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt2226417/img",
+    "posterTheme": {
+      "bgFrom": "#16060a",
+      "bgTo": "#050507",
+      "accent": "#991b1b",
+      "motif": "mystery"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 300500,
+    "servers": [
+      {
+        "id": "insidious-2-2013-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-noinyhi3ws7f.html",
+        "type": "embed"
+      },
+      {
+        "id": "insidious-2-2013-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://filmey.cc/albaplayer/insidious-chapter-2-2013/",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "the-nun-2018",
+    "type": "movie",
+    "categoryId": "foreign_horror",
+    "title": "الراهبة (The Nun)",
+    "originalTitle": "The Nun",
+    "keywords": [
+      "الراهبة",
+      "ذا نون",
+      "رعب",
+      "The Nun"
+    ],
+    "year": 2018,
+    "rating": 5.8,
+    "quality": "1080p FHD",
+    "duration": "1س 36د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "رعب",
+      "غموض"
+    ],
+    "synopsis": "يُرسل كاهن وراهبة مبتدئة إلى دير معزول في رومانيا للتحقيق في حادث غامض، فيواجهان قوة شيطانية متجسدة في هيئة راهبة.",
+    "cast": [
+      "تايسا فارميغا",
+      "ديميان بيشير",
+      "بوني آرونز"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt5814060/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt5814060/img",
+    "posterTheme": {
+      "bgFrom": "#16060a",
+      "bgTo": "#050507",
+      "accent": "#991b1b",
+      "motif": "mystery"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 343000,
+    "servers": [
+      {
+        "id": "the-nun-2018-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-tvkudsm9k3jm.html",
+        "type": "embed"
+      },
+      {
+        "id": "the-nun-2018-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://www.vidspeeds.com:2053/embed-lq75wpfkv4xr.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "the-nun-2-2023",
+    "type": "movie",
+    "categoryId": "foreign_horror",
+    "title": "الراهبة 2 (The Nun II)",
+    "originalTitle": "The Nun II",
+    "keywords": [
+      "الراهبة 2",
+      "ذا نون 2",
+      "رعب",
+      "The Nun 2"
+    ],
+    "year": 2023,
+    "rating": 6.1,
+    "quality": "1080p FHD",
+    "duration": "1س 50د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "رعب",
+      "غموض",
+      "إثارة"
+    ],
+    "synopsis": "في فرنسا عام 1956، تُقتل شخصيات كنسية في ظروف غامضة وتعود الأخت إيرين مجدداً لمواجهة الشيطانة فلاك.",
+    "cast": [
+      "تايسا فارميغا",
+      "ستورم ريد",
+      "بوني آرونز"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt10160976/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt10160976/img",
+    "posterTheme": {
+      "bgFrom": "#16060a",
+      "bgTo": "#050507",
+      "accent": "#991b1b",
+      "motif": "mystery"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 385500,
+    "servers": [
+      {
+        "id": "the-nun-2-2023-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://www.ok.ru/videoembed/6325049494213",
+        "type": "embed"
+      },
+      {
+        "id": "the-nun-2-2023-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vipserver.liiivideo.com/embed-mo5dylpafq2z.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "it-chapter-two-2019",
+    "type": "movie",
+    "categoryId": "foreign_horror",
+    "title": "إت: الفصل الثاني (It Chapter Two)",
+    "originalTitle": "It Chapter Two",
+    "keywords": [
+      "ات 2",
+      "بيني وايز",
+      "رعب",
+      "It Chapter Two"
+    ],
+    "year": 2019,
+    "rating": 6.7,
+    "quality": "1080p FHD",
+    "duration": "2س 49د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "رعب",
+      "غموض",
+      "فانتازيا"
+    ],
+    "synopsis": "بعد سبعة وعشرين عاماً، يجتمع أصدقاء نادي الخاسرين مجدداً في بلدة ديري لمواجهة المهرج المرعب بيني وايز والقضاء عليه نهائياً.",
+    "cast": [
+      "جيمس مكافوي",
+      "جيسيكا تشاستين",
+      "بيل سكارسغارد"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt7349950/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt7349950/img",
+    "posterTheme": {
+      "bgFrom": "#16060a",
+      "bgTo": "#050507",
+      "accent": "#991b1b",
+      "motif": "mystery"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 351500,
+    "servers": [
+      {
+        "id": "it-chapter-two-2019-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-0e99zyktanjx.html",
+        "type": "embed"
+      },
+      {
+        "id": "it-chapter-two-2019-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-0e99zyktanjx.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "a-quiet-place-2018",
+    "type": "movie",
+    "categoryId": "foreign_horror",
+    "title": "مكان هادئ (A Quiet Place)",
+    "originalTitle": "A Quiet Place",
+    "keywords": [
+      "مكان هادئ",
+      "كوايت بليس",
+      "رعب",
+      "A Quiet Place"
+    ],
+    "year": 2018,
+    "rating": 7.5,
+    "quality": "1080p FHD",
+    "duration": "1س 30د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "رعب",
+      "خيال علمي",
+      "إثارة"
+    ],
+    "synopsis": "تعيش عائلة في صمت تام وسط عالم غزته مخلوقات عمياء تصطاد البشر عبر أدنى صوت يصدرونه.",
+    "cast": [
+      "إيميلي بلانت",
+      "جون كراسينسكي",
+      "ميليسنت سيموندز"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt6644200/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt6644200/img",
+    "posterTheme": {
+      "bgFrom": "#16060a",
+      "bgTo": "#050507",
+      "accent": "#991b1b",
+      "motif": "mystery"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 343000,
+    "servers": [
+      {
+        "id": "a-quiet-place-2018-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-jr32vona027f.html",
+        "type": "embed"
+      },
+      {
+        "id": "a-quiet-place-2018-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-5xz0plmx5w12.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "a-quiet-place-2-2020",
+    "type": "movie",
+    "categoryId": "foreign_horror",
+    "title": "مكان هادئ 2 (A Quiet Place Part II)",
+    "originalTitle": "A Quiet Place Part II",
+    "keywords": [
+      "مكان هادئ 2",
+      "رعب",
+      "A Quiet Place 2"
+    ],
+    "year": 2020,
+    "rating": 7.2,
+    "quality": "1080p FHD",
+    "duration": "1س 37د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "رعب",
+      "خيال علمي",
+      "إثارة"
+    ],
+    "synopsis": "تضطر عائلة أبوت لمغادرة مزرعتها ومواجهة أهوال العالم الخارجي في صمت تام بحثاً عن ناجين آخرين.",
+    "cast": [
+      "إيميلي بلانت",
+      "كيليان مورفي",
+      "ميليسنت سيموندز"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt8332922/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt8332922/img",
+    "posterTheme": {
+      "bgFrom": "#16060a",
+      "bgTo": "#050507",
+      "accent": "#991b1b",
+      "motif": "mystery"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 360000,
+    "servers": [
+      {
+        "id": "a-quiet-place-2-2020-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-uvuubg0mdqdr.html",
+        "type": "embed"
+      },
+      {
+        "id": "a-quiet-place-2-2020-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-2mxsjtlu51c8.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "smile-2022",
+    "type": "movie",
+    "categoryId": "foreign_horror",
+    "title": "ابتسم (Smile)",
+    "originalTitle": "Smile",
+    "keywords": [
+      "سمايل",
+      "ابتسم",
+      "رعب",
+      "Smile"
+    ],
+    "year": 2022,
+    "rating": 6.6,
+    "quality": "1080p FHD",
+    "duration": "1س 55د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "رعب",
+      "غموض",
+      "إثارة"
+    ],
+    "synopsis": "بعد أن تشهد طبيبة نفسية حادثة مروعة لمريضة، تبدأ في اختبار ظواهر مرعبة تلاحقها بابتسامة شيطانية قاتلة.",
+    "cast": [
+      "سوزي بيكون",
+      "جيسي آشر",
+      "كايل غالنر"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt15474916/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt15474916/img",
+    "posterTheme": {
+      "bgFrom": "#16060a",
+      "bgTo": "#050507",
+      "accent": "#991b1b",
+      "motif": "mystery"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 377000,
+    "servers": [
+      {
+        "id": "smile-2022-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-9pae38wesymf.html",
+        "type": "embed"
+      },
+      {
+        "id": "smile-2022-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-vcgo1ub1e4og.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "talk-to-me-2022",
+    "type": "movie",
+    "categoryId": "foreign_horror",
+    "title": "تحدث معي (Talk to Me)",
+    "originalTitle": "Talk to Me",
+    "keywords": [
+      "تحدث معي",
+      "توك تو مي",
+      "رعب",
+      "Talk to Me"
+    ],
+    "year": 2022,
+    "rating": 7.1,
+    "quality": "1080p FHD",
+    "duration": "1س 35د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "رعب",
+      "غموض",
+      "إثارة"
+    ],
+    "synopsis": "تكتشف مجموعة من الشباب طريقة لاستدعاء الأرواح باستخدام يد محنطة غامضة، قبل أن تخرج اللعبة المرعبة عن السيطرة.",
+    "cast": [
+      "صوفي وايلد",
+      "جو بيرد",
+      "ميراندا أوتو"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt10638522/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt10638522/img",
+    "posterTheme": {
+      "bgFrom": "#16060a",
+      "bgTo": "#050507",
+      "accent": "#991b1b",
+      "motif": "mystery"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 377000,
+    "servers": [
+      {
+        "id": "talk-to-me-2022-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-6a5nrbokf1fd.html",
+        "type": "embed"
+      },
+      {
+        "id": "talk-to-me-2022-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://www.uqload.io/embed-aew26z25rahm.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "terrifier-2-2022",
+    "type": "movie",
+    "categoryId": "foreign_horror",
+    "title": "المرعب 2 (Terrifier 2)",
+    "originalTitle": "Terrifier 2",
+    "keywords": [
+      "تيريفاير 2",
+      "المرعب 2",
+      "رعب",
+      "Terrifier 2"
+    ],
+    "year": 2022,
+    "rating": 6.2,
+    "quality": "1080p FHD",
+    "duration": "2س 18د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "رعب",
+      "إثارة"
+    ],
+    "synopsis": "يعود المهرج الشرير آرت في ليلة الهالوين ليطارد فتاة مراهقة وشقيقها الصغير في موجة رعب دموية.",
+    "cast": [
+      "لورين لافيرا",
+      "ديفيد هوارد ثورنتون"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt10403420/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt10403420/img",
+    "posterTheme": {
+      "bgFrom": "#16060a",
+      "bgTo": "#050507",
+      "accent": "#991b1b",
+      "motif": "mystery"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 377000,
+    "servers": [
+      {
+        "id": "terrifier-2-2022-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-vgl6nvu39qc8.html",
+        "type": "embed"
+      },
+      {
+        "id": "terrifier-2-2022-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-7yladtiigt8o.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "terrifier-3-2024",
+    "type": "movie",
+    "categoryId": "foreign_horror",
+    "title": "المرعب 3 (Terrifier 3)",
+    "originalTitle": "Terrifier 3",
+    "keywords": [
+      "تيريفاير 3",
+      "المرعب 3",
+      "رعب",
+      "Terrifier 3"
+    ],
+    "year": 2024,
+    "rating": 6.5,
+    "quality": "4K UHD",
+    "duration": "2س 05د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "رعب",
+      "إثارة"
+    ],
+    "synopsis": "يعود المهرج آرت لإثارة الذعر مجدداً في مقاطعة مايلز خلال عطلة الشتاء بأبشع مطاردة له على الإطلاق.",
+    "cast": [
+      "لورين لافيرا",
+      "ديفيد هوارد ثورنتون"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt27911000/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt27911000/img",
+    "posterTheme": {
+      "bgFrom": "#16060a",
+      "bgTo": "#050507",
+      "accent": "#991b1b",
+      "motif": "mystery"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 394000,
+    "servers": [
+      {
+        "id": "terrifier-3-2024-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://ok.ru/videoembed/8357919066801",
+        "type": "embed"
+      },
+      {
+        "id": "terrifier-3-2024-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vipserver.liiivideo.com/embed-1q7nq3vgpka3.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "final-destination-5-2011",
+    "type": "movie",
+    "categoryId": "foreign_horror",
+    "title": "الوجهة النهائية 5 (Final Destination 5)",
+    "originalTitle": "Final Destination 5",
+    "keywords": [
+      "الوجهة النهائية",
+      "فاينل ديستينيشن",
+      "رعب",
+      "Final Destination"
+    ],
+    "year": 2011,
+    "rating": 6.1,
+    "quality": "1080p FHD",
+    "duration": "1س 32د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "رعب",
+      "إثارة",
+      "غموض"
+    ],
+    "synopsis": "ينجو موظفون من انهيار جسر معلق بعد رؤية مسبقة، ليكتشفوا أن الموت نفسه يلاحقهم واحداً تلو الآخر.",
+    "cast": [
+      "نيكولاس داغوستو",
+      "إيما بيل",
+      "توني تود"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt1622979/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt1622979/img",
+    "posterTheme": {
+      "bgFrom": "#16060a",
+      "bgTo": "#050507",
+      "accent": "#991b1b",
+      "motif": "mystery"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 283500,
+    "servers": [
+      {
+        "id": "final-destination-5-2011-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-6joinjl4qmc4.html",
+        "type": "embed"
+      },
+      {
+        "id": "final-destination-5-2011-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://www.vidspeeds.com:2053/embed-pquzmcoe89se.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "toy-story-1-1995",
+    "type": "movie",
+    "categoryId": "foreign_cartoons",
+    "title": "حكاية لعبة 1 (Toy Story)",
+    "originalTitle": "Toy Story",
+    "keywords": [
+      "حكاية لعبة 1",
+      "توي ستوري",
+      "كرتون",
+      "وودي",
+      "Toy Story"
+    ],
+    "year": 1995,
+    "rating": 8.3,
+    "quality": "1080p FHD",
+    "duration": "1س 21د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "كرتون",
+      "أنيميشن",
+      "عائلي",
+      "مغامرة"
+    ],
+    "synopsis": "يشعر راعي البقر وودي بالغيرة عندما يحل رائد الفضاء باز يطير مكانه كلعبة آندي المفضلة قبل أن يصبحا أعز الأصدقاء.",
+    "cast": [
+      "توم هانكس",
+      "تيم ألين"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt0114709/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt0114709/img",
+    "posterTheme": {
+      "bgFrom": "#0c1a2e",
+      "bgTo": "#09090d",
+      "accent": "#38bdf8",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 190000,
+    "servers": [
+      {
+        "id": "toy-story-1-1995-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://ok.ru/videoembed/15802096355957",
+        "type": "embed"
+      },
+      {
+        "id": "toy-story-1-1995-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-b6x6u1pkzt4r.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "toy-story-2-1999",
+    "type": "movie",
+    "categoryId": "foreign_cartoons",
+    "title": "حكاية لعبة 2 (Toy Story 2)",
+    "originalTitle": "Toy Story 2",
+    "keywords": [
+      "حكاية لعبة 2",
+      "توي ستوري 2",
+      "كرتون",
+      "Toy Story 2"
+    ],
+    "year": 1999,
+    "rating": 7.9,
+    "quality": "1080p FHD",
+    "duration": "1س 32د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "كرتون",
+      "أنيميشن",
+      "عائلي"
+    ],
+    "synopsis": "عندما يخطف جامع ألعاب جشع الدمية وودي، ينطلق باز يطير وبقية الألعاب في مهمة إنقاذ جريئة عبر المدينة.",
+    "cast": [
+      "توم هانكس",
+      "تيم ألين"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt0120363/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt0120363/img",
+    "posterTheme": {
+      "bgFrom": "#0c1a2e",
+      "bgTo": "#09090d",
+      "accent": "#38bdf8",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 190000,
+    "servers": [
+      {
+        "id": "toy-story-2-1999-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-vhmuu2x47v7t.html",
+        "type": "embed"
+      },
+      {
+        "id": "toy-story-2-1999-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidspeeds.org/embed-nnxzacuw3tj7.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "toy-story-3-2010",
+    "type": "movie",
+    "categoryId": "foreign_cartoons",
+    "title": "حكاية لعبة 3 (Toy Story 3)",
+    "originalTitle": "Toy Story 3",
+    "keywords": [
+      "حكاية لعبة 3",
+      "توي ستوري 3",
+      "كرتون",
+      "Toy Story 3"
+    ],
+    "year": 2010,
+    "rating": 8.3,
+    "quality": "1080p FHD",
+    "duration": "1س 43د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "كرتون",
+      "أنيميشن",
+      "عائلي",
+      "مغامرة"
+    ],
+    "synopsis": "مع استعداد آندي لدخول الجامعة، تُرسل ألعابه عن طريق الخطأ إلى حضانة أطفال قاسية فتخطط للفرار والعودة.",
+    "cast": [
+      "توم هانكس",
+      "تيم ألين"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt0435761/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt0435761/img",
+    "posterTheme": {
+      "bgFrom": "#0c1a2e",
+      "bgTo": "#09090d",
+      "accent": "#38bdf8",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 275000,
+    "servers": [
+      {
+        "id": "toy-story-3-2010-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://ok.ru/videoembed/15802096814709",
+        "type": "embed"
+      },
+      {
+        "id": "toy-story-3-2010-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-426wgr5uwxs0.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "toy-story-4-2019",
+    "type": "movie",
+    "categoryId": "foreign_cartoons",
+    "title": "حكاية لعبة 4 (Toy Story 4)",
+    "originalTitle": "Toy Story 4",
+    "keywords": [
+      "حكاية لعبة 4",
+      "توي ستوري 4",
+      "كرتون",
+      "Toy Story 4"
+    ],
+    "year": 2019,
+    "rating": 7.7,
+    "quality": "1080p FHD",
+    "duration": "1س 40د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "كرتون",
+      "أنيميشن",
+      "عائلي"
+    ],
+    "synopsis": "تنضم لعبة جديدة تُدعى فوركي إلى رحلة بوني البرية، ليلتقي وودي مجدداً بصديقته القديمة بو بيب في مغامرة غير متوقعة.",
+    "cast": [
+      "توم هانكس",
+      "تيم ألين",
+      "كيانو ريفز"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt1979376/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt1979376/img",
+    "posterTheme": {
+      "bgFrom": "#0c1a2e",
+      "bgTo": "#09090d",
+      "accent": "#38bdf8",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 351500,
+    "servers": [
+      {
+        "id": "toy-story-4-2019-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-wo1rf8xd1tf1.html",
+        "type": "embed"
+      },
+      {
+        "id": "toy-story-4-2019-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-magaf24snmqd.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "finding-dory-2016",
+    "type": "movie",
+    "categoryId": "foreign_cartoons",
+    "title": "البحث عن دوري (Finding Dory)",
+    "originalTitle": "Finding Dory",
+    "keywords": [
+      "البحث عن دوري",
+      "نيمو 2",
+      "كرتون",
+      "Finding Dory"
+    ],
+    "year": 2016,
+    "rating": 7.3,
+    "quality": "1080p FHD",
+    "duration": "1س 37د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "كرتون",
+      "أنيميشن",
+      "عائلي"
+    ],
+    "synopsis": "تتذكر السمكة دورى فجأة تفاصيل عن عائلتها المفقودة فتنطلق مع نيمو ووالده في مغامرة بحرية للبحث عنهما.",
+    "cast": [
+      "إلين ديجينيريس",
+      "ألبيرت بروكس"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt2277860/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt2277860/img",
+    "posterTheme": {
+      "bgFrom": "#0c1a2e",
+      "bgTo": "#09090d",
+      "accent": "#38bdf8",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 326000,
+    "servers": [
+      {
+        "id": "finding-dory-2016-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://ok.ru/videoembed/16375367469685",
+        "type": "embed"
+      },
+      {
+        "id": "finding-dory-2016-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vipserver.liiivideo.com/embed-den2a37t2l7r.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "cars-2-2011",
+    "type": "movie",
+    "categoryId": "foreign_cartoons",
+    "title": "سيارات 2 (Cars 2)",
+    "originalTitle": "Cars 2",
+    "keywords": [
+      "سيارات 2",
+      "كارز 2",
+      "كرتون",
+      "Cars 2"
+    ],
+    "year": 2011,
+    "rating": 6.4,
+    "quality": "1080p FHD",
+    "duration": "1س 46د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "كرتون",
+      "أنيميشن",
+      "مغامرة",
+      "كوميديا"
+    ],
+    "synopsis": "يسافر برق بنزين وصديقه ماطر حول العالم للمشاركة في بطولة الجائزة الكبرى بينما يتورط ماطر في مهمة تجسس مضحكة.",
+    "cast": [
+      "أوين ويلسون",
+      "مايكل كين"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt1216475/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt1216475/img",
+    "posterTheme": {
+      "bgFrom": "#0c1a2e",
+      "bgTo": "#09090d",
+      "accent": "#38bdf8",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 283500,
+    "servers": [
+      {
+        "id": "cars-2-2011-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-t843itnlz2r0.html",
+        "type": "embed"
+      },
+      {
+        "id": "cars-2-2011-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-6vbl99s7za69.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "frozen-1-2013",
+    "type": "movie",
+    "categoryId": "foreign_cartoons",
+    "title": "ملكة الثلج 1 (Frozen)",
+    "originalTitle": "Frozen",
+    "keywords": [
+      "فروزن",
+      "ملكة الثلج",
+      "إلسا",
+      "كرتون",
+      "Frozen"
+    ],
+    "year": 2013,
+    "rating": 7.4,
+    "quality": "1080p FHD",
+    "duration": "1س 42د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "كرتون",
+      "أنيميشن",
+      "فانتازيا",
+      "عائلي"
+    ],
+    "synopsis": "تنطلق الأميرة آنا مع متسلق الجبال كريستوف ورجل الثلج أولاف في رحلة جليدية للعثور على شقيقتها إلسا وإنهاء الشتاء الأبدي.",
+    "cast": [
+      "كريستين بيل",
+      "إيدينا مينزيل"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt2294629/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt2294629/img",
+    "posterTheme": {
+      "bgFrom": "#0c1a2e",
+      "bgTo": "#09090d",
+      "accent": "#38bdf8",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 300500,
+    "servers": [
+      {
+        "id": "frozen-1-2013-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://ok.ru/videoembed/16432527837813",
+        "type": "embed"
+      },
+      {
+        "id": "frozen-1-2013-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-q85u0nax56h1.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "frozen-2-dubbed-2019",
+    "type": "movie",
+    "categoryId": "foreign_cartoons",
+    "title": "ملكة الثلج 2 (Frozen II - مدبلج)",
+    "originalTitle": "Frozen II",
+    "keywords": [
+      "فروزن 2",
+      "ملكة الثلج 2",
+      "مدبلج",
+      "كرتون مدبلج",
+      "Frozen 2",
+      "كرتون",
+      "أنيميشن",
+      "انميشن",
+      "Cartoon"
+    ],
+    "year": 2019,
+    "rating": 6.9,
+    "quality": "1080p FHD",
+    "duration": "1س 43د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "كرتون",
+      "أنيميشن",
+      "مدبلج",
+      "فانتازيا"
+    ],
+    "synopsis": "تغادر إلسا وآنا مملكة أرينديل متجهتين نحو الغابة المسحورة لاكتشاف أصل قوى إلسا الجليدية وإنقاذ المملكة.",
+    "cast": [
+      "إيدينا مينزيل",
+      "كريستين بيل"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt4520988/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt4520988/img",
+    "posterTheme": {
+      "bgFrom": "#0c1a2e",
+      "bgTo": "#09090d",
+      "accent": "#38bdf8",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 351500,
+    "servers": [
+      {
+        "id": "frozen-2-dubbed-2019-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-zvw5c3ad88xs.html",
+        "type": "embed"
+      },
+      {
+        "id": "frozen-2-dubbed-2019-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidmoly.net/embed-h6pzrv6mnojf.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "incredibles-1-2004",
+    "type": "movie",
+    "categoryId": "foreign_cartoons",
+    "title": "أبطال خارقون 1 (The Incredibles)",
+    "originalTitle": "The Incredibles",
+    "keywords": [
+      "أبطال خارقون",
+      "الخارقون",
+      "كرتون",
+      "The Incredibles"
+    ],
+    "year": 2004,
+    "rating": 8.0,
+    "quality": "1080p FHD",
+    "duration": "1س 55د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "كرتون",
+      "أنيميشن",
+      "أكشن",
+      "عائلي"
+    ],
+    "synopsis": "تضطر عائلة من الأبطال الخارقين المتقاعدين للعودة إلى العمل السري معاً عندما يهدد شرير غامض بتدمير العالم.",
+    "cast": [
+      "كريغ ت. نيلسون",
+      "هولي هانتر"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt0317705/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt0317705/img",
+    "posterTheme": {
+      "bgFrom": "#0c1a2e",
+      "bgTo": "#09090d",
+      "accent": "#38bdf8",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 224000,
+    "servers": [
+      {
+        "id": "incredibles-1-2004-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-wriwdf4mclv1.html",
+        "type": "embed"
+      },
+      {
+        "id": "incredibles-1-2004-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidspeeds.org/embed-qjzti3zkyrd7.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "incredibles-2-2018",
+    "type": "movie",
+    "categoryId": "foreign_cartoons",
+    "title": "أبطال خارقون 2 (Incredibles 2)",
+    "originalTitle": "Incredibles 2",
+    "keywords": [
+      "أبطال خارقون 2",
+      "الخارقون 2",
+      "كرتون",
+      "Incredibles 2"
+    ],
+    "year": 2018,
+    "rating": 7.6,
+    "quality": "1080p FHD",
+    "duration": "1س 58د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "كرتون",
+      "أنيميشن",
+      "أكشن"
+    ],
+    "synopsis": "تتولى إيلاستي غيرل قيادة حملة لإعادة الأبطال الخارقين إلى الواجهة بينما يتولى بوب رعاية الأطفال وقوى جاك جاك المتفجرة.",
+    "cast": [
+      "هولي هانتر",
+      "كريغ ت. نيلسون"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt3606756/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt3606756/img",
+    "posterTheme": {
+      "bgFrom": "#0c1a2e",
+      "bgTo": "#09090d",
+      "accent": "#38bdf8",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 343000,
+    "servers": [
+      {
+        "id": "incredibles-2-2018-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://ok.ru/videoembed/16435466996341",
+        "type": "embed"
+      },
+      {
+        "id": "incredibles-2-2018-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-d61d1sb7o4sf.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "coco-2017",
+    "type": "movie",
+    "categoryId": "foreign_cartoons",
+    "title": "كوكو (Coco)",
+    "originalTitle": "Coco",
+    "keywords": [
+      "كوكو",
+      "كرتون",
+      "ديزني",
+      "بيكسار",
+      "Coco"
+    ],
+    "year": 2017,
+    "rating": 8.4,
+    "quality": "1080p FHD",
+    "duration": "1س 45د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "كرتون",
+      "أنيميشن",
+      "عائلي",
+      "فانتازيا"
+    ],
+    "synopsis": "يدخل الطفل الطموح ميغيل أرض الأرواح الساحرة لاكتشاف القصة الحقيقية وراء حظر الموسيقى في عائلته وتاريخ جده.",
+    "cast": [
+      "أنتوني غونزاليس",
+      "غايل غارسيا برنال"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt2380307/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt2380307/img",
+    "posterTheme": {
+      "bgFrom": "#0c1a2e",
+      "bgTo": "#09090d",
+      "accent": "#38bdf8",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 334500,
+    "servers": [
+      {
+        "id": "coco-2017-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-krfflvtghavd.html",
+        "type": "embed"
+      },
+      {
+        "id": "coco-2017-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidspeeds.org/embed-y9l5wpuvnbjp.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "ratatouille-dubbed-2007",
+    "type": "movie",
+    "categoryId": "foreign_cartoons",
+    "title": "خلطبيطة بالصلصة (Ratatouille - مدبلج)",
+    "originalTitle": "Ratatouille",
+    "keywords": [
+      "خلطبيطة بالصلصة",
+      "ريمي",
+      "مدبلج",
+      "كرتون مدبلج",
+      "Ratatouille",
+      "كرتون",
+      "أنيميشن",
+      "انميشن",
+      "Cartoon"
+    ],
+    "year": 2007,
+    "rating": 8.1,
+    "quality": "1080p FHD",
+    "duration": "1س 51د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "كرتون",
+      "أنيميشن",
+      "مدبلج",
+      "كوميديا"
+    ],
+    "synopsis": "فأر يمتلك حاسة ذوق استثنائية يحلم بأن يصبح طاهياً كبيراً في باريس فيتحالف مع شاب خجول في مطعم شهير.",
+    "cast": [
+      "باتون أوزوالت",
+      "إيان هولم"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt0382932/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt0382932/img",
+    "posterTheme": {
+      "bgFrom": "#0c1a2e",
+      "bgTo": "#09090d",
+      "accent": "#38bdf8",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 249500,
+    "servers": [
+      {
+        "id": "ratatouille-dubbed-2007-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://ok.ru/videoembed/16358019762805",
+        "type": "embed"
+      },
+      {
+        "id": "ratatouille-dubbed-2007-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vipserver.liiivideo.com/embed-57hfxkndoczg.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "brave-2012",
+    "type": "movie",
+    "categoryId": "foreign_cartoons",
+    "title": "أسطورة ميريدا (Brave)",
+    "originalTitle": "Brave",
+    "keywords": [
+      "ميريدا",
+      "اسطورة ميريدا",
+      "كرتون",
+      "Brave"
+    ],
+    "year": 2012,
+    "rating": 7.1,
+    "quality": "1080p FHD",
+    "duration": "1س 33د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "كرتون",
+      "أنيميشن",
+      "مغامرة",
+      "فانتازيا"
+    ],
+    "synopsis": "الأميرة المتمردة ميريدا تتحدى تقاليد مملكتها وتطلق لعنة غير مقصودة على والدتها، فتسابق الزمن لإصلاح خطئها.",
+    "cast": [
+      "كيلي ماكدونالد",
+      "إيما تومسون"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt1217209/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt1217209/img",
+    "posterTheme": {
+      "bgFrom": "#0c1a2e",
+      "bgTo": "#09090d",
+      "accent": "#38bdf8",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 292000,
+    "servers": [
+      {
+        "id": "brave-2012-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://ok.ru/videoembed/16321466010229",
+        "type": "embed"
+      },
+      {
+        "id": "brave-2012-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-ny0r39jtxbm5.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "inside-out-1-2015",
+    "type": "movie",
+    "categoryId": "foreign_cartoons",
+    "title": "قلباً وقالباً 1 (Inside Out)",
+    "originalTitle": "Inside Out",
+    "keywords": [
+      "قلبا وقالبا",
+      "انسايد اوت",
+      "كرتون",
+      "Inside Out"
+    ],
+    "year": 2015,
+    "rating": 8.1,
+    "quality": "1080p FHD",
+    "duration": "1س 35د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "كرتون",
+      "أنيميشن",
+      "كوميديا",
+      "عائلي"
+    ],
+    "synopsis": "داخل عقل الطفلة رايلي، تحاول المشاعر الخمس الفرح والحزن والخوف والغضب والاشمئزاز التعاون لإعادة التوازن بعد انتقالها لمدينة جديدة.",
+    "cast": [
+      "إيمي بولر",
+      "فيليس سميث"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt2096673/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt2096673/img",
+    "posterTheme": {
+      "bgFrom": "#0c1a2e",
+      "bgTo": "#09090d",
+      "accent": "#38bdf8",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 317500,
+    "servers": [
+      {
+        "id": "inside-out-1-2015-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://ok.ru/videoembed/16423952321141",
+        "type": "embed"
+      },
+      {
+        "id": "inside-out-1-2015-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-7yij0nx9ijhn.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "lion-king-1994",
+    "type": "movie",
+    "categoryId": "foreign_cartoons",
+    "title": "الأسد الملك (The Lion King 1994)",
+    "originalTitle": "The Lion King",
+    "keywords": [
+      "الأسد الملك",
+      "سيمبا",
+      "كرتون",
+      "The Lion King"
+    ],
+    "year": 1994,
+    "rating": 8.5,
+    "quality": "1080p FHD",
+    "duration": "1س 28د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "كرتون",
+      "أنيميشن",
+      "عائلي",
+      "دراما"
+    ],
+    "synopsis": "يرث الشبل سيمبا حق الملك من والده الحكيم موفاسا، لكن خيانة عمه سكار تدفعه للهرب قبل أن يعود لاستعادة عرشه.",
+    "cast": [
+      "ماثيو برودريك",
+      "جيريمي أيرونز",
+      "جيمس إيرل جونز"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt0110357/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt0110357/img",
+    "posterTheme": {
+      "bgFrom": "#0c1a2e",
+      "bgTo": "#09090d",
+      "accent": "#38bdf8",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 190000,
+    "servers": [
+      {
+        "id": "lion-king-1994-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-9l54delbzhq6.html",
+        "type": "embed"
+      },
+      {
+        "id": "lion-king-1994-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-17n4bnxma2ke.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "moana-1-dubbed-2016",
+    "type": "movie",
+    "categoryId": "foreign_cartoons",
+    "title": "موانا 1 (Moana - مدبلج مصري)",
+    "originalTitle": "Moana",
+    "keywords": [
+      "موانا",
+      "موانا مدبلج",
+      "مدبلج مصري",
+      "كرتون مدبلج",
+      "Moana",
+      "كرتون",
+      "أنيميشن",
+      "انميشن",
+      "Cartoon"
+    ],
+    "year": 2016,
+    "rating": 7.6,
+    "quality": "1080p FHD",
+    "duration": "1س 47د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "كرتون",
+      "أنيميشن",
+      "مدبلج",
+      "مغامرة"
+    ],
+    "synopsis": "تبحر موانا ابنة زعيم القبيلة عبر المحيط الواسع لإقناع نصف الإله ماوي بإعادة قلب تيفـيتي وإنقاذ جزيرتها.",
+    "cast": [
+      "أوليي كرافاليو",
+      "دواين جونسون"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt3521164/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt3521164/img",
+    "posterTheme": {
+      "bgFrom": "#0c1a2e",
+      "bgTo": "#09090d",
+      "accent": "#38bdf8",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 326000,
+    "servers": [
+      {
+        "id": "moana-1-dubbed-2016-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://ok.ru/videoembed/16286876174965",
+        "type": "embed"
+      },
+      {
+        "id": "moana-1-dubbed-2016-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vipserver.liiivideo.com/embed-6pt5xemp2ez7.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "zootopia-1-2016",
+    "type": "movie",
+    "categoryId": "foreign_cartoons",
+    "title": "زوتوبيا 1 (Zootopia)",
+    "originalTitle": "Zootopia",
+    "keywords": [
+      "زوتوبيا",
+      "زوتوبيا 1",
+      "كرتون",
+      "Zootopia"
+    ],
+    "year": 2016,
+    "rating": 8.0,
+    "quality": "1080p FHD",
+    "duration": "1س 48د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "كرتون",
+      "أنيميشن",
+      "كوميديا",
+      "غموض"
+    ],
+    "synopsis": "تتعاون الأرنبة الشرطية المتفائلة جودي هوبس مع الثعلب المحتال نيك وايلد لحل لغز اختفاء غامض في مدينة الحيوانات زوتوبيا.",
+    "cast": [
+      "جينيفر غودوين",
+      "جيسون بيتمان"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt2948356/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt2948356/img",
+    "posterTheme": {
+      "bgFrom": "#0c1a2e",
+      "bgTo": "#09090d",
+      "accent": "#38bdf8",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 326000,
+    "servers": [
+      {
+        "id": "zootopia-1-2016-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-9wyv2r8og35v.html",
+        "type": "embed"
+      },
+      {
+        "id": "zootopia-1-2016-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidspeeds.org/embed-zs87p3kih7f5.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "kung-fu-panda-1-dubbed-2008",
+    "type": "movie",
+    "categoryId": "foreign_cartoons",
+    "title": "كونغ فو باندا 1 (مدبلج)",
+    "originalTitle": "Kung Fu Panda",
+    "keywords": [
+      "كونغ فو باندا 1",
+      "باندا",
+      "مدبلج",
+      "كرتون مدبلج",
+      "Kung Fu Panda",
+      "كرتون",
+      "أنيميشن",
+      "انميشن",
+      "Cartoon"
+    ],
+    "year": 2008,
+    "rating": 7.6,
+    "quality": "1080p FHD",
+    "duration": "1س 32د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "كرتون",
+      "أنيميشن",
+      "مدبلج",
+      "أكشن"
+    ],
+    "synopsis": "يُختار الباندا السمين الكسول بو بشكل غير متوقع ليكون المحارب التنين الأسطوري وتدريبه على الكونغ فو لمواجهة تاي لونغ.",
+    "cast": [
+      "جاك بلاك",
+      "داستين هوفمان",
+      "أنجلينا جولي"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt0441773/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt0441773/img",
+    "posterTheme": {
+      "bgFrom": "#0c1a2e",
+      "bgTo": "#09090d",
+      "accent": "#38bdf8",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 258000,
+    "servers": [
+      {
+        "id": "kung-fu-panda-1-dubbed-2008-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-52vscfj0vbcu.html",
+        "type": "embed"
+      },
+      {
+        "id": "kung-fu-panda-1-dubbed-2008-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-f5ge5fddffjr.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "kung-fu-panda-2-2011",
+    "type": "movie",
+    "categoryId": "foreign_cartoons",
+    "title": "كونغ فو باندا 2 (Kung Fu Panda 2)",
+    "originalTitle": "Kung Fu Panda 2",
+    "keywords": [
+      "كونغ فو باندا 2",
+      "باندا 2",
+      "كرتون",
+      "Kung Fu Panda 2"
+    ],
+    "year": 2011,
+    "rating": 7.3,
+    "quality": "1080p FHD",
+    "duration": "1س 30د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "كرتون",
+      "أنيميشن",
+      "أكشن",
+      "كوميديا"
+    ],
+    "synopsis": "يوحد بو والأصدقاء الخمسة الغاضبون قواهم لإيقاف الطاووس اللورد شين الذي يمتلك سلاحاً فتاكاً يهدد بالقضاء على الكونغ فو.",
+    "cast": [
+      "جاك بلاك",
+      "أنجلينا جولي",
+      "غاري أولدمان"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt1302011/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt1302011/img",
+    "posterTheme": {
+      "bgFrom": "#0c1a2e",
+      "bgTo": "#09090d",
+      "accent": "#38bdf8",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 283500,
+    "servers": [
+      {
+        "id": "kung-fu-panda-2-2011-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-zia5g5wrjg7h.html",
+        "type": "embed"
+      },
+      {
+        "id": "kung-fu-panda-2-2011-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://liiivideo.com/embed-y9u9aqlek0xb.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "kung-fu-panda-3-dubbed-2016",
+    "type": "movie",
+    "categoryId": "foreign_cartoons",
+    "title": "كونغ فو باندا 3 (مدبلج)",
+    "originalTitle": "Kung Fu Panda 3",
+    "keywords": [
+      "كونغ فو باندا 3",
+      "مدبلج",
+      "كرتون مدبلج",
+      "Kung Fu Panda 3",
+      "كرتون",
+      "أنيميشن",
+      "انميشن",
+      "Cartoon"
+    ],
+    "year": 2016,
+    "rating": 7.1,
+    "quality": "1080p FHD",
+    "duration": "1س 35د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "كرتون",
+      "أنيميشن",
+      "مدبلج",
+      "أكشن"
+    ],
+    "synopsis": "يلتقي بو بوالده الحقيقي ويكتشف قرية سرية للباندا، فيتعلم إتقان طاقة التشي لتعليمهم مواجهة الخطر الروحي كاي.",
+    "cast": [
+      "جاك بلاك",
+      "براين كرانستون"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt2267968/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt2267968/img",
+    "posterTheme": {
+      "bgFrom": "#0c1a2e",
+      "bgTo": "#09090d",
+      "accent": "#38bdf8",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 326000,
+    "servers": [
+      {
+        "id": "kung-fu-panda-3-dubbed-2016-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-p1ss21t6ejwi.html",
+        "type": "embed"
+      },
+      {
+        "id": "kung-fu-panda-3-dubbed-2016-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidmoly.net/embed-aarrp2gsmumb.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "moana-2-dubbed-2024",
+    "type": "movie",
+    "categoryId": "foreign_cartoons",
+    "title": "موانا 2 (Moana 2 - مدبلج)",
+    "originalTitle": "Moana 2",
+    "keywords": [
+      "موانا 2 مدبلج",
+      "موانا مدبلج",
+      "كرتون مدبلج",
+      "Moana 2",
+      "كرتون",
+      "أنيميشن",
+      "انميشن",
+      "Cartoon"
+    ],
+    "year": 2024,
+    "rating": 7.2,
+    "quality": "4K UHD",
+    "duration": "1س 40د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "كرتون",
+      "أنيميشن",
+      "مدبلج",
+      "عائلي"
+    ],
+    "synopsis": "النسخة المدبلجة للعربية من مغامرة موانا وماوي الجديدة عبر بحار أوقيانوسيا الأسطورية.",
+    "cast": [
+      "أوليي كرافاليو",
+      "دواين جونسون"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt13622970/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt13622970/img",
+    "posterTheme": {
+      "bgFrom": "#0c1a2e",
+      "bgTo": "#09090d",
+      "accent": "#38bdf8",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 394000,
+    "servers": [
+      {
+        "id": "moana-2-dubbed-2024-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-gz32jqgckorj.html",
+        "type": "embed"
+      },
+      {
+        "id": "moana-2-dubbed-2024-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://filemoon.sx/e/k6al5ebu7im9",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "zootopia-2-dubbed-2025",
+    "type": "movie",
+    "categoryId": "foreign_cartoons",
+    "title": "زوتوبيا 2 (Zootopia 2 - مدبلج)",
+    "originalTitle": "Zootopia 2",
+    "keywords": [
+      "زوتوبيا 2 مدبلج",
+      "مدبلج",
+      "كرتون مدبلج",
+      "Zootopia 2",
+      "كرتون",
+      "أنيميشن",
+      "انميشن",
+      "Cartoon"
+    ],
+    "year": 2025,
+    "rating": 8.0,
+    "quality": "4K UHD",
+    "duration": "1س 48د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "كرتون",
+      "أنيميشن",
+      "مدبلج",
+      "كوميديا"
+    ],
+    "synopsis": "النسخة المدبلجة من عودة جودي هوبس ونيك وايلد في مطاردة جديدة مثيرة في أرجاء مدينة زوتوبيا.",
+    "cast": [
+      "جينيفر غودوين",
+      "جيسون بيتمان"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt26443597/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt26443597/img",
+    "posterTheme": {
+      "bgFrom": "#0c1a2e",
+      "bgTo": "#09090d",
+      "accent": "#38bdf8",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": true,
+    "views": 402500,
+    "servers": [
+      {
+        "id": "zootopia-2-dubbed-2025-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-d9hjdaq9w6da.html",
+        "type": "embed"
+      },
+      {
+        "id": "zootopia-2-dubbed-2025-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidmoly.net/embed-8zorseg1t2ir.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "the-wild-robot-dubbed-2024",
+    "type": "movie",
+    "categoryId": "foreign_cartoons",
+    "title": "الروبوت البري (The Wild Robot - مدبلج)",
+    "originalTitle": "The Wild Robot",
+    "keywords": [
+      "الروبوت البري مدبلج",
+      "مدبلج",
+      "كرتون مدبلج",
+      "The Wild Robot",
+      "كرتون",
+      "أنيميشن",
+      "انميشن",
+      "Cartoon"
+    ],
+    "year": 2024,
+    "rating": 8.4,
+    "quality": "4K UHD",
+    "duration": "1س 42د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "كرتون",
+      "أنيميشن",
+      "مدبلج",
+      "خيال علمي"
+    ],
+    "synopsis": "النسخة المدبلجة للعربية من حكاية الروبوت روز المدهشة على الجزيرة البرية وعلاقتها بالحيوانات وفرخ الأوز.",
+    "cast": [
+      "لوبيتا نيونغو",
+      "بيدرو باسكال"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt29623480/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt29623480/img",
+    "posterTheme": {
+      "bgFrom": "#0c1a2e",
+      "bgTo": "#09090d",
+      "accent": "#38bdf8",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 394000,
+    "servers": [
+      {
+        "id": "the-wild-robot-dubbed-2024-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://vipserver.liiivideo.com/embed-mn0iki7rzpap.html",
+        "type": "embed"
+      },
+      {
+        "id": "the-wild-robot-dubbed-2024-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://vidmoly.net/embed-rjko571t0k3y.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "prison-break",
+    "type": "series",
+    "categoryId": "foreign_action",
+    "title": "الهروب من السجن (Prison Break)",
+    "originalTitle": "Prison Break",
+    "keywords": [
+      "بريزون بريك",
+      "الهروب من السجن",
+      "مايكل سكوفيلد",
+      "Prison Break"
+    ],
+    "year": 2017,
+    "rating": 8.4,
+    "quality": "1080p FHD",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أكشن",
+      "جريمة",
+      "إثارة",
+      "غموض"
+    ],
+    "synopsis": "مهندس عبقري يخطط لدخول أشد السجون حراسة عمداً لتهريب شقيقه المحكوم بالإعدام ظلماً في مؤامرة سياسية معقدة.",
+    "cast": [
+      "وينتورث ميلر",
+      "دومينيك بورسيل",
+      "سارة واين كاليز"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt0455275/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt0455275/img",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 716000,
+    "seasons": [
+      {
+        "id": "prison-break-s1",
+        "seasonNumber": 1,
+        "title": "الموسم الأول",
+        "episodes": [
+          {
+            "id": "prison-break-s1-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 1 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s1-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-o0tf35wiusvo.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s1-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-hlproedu83iw.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s1-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 2 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s1-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-o628qhjn6kut.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s1-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-0446bnhmn29w.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s1-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 3 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s1-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-hghuh0pwnbts.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s1-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-nezg3dnhivit.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s1-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 4 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s1-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-2253wm07s409.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s1-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-hhupq67rnzqx.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s1-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 5 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s1-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-jx0ltjobrcak.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s1-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-2oeqwsd8izxn.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s1-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 6 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s1-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-4l0744hsth1h.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s1-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-d43k1u6dvhfb.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s1-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 7 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s1-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-80ccka1vw3d2.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s1-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-z7ev4x3yznum.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s1-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 8 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s1-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-lozkff7kjs88.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s1-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-92m8r87lobw6.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s1-ep-9",
+            "episodeNumber": 9,
+            "title": "الحلقة 9",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 9 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s1-e9-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-5drqzijoh7fo.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s1-e9-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-2hnkm7lu3knz.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s1-ep-10",
+            "episodeNumber": 10,
+            "title": "الحلقة 10",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 10 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s1-e10-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-xg9ny86zqpik.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s1-e10-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-8tohk2wie1rq.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s1-ep-11",
+            "episodeNumber": 11,
+            "title": "الحلقة 11",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 11 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s1-e11-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-cqef7snyjzwz.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s1-e11-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-ywix18lg7kfu.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s1-ep-12",
+            "episodeNumber": 12,
+            "title": "الحلقة 12",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 12 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s1-e12-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-ljdiensjxir7.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s1-e12-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-ktwsz8zi9le1.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s1-ep-13",
+            "episodeNumber": 13,
+            "title": "الحلقة 13",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 13 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s1-e13-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-csu6ul2abjrg.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s1-e13-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-thecvy9c92is.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s1-ep-14",
+            "episodeNumber": 14,
+            "title": "الحلقة 14",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 14 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s1-e14-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-rrfytsly7lmi.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s1-e14-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-8d2dbkt76zf7.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s1-ep-15",
+            "episodeNumber": 15,
+            "title": "الحلقة 15",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 15 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s1-e15-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-xdpm85ktfco1.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s1-e15-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-mm23jmoacb8o.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s1-ep-16",
+            "episodeNumber": 16,
+            "title": "الحلقة 16",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 16 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s1-e16-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-25f0wylotu2o.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s1-e16-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-tqvcwqgum5vo.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s1-ep-17",
+            "episodeNumber": 17,
+            "title": "الحلقة 17",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 17 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s1-e17-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-h0kcsk1bws60.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s1-e17-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-04zc93doy2qm.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s1-ep-18",
+            "episodeNumber": 18,
+            "title": "الحلقة 18",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 18 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s1-e18-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-92gxu5skq2do.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s1-e18-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-939z2v1aon2h.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s1-ep-19",
+            "episodeNumber": 19,
+            "title": "الحلقة 19",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 19 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s1-e19-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-gb6y3q6iz9gp.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s1-e19-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-x26b878drp5g.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s1-ep-20",
+            "episodeNumber": 20,
+            "title": "الحلقة 20",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 20 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s1-e20-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-2ey3x8erkmy1.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s1-e20-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-pzl9rvyrc8tg.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s1-ep-21",
+            "episodeNumber": 21,
+            "title": "الحلقة 21",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 21 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s1-e21-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-aiiuw7ddkcsp.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s1-e21-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-4jn5t5knopxh.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s1-ep-22",
+            "episodeNumber": 22,
+            "title": "الحلقة 22",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 22 من الموسم الأول من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s1-e22-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-h9jvkpqhu1xl.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s1-e22-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-71rtslhjm60w.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prison-break-s2",
+        "seasonNumber": 2,
+        "title": "الموسم الثاني",
+        "episodes": [
+          {
+            "id": "prison-break-s2-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 1 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s2-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-cp0m0yf3o9ur.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s2-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-we7w9vkvhf5e.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s2-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 2 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s2-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-8eufc281bm7f.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s2-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-vmulpm673jvc.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s2-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 3 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s2-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-4tniecqcb3aa.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s2-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-mo1tqeqaulha.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s2-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 4 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s2-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-nh96tyeluieq.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s2-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-3ulolxltdvdf.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s2-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 5 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s2-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-2dgl5t8w2f4x.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s2-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-9be3x3amy06s.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s2-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 6 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s2-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-s6oo5kjwpat2.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s2-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-9rroan1vu04r.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s2-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 7 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s2-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-xyvvg42g6gqp.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s2-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-7bqne88duc1k.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s2-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 8 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s2-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-rr1wtg5eo7g8.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s2-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-xzo3h7rt5zan.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s2-ep-9",
+            "episodeNumber": 9,
+            "title": "الحلقة 9",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 9 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s2-e9-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-3roskvzyul9r.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s2-e9-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-nof2vs9c0hn1.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s2-ep-10",
+            "episodeNumber": 10,
+            "title": "الحلقة 10",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 10 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s2-e10-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-olxjcaied98g.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s2-e10-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-b28rot126u2q.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s2-ep-11",
+            "episodeNumber": 11,
+            "title": "الحلقة 11",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 11 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s2-e11-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-t5avx5ffrp98.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s2-e11-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-wxstkqeh0nvs.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s2-ep-12",
+            "episodeNumber": 12,
+            "title": "الحلقة 12",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 12 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s2-e12-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-83fnywmrec94.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s2-e12-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-mg6i1o4089ww.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s2-ep-13",
+            "episodeNumber": 13,
+            "title": "الحلقة 13",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 13 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s2-e13-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-6qfzbue5ndqc.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s2-e13-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-vbzbbpscfkh2.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s2-ep-14",
+            "episodeNumber": 14,
+            "title": "الحلقة 14",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 14 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s2-e14-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-vg7zgo9jes2j.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s2-e14-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-0fqzyxmnmm9q.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s2-ep-15",
+            "episodeNumber": 15,
+            "title": "الحلقة 15",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 15 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s2-e15-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-aq4q6wc15eoz.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s2-e15-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-n6gyz9jpl64s.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s2-ep-16",
+            "episodeNumber": 16,
+            "title": "الحلقة 16",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 16 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s2-e16-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-sw91c3ub32v6.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s2-e16-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-bznuzzuirtkg.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s2-ep-17",
+            "episodeNumber": 17,
+            "title": "الحلقة 17",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 17 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s2-e17-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-njh262z75t8g.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s2-e17-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-5a8yumgwjnn9.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s2-ep-18",
+            "episodeNumber": 18,
+            "title": "الحلقة 18",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 18 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s2-e18-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-xwz30dooh51a.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s2-e18-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-5at2mx0gn2lp.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s2-ep-19",
+            "episodeNumber": 19,
+            "title": "الحلقة 19",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 19 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s2-e19-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-dcqu5n1yy08l.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s2-e19-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-98sm13arl3mi.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s2-ep-20",
+            "episodeNumber": 20,
+            "title": "الحلقة 20",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 20 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s2-e20-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-qfzphoimtyb1.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s2-e20-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-7iq02bjygyrh.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s2-ep-21",
+            "episodeNumber": 21,
+            "title": "الحلقة 21",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 21 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s2-e21-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-4e57mq9y7z33.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s2-e21-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-cveu1qsdc5h1.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s2-ep-22",
+            "episodeNumber": 22,
+            "title": "الحلقة 22",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 22 من الموسم الثاني من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s2-e22-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-k0jmi2y2wnz0.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s2-e22-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-grsefzdxxmff.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prison-break-s3",
+        "seasonNumber": 3,
+        "title": "الموسم الثالث",
+        "episodes": [
+          {
+            "id": "prison-break-s3-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 1 من الموسم الثالث من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s3-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-1fvd23qqwris.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s3-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-qovkl184qp7m.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s3-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 2 من الموسم الثالث من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s3-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-ontc4jymb89d.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s3-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-05mye0ny2wdx.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s3-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 3 من الموسم الثالث من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s3-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-nn9e41yvwihn.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s3-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-5yqj5257udu0.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s3-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 4 من الموسم الثالث من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s3-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-iq5juy8rd1k4.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s3-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-i82copb7zquq.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s3-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 5 من الموسم الثالث من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s3-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-eihf9620ply4.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s3-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-4wup4ii4o6q9.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s3-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 6 من الموسم الثالث من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s3-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-fzgikld21kbb.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s3-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-2602knnuxyei.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s3-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 7 من الموسم الثالث من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s3-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-sx4lhfmsvr80.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s3-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-p214gnpdhoc5.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s3-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 8 من الموسم الثالث من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s3-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-csq9ms1tsjya.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s3-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-yi6mllcdieih.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s3-ep-9",
+            "episodeNumber": 9,
+            "title": "الحلقة 9",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 9 من الموسم الثالث من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s3-e9-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-mndigch7ahvs.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s3-e9-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-zp7aapmurhun.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s3-ep-10",
+            "episodeNumber": 10,
+            "title": "الحلقة 10",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 10 من الموسم الثالث من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s3-e10-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-wfl42zotkg1c.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s3-e10-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-g5y3cuso81fw.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s3-ep-11",
+            "episodeNumber": 11,
+            "title": "الحلقة 11",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 11 من الموسم الثالث من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s3-e11-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-2qtp9f9kb29l.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s3-e11-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-colywi9j09pt.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s3-ep-12",
+            "episodeNumber": 12,
+            "title": "الحلقة 12",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 12 من الموسم الثالث من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s3-e12-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-h73z1nm04ql7.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s3-e12-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-nuctqi4wjt42.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s3-ep-13",
+            "episodeNumber": 13,
+            "title": "الحلقة 13",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 13 من الموسم الثالث من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s3-e13-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-8onrqh1nmt5l.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s3-e13-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-ig20n8cjtd6u.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prison-break-s4",
+        "seasonNumber": 4,
+        "title": "الموسم الرابع",
+        "episodes": [
+          {
+            "id": "prison-break-s4-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 1 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s4-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-hvc3set6936r.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s4-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-l3rgdj5ppor4.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s4-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 3 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s4-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-wv67efuv5o56.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s4-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-822jt7meeqv5.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s4-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 4 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s4-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-54zbo5ei118x.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s4-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-kafpm33lk5mw.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s4-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 5 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s4-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-qjl3fdcnjgtu.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s4-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-ol83xcxkskzb.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s4-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 6 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s4-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-5lwweid6n3rq.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s4-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-bpt8qtmygzwe.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s4-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 7 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s4-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-1r7798ukxuc7.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s4-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-wv5xowe0h60f.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s4-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 8 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s4-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-c47v1df1rqzw.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s4-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-q1wur63t6n2u.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s4-ep-9",
+            "episodeNumber": 9,
+            "title": "الحلقة 9",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 9 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s4-e9-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-7ac12wr457b7.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s4-e9-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-17km1qimmupq.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s4-ep-10",
+            "episodeNumber": 10,
+            "title": "الحلقة 10",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 10 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s4-e10-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-1po7oymrzpwl.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s4-e10-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-q0at7uq6lpyq.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s4-ep-11",
+            "episodeNumber": 11,
+            "title": "الحلقة 11",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 11 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s4-e11-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-apkyr5dufgjq.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s4-e11-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-wx0esmzly6uw.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s4-ep-12",
+            "episodeNumber": 12,
+            "title": "الحلقة 12",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 12 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s4-e12-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-8q81ofaio6lk.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s4-e12-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-8mc9zqnqcdt8.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s4-ep-13",
+            "episodeNumber": 13,
+            "title": "الحلقة 13",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 13 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s4-e13-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-bo0wyye1btn8.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s4-e13-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-pvdzztgc87ll.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s4-ep-14",
+            "episodeNumber": 14,
+            "title": "الحلقة 14",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 14 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s4-e14-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-xwois4jadlwj.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s4-e14-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-lmjddmma1gzo.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s4-ep-15",
+            "episodeNumber": 15,
+            "title": "الحلقة 15",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 15 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s4-e15-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-vt2k23e0hoxi.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s4-e15-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-0e2xw2va8v5f.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s4-ep-16",
+            "episodeNumber": 16,
+            "title": "الحلقة 16",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 16 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s4-e16-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-hta07gbftew5.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s4-e16-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-dxxvf71o7hpy.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s4-ep-17",
+            "episodeNumber": 17,
+            "title": "الحلقة 17",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 17 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s4-e17-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-gic4jxi8vxxw.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s4-e17-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-sessivdy8wc5.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s4-ep-18",
+            "episodeNumber": 18,
+            "title": "الحلقة 18",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 18 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s4-e18-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-2u4yu6i0wj5y.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s4-e18-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-o18ft6sfeuqf.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s4-ep-19",
+            "episodeNumber": 19,
+            "title": "الحلقة 19",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 19 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s4-e19-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-jh95sulmoar3.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s4-e19-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-pkpctp1wfsmn.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s4-ep-20",
+            "episodeNumber": 20,
+            "title": "الحلقة 20",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 20 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s4-e20-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-tobz13lodlnb.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s4-e20-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-nqb0f51zirsl.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s4-ep-21",
+            "episodeNumber": 21,
+            "title": "الحلقة 21",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 21 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s4-e21-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-8ntmh5gewv06.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s4-e21-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-jr44gqnzuuyr.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s4-ep-22",
+            "episodeNumber": 22,
+            "title": "الحلقة 22",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 22 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s4-e22-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-uzxy0vpoc4pa.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s4-e22-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-9q96pzvyl0j7.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s4-ep-23",
+            "episodeNumber": 23,
+            "title": "الحلقة 23",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 23 من الموسم الرابع من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s4-e23-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-iznq2c7bmz0u.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s4-e23-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-1dlp1aqqtt0l.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prison-break-s5",
+        "seasonNumber": 5,
+        "title": "الموسم الخامس",
+        "episodes": [
+          {
+            "id": "prison-break-s5-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 1 من الموسم الخامس من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s5-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-dqt0ixcmlcom.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s5-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-tsieplw5zwzx.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s5-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 2 من الموسم الخامس من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s5-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-d2iheehcuam9.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s5-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-ypbuf43i8n0i.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s5-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 3 من الموسم الخامس من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s5-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-e69hdqdxmnph.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s5-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-32ou9ccu0ylv.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s5-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 4 من الموسم الخامس من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s5-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-g2pyt7e0oi7u.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s5-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-e2h4slfwun2o.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s5-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 5 من الموسم الخامس من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s5-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-e1t0bksphhol.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s5-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-sa0r703n3qje.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s5-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 6 من الموسم الخامس من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s5-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-clnar161oitg.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s5-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-xsrst6wj738h.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s5-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 7 من الموسم الخامس من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s5-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-1ncl9kzvj99y.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s5-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-f99pirgarrjj.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s5-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 8 من الموسم الخامس من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s5-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-xx6vxdotqqo6.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s5-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-02brcnkicaqs.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "prison-break-s5-ep-9",
+            "episodeNumber": 9,
+            "title": "الحلقة 9",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 9 من الموسم الخامس من الهروب من السجن (Prison Break) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "prison-break-s5-e9-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-5t2mrt0cxow8.html",
+                "type": "embed"
+              },
+              {
+                "id": "prison-break-s5-e9-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-p8iby1yovw1y.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "vikings",
+    "type": "series",
+    "categoryId": "foreign_action",
+    "title": "الفايكينغ (Vikings)",
+    "originalTitle": "Vikings",
+    "keywords": [
+      "فايكينج",
+      "الفايكينغ",
+      "راغنار لوثبروك",
+      "Vikings"
+    ],
+    "year": 2020,
+    "rating": 8.5,
+    "quality": "1080p FHD",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "أكشن",
+      "ملحمي",
+      "تاريخي",
+      "دراما"
+    ],
+    "synopsis": "ملحمة تاريخية تتبع رحلة المحارب الأسطوري راغنار لوثبروك وصعوده من مزارع بسيط إلى ملك للفايكينغ عبر غزواته في أوروبا.",
+    "cast": [
+      "ترافيس فيميل",
+      "كاثرين وينيك",
+      "ألكسندر لودفيغ"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt2306299/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt2306299/img",
+    "posterTheme": {
+      "bgFrom": "#1a0a0d",
+      "bgTo": "#09090d",
+      "accent": "#dc2626",
+      "motif": "noir"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 405500,
+    "seasons": [
+      {
+        "id": "vikings-s1",
+        "seasonNumber": 1,
+        "title": "الموسم الأول",
+        "episodes": [
+          {
+            "id": "vikings-s1-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 1 من الموسم الأول من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "vikings-s1-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-o3r0vuxf009i.html",
+                "type": "embed"
+              },
+              {
+                "id": "vikings-s1-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-k5z411un6rmk.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "vikings-s1-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 2 من الموسم الأول من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "vikings-s1-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-is8w4r3uxmmx.html",
+                "type": "embed"
+              },
+              {
+                "id": "vikings-s1-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-vy0q7vf0og8z.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "vikings-s1-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 3 من الموسم الأول من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "vikings-s1-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-utf1gagr8cr3.html",
+                "type": "embed"
+              },
+              {
+                "id": "vikings-s1-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-f093c5wlgh5d.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "vikings-s1-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 4 من الموسم الأول من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "vikings-s1-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-wlmqsouby62d.html",
+                "type": "embed"
+              },
+              {
+                "id": "vikings-s1-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-ca707fo5rw7i.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "vikings-s1-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 5 من الموسم الأول من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "vikings-s1-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-bwprif0nj4cn.html",
+                "type": "embed"
+              },
+              {
+                "id": "vikings-s1-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-wyift3x4xdab.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "vikings-s1-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 6 من الموسم الأول من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "vikings-s1-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-585i6l7mcnq3.html",
+                "type": "embed"
+              },
+              {
+                "id": "vikings-s1-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-4rurybh7rh49.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "vikings-s1-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 7 من الموسم الأول من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "vikings-s1-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-4vdajmbhr85h.html",
+                "type": "embed"
+              },
+              {
+                "id": "vikings-s1-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-t5z6mtkfetk8.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "vikings-s1-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 8 من الموسم الأول من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "vikings-s1-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-jjahxorvanu3.html",
+                "type": "embed"
+              },
+              {
+                "id": "vikings-s1-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-ad4d6qoplwnp.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "vikings-s1-ep-9",
+            "episodeNumber": 9,
+            "title": "الحلقة 9",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 9 من الموسم الأول من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "vikings-s1-e9-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-to2ayve5ttu9.html",
+                "type": "embed"
+              },
+              {
+                "id": "vikings-s1-e9-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-vh2ja42fkv9v.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "vikings-s2",
+        "seasonNumber": 2,
+        "title": "الموسم الثاني",
+        "episodes": [
+          {
+            "id": "vikings-s2-ep-1",
+            "episodeNumber": 1,
+            "title": "الحلقة 1",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 1 من الموسم الثاني من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "vikings-s2-e1-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-xaxk51i2i5kl.html",
+                "type": "embed"
+              },
+              {
+                "id": "vikings-s2-e1-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-qgik3cpbokyd.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "vikings-s2-ep-2",
+            "episodeNumber": 2,
+            "title": "الحلقة 2",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 2 من الموسم الثاني من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "vikings-s2-e2-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-8969etsvlyq4.html",
+                "type": "embed"
+              },
+              {
+                "id": "vikings-s2-e2-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-8j168idqnsli.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "vikings-s2-ep-3",
+            "episodeNumber": 3,
+            "title": "الحلقة 3",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 3 من الموسم الثاني من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "vikings-s2-e3-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-1li80kthz1hz.html",
+                "type": "embed"
+              },
+              {
+                "id": "vikings-s2-e3-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://www.vidspeeds.com:2053/embed-jm14v2cou8ri.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "vikings-s2-ep-4",
+            "episodeNumber": 4,
+            "title": "الحلقة 4",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 4 من الموسم الثاني من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "vikings-s2-e4-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-2mvkrtgq7tez.html",
+                "type": "embed"
+              },
+              {
+                "id": "vikings-s2-e4-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-by70u40vjnrw.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "vikings-s2-ep-5",
+            "episodeNumber": 5,
+            "title": "الحلقة 5",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 5 من الموسم الثاني من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "vikings-s2-e5-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-2jlce8vrbvbv.html",
+                "type": "embed"
+              },
+              {
+                "id": "vikings-s2-e5-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-cla6hoakljuc.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "vikings-s2-ep-6",
+            "episodeNumber": 6,
+            "title": "الحلقة 6",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 6 من الموسم الثاني من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "vikings-s2-e6-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-6c92yumiss2k.html",
+                "type": "embed"
+              },
+              {
+                "id": "vikings-s2-e6-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-9oka1jfbpon2.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "vikings-s2-ep-7",
+            "episodeNumber": 7,
+            "title": "الحلقة 7",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 7 من الموسم الثاني من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "vikings-s2-e7-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-axy65y8xlf9p.html",
+                "type": "embed"
+              },
+              {
+                "id": "vikings-s2-e7-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-9kg0qy4ijfi0.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "vikings-s2-ep-8",
+            "episodeNumber": 8,
+            "title": "الحلقة 8",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 8 من الموسم الثاني من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "vikings-s2-e8-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-ch1xq2tcdblv.html",
+                "type": "embed"
+              },
+              {
+                "id": "vikings-s2-e8-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-xbja19mxluqa.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "vikings-s2-ep-9",
+            "episodeNumber": 9,
+            "title": "الحلقة 9",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 9 من الموسم الثاني من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "vikings-s2-e9-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-im7zx1o2iqxz.html",
+                "type": "embed"
+              },
+              {
+                "id": "vikings-s2-e9-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-up6utyrie247.html",
+                "type": "embed"
+              }
+            ]
+          },
+          {
+            "id": "vikings-s2-ep-10",
+            "episodeNumber": 10,
+            "title": "الحلقة 10",
+            "duration": "52د",
+            "description": "مشاهدة الحلقة 10 من الموسم الثاني من الفايكينغ (Vikings) مترجمة كاملة بجودة عالية.",
+            "servers": [
+              {
+                "id": "vikings-s2-e10-srv-1",
+                "name": "سيرفر 1",
+                "quality": "1080p FHD",
+                "url": "https://vipserver.liiivideo.com/embed-og2hdopjvd52.html",
+                "type": "embed"
+              },
+              {
+                "id": "vikings-s2-e10-srv-2",
+                "name": "سيرفر 2",
+                "quality": "720p HD",
+                "url": "https://vidmoly.net/embed-3efgihvzrw46.html",
+                "type": "embed"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "thor-ragnarok-2017",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "ثور: راغناروك (Thor: Ragnarok)",
+    "originalTitle": "Thor: Ragnarok",
+    "keywords": [
+      "ثور 3",
+      "مارفل",
+      "Thor Ragnarok",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2017,
+    "rating": 7.9,
+    "quality": "1080p FHD",
+    "duration": "2س 10د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "مغامرة"
+    ],
+    "synopsis": "يسجن ثور في الجانب الآخر من الكون وعليه الهرب لمنع تدمير أسغارد على يد هيلا.",
+    "cast": [
+      "كريس هيمسورث",
+      "توم هيدلستون"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt3501632/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt3501632/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": true,
+    "isExclusive": false,
+    "views": 331000,
+    "servers": [
+      {
+        "id": "thor-ragnarok-2017-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-h8fo27qxdbhd.html",
+        "type": "embed"
+      },
+      {
+        "id": "thor-ragnarok-2017-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://rty1.film77.xyz/embed-wcsoz5odyiz2.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "thor-2011",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "ثور (Thor)",
+    "originalTitle": "Thor",
+    "keywords": [
+      "ثور",
+      "مارفل",
+      "Thor",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2011,
+    "rating": 7.0,
+    "quality": "1080p FHD",
+    "duration": "1س 55د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "فانتازيا",
+      "أكشن"
+    ],
+    "synopsis": "ينفى المحارب ثور من أسغارد إلى الأرض ليتعلم معنى أن يكون بطلاً حقيقياً.",
+    "cast": [
+      "كريس هيمسورث",
+      "ناتالي بورتمان"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt0800369/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt0800369/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 283000,
+    "servers": [
+      {
+        "id": "thor-2011-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-xcnabnxujygx.html",
+        "type": "embed"
+      },
+      {
+        "id": "thor-2011-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://rty1.film77.xyz/embed-wcsoz5odyiz2.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "thor-dark-world-2013",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "ثور: العالم المظلم (Thor: The Dark World)",
+    "originalTitle": "Thor: The Dark World",
+    "keywords": [
+      "ثور 2",
+      "مارفل",
+      "Thor The Dark World",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2013,
+    "rating": 6.8,
+    "quality": "1080p FHD",
+    "duration": "1س 52د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "فانتازيا",
+      "أكشن"
+    ],
+    "synopsis": "يتحالف ثور مع لوكي لإنقاذ العوالم التسعة من عدو قديم.",
+    "cast": [
+      "كريس هيمسورث",
+      "توم هيدلستون"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt1981115/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt1981115/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 299000,
+    "servers": [
+      {
+        "id": "thor-dark-world-2013-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-7wov2j2uc1pt.html",
+        "type": "embed"
+      },
+      {
+        "id": "thor-dark-world-2013-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://rty1.film77.xyz/embed-wcsoz5odyiz2.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "iron-man-2-2010",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "أيرون مان 2 (Iron Man 2)",
+    "originalTitle": "Iron Man 2",
+    "keywords": [
+      "ايرون مان 2",
+      "مارفل",
+      "Iron Man 2",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2010,
+    "rating": 7.1,
+    "quality": "1080p FHD",
+    "duration": "2س 04د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "خيال علمي"
+    ],
+    "synopsis": "يواجه توني ستارك ضغوطاً حكومية وخصماً روسياً منتقماً يسعى لتدميره.",
+    "cast": [
+      "روبرت داوني جونيور",
+      "سكارليت جوهانسون"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt1228705/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt1228705/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 275000,
+    "servers": [
+      {
+        "id": "iron-man-2-2010-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-sritsqao9qdm.html",
+        "type": "embed"
+      },
+      {
+        "id": "iron-man-2-2010-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://mp5.okhd.site/embed-k8yvf47mw5dy.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "iron-man-3-2013",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "أيرون مان 3 (Iron Man 3)",
+    "originalTitle": "Iron Man 3",
+    "keywords": [
+      "ايرون مان 3",
+      "مارفل",
+      "Iron Man 3",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2013,
+    "rating": 7.2,
+    "quality": "1080p FHD",
+    "duration": "2س 10د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "خيال علمي"
+    ],
+    "synopsis": "ينطلق توني ستارك في رحلة للانتقام بعد تدمير عالمه على يد الماندرين.",
+    "cast": [
+      "روبرت داوني جونيور",
+      "غوينيث بالترو"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt1300854/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt1300854/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 299000,
+    "servers": [
+      {
+        "id": "iron-man-3-2013-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-mxh5ohx8z2md.html",
+        "type": "embed"
+      },
+      {
+        "id": "iron-man-3-2013-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://mp5.okhd.site/embed-k8yvf47mw5dy.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "ant-man-2015",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "الرجل النملة (Ant-Man)",
+    "originalTitle": "Ant-Man",
+    "keywords": [
+      "انت مان",
+      "مارفل",
+      "Ant-Man",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2015,
+    "rating": 7.3,
+    "quality": "1080p FHD",
+    "duration": "1س 57د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "خيال علمي"
+    ],
+    "synopsis": "يُمنح سكوت لانغ بدلة تمنحه قدرة التقلص لإنقاذ العالم.",
+    "cast": [
+      "بول رود",
+      "إيفانجلين ليلي"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt0478970/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt0478970/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 315000,
+    "servers": [
+      {
+        "id": "ant-man-2015-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-hnzqveuzyqjb.html",
+        "type": "embed"
+      },
+      {
+        "id": "ant-man-2015-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://uqload.is/7bcjowl57wrk.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "ant-man-and-the-wasp-2018",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "الرجل النملة والدبورة (Ant-Man and the Wasp)",
+    "originalTitle": "Ant-Man and the Wasp",
+    "keywords": [
+      "انت مان 2",
+      "مارفل",
+      "Ant-Man and the Wasp",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2018,
+    "rating": 7.1,
+    "quality": "1080p FHD",
+    "duration": "1س 58د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "خيال علمي"
+    ],
+    "synopsis": "ينطلق سكوت لانغ مع الدبورة في مهمة إلى عالم الكم لكشف أسرار الماضي.",
+    "cast": [
+      "بول رود",
+      "إيفانجلين ليلي"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt5095030/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt5095030/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 339000,
+    "servers": [
+      {
+        "id": "ant-man-and-the-wasp-2018-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-vphuhz52wcft.html",
+        "type": "embed"
+      },
+      {
+        "id": "ant-man-and-the-wasp-2018-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://anafast.org/embed-oxbb5r3p2kdr.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "black-panther-2018",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "الفهد الأسود (Black Panther)",
+    "originalTitle": "Black Panther",
+    "keywords": [
+      "بلاك بانثر",
+      "مارفل",
+      "Black Panther",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2018,
+    "rating": 7.3,
+    "quality": "1080p FHD",
+    "duration": "2س 14د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "أكشن",
+      "خيال علمي"
+    ],
+    "synopsis": "يعود تشالا لتولي عرش واكاندا وسط تهديدات داخلية وخارجية.",
+    "cast": [
+      "تشادويك بوسمان",
+      "مايكل بي جوردان"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt1825683/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt1825683/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 339000,
+    "servers": [
+      {
+        "id": "black-panther-2018-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-8w26ttuhza4e.html",
+        "type": "embed"
+      },
+      {
+        "id": "black-panther-2018-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://mp5.okhd.site/embed-zf74b5hshlxr.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "doctor-strange-2016",
+    "type": "movie",
+    "categoryId": "foreign_marvel",
+    "title": "دكتور سترينج (Doctor Strange)",
+    "originalTitle": "Doctor Strange",
+    "keywords": [
+      "دكتور سترينج",
+      "مارفل",
+      "Doctor Strange",
+      "مارفيل",
+      "Marvel"
+    ],
+    "year": 2016,
+    "rating": 7.5,
+    "quality": "1080p FHD",
+    "duration": "1س 55د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "مارفيل",
+      "فانتازيا",
+      "أكشن"
+    ],
+    "synopsis": "يكتشف جراح أعصاب عالماً خفياً من السحر والأبعاد الموازية.",
+    "cast": [
+      "بنديكت كومبرباتش",
+      "تيلدا سوينتون"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt1211837/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt1211837/img",
+    "posterTheme": {
+      "bgFrom": "#26070d",
+      "bgTo": "#09090d",
+      "accent": "#e11d48",
+      "motif": "storm"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 323000,
+    "servers": [
+      {
+        "id": "doctor-strange-2016-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-IDofTheMovie.html",
+        "type": "embed"
+      },
+      {
+        "id": "doctor-strange-2016-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://mp5.okhd.site/embed-ocmy00pqxorm.html",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "big-hero-6-2014",
+    "type": "movie",
+    "categoryId": "foreign_cartoons",
+    "title": "الأبطال الستة (Big Hero 6)",
+    "originalTitle": "Big Hero 6",
+    "keywords": [
+      "الأبطال الستة",
+      "بيماكس",
+      "كرتون",
+      "Big Hero 6"
+    ],
+    "year": 2014,
+    "rating": 7.8,
+    "quality": "1080p FHD",
+    "duration": "1س 42د",
+    "country": "الولايات المتحدة",
+    "genres": [
+      "كرتون",
+      "أنيميشن",
+      "أكشن"
+    ],
+    "synopsis": "يشكل هيرو فريقاً من الأبطال مع الروبوت بيماكس لكشف مؤامرة شريرة.",
+    "cast": [
+      "رايان بوتر"
+    ],
+    "posterUrl": "https://images.metahub.space/poster/medium/tt2245084/img",
+    "backdropUrl": "https://images.metahub.space/background/medium/tt2245084/img",
+    "posterTheme": {
+      "bgFrom": "#0c1a2e",
+      "bgTo": "#09090d",
+      "accent": "#38bdf8",
+      "motif": "cyber"
+    },
+    "isFeatured": false,
+    "isExclusive": false,
+    "views": 307000,
+    "servers": [
+      {
+        "id": "big-hero-6-2014-srv-1",
+        "name": "سيرفر 1",
+        "quality": "1080p FHD",
+        "url": "https://liiivideo.com/embed-IDofTheMovie.html",
+        "type": "embed"
+      },
+      {
+        "id": "big-hero-6-2014-srv-2",
+        "name": "سيرفر 2",
+        "quality": "720p HD",
+        "url": "https://mixdrop.top/e/vkl16pd7iqwg460",
+        "type": "embed"
+      }
+    ],
+    "updatedAt": "2026-12-04"
   }
 ];

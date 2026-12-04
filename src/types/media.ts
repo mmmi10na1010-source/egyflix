@@ -1,6 +1,9 @@
 export type MediaType = 'movie' | 'series';
 
 export type CategoryId =
+  | 'foreign_marvel'
+  | 'foreign_horror'
+  | 'foreign_cartoons'
   | 'foreign_action'
   | 'foreign_drama'
   | 'foreign_scifi'
@@ -8,6 +11,9 @@ export type CategoryId =
 
 export type NavTab =
   | 'home'
+  | 'marvel'
+  | 'horror'
+  | 'cartoons'
   | 'action'
   | 'drama'
   | 'scifi'

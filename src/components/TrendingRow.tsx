@@ -1,4 +1,4 @@
-import React, { useRef } from 'react';
+import React, { useMemo, useRef } from 'react';
 import { ChevronLeft, ChevronRight, Flame } from 'lucide-react';
 import { MediaItem } from '../types/media';
 import { MediaCard } from './MediaCard';
@@ -11,7 +11,7 @@ interface TrendingRowProps {
   onToggleList: (id: string) => void;
 }
 
-export const TrendingRow: React.FC<TrendingRowProps> = ({
+export const TrendingRow: React.FC<TrendingRowProps> = React.memo(({
   items,
   onPlay,
   onOpenDetails,
@@ -20,9 +20,10 @@ export const TrendingRow: React.FC<TrendingRowProps> = ({
 }) => {
   const scrollRef = useRef<HTMLDivElement>(null);
 
-  const topTen = [...items]
-    .sort((a, b) => (b.views || 0) - (a.views || 0))
-    .slice(0, 10);
+  const topTen = useMemo(
+    () => [...items].sort((a, b) => (b.views || 0) - (a.views || 0)).slice(0, 10),
+    [items]
+  );
 
   const scrollByDir = (dir: 'left' | 'right') => {
     if (!scrollRef.current) return;
@@ -35,7 +36,7 @@ export const TrendingRow: React.FC<TrendingRowProps> = ({
   if (topTen.length === 0) return null;
 
   return (
-    <div className="relative my-8 group max-w-7xl mx-auto">
+    <div className="perf-row relative my-8 group max-w-7xl mx-auto">
       <div className="flex items-center justify-between px-4 md:px-8 mb-4">
         <div className="flex items-center gap-2.5">
           <div className="p-1.5 rounded-lg bg-[#2a0812] border border-[#881337]/70 text-rose-300">
@@ -110,4 +111,5 @@ export const TrendingRow: React.FC<TrendingRowProps> = ({
       </div>
     </div>
   );
-};
+});
+TrendingRow.displayName = 'TrendingRow';

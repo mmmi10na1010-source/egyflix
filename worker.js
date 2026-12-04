@@ -2,7 +2,18 @@ import SEO_CATALOG from './src/data/seoManifest.json';
 
 const SITE_NAME = 'ايجي فليكس EGYFLIX';
 const DEFAULT_DESC =
-  'منصة ايجي فليكس EGYFLIX لمشاهدة وتحميل أحدث الأفلام والمسلسلات الأجنبية المترجمة للعربية (أكشن، دراما، خيال علمي، فانتازيا) كاملة مجاناً وبأعلى جودة 1080p FHD و 4K.';
+  'منصة ايجي فليكس EGYFLIX لمشاهدة وتحميل أحدث الأفلام والمسلسلات الأجنبية المترجمة للعربية (مارفيل، رعب، كرتون مدبلج ومترجم، أكشن، دراما، خيال علمي) كاملة مجاناً وبأعلى جودة 1080p FHD و 4K.';
+
+const ALL_TABS = [
+  { tab: 'marvel', label: 'عالم مارفيل وسبايدرمان' },
+  { tab: 'horror', label: 'أفلام ومسلسلات الرعب' },
+  { tab: 'cartoons', label: 'كرتون وأنيميشن مترجم ومدبلج' },
+  { tab: 'action', label: 'أكشن وإثارة أجنبية' },
+  { tab: 'drama', label: 'دراما أجنبية مترجمة' },
+  { tab: 'scifi', label: 'خيال علمي وفانتازيا' },
+  { tab: 'movies', label: 'أفلام أجنبية مترجمة' },
+  { tab: 'series', label: 'المسلسلات الأجنبية الكاملة' },
+];
 
 function escXml(str = '') {
   return String(str)
@@ -39,7 +50,7 @@ function buildSitemapXml(origin) {
     `  <url><loc>${escXml(origin)}/</loc><lastmod>${today}</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>`
   );
 
-  for (const tab of ['action', 'drama', 'scifi', 'movies', 'series']) {
+  for (const { tab } of ALL_TABS) {
     urls.push(
       `  <url><loc>${escXml(origin)}/?tab=${tab}</loc><lastmod>${today}</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>`
     );
@@ -70,7 +81,7 @@ function buildSitemapXml(origin) {
 }
 
 function buildRssXml(origin) {
-  const itemsXml = SEO_CATALOG.slice(0, 25)
+  const itemsXml = SEO_CATALOG.slice(0, 50)
     .map((item) => {
       const link = `${origin}/watch/${item.id}`;
       return `    <item>\n      <title>${escXml(`${item.title} (${item.year})`)}</title>\n      <link>${escXml(link)}</link>\n      <guid>${escXml(link)}</guid>\n      <description>${escXml(item.synopsis)}</description>\n    </item>`;
@@ -78,6 +89,105 @@ function buildRssXml(origin) {
     .join('\n');
 
   return `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0">\n  <channel>\n    <title>${escXml(SITE_NAME)}</title>\n    <link>${escXml(origin)}/</link>\n    <description>${escXml(DEFAULT_DESC)}</description>\n    <language>ar</language>\n${itemsXml}\n  </channel>\n</rss>`;
+}
+
+function filterByTab(tab) {
+  if (!tab || tab === 'home') return SEO_CATALOG;
+  if (tab === 'movies') return SEO_CATALOG.filter((i) => i.type === 'movie');
+  if (tab === 'series') return SEO_CATALOG.filter((i) => i.type === 'series');
+  if (tab === 'marvel') {
+    return SEO_CATALOG.filter((i) => (i.genres || []).includes('مارفيل'));
+  }
+  if (tab === 'horror') {
+    return SEO_CATALOG.filter((i) => (i.genres || []).includes('رعب'));
+  }
+  if (tab === 'cartoons') {
+    return SEO_CATALOG.filter((i) =>
+      (i.genres || []).some((g) => g === 'كرتون' || g === 'أنيميشن')
+    );
+  }
+  if (tab === 'drama') {
+    return SEO_CATALOG.filter((i) => (i.genres || []).includes('دراما'));
+  }
+  if (tab === 'scifi') {
+    return SEO_CATALOG.filter((i) =>
+      (i.genres || []).some((g) => g === 'خيال علمي' || g === 'فانتازيا')
+    );
+  }
+  if (tab === 'action') {
+    return SEO_CATALOG.filter((i) =>
+      (i.genres || []).some((g) => g === 'أكشن' || g === 'جريمة' || g === 'إثارة')
+    );
+  }
+  return SEO_CATALOG;
+}
+
+function buildSsrBody(origin, seo, matchedItem, sNum, eNum, tab) {
+  const navLinks = ALL_TABS.map(
+    ({ tab: t, label }) => `<a href="${escHtml(origin)}/?tab=${t}">${escHtml(label)}</a>`
+  ).join(' · ');
+
+  if (matchedItem) {
+    const episodesLinks =
+      matchedItem.type === 'series' && Array.isArray(matchedItem.seasons)
+        ? matchedItem.seasons
+            .map((s) => {
+              const eps = (s.episodes || [])
+                .map((ep) => {
+                  const epUrl = buildWatchUrl(origin, matchedItem, s.seasonNumber, ep);
+                  return `<a href="${escHtml(epUrl)}">${escHtml(matchedItem.title)} ${escHtml(s.title || `الموسم ${s.seasonNumber}`)} الحلقة ${ep}</a>`;
+                })
+                .join(' ');
+              return `<section><h2>${escHtml(s.title || `الموسم ${s.seasonNumber}`)}</h2><div>${eps}</div></section>`;
+            })
+            .join('\n')
+        : '';
+
+    const relatedLinks = SEO_CATALOG.filter((x) => x.id !== matchedItem.id)
+      .slice(0, 12)
+      .map(
+        (x) =>
+          `<a href="${escHtml(origin)}/watch/${escHtml(x.id)}">${escHtml(x.title)} (${x.year})</a>`
+      )
+      .join(' · ');
+
+    const heading =
+      matchedItem.type === 'series' && eNum != null
+        ? `مشاهدة مسلسل ${matchedItem.title}${sNum != null ? ` الموسم ${sNum}` : ''} الحلقة ${eNum} مترجمة`
+        : `${matchedItem.title} (${matchedItem.originalTitle}) - ${matchedItem.year}`;
+
+    return `<main dir="rtl" lang="ar" style="background:#060608;color:#f4f4f5;padding:16px;font-family:Cairo,sans-serif">
+      <header><a href="${escHtml(origin)}/">${escHtml(SITE_NAME)}</a> | ${navLinks}</header>
+      <article>
+        <h1>${escHtml(heading)}</h1>
+        ${matchedItem.posterUrl ? `<img src="${escHtml(matchedItem.posterUrl)}" alt="${escHtml(matchedItem.title)}" width="240" height="360" />` : ''}
+        <p>${escHtml(matchedItem.synopsis)}</p>
+        <p>${escHtml((matchedItem.genres || []).join('، '))}</p>
+        ${episodesLinks}
+      </article>
+      <aside><h3>أعمال أخرى على EGYFLIX</h3><div>${relatedLinks}</div></aside>
+    </main>`;
+  }
+
+  const list = filterByTab(tab);
+  const cards = list
+    .map(
+      (item) => `<article>
+        <a href="${escHtml(origin)}/watch/${escHtml(item.id)}">
+          ${item.posterUrl ? `<img src="${escHtml(item.posterUrl)}" alt="${escHtml(item.title)}" width="180" height="270" />` : ''}
+          <h2>${escHtml(item.title)} (${item.year})</h2>
+        </a>
+        <p>${escHtml(item.originalTitle)} - ${escHtml(item.synopsis)}</p>
+      </article>`
+    )
+    .join('\n');
+
+  return `<main dir="rtl" lang="ar" style="background:#060608;color:#f4f4f5;padding:16px;font-family:Cairo,sans-serif">
+    <header><a href="${escHtml(origin)}/">${escHtml(SITE_NAME)}</a> | ${navLinks}</header>
+    <h1>${escHtml(seo.title)}</h1>
+    <p>${escHtml(seo.description)}</p>
+    <section>${cards}</section>
+  </main>`;
 }
 
 function resolveRouteSeo(url) {
@@ -91,18 +201,38 @@ function resolveRouteSeo(url) {
   let canonical = `${origin}/`;
   let ogType = 'website';
   let image = '';
+  let matchedItem = null;
+  let matchedSeason = null;
+  let matchedEpisode = null;
+
+  const listPreview = filterByTab(tab).slice(0, 30);
   let jsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'WebSite',
-    name: SITE_NAME,
-    url: `${origin}/`,
-    description: DEFAULT_DESC,
-    inLanguage: 'ar',
-    potentialAction: {
-      '@type': 'SearchAction',
-      target: `${origin}/?search={search_term_string}`,
-      'query-input': 'required name=search_term_string',
-    },
+    '@graph': [
+      {
+        '@type': 'WebSite',
+        name: SITE_NAME,
+        url: `${origin}/`,
+        description: DEFAULT_DESC,
+        inLanguage: 'ar',
+        potentialAction: {
+          '@type': 'SearchAction',
+          target: `${origin}/?search={search_term_string}`,
+          'query-input': 'required name=search_term_string',
+        },
+      },
+      {
+        '@type': 'ItemList',
+        name: title,
+        numberOfItems: listPreview.length,
+        itemListElement: listPreview.map((item, idx) => ({
+          '@type': 'ListItem',
+          position: idx + 1,
+          name: item.title,
+          url: `${origin}/watch/${item.id}`,
+        })),
+      },
+    ],
   };
 
   if (search) {
@@ -111,6 +241,9 @@ function resolveRouteSeo(url) {
     canonical = `${origin}/?search=${encodeURIComponent(search)}`;
   } else if (tab) {
     const tabTitles = {
+      marvel: 'أفلام عالم مارفيل وسبايدرمان والمعاقب مترجمة كاملة',
+      horror: 'أفلام ومسلسلات الرعب الأجنبية المترجمة',
+      cartoons: 'أفلام ومسلسلات كرتون وأنيميشن مترجم ومدبلج للعربية',
       action: 'أفلام ومسلسلات الأكشن والإثارة الأجنبية المترجمة',
       drama: 'مسلسلات وأفلام الدراما الأجنبية المترجمة',
       scifi: 'أعمال الخيال العلمي والفانتازيا الأجنبية المترجمة',
@@ -129,8 +262,11 @@ function resolveRouteSeo(url) {
       const id = decodeURIComponent(match[1]);
       const item = SEO_CATALOG.find((x) => x.id === id);
       if (item) {
+        matchedItem = item;
         const sNum = match[3] ? Number(match[3]) : null;
         const eNum = match[4] ? Number(match[4]) : match[5] ? Number(match[5]) : null;
+        matchedSeason = sNum;
+        matchedEpisode = eNum;
         image = item.posterUrl || '';
         canonical = buildWatchUrl(origin, item, sNum, eNum);
 
@@ -169,7 +305,18 @@ function resolveRouteSeo(url) {
     }
   }
 
-  return { title, description, canonical, ogType, image, jsonLd };
+  return {
+    title,
+    description,
+    canonical,
+    ogType,
+    image,
+    jsonLd,
+    matchedItem,
+    matchedSeason,
+    matchedEpisode,
+    tab,
+  };
 }
 
 export default {
@@ -251,6 +398,15 @@ export default {
       .filter(Boolean)
       .join('\n    ');
 
+    const ssrFallback = buildSsrBody(
+      origin,
+      seo,
+      seo.matchedItem,
+      seo.matchedSeason,
+      seo.matchedEpisode,
+      seo.tab
+    );
+
     html = html
       .replace(/<title>[\s\S]*?<\/title>/i, `<title>${escHtml(seo.title)}</title>`)
       .replace(
@@ -273,7 +429,8 @@ export default {
         /<meta\s+name="twitter:description"[\s\S]*?\/>/i,
         `<meta name="twitter:description" content="${escHtml(seo.description)}" />`
       )
-      .replace('</head>', `    ${headTags}\n  </head>`);
+      .replace('</head>', `    ${headTags}\n  </head>`)
+      .replace('<div id="root"></div>', `<div id="root">${ssrFallback}</div>`);
 
     const headers = new Headers(res.headers);
     headers.set('content-type', 'text/html; charset=utf-8');
