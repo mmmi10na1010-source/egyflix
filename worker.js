@@ -469,6 +469,16 @@ export default {
       });
     }
 
+        if (url.pathname === "/googleffea9b8fd09541c4.html") {
+      return new Response("google-site-verification: googleffea9b8fd09541c4.html", {
+        status: 200,
+        headers: {
+          "content-type": "text/html; charset=utf-8",
+          "cache-control": "public, max-age=3600",
+        },
+      });
+    }
+
     if (url.pathname === `/${INDEXNOW_KEY}.txt`) {
       return new Response(INDEXNOW_KEY, {
         status: 200,
