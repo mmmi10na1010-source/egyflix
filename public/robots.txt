@@ -6,3 +6,5 @@ Allow: /
 
 User-agent: Bingbot
 Allow: /
+
+Sitemap: https://egyflix.mmmi10na1010.workers.dev/sitemap.xml

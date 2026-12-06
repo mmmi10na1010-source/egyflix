@@ -2,6 +2,7 @@ import SEO_CATALOG from './src/data/seoManifest.json';
 import firebaseConfig from './firebase-applet-config.json';
 
 const SITE_NAME = 'EGYFLIX ايجي فليكس';
+const INDEXNOW_KEY = "egyflix9f4c2a8e1b7d3056a4e8c2f1";
 const DEFAULT_DESC = 'EGYFLIX ايجي فليكس — Watch & download foreign movies, series, and Animation dubbed & subbed in HD & 4K | مشاهدة أحدث الأفلام والمسلسلات والأنيميشن الأجنبي مترجم ومدبلج للعربية.';
 
 const ALL_TABS = [
@@ -48,19 +49,8 @@ async function fetchLiveSeoCatalog() {
       headers: { 'content-type': 'application/json' },
       body: JSON.stringify({
         structuredQuery: {
-          from: [{ collectionId: 'media_items' }],
-          where: {
-            fieldFilter: {
-              field: { fieldPath: 'deleted' },
-              op: 'IN',
-              value: {
-                arrayValue: {
-                  values: [{ booleanValue: false }, { booleanValue: true }],
-                },
-              },
-            },
-          },
-          limit: 300,
+          from: [{ collectionId: 'egyflix_media_items' }],
+          limit: 500,
         },
       }),
     });
@@ -239,7 +229,7 @@ function filterByTab(tab, catalog) {
 function buildSsrBody(origin, seo, matchedItem, sNum, eNum, tab, catalog) {
   const navLinks = ALL_TABS.map(
     ({ tab: t, label }) => `<a href="${escHtml(origin)}/?tab=${t}">${escHtml(label)}</a>`
-  ).join(' · ');
+  ).join(' · ') + ` · <a href="https://kube-movie.mmmi10na1010.workers.dev/">KuBe Movie كيوبي موفي</a> · <a href="https://egy-turk.mmmi10na1010.workers.dev/">EGY TURK ايجي تورك</a> · <a href="https://egy-anime.mmmi10na1010.workers.dev/">EgyAnime ايجي أنمي</a>`;
 
   if (matchedItem) {
     const episodesLinks =
@@ -325,15 +315,28 @@ function resolveRouteSeo(url, catalog) {
     '@graph': [
       {
         '@type': 'WebSite',
+        '@id': `${origin}/#website`,
         name: SITE_NAME,
+        alternateName: ['EGYFLIX', 'ايجي فليكس', 'إيجي فليكس', 'موقع ايجي فليكس', 'موقع إيجي فليكس', 'Egyflix'],
         url: `${origin}/`,
         description: DEFAULT_DESC,
-        inLanguage: 'ar',
+        inLanguage: ['ar', 'en'],
         potentialAction: {
           '@type': 'SearchAction',
           target: `${origin}/?search={search_term_string}`,
           'query-input': 'required name=search_term_string',
         },
+      },
+      {
+        '@type': 'Organization',
+        '@id': `${origin}/#organization`,
+        name: SITE_NAME,
+        url: `${origin}/`,
+        sameAs: [
+          'https://kube-movie.mmmi10na1010.workers.dev/',
+          'https://egy-turk.mmmi10na1010.workers.dev/',
+          'https://egy-anime.mmmi10na1010.workers.dev/'
+        ],
       },
       {
         '@type': 'ItemList',
@@ -466,6 +469,16 @@ export default {
       });
     }
 
+    if (url.pathname === `/${INDEXNOW_KEY}.txt`) {
+      return new Response(INDEXNOW_KEY, {
+        status: 200,
+        headers: {
+          'content-type': 'text/plain; charset=utf-8',
+          'cache-control': 'public, max-age=86400',
+        },
+      });
+    }
+
     if (url.pathname === '/robots.txt') {
       const body = [
         'User-agent: *',
@@ -491,7 +504,7 @@ export default {
       });
     }
 
-    if (url.pathname === '/rss.xml') {
+    if (url.pathname === '/rss.xml' || url.pathname === '/feed.xml') {
       const liveCatalog = await fetchLiveSeoCatalog();
       return new Response(buildRssXml(origin, liveCatalog), {
         headers: {
@@ -515,12 +528,8 @@ export default {
     const seo = resolveRouteSeo(url, liveCatalog);
     let html = await res.text();
     const headTags = [
-      `<link rel="canonical" href="${escHtml(seo.canonical)}" />`,
-      `<meta property="og:url" content="${escHtml(seo.canonical)}" />`,
-      `<meta property="og:type" content="${escHtml(seo.ogType)}" />`,
       seo.image ? `<meta property="og:image" content="${escHtml(seo.image)}" />` : '',
       seo.image ? `<meta name="twitter:image" content="${escHtml(seo.image)}" />` : '',
-      `<script id="egyflix-schema-jsonld" type="application/ld+json">${JSON.stringify(seo.jsonLd)}</script>`,
     ]
       .filter(Boolean)
       .join('\n    ');
@@ -557,8 +566,12 @@ export default {
         /<meta\s+name="twitter:description"[\s\S]*?\/>/i,
         `<meta name="twitter:description" content="${escHtml(seo.description)}" />`
       )
-      .replace('</head>', `    ${headTags}\n  </head>`)
-      .replace('<div id="root"></div>', `<div id="root">${ssrFallback}</div>`);
+      .replace(/<link\s+rel="canonical"[^>]*>/i, `<link rel="canonical" id="egyflix-canonical-link" href="${escHtml(seo.canonical)}" />`)
+      .replace(/<meta\s+property="og:url"[^>]*>/i, `<meta property="og:url" content="${escHtml(seo.canonical)}" />`)
+      .replace(/<meta\s+property="og:type"[^>]*>/i, `<meta property="og:type" content="${escHtml(seo.ogType)}" />`)
+      .replace(/<script\s+id="egyflix-schema-jsonld"\s+type="application\/ld\+json">[\s\S]*?<\/script>/i, `<script id="egyflix-schema-jsonld" type="application/ld+json">${JSON.stringify(seo.jsonLd).replace(/<\/script/gi, "<\\/script")}</script>`)
+      .replace('</head>', headTags ? `    ${headTags}\n  </head>` : '</head>')
+      .replace(/<!-- EGYFLIX_SEO_ROOT_START -->[\s\S]*?<!-- EGYFLIX_SEO_ROOT_END -->/i, `<!-- EGYFLIX_SEO_ROOT_START --><div id="root">${ssrFallback}</div><!-- EGYFLIX_SEO_ROOT_END -->`);
 
     const headers = new Headers(res.headers);
     headers.set('content-type', 'text/html; charset=utf-8');

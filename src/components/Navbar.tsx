@@ -1,9 +1,39 @@
 import React, { useState } from 'react';
-import { ExternalLink, LogOut, Menu, Search, ShieldCheck, X } from 'lucide-react';
+import { ArrowUpLeft, LogOut, Menu, Search, ShieldCheck, X } from 'lucide-react';
 import { NavTab } from '../types/media';
 import { EgyflixLogo } from './EgyflixLogo';
 
 export const B3_EGYTURK_URL = 'https://egy-turk.mmmi10na1010.workers.dev/';
+
+const SISTER_SITES = [
+  {
+    id: 'kubemovie',
+    url: 'https://kube-movie.mmmi10na1010.workers.dev/',
+    first: 'KuBe',
+    second: 'Movie',
+    secondClass: 'text-[#D4A373]',
+    labelAr: 'عربي',
+    title: 'منصة كيوبي موفي KuBe Movie - أفلام ومسلسلات عربية وأجنبية',
+  },
+  {
+    id: 'egyturk',
+    url: 'https://egy-turk.mmmi10na1010.workers.dev/',
+    first: 'EGY',
+    second: 'TURK',
+    secondClass: 'text-[#ef4444]',
+    labelAr: 'تركي',
+    title: 'منصة ايجي تورك EGY TURK - مسلسلات وأفلام تركية مترجمة',
+  },
+  {
+    id: 'egyanime',
+    url: 'https://egy-anime.mmmi10na1010.workers.dev/',
+    first: 'Egy',
+    second: 'Anime',
+    secondClass: 'text-neutral-200',
+    labelAr: 'أنمي',
+    title: 'منصة ايجي أنمي EgyAnime - مسلسلات وأفلام الأنمي المترجمة',
+  },
+];
 
 interface NavbarProps {
   activeTab: NavTab;
@@ -33,7 +63,7 @@ export const Navbar: React.FC<NavbarProps> = ({
     { id: 'home', label: 'الرئيسية' },
     { id: 'marvel', label: 'مارفيل' },
     { id: 'horror', label: 'رعب' },
-    { id: 'cartoons', label: 'أنيميشن وكرتون' },
+    { id: 'cartoons', label: 'أنيميشن' },
     { id: 'action', label: 'أكشن' },
     { id: 'drama', label: 'دراما' },
     { id: 'scifi', label: 'خيال علمي' },
@@ -49,12 +79,12 @@ export const Navbar: React.FC<NavbarProps> = ({
 
   return (
     <header className="sticky top-0 z-40 w-full bg-[#060608]/[0.97] border-b border-zinc-800/80 transition-colors">
-      <div className="max-w-7xl mx-auto px-3 sm:px-4 md:px-8 h-16 flex items-center justify-between gap-2 sm:gap-4">
+      <div className="max-w-7xl mx-auto px-3 sm:px-4 md:px-8 h-16 flex items-center justify-between gap-2 sm:gap-3">
         <div className="flex items-center gap-3 shrink-0">
           <EgyflixLogo size="md" onClick={() => handleSelect('home')} />
         </div>
 
-        <nav className="hidden lg:flex items-center gap-2.5 xl:gap-3.5 text-xs xl:text-[13px] font-semibold">
+        <nav className="hidden lg:flex items-center gap-2 xl:gap-3 text-xs font-semibold">
           {navItems.map((item) => {
             const isActive = activeTab === item.id;
             return (
@@ -76,43 +106,48 @@ export const Navbar: React.FC<NavbarProps> = ({
 
           <span className="h-4 w-px bg-zinc-800 mx-0.5" aria-hidden="true" />
 
-          {/* Cross-site Link to B3 EGY TURK */}
-          <a
-            href={B3_EGYTURK_URL}
-            className="group flex items-center gap-2 px-2.5 py-1.5 rounded-xl bg-gradient-to-r from-[#1a070d] to-[#111118] border border-[#dc2626]/50 hover:border-[#ef4444] shadow-sm transition-all whitespace-nowrap"
-            title="الانتقال إلى منصة EGY TURK للمسلسلات والأفلام التركية"
-          >
-            <span dir="ltr" className="font-egyflix-logo font-black text-xs tracking-tight leading-none flex items-center">
-              <span className="text-white">EGY</span>
-              <span className="text-[#ef4444] ml-0.5">TURK</span>
-            </span>
-            <span className="text-[11px] font-bold text-rose-200 group-hover:text-white transition-colors">
-              المسلسلات التركية
-            </span>
-          </a>
+          <div className="flex items-center gap-1">
+            {SISTER_SITES.map((site) => (
+              <a
+                key={site.id}
+                href={site.url}
+                rel="noopener"
+                title={site.title}
+                className="group flex items-center gap-1 px-2 py-1 rounded-lg bg-[#14141c] border border-[#881337]/60 hover:border-red-500/80 shadow-sm transition-all whitespace-nowrap"
+              >
+                <span dir="ltr" className="font-egyflix-logo font-black text-[10px] tracking-tight leading-none flex items-center">
+                  <span className="text-white">{site.first}</span>
+                  <span className={`${site.secondClass} ml-0.5`}>{site.second}</span>
+                </span>
+                <span className="hidden 2xl:inline text-[10px] font-bold text-rose-200 group-hover:text-white transition-colors">
+                  {site.labelAr}
+                </span>
+              </a>
+            ))}
+          </div>
         </nav>
 
         <div className="flex items-center gap-2 sm:gap-3 shrink-0">
-          {/* Compact Mobile Quick Switcher to B3 */}
           <a
-            href={B3_EGYTURK_URL}
-            className="lg:hidden flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#16080d] border border-[#dc2626]/60 text-[11px] font-bold text-rose-200 hover:text-white whitespace-nowrap"
-            title="المسلسلات والأفلام التركية - EGY TURK"
+            href={SISTER_SITES[1].url}
+            rel="noopener"
+            className="lg:hidden flex items-center gap-1 px-2 py-1 rounded-lg bg-[#16080d] border border-[#dc2626]/60 text-[11px] font-bold text-rose-200 hover:text-white whitespace-nowrap"
+            title={SISTER_SITES[1].title}
           >
             <span dir="ltr" className="font-egyflix-logo font-black text-[11px] leading-none">
               <span className="text-white">EGY</span>
               <span className="text-[#ef4444]">TURK</span>
             </span>
-            <span className="hidden xs:inline">تركي</span>
+            <ArrowUpLeft className="w-3 h-3 text-rose-300" />
           </a>
 
           <div className="relative flex items-center">
             {searchOpen || searchQuery ? (
-              <div className="flex items-center bg-[#14141c] border border-[#9F1239]/60 rounded-lg px-3 py-1.5 w-40 sm:w-60 transition-all">
+              <div className="flex items-center bg-[#14141c] border border-[#9F1239]/60 rounded-lg px-3 py-1.5 w-40 sm:w-56 transition-all">
                 <Search className="w-4 h-4 text-rose-400 ml-2 shrink-0" />
                 <input
                   type="text"
-                  placeholder="ابحث بالإنجليزي أو العربي (فيلم، أنيميشن، مسلسل)..."
+                  placeholder="ابحث بالإنجليزي أو العربي..."
                   value={searchQuery}
                   onChange={(e) => {
                     const val = e.target.value;
@@ -201,21 +236,23 @@ export const Navbar: React.FC<NavbarProps> = ({
             </button>
           ))}
 
-          <a
-            href={B3_EGYTURK_URL}
-            className="flex items-center justify-between w-full px-3 py-2.5 mt-2 rounded-xl bg-gradient-to-r from-[#220911] to-[#14141c] border border-[#dc2626]/60 text-white"
-          >
-            <span className="flex items-center gap-2">
-              <span dir="ltr" className="font-egyflix-logo font-black text-sm">
-                <span className="text-white">EGY</span>
-                <span className="text-[#ef4444] ml-0.5">TURK</span>
-              </span>
-              <span className="text-xs font-bold text-rose-200">
-                المسلسلات والأفلام التركية
-              </span>
-            </span>
-            <ExternalLink className="w-4 h-4 text-rose-400" />
-          </a>
+          <div className="pt-2 mt-2 border-t border-zinc-800/80 grid grid-cols-3 gap-2">
+            {SISTER_SITES.map((site) => (
+              <a
+                key={site.id}
+                href={site.url}
+                rel="noopener"
+                title={site.title}
+                className="flex flex-col items-center justify-center px-2 py-2 rounded-lg bg-[#14141c] border border-[#881337]/60 text-center"
+              >
+                <span dir="ltr" className="font-egyflix-logo font-black text-xs leading-none">
+                  <span className="text-white">{site.first}</span>
+                  <span className={`${site.secondClass} ml-0.5`}>{site.second}</span>
+                </span>
+                <span className="text-[10px] text-zinc-300 mt-1">{site.labelAr}</span>
+              </a>
+            ))}
+          </div>
         </div>
       )}
     </header>

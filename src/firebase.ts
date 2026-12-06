@@ -1,9 +1,23 @@
 import { initializeApp } from 'firebase/app';
-import { getAuth, GoogleAuthProvider } from 'firebase/auth';
+import { getAuth, GoogleAuthProvider, User } from 'firebase/auth';
 import { doc, getDocFromServer, getFirestore } from 'firebase/firestore';
 import firebaseConfig from '../firebase-applet-config.json';
 
-export const ADMIN_EMAIL = 'mmmi10na1010@gmail.com';
+export const ADMIN_EMAIL = 'minamina7320006@gmail.com';
+export const ADMIN_EMAILS = [
+  'minamina7320006@gmail.com',
+  'mmmi10na1010@gmail.com',
+];
+
+const ADMIN_SESSION_STORAGE_KEY = 'egyflix_admin_session';
+const ALLOWED_ADMIN_USER_HASHES = new Set([
+  '267dca41af1063b40138bd43e77a13474982bab28d81978cd5ed72133e603287', // egyflix
+  'e73c700f754a1bf8e45602f4ea5837b71e9f3d206d44f7131a7ef421b03a28cf', // egy flix
+  '244f2b83ec49c400291689460f9ab4c43ffc5a74fcfc2d55dabdfa6e284c747b', // admin egyflix
+]);
+const ADMIN_PASSWORD_SHA256 =
+  'b32604597b5c6ec41378b52f78e8ac62e346423541c07184550ebd7ca1486b93';
+
 export const FIREBASE_PROJECT_ID = firebaseConfig.projectId;
 export const FIREBASE_DATABASE_ID = firebaseConfig.firestoreDatabaseId;
 
@@ -12,6 +26,68 @@ export const db = getFirestore(app, firebaseConfig.firestoreDatabaseId);
 export const auth = getAuth(app);
 export const googleProvider = new GoogleAuthProvider();
 googleProvider.setCustomParameters({ prompt: 'select_account' });
+
+async function sha256Hex(input: string): Promise<string> {
+  if (typeof window !== 'undefined' && window.crypto?.subtle) {
+    const data = new TextEncoder().encode(input);
+    const hashBuffer = await window.crypto.subtle.digest('SHA-256', data);
+    const hashArray = Array.from(new Uint8Array(hashBuffer));
+    return hashArray.map((b) => b.toString(16).padStart(2, '0')).join('');
+  }
+  return '';
+}
+
+export function isAuthorizedGoogleAdmin(user: User | null | undefined): boolean {
+  if (!user || !user.email) return false;
+  return Boolean(user.emailVerified) && ADMIN_EMAILS.includes(user.email.toLowerCase());
+}
+
+export function isPasswordAdminLoggedIn(): boolean {
+  try {
+    return (
+      typeof window !== 'undefined' &&
+      window.sessionStorage.getItem(ADMIN_SESSION_STORAGE_KEY) === 'true'
+    );
+  } catch {
+    return false;
+  }
+}
+
+export async function verifyPasswordAdminLogin(
+  username: string,
+  password: string
+): Promise<boolean> {
+  const cleanUser = username.trim().toLowerCase();
+  const [userHash, passHash] = await Promise.all([
+    sha256Hex(cleanUser),
+    sha256Hex(password),
+  ]);
+  if (ALLOWED_ADMIN_USER_HASHES.has(userHash) && passHash === ADMIN_PASSWORD_SHA256) {
+    try {
+      window.sessionStorage.setItem(ADMIN_SESSION_STORAGE_KEY, 'true');
+      window.dispatchEvent(new Event('egyflix-admin-auth-changed'));
+    } catch {
+      // ignore
+    }
+    return true;
+  }
+  return false;
+}
+
+export function logoutPasswordAdmin(): void {
+  try {
+    if (typeof window !== 'undefined') {
+      window.sessionStorage.removeItem(ADMIN_SESSION_STORAGE_KEY);
+      window.dispatchEvent(new Event('egyflix-admin-auth-changed'));
+    }
+  } catch {
+    // ignore
+  }
+}
+
+export function isAnyAdminSession(): boolean {
+  return isPasswordAdminLoggedIn() || isAuthorizedGoogleAdmin(auth.currentUser);
+}
 
 export enum OperationType {
   CREATE = 'create',
@@ -67,7 +143,7 @@ export function handleFirestoreError(
 
 export async function testConnection(): Promise<boolean> {
   try {
-    await getDocFromServer(doc(db, 'test', 'connection'));
+    await getDocFromServer(doc(db, 'egyflix_site_settings', 'ads'));
     return true;
   } catch (error) {
     if (

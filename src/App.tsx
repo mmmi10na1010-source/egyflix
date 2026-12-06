@@ -14,9 +14,11 @@ import { SplashIntro } from './components/SplashIntro';
 import { TrendingRow } from './components/TrendingRow';
 import { WatchView } from './components/WatchView';
 import { CATEGORIES, INITIAL_CATALOG } from './data/catalog';
-import { ADMIN_EMAIL, auth } from './firebase';
+import { auth, isAnyAdminSession, logoutPasswordAdmin } from './firebase';
 import {
   CloudMediaOverride,
+  fetchCatalogOverridesOnce,
+  fetchSiteAdSettingsOnce,
   mergeCatalogWithOverrides,
   subscribeCatalogOverrides,
   subscribeSiteAdSettings,
@@ -209,10 +211,7 @@ export default function App() {
     return DEFAULT_AD_SETTINGS;
   });
 
-  const [isAdmin, setIsAdmin] = useState(
-    () =>
-      Boolean(auth.currentUser?.emailVerified && auth.currentUser?.email === ADMIN_EMAIL)
-  );
+  const [isAdmin, setIsAdmin] = useState(() => isAnyAdminSession());
 
   const initialParsed = useMemo(() => parseRouteFromLocation(), []);
   const [route, setRoute] = useState<ViewRoute>(initialParsed.route);
@@ -227,6 +226,49 @@ export default function App() {
     let unsubAds = () => {};
 
     try {
+      void fetchCatalogOverridesOnce()
+        .then((freshMap) => {
+          setCloudOverrides(freshMap);
+          try {
+            const serializable = Array.from(freshMap.values()).map((x) => ({
+              ...x,
+              createdAt: undefined,
+              serverUpdatedAt: undefined,
+            }));
+            localStorage.setItem(
+              STORAGE_OVERRIDES_CACHE_KEY,
+              JSON.stringify(serializable)
+            );
+          } catch {
+            // ignore cache error
+          }
+        })
+        .catch(() => {});
+
+      void fetchSiteAdSettingsOnce()
+        .then((freshAds) => {
+          if (freshAds) {
+            const merged = {
+              ...DEFAULT_AD_SETTINGS,
+              isEnabled:
+                typeof freshAds.isEnabled === 'boolean'
+                  ? freshAds.isEnabled
+                  : DEFAULT_AD_SETTINGS.isEnabled,
+              headerScript: freshAds.headerScript ?? DEFAULT_AD_SETTINGS.headerScript,
+              homeBannerHtml:
+                freshAds.homeBannerHtml ?? DEFAULT_AD_SETTINGS.homeBannerHtml,
+              playerBannerHtml:
+                freshAds.playerBannerHtml ?? DEFAULT_AD_SETTINGS.playerBannerHtml,
+              episodesBannerHtml:
+                freshAds.episodesBannerHtml ?? DEFAULT_AD_SETTINGS.episodesBannerHtml,
+              smartlinkUrl:
+                freshAds.smartlinkUrl ?? DEFAULT_AD_SETTINGS.smartlinkUrl,
+            };
+            setAdSettings(merged);
+          }
+        })
+        .catch(() => {});
+
       unsubCatalog = subscribeCatalogOverrides((nextMap) => {
         setCloudOverrides(nextMap);
         try {
@@ -274,14 +316,15 @@ export default function App() {
       console.error('Firebase real-time sync init error:', err);
     }
 
-    const unsubAuth = onAuthStateChanged(auth, (user) => {
-      setIsAdmin(Boolean(user?.emailVerified && user?.email === ADMIN_EMAIL));
-    });
+    const syncAdminFlag = () => setIsAdmin(isAnyAdminSession());
+    const unsubAuth = onAuthStateChanged(auth, syncAdminFlag);
+    window.addEventListener('egyflix-admin-auth-changed', syncAdminFlag);
 
     return () => {
       unsubCatalog();
       unsubAds();
       unsubAuth();
+      window.removeEventListener('egyflix-admin-auth-changed', syncAdminFlag);
     };
   }, []);
 
@@ -514,7 +557,12 @@ export default function App() {
   };
 
   const handleAdminLogout = async () => {
-    await signOut(auth);
+    logoutPasswordAdmin();
+    try {
+      await signOut(auth);
+    } catch {
+      // ignore
+    }
     setIsAdmin(false);
   };
 
@@ -665,12 +713,12 @@ export default function App() {
               </div>
             ) : (
               <>
-                <TrendingRow
+                <EpisodesRow
                   items={items}
-                  onPlay={(x) => openWatch(x, true)}
-                  onOpenDetails={(x) => openWatch(x, false)}
-                  isSavedInList={isSavedInList}
-                  onToggleList={toggleMyList}
+                  onPlayEpisode={(item, epNum, seasonNum) =>
+                    openWatch(item, true, epNum, seasonNum ?? null)
+                  }
+                  onOpenDetails={(item) => openWatch(item, false)}
                 />
 
                 <div className="max-w-7xl mx-auto px-4 md:px-8 my-5">
@@ -680,12 +728,12 @@ export default function App() {
                   />
                 </div>
 
-                <EpisodesRow
+                <TrendingRow
                   items={items}
-                  onPlayEpisode={(item, epNum, seasonNum) =>
-                    openWatch(item, true, epNum, seasonNum ?? null)
-                  }
-                  onOpenDetails={(item) => openWatch(item, false)}
+                  onPlay={(x) => openWatch(x, true)}
+                  onOpenDetails={(x) => openWatch(x, false)}
+                  isSavedInList={isSavedInList}
+                  onToggleList={toggleMyList}
                 />
 
                 {[
@@ -759,6 +807,30 @@ export default function App() {
               منصة ايجي فليكس EGYFLIX المتخصصة في مشاهدة وتحميل أحدث المسلسلات
               والأفلام الأجنبية المترجمة للعربية بأعلى جودة وسيرفرات فائقة السرعة.
             </p>
+          </div>
+
+          <div className="flex flex-wrap items-center justify-center gap-3 text-zinc-300">
+            <a
+              href="https://kube-movie.mmmi10na1010.workers.dev/"
+              rel="noopener"
+              className="px-3 py-1.5 rounded-lg bg-[#14141c] border border-zinc-800 hover:border-rose-500/70 hover:text-white transition-colors"
+            >
+              كيوبي موفي KuBe Movie
+            </a>
+            <a
+              href="https://egy-turk.mmmi10na1010.workers.dev/"
+              rel="noopener"
+              className="px-3 py-1.5 rounded-lg bg-[#14141c] border border-zinc-800 hover:border-rose-500/70 hover:text-white transition-colors"
+            >
+              ايجي تورك EGY TURK
+            </a>
+            <a
+              href="https://egy-anime.mmmi10na1010.workers.dev/"
+              rel="noopener"
+              className="px-3 py-1.5 rounded-lg bg-[#14141c] border border-zinc-800 hover:border-rose-500/70 hover:text-white transition-colors"
+            >
+              ايجي أنمي EgyAnime
+            </a>
           </div>
         </div>
 

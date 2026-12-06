@@ -1,6 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { onAuthStateChanged, signInWithPopup, signOut, User } from 'firebase/auth';
-import { doc, getDoc } from 'firebase/firestore';
 import {
   Cloud,
   Edit3,
@@ -15,9 +14,17 @@ import {
   Server,
   ShieldCheck,
   Trash2,
+  KeyRound,
   X,
 } from 'lucide-react';
-import { ADMIN_EMAIL, auth, db, googleProvider } from '../firebase';
+import {
+  auth,
+  googleProvider,
+  isAuthorizedGoogleAdmin,
+  isPasswordAdminLoggedIn,
+  logoutPasswordAdmin,
+  verifyPasswordAdminLogin,
+} from '../firebase';
 import {
   deleteCatalogItemInCloud,
   resetCatalogInCloud,
@@ -56,6 +63,8 @@ export const AdminModal: React.FC<AdminModalProps> = ({
   const [isVerifiedAdmin, setIsVerifiedAdmin] = useState(false);
   const [checkingAuth, setCheckingAuth] = useState(true);
   const [authError, setAuthError] = useState('');
+  const [adminUserInput, setAdminUserInput] = useState('');
+  const [adminPassInput, setAdminPassInput] = useState('');
 
   const [activeTab, setActiveTab] = useState<'catalog' | 'ads'>('catalog');
   const [adDraft, setAdDraft] = useState<AdSettings>(adSettings);
@@ -88,37 +97,29 @@ export const AdminModal: React.FC<AdminModalProps> = ({
   const [isFeatured, setIsFeatured] = useState(false);
 
   useEffect(() => {
-    const unsub = onAuthStateChanged(auth, async (user) => {
+    const syncAuth = (user: User | null) => {
       setFbUser(user);
-      if (!user) {
+      if (isPasswordAdminLoggedIn() || isAuthorizedGoogleAdmin(user)) {
+        setIsVerifiedAdmin(true);
+        setAuthError('');
+      } else if (user && !isAuthorizedGoogleAdmin(user)) {
         setIsVerifiedAdmin(false);
-        setCheckingAuth(false);
-        return;
-      }
-      setCheckingAuth(true);
-      try {
-        if (user.emailVerified && user.email === ADMIN_EMAIL) {
-          setIsVerifiedAdmin(true);
-          setAuthError('');
-        } else {
-          const adminDoc = await getDoc(doc(db, 'admins', user.uid));
-          if (user.emailVerified && adminDoc.exists()) {
-            setIsVerifiedAdmin(true);
-            setAuthError('');
-          } else {
-            setIsVerifiedAdmin(false);
-            setAuthError(
-              `الحساب (${user.email || 'غير معروف'}) لا يملك صلاحيات المشرف. يرجى الدخول بحساب الإدارة المعتمد.`
-            );
-          }
-        }
-      } catch {
+        setAuthError(
+          `الحساب (${user.email || 'غير معروف'}) لا يملك صلاحيات المشرف. يرجى الدخول بحساب الإدارة المعتمد أو باسم المستخدم وكلمة المرور.`
+        );
+      } else {
         setIsVerifiedAdmin(false);
-      } finally {
-        setCheckingAuth(false);
       }
-    });
-    return () => unsub();
+      setCheckingAuth(false);
+    };
+
+    const unsub = onAuthStateChanged(auth, syncAuth);
+    const onCustomAuth = () => syncAuth(auth.currentUser);
+    window.addEventListener('egyflix-admin-auth-changed', onCustomAuth);
+    return () => {
+      unsub();
+      window.removeEventListener('egyflix-admin-auth-changed', onCustomAuth);
+    };
   }, []);
 
   useEffect(() => {
@@ -155,8 +156,25 @@ export const AdminModal: React.FC<AdminModalProps> = ({
     }
   };
 
+  const handlePasswordSignIn = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setAuthError('');
+    const ok = await verifyPasswordAdminLogin(adminUserInput, adminPassInput);
+    if (ok) {
+      setIsVerifiedAdmin(true);
+      setAdminPassInput('');
+    } else {
+      setAuthError('اسم المستخدم أو كلمة المرور غير صحيحة.');
+    }
+  };
+
   const handleLogout = async () => {
-    await signOut(auth);
+    logoutPasswordAdmin();
+    try {
+      await signOut(auth);
+    } catch {
+      // ignore
+    }
     setIsVerifiedAdmin(false);
   };
 
@@ -326,7 +344,7 @@ export const AdminModal: React.FC<AdminModalProps> = ({
         views: editingItem?.views || 1500,
         servers: type === 'movie' ? builtServers : undefined,
         seasons: type === 'series' ? nextSeasons : undefined,
-        updatedAt: new Date().toISOString().slice(0, 10),
+        updatedAt: new Date().toISOString(),
       };
 
       await saveCatalogItemToCloud(itemToSave);
@@ -379,7 +397,7 @@ export const AdminModal: React.FC<AdminModalProps> = ({
             </h2>
           </div>
           <div className="flex items-center gap-2">
-            {isVerifiedAdmin && fbUser && (
+            {isVerifiedAdmin && (
               <button
                 type="button"
                 onClick={handleLogout}
@@ -406,16 +424,16 @@ export const AdminModal: React.FC<AdminModalProps> = ({
             <p className="text-xs font-semibold">جاري التحقق من صلاحيات المشرف...</p>
           </div>
         ) : !isVerifiedAdmin ? (
-          <div className="max-w-sm mx-auto py-8 space-y-5 text-center">
+          <div className="max-w-sm mx-auto py-6 space-y-5 text-center">
             <div className="w-14 h-14 rounded-2xl bg-[#2a0812] border border-[#881337] flex items-center justify-center mx-auto text-rose-300">
-              <Cloud className="w-6 h-6" />
+              <KeyRound className="w-6 h-6" />
             </div>
             <div className="space-y-1.5">
               <h3 className="text-base font-black text-white">
-                تسجيل دخول الإدارة عبر Google
+                تسجيل دخول لوحة تحكم EGYFLIX
               </h3>
               <p className="text-xs text-zinc-400 leading-relaxed">
-                سجّل الدخول بحساب جوجل المعتمد لإدارة الكتالوج ومزامنة الإضافات والحذف والإعلانات مباشرة عبر Firebase على جميع الأجهزة.
+                سجّل الدخول بحساب الإدارة أو عبر Google لمزامنة الكتالوج والإعلانات عبر Firebase على جميع الأجهزة فوراً.
               </p>
             </div>
 
@@ -425,10 +443,43 @@ export const AdminModal: React.FC<AdminModalProps> = ({
               </p>
             )}
 
+            <form onSubmit={handlePasswordSignIn} className="space-y-3 text-right">
+              <input
+                type="text"
+                dir="ltr"
+                required
+                placeholder="اسم المستخدم"
+                value={adminUserInput}
+                onChange={(e) => setAdminUserInput(e.target.value)}
+                className="w-full bg-[#161620] border border-zinc-700 focus:border-[#b91c1c] rounded-xl px-3.5 py-2.5 text-sm text-white outline-none"
+              />
+              <input
+                type="password"
+                dir="ltr"
+                required
+                placeholder="كلمة المرور"
+                value={adminPassInput}
+                onChange={(e) => setAdminPassInput(e.target.value)}
+                className="w-full bg-[#161620] border border-zinc-700 focus:border-[#b91c1c] rounded-xl px-3.5 py-2.5 text-sm text-white outline-none"
+              />
+              <button
+                type="submit"
+                className="w-full py-2.5 rounded-xl bg-gradient-to-r from-[#b91c1c] to-[#881337] hover:from-[#dc2626] hover:to-[#9F1239] text-white text-sm font-black shadow-lg cursor-pointer transition-all active:scale-95"
+              >
+                دخول الإدارة
+              </button>
+            </form>
+
+            <div className="relative flex items-center py-1">
+              <div className="flex-grow border-t border-zinc-800" />
+              <span className="shrink mx-3 text-[11px] text-zinc-500">أو</span>
+              <div className="flex-grow border-t border-zinc-800" />
+            </div>
+
             <button
               type="button"
               onClick={handleGoogleSignIn}
-              className="w-full py-3 rounded-xl bg-gradient-to-r from-[#b91c1c] to-[#881337] hover:from-[#dc2626] hover:to-[#9F1239] text-white text-sm font-black shadow-lg cursor-pointer transition-all active:scale-95"
+              className="w-full py-2.5 rounded-xl bg-[#161620] hover:bg-zinc-800 border border-zinc-700 text-zinc-200 text-xs font-bold cursor-pointer transition-all"
             >
               تسجيل الدخول بحساب Google المعتمد
             </button>

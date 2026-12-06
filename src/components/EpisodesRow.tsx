@@ -38,7 +38,14 @@ export const EpisodesRow: React.FC<EpisodesRowProps> = React.memo(({
       });
     }
 
-    return entries.slice(0, 14);
+    entries.sort((a, b) => {
+      const tA = a.item.updatedAt ? new Date(a.item.updatedAt).getTime() : 0;
+      const tB = b.item.updatedAt ? new Date(b.item.updatedAt).getTime() : 0;
+      if (tB !== tA) return tB - tA;
+      return b.episodeNumber - a.episodeNumber;
+    });
+
+    return entries.slice(0, 18);
   }, [items]);
 
   const scrollByDir = (dir: 'left' | 'right') => {

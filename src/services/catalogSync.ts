@@ -3,17 +3,27 @@ import {
   deleteDoc,
   doc,
   getDoc,
+  getDocFromServer,
+  getDocs,
+  getDocsFromServer,
   onSnapshot,
-  query,
   serverTimestamp,
   setDoc,
   Timestamp,
-  where,
   writeBatch,
 } from 'firebase/firestore';
 import { INITIAL_CATALOG } from '../data/catalog';
-import { auth, db, handleFirestoreError, OperationType } from '../firebase';
+import {
+  auth,
+  db,
+  handleFirestoreError,
+  isAnyAdminSession,
+  OperationType,
+} from '../firebase';
 import { AdSettings, MediaItem } from '../types/media';
+
+export const EGYFLIX_MEDIA_COLLECTION = 'egyflix_media_items';
+export const EGYFLIX_SETTINGS_COLLECTION = 'egyflix_site_settings';
 
 export interface CloudMediaOverride extends MediaItem {
   deleted: boolean;
@@ -65,7 +75,7 @@ function sanitizeMediaPayload(
     cast: safeCast,
     views: Math.max(0, Number(item.views) || 0),
     deleted,
-    updatedAt: new Date().toISOString().slice(0, 10),
+    updatedAt: new Date().toISOString(),
     updatedBy: uid,
     createdAt: existingCreatedAt || serverTimestamp(),
     serverUpdatedAt: serverTimestamp(),
@@ -145,27 +155,61 @@ export function mergeCatalogWithOverrides(
   return [...customAdditions, ...mergedBase];
 }
 
+export async function fetchCatalogOverridesOnce(): Promise<Map<string, CloudMediaOverride>> {
+  const colRef = collection(db, EGYFLIX_MEDIA_COLLECTION);
+  let snapshot;
+  try {
+    snapshot = await getDocsFromServer(colRef);
+  } catch {
+    snapshot = await getDocs(colRef);
+  }
+  const map = new Map<string, CloudMediaOverride>();
+  snapshot.forEach((docSnap) => {
+    const data = docSnap.data() as CloudMediaOverride;
+    if (data && (data.id || docSnap.id)) {
+      map.set(data.id || docSnap.id, {
+        ...data,
+        id: data.id || docSnap.id,
+        deleted: Boolean(data.deleted),
+      });
+    }
+  });
+  return map;
+}
+
+export async function fetchSiteAdSettingsOnce(): Promise<Partial<AdSettings> | null> {
+  const ref = doc(db, EGYFLIX_SETTINGS_COLLECTION, 'ads');
+  let snap;
+  try {
+    snap = await getDocFromServer(ref);
+  } catch {
+    snap = await getDoc(ref);
+  }
+  return snap.exists() ? (snap.data() as Partial<AdSettings>) : null;
+}
+
 export function subscribeCatalogOverrides(
   onUpdate: (overrides: Map<string, CloudMediaOverride>) => void
 ): () => void {
-  const q = query(
-    collection(db, 'media_items'),
-    where('deleted', 'in', [false, true])
-  );
+  const colRef = collection(db, EGYFLIX_MEDIA_COLLECTION);
   return onSnapshot(
-    q,
+    colRef,
     (snapshot) => {
       const map = new Map<string, CloudMediaOverride>();
       snapshot.forEach((docSnap) => {
         const data = docSnap.data() as CloudMediaOverride;
-        if (data && data.id) {
-          map.set(data.id, data);
+        if (data && (data.id || docSnap.id)) {
+          map.set(data.id || docSnap.id, {
+            ...data,
+            id: data.id || docSnap.id,
+            deleted: Boolean(data.deleted),
+          });
         }
       });
       onUpdate(map);
     },
     (error) => {
-      handleFirestoreError(error, OperationType.LIST, 'media_items');
+      handleFirestoreError(error, OperationType.LIST, EGYFLIX_MEDIA_COLLECTION);
     }
   );
 }
@@ -173,7 +217,7 @@ export function subscribeCatalogOverrides(
 export function subscribeSiteAdSettings(
   onUpdate: (ads: Partial<AdSettings> | null) => void
 ): () => void {
-  const ref = doc(db, 'site_config', 'ads');
+  const ref = doc(db, EGYFLIX_SETTINGS_COLLECTION, 'ads');
   return onSnapshot(
     ref,
     (snap) => {
@@ -184,17 +228,17 @@ export function subscribeSiteAdSettings(
       }
     },
     (error) => {
-      handleFirestoreError(error, OperationType.GET, 'site_config/ads');
+      handleFirestoreError(error, OperationType.GET, `${EGYFLIX_SETTINGS_COLLECTION}/ads`);
     }
   );
 }
 
 export async function saveCatalogItemToCloud(item: MediaItem): Promise<void> {
-  const uid = auth.currentUser?.uid;
-  if (!uid) throw new Error('يجب تسجيل الدخول كمشرف أولاً.');
+  if (!isAnyAdminSession()) throw new Error('يجب تسجيل الدخول كمشرف أولاً.');
+  const uid = auth.currentUser?.uid || 'egyflix-admin';
 
-  const docPath = `media_items/${item.id}`;
-  const docRef = doc(db, 'media_items', item.id);
+  const docPath = `${EGYFLIX_MEDIA_COLLECTION}/${item.id}`;
+  const docRef = doc(db, EGYFLIX_MEDIA_COLLECTION, item.id);
   try {
     const existingSnap = await getDoc(docRef);
     const existingCreatedAt = existingSnap.exists()
@@ -208,11 +252,11 @@ export async function saveCatalogItemToCloud(item: MediaItem): Promise<void> {
 }
 
 export async function deleteCatalogItemInCloud(item: MediaItem): Promise<void> {
-  const uid = auth.currentUser?.uid;
-  if (!uid) throw new Error('يجب تسجيل الدخول كمشرف أولاً.');
+  if (!isAnyAdminSession()) throw new Error('يجب تسجيل الدخول كمشرف أولاً.');
+  const uid = auth.currentUser?.uid || 'egyflix-admin';
 
-  const docPath = `media_items/${item.id}`;
-  const docRef = doc(db, 'media_items', item.id);
+  const docPath = `${EGYFLIX_MEDIA_COLLECTION}/${item.id}`;
+  const docRef = doc(db, EGYFLIX_MEDIA_COLLECTION, item.id);
   try {
     if (BUILTIN_IDS.has(item.id)) {
       const existingSnap = await getDoc(docRef);
@@ -230,12 +274,12 @@ export async function deleteCatalogItemInCloud(item: MediaItem): Promise<void> {
 }
 
 export async function saveAdSettingsToCloud(ads: AdSettings): Promise<void> {
-  const uid = auth.currentUser?.uid;
-  if (!uid) throw new Error('يجب تسجيل الدخول كمشرف أولاً.');
+  if (!isAnyAdminSession()) throw new Error('يجب تسجيل الدخول كمشرف أولاً.');
+  const uid = auth.currentUser?.uid || 'egyflix-admin';
 
-  const docPath = 'site_config/ads';
+  const docPath = `${EGYFLIX_SETTINGS_COLLECTION}/ads`;
   try {
-    await setDoc(doc(db, 'site_config', 'ads'), {
+    await setDoc(doc(db, EGYFLIX_SETTINGS_COLLECTION, 'ads'), {
       isEnabled: Boolean(ads.isEnabled),
       headerScript: String(ads.headerScript || '').slice(0, 5000),
       homeBannerHtml: String(ads.homeBannerHtml || '').slice(0, 5000),
@@ -251,19 +295,18 @@ export async function saveAdSettingsToCloud(ads: AdSettings): Promise<void> {
 }
 
 export async function resetCatalogInCloud(overrideIds: string[]): Promise<void> {
-  const uid = auth.currentUser?.uid;
-  if (!uid) throw new Error('يجب تسجيل الدخول كمشرف أولاً.');
+  if (!isAnyAdminSession()) throw new Error('يجب تسجيل الدخول كمشرف أولاً.');
   if (overrideIds.length === 0) return;
 
   try {
     for (let i = 0; i < overrideIds.length; i += 400) {
       const batch = writeBatch(db);
       for (const id of overrideIds.slice(i, i + 400)) {
-        batch.delete(doc(db, 'media_items', id));
+        batch.delete(doc(db, EGYFLIX_MEDIA_COLLECTION, id));
       }
       await batch.commit();
     }
   } catch (error) {
-    handleFirestoreError(error, OperationType.DELETE, 'media_items');
+    handleFirestoreError(error, OperationType.DELETE, EGYFLIX_MEDIA_COLLECTION);
   }
 }

@@ -10,13 +10,16 @@
     />
     <meta
       name="keywords"
-      content="EGYFLIX, ايجي فليكس, Foreign Movies, Animation Movies, Cartoon Dubbed, أفلام أنيميشن مدبلجة, كرتون مدبلج, أفلام أجنبية مترجمة, مسلسلات أجنبية مترجمة, House of the Dragon, Peaky Blinders, Toy Story, Zootopia, Breaking Bad"
+      content="EGYFLIX, egyflix, ايجي فليكس, إيجي فليكس, موقع ايجي فليكس, موقع إيجي فليكس, Foreign Movies, Animation Movies, Cartoon Dubbed, أفلام أنيميشن مدبلجة, كرتون مدبلج, أفلام أجنبية مترجمة, مسلسلات أجنبية مترجمة"
     />
-    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <link rel="canonical" id="egyflix-canonical-link" href="https://egyflix.mmmi10na1010.workers.dev/" />
     <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
     <link rel="alternate" type="application/rss+xml" title="EGYFLIX RSS" href="/rss.xml" />
     <meta property="og:site_name" content="ايجي فليكس EGYFLIX" />
     <meta property="og:locale" content="ar_AR" />
+    <meta property="og:url" content="https://egyflix.mmmi10na1010.workers.dev/" />
     <meta property="og:title" content="EGYFLIX ايجي فليكس | Foreign Movies, Series & Animation" />
     <meta
       property="og:description"
@@ -36,11 +39,68 @@
       href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Montserrat:wght@800;900&display=swap"
       rel="stylesheet"
     />
+    <script id="egyflix-schema-jsonld" type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://egyflix.mmmi10na1010.workers.dev/#website",
+          "url": "https://egyflix.mmmi10na1010.workers.dev/",
+          "name": "EGYFLIX ايجي فليكس",
+          "alternateName": ["EGYFLIX", "ايجي فليكس", "إيجي فليكس", "موقع ايجي فليكس", "موقع إيجي فليكس", "Egyflix"],
+          "description": "EGYFLIX ايجي فليكس — مشاهدة وتحميل أحدث الأفلام والمسلسلات والأنيميشن الأجنبي مترجم ومدبلج للعربية",
+          "inLanguage": ["ar", "en"],
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://egyflix.mmmi10na1010.workers.dev/?search={search_term_string}",
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://egyflix.mmmi10na1010.workers.dev/#organization",
+          "name": "EGYFLIX ايجي فليكس",
+          "url": "https://egyflix.mmmi10na1010.workers.dev/",
+          "sameAs": [
+            "https://kube-movie.mmmi10na1010.workers.dev/",
+            "https://egy-turk.mmmi10na1010.workers.dev/",
+            "https://egy-anime.mmmi10na1010.workers.dev/"
+          ]
+        }
+      ]
+    }
+    </script>
     <script data-cfasync="false" src="https://aarems.org/1/2b0378ee848d346198903962b531584a"></script>
   </head>
   <body class="bg-[#060608] text-zinc-100 antialiased selection:bg-[#9B111E] selection:text-white">
-    <div id="root"></div>
+    <!-- EGYFLIX_SEO_ROOT_START --><div id="root">
+      <header style="padding: 20px; text-align: center; border-bottom: 1px solid #222;">
+        <h1 style="color: #dc2626; font-size: 26px; margin: 0 0 10px 0;">EGYFLIX ايجي فليكس - أفلام ومسلسلات أجنبية وأنيميشن مترجم ومدبلج</h1>
+        <p style="color: #aaa; font-size: 14px; max-width: 800px; margin: 0 auto;">
+          منصة EGYFLIX ايجي فليكس الرسمية لمشاهدة وتحميل أحدث الأفلام والمسلسلات والأنيميشن الأجنبي مترجم ومدبلج للعربية بجودة 1080p FHD و 4K.
+        </p>
+      </header>
+      <section style="max-width: 900px; margin: 20px auto; padding: 0 15px; color: #ccc;">
+        <h2>أقسام موقع EGYFLIX ايجي فليكس</h2>
+        <ul style="line-height: 2;">
+          <li><a href="/?tab=marvel" style="color: #ef4444;">أفلام عالم مارفيل وسبايدرمان</a></li>
+          <li><a href="/?tab=horror" style="color: #ef4444;">أفلام ومسلسلات الرعب الأجنبية</a></li>
+          <li><a href="/?tab=cartoons" style="color: #ef4444;">Animation &amp; Cartoons — أفلام ومسلسلات أنيميشن وكرتون مدبلج ومترجم</a></li>
+          <li><a href="/?tab=action" style="color: #ef4444;">أفلام ومسلسلات الأكشن والإثارة</a></li>
+          <li><a href="/?tab=movies" style="color: #ef4444;">الأفلام الأجنبية المترجمة</a></li>
+          <li><a href="/?tab=series" style="color: #ef4444;">المسلسلات الأجنبية الكاملة</a></li>
+        </ul>
+      </section>
+    </div><!-- EGYFLIX_SEO_ROOT_END -->
     <script type="module" src="/src/main.tsx"></script>
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", function () {
+          navigator.serviceWorker.register("/sw.js", { scope: "/" }).catch(function () {});
+        });
+      }
+    </script>
     <script data-cfasync="false" src="https://bancadeltempoidea.org/14/2694f1c80e8e6e84cfaa83e69620fea4"></script>
     <script>(function(s){s.dataset.zone='12414200',s.src='https://al5sm.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
     <script>(function(s){s.dataset.zone='12414209',s.src='https://n6wxm.com/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
