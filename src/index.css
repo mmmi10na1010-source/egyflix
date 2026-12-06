@@ -25,13 +25,11 @@
 }
 
 .perf-row {
-  content-visibility: auto;
-  contain-intrinsic-size: auto 390px;
+  contain: layout style;
 }
 
 .perf-grid-card {
-  content-visibility: auto;
-  contain-intrinsic-size: auto 340px;
+  contain: layout style;
 }
 
 .no-scrollbar::-webkit-scrollbar {

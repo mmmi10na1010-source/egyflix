@@ -79,7 +79,8 @@ export const WatchView: React.FC<WatchViewProps> = ({
     resolveSeasonIdx(initialSeasonNumber)
   );
   const [epSearch, setEpSearch] = useState('');
-  const [isPortraitBackdrop, setIsPortraitBackdrop] = useState(false);
+  const [backdropMirror, setBackdropMirror] = useState(false);
+  const [backdropFailed, setBackdropFailed] = useState(false);
 
   const currentSeason = seasons[selectedSeasonIdx] || seasons[0];
 
@@ -143,6 +144,8 @@ export const WatchView: React.FC<WatchViewProps> = ({
 
   useEffect(() => {
     setEpSearch('');
+    setBackdropMirror(false);
+    setBackdropFailed(false);
   }, [item.id]);
 
   useEffect(() => {
@@ -244,7 +247,8 @@ export const WatchView: React.FC<WatchViewProps> = ({
 
   const activeServer = servers[serverIdx] || servers[0];
   const saved = isSavedInList(item.id);
-  const backdrop = item.backdropUrl || item.posterUrl;
+  const rawBackdrop = item.backdropUrl || item.posterUrl;
+  const backdrop = rawBackdrop && !backdropFailed ? (backdropMirror ? `https://wsrv.nl/?url=${encodeURIComponent(rawBackdrop)}&w=1000&output=webp` : rawBackdrop) : '';
 
   const formatTime = (pct: number) => {
     const totalSeconds = Math.floor((pct / 100) * 5400);
@@ -846,25 +850,33 @@ export const WatchView: React.FC<WatchViewProps> = ({
         /* Exact B3 Mode B: Movie Page OR Series Overview Page */
         <section className="space-y-6">
           <div className="relative rounded-2xl overflow-hidden bg-[#0e0e14] border border-zinc-800 shadow-2xl">
-            <div className="relative w-full h-48 sm:h-72 md:h-80 lg:h-[360px] bg-[#08080b] overflow-hidden">
+            <div className="relative w-full h-60 sm:h-80 md:h-96 bg-[#08080b] overflow-hidden" style={{ background: `radial-gradient(circle at 50% 28%, ${item.posterTheme.accent}55 0%, ${item.posterTheme.bgFrom} 55%, #0e0e14 100%)` }}>
               {backdrop && (
                 <img
                   src={backdrop}
                   alt={combined}
                   referrerPolicy="no-referrer"
                   onLoad={(e) => {
-                    const img = e.currentTarget;
-                    setIsPortraitBackdrop(img.naturalHeight > img.naturalWidth);
+                    if (e.currentTarget.naturalWidth === 0) {
+                      if (!backdropMirror && rawBackdrop && !rawBackdrop.includes('wsrv.nl')) {
+                        setBackdropMirror(true);
+                      } else {
+                        setBackdropFailed(true);
+                      }
+                    }
                   }}
-                  className={`w-full h-full object-cover object-[center_20%] transition-all duration-300 ${
-                    isPortraitBackdrop
-                      ? 'scale-110 blur-xl opacity-45'
-                      : 'brightness-[0.82] contrast-[1.04]'
-                  }`}
+                  onError={() => {
+                    if (!backdropMirror && rawBackdrop && !rawBackdrop.includes('wsrv.nl')) {
+                      setBackdropMirror(true);
+                    } else {
+                      setBackdropFailed(true);
+                    }
+                  }}
+                  className="w-full h-full object-cover object-[center_18%] brightness-[0.88] contrast-[1.06] transition-all duration-300"
                 />
               )}
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0e0e14] via-[#0e0e14]/65 to-black/15" />
-              <div className="absolute inset-0 bg-gradient-to-r from-[#0e0e14]/90 via-[#0e0e14]/35 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#0e0e14] via-[#0e0e14]/35 to-black/10 pointer-events-none" />
+              <div className="absolute inset-0 bg-gradient-to-r from-[#0e0e14]/65 via-transparent to-transparent pointer-events-none" />
             </div>
 
             <div className="relative z-10 px-4 sm:px-8 pb-6 sm:pb-8 -mt-14 sm:-mt-28 flex flex-col sm:flex-row gap-4 sm:gap-6 items-start">

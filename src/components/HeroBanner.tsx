@@ -57,7 +57,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({
             }}
             className={`w-full h-full object-cover object-[center_20%] transition-all duration-500 ${
               isPortraitBackdrop
-                ? 'scale-110 blur-xl opacity-45'
+                ? 'scale-105 blur-[3px] opacity-75 brightness-[0.85]'
                 : 'filter brightness-[0.82] contrast-[1.05]'
             }`}
           />

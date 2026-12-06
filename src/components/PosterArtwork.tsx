@@ -9,59 +9,48 @@ interface PosterArtworkProps {
   eager?: boolean;
 }
 
+function buildMirrorUrl(url: string): string {
+  return `https://wsrv.nl/?url=${encodeURIComponent(url)}&w=450&output=webp`;
+}
+
 export const PosterArtwork: React.FC<PosterArtworkProps> = ({
   item,
   className = '',
   alt,
   eager = false,
 }) => {
+  const [usedMirror, setUsedMirror] = useState(false);
   const [imgError, setImgError] = useState(false);
-  const [loaded, setLoaded] = useState(false);
 
   useEffect(() => {
+    setUsedMirror(false);
     setImgError(false);
-    setLoaded(false);
   }, [item.posterUrl]);
 
-  if (item.posterUrl && !imgError) {
-    return (
-      <div className="relative w-full h-full bg-[#12121a] overflow-hidden">
-        {!loaded && (
-          <div className="absolute inset-0 bg-gradient-to-br from-[#1a1a25] via-[#12121a] to-[#0b0b10] animate-pulse" />
-        )}
-        <img
-          src={item.posterUrl}
-          alt={alt || item.title}
-          loading={eager ? 'eager' : 'lazy'}
-          decoding="async"
-          referrerPolicy="no-referrer"
-          onLoad={() => setLoaded(true)}
-          onError={() => setImgError(true)}
-          className={`w-full h-full object-cover object-[center_14%] transition-opacity duration-300 ${
-            loaded ? 'opacity-100' : 'opacity-0'
-          } ${className}`}
-        />
-      </div>
-    );
-  }
+  const activeSrc =
+    item.posterUrl && !imgError
+      ? usedMirror
+        ? buildMirrorUrl(item.posterUrl)
+        : item.posterUrl
+      : null;
 
   const { bgFrom, bgTo, accent, motif } = item.posterTheme;
 
   return (
     <div
-      className={`relative w-full h-full flex flex-col justify-between p-3.5 overflow-hidden select-none ${className}`}
+      className={`relative isolate w-full h-full flex flex-col justify-between p-3.5 overflow-hidden select-none ${className}`}
       style={{
-        background: `radial-gradient(circle at 50% 24%, ${accent}44 0%, ${bgFrom} 48%, ${bgTo} 100%)`,
+        background: `radial-gradient(circle at 50% 24%, ${accent}55 0%, ${bgFrom} 52%, ${bgTo} 100%)`,
       }}
     >
       <svg
         viewBox="0 0 240 360"
         aria-hidden="true"
-        className="absolute inset-0 w-full h-full opacity-35 pointer-events-none"
+        className="absolute inset-0 w-full h-full opacity-40 pointer-events-none"
       >
         <defs>
           <linearGradient id={`grad-${item.id}`} x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stopColor={accent} stopOpacity="0.6" />
+            <stop offset="0%" stopColor={accent} stopOpacity="0.65" />
             <stop offset="100%" stopColor="#060608" stopOpacity="0" />
           </linearGradient>
         </defs>
@@ -122,6 +111,35 @@ export const PosterArtwork: React.FC<PosterArtworkProps> = ({
       <div className="relative z-10 text-center text-[10px] text-zinc-400">
         {item.genres.slice(0, 2).join(' · ')}
       </div>
+
+      {activeSrc && (
+        <img
+          src={activeSrc}
+          alt={alt || item.title}
+          loading={eager ? 'eager' : 'lazy'}
+          decoding="async"
+          referrerPolicy="no-referrer"
+          onLoad={(e) => {
+            if (e.currentTarget.naturalWidth === 0) {
+              if (!usedMirror && item.posterUrl && !item.posterUrl.includes('wsrv.nl')) {
+                setUsedMirror(true);
+              } else {
+                setImgError(true);
+              }
+            }
+          }}
+          onError={() => {
+            if (!usedMirror && item.posterUrl && !item.posterUrl.includes('wsrv.nl')) {
+              setUsedMirror(true);
+            } else {
+              setImgError(true);
+            }
+          }}
+          className="absolute inset-0 z-20 w-full h-full object-cover object-[center_14%]"
+        />
+      )}
     </div>
   );
 };
+
+

@@ -479,6 +479,12 @@ export default {
       });
     }
 
+    if (url.pathname === '/googled9896eddae45373c.html') {
+      return new Response('google-site-verification: googled9896eddae45373c.html', {
+        headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300' },
+      });
+    }
+
     if (url.pathname === '/robots.txt') {
       const body = [
         'User-agent: *',
@@ -575,6 +581,7 @@ export default {
 
     const headers = new Headers(res.headers);
     headers.set('content-type', 'text/html; charset=utf-8');
+    headers.set('x-robots-tag', 'index, follow, max-image-preview:large');
     return new Response(html, { status: res.status, headers });
   },
 };

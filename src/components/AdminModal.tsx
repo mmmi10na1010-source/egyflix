@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { onAuthStateChanged, signInWithPopup, signOut, User } from 'firebase/auth';
+import { browserPopupRedirectResolver, onAuthStateChanged, signInWithPopup, signOut, User } from 'firebase/auth';
 import {
   Cloud,
   Edit3,
@@ -147,12 +147,22 @@ export const AdminModal: React.FC<AdminModalProps> = ({
   const handleGoogleSignIn = async () => {
     setAuthError('');
     try {
-      await signInWithPopup(auth, googleProvider);
+      await signInWithPopup(auth, googleProvider, browserPopupRedirectResolver);
     } catch (err) {
+      const code = typeof err === 'object' && err !== null && 'code' in err ? String((err as { code?: string }).code || '') : '';
       const msg = err instanceof Error ? err.message : '';
-      if (!msg.includes('popup-closed-by-user')) {
-        setAuthError('تعذر إتمام تسجيل الدخول بحساب جوجل، يرجى المحاولة مرة أخرى.');
+      if (code.includes('popup-closed-by-user') || msg.includes('popup-closed-by-user')) {
+        return;
       }
+      if (code.includes('network-request-failed') || msg.includes('network-request-failed')) {
+        setAuthError('تعذر الاتصال بخدمة تسجيل الدخول من جوجل. تأكد من استقرار الإنترنت أو افتح الموقع مباشرة وحاول مرة أخرى.');
+        return;
+      }
+      if (code.includes('popup-blocked') || msg.includes('popup-blocked')) {
+        setAuthError('تم حظر النافذة المنبثقة، يرجى السماح بالنوافذ المنبثقة والمحاولة مرة أخرى.');
+        return;
+      }
+      setAuthError('تعذر إتمام تسجيل الدخول بحساب جوجل، يرجى المحاولة مرة أخرى.');
     }
   };
 
