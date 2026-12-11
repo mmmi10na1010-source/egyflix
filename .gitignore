@@ -6,3 +6,7 @@ coverage/
 *.log
 .env*
 !.env.example
+api/_shell.html
+api/_fallback_sitemap.xml
+api/_seoManifest.json
+api/_firebase-config.json

@@ -1,8 +1,25 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "buildCommand": "npm run build && node scripts/vercel-prep.mjs",
+  "outputDirectory": "dist",
+  "functions": {
+    "api/ssr.js": {
+      "includeFiles": "api/_*"
+    }
+  },
   "rewrites": [
     {
-      "source": "/(.*)",
-      "destination": "/index.html"
+      "source": "/api/:path*",
+      "destination": "/api/:path*"
+    },
+    {
+      "source": "/",
+      "destination": "/api/ssr?__vpath=/"
+    },
+    {
+      "source": "/:vpath*",
+      "destination": "/api/ssr?__vpath=/:vpath*"
     }
   ]
 }
