@@ -446,6 +446,130 @@ function resolveRouteSeo(url, catalog) {
   };
 }
 
+
+function tgDecodeXml(str = "") {
+  return String(str)
+    .replace(/^<!\[CDATA\[([\s\S]*?)\]\]>$/, "$1")
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, "\"")
+    .replace(/&apos;/g, "'")
+    .replace(/&#39;/g, "'")
+    .trim();
+}
+
+function tgParseRss(xml) {
+  const items = [];
+  const matches = xml.matchAll(/<item>([\s\S]*?)<\/item>/gi);
+  for (const m of matches) {
+    const block = m[1];
+    const titleM = block.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
+    const linkM = block.match(/<link[^>]*>([\s\S]*?)<\/link>/i);
+    const descM = block.match(/<description[^>]*>([\s\S]*?)<\/description>/i);
+    const encM = block.match(/<enclosure[^>]+url=["']([^"']+)["']/i);
+    const title = titleM ? tgDecodeXml(titleM[1]) : "";
+    const link = linkM ? tgDecodeXml(linkM[1]) : "";
+    const description = descM ? tgDecodeXml(descM[1]) : "";
+    const posterUrl = encM ? tgDecodeXml(encM[1]) : "";
+    if (title && link) items.push({ title, link, description, posterUrl });
+  }
+  return items;
+}
+
+async function tgPostItem(botToken, chatId, badge, subtitle, item) {
+  const cleanDesc = (item.description || "").replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
+  const shortDesc = cleanDesc.length > 260 ? cleanDesc.slice(0, 257) + "..." : cleanDesc;
+  const captionLines = [
+    `<b>${escHtml(badge)}</b>`,
+    `<i>${escHtml(subtitle)}</i>`,
+    "",
+    `🎥 <b>${escHtml(item.title)}</b>`
+  ];
+  if (shortDesc) captionLines.push("", `📝 ${escHtml(shortDesc)}`);
+  captionLines.push("", "🔗 شاهد وحمّل الآن بأعلى جودة 👇");
+  const caption = captionLines.join("\n");
+  const reply_markup = {
+    inline_keyboard: [[{ text: "▶️ مشاهدة وتحميل الآن", url: item.link }]]
+  };
+
+  if (item.posterUrl && /^https:\/\//i.test(item.posterUrl)) {
+    const photoRes = await fetch(`https://api.telegram.org/bot${botToken}/sendPhoto`, {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ chat_id: chatId, photo: item.posterUrl, caption, parse_mode: "HTML", reply_markup })
+    });
+    const photoJson = await photoRes.json().catch(() => ({}));
+    if (photoRes.ok && photoJson.ok) return;
+  }
+
+  await fetch(`https://api.telegram.org/bot${botToken}/sendMessage`, {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({
+      chat_id: chatId,
+      text: caption,
+      parse_mode: "HTML",
+      link_preview_options: { is_disabled: false },
+      reply_markup
+    })
+  });
+}
+
+async function runTelegramCron(env) {
+  const botToken = env?.TELEGRAM_BOT_TOKEN;
+  const chatId = env?.TELEGRAM_CHAT_ID || "@egyflixx7";
+  if (!botToken) return;
+
+  const slot = Math.floor(Date.now() / (3 * 3600 * 1000));
+
+  try {
+    const egyflixCatalog = await fetchLiveSeoCatalog();
+    if (egyflixCatalog.length > 0) {
+      const picked = egyflixCatalog[slot % egyflixCatalog.length];
+      await tgPostItem(botToken, chatId, "🎬 EGYFLIX ايجي فليكس", "أفلام ومسلسلات وأنيميشن أجنبي", {
+        title: `${picked.title} (${picked.year})`,
+        link: `https://egyflix.mmmi10na1010.workers.dev/watch/${picked.id}`,
+        description: picked.synopsis || "",
+        posterUrl: picked.posterUrl || ""
+      });
+    }
+  } catch (e) {
+    console.error("Telegram cron egyflix error:", e);
+  }
+
+  const rssSites = [
+    {
+      badge: "🇹🇷 EGY TURK ايجي تورك",
+      subtitle: "مسلسلات وأفلام تركية مترجمة",
+      rssUrl: "https://egy-turk.mmmi10na1010.workers.dev/rss.xml"
+    },
+    {
+      badge: "⚡ EgyAnime ايجي أنمي",
+      subtitle: "مسلسلات وأفلام أنمي مترجمة",
+      rssUrl: "https://egy-anime.mmmi10na1010.workers.dev/rss.xml"
+    },
+    {
+      badge: "🔥 KuBe Movie كيوبي موفي",
+      subtitle: "أفلام ومسلسلات عربية وأجنبية",
+      rssUrl: "https://kube-movie.mmmi10na1010.workers.dev/rss.xml"
+    }
+  ];
+
+  for (const s of rssSites) {
+    try {
+      const res = await fetch(s.rssUrl);
+      if (!res.ok) continue;
+      const items = tgParseRss(await res.text());
+      if (items.length === 0) continue;
+      const picked = items[slot % items.length];
+      await tgPostItem(botToken, chatId, s.badge, s.subtitle, picked);
+    } catch (e) {
+      console.error("Telegram cron error:", s.rssUrl, e);
+    }
+  }
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -593,5 +717,8 @@ export default {
     headers.set('content-type', 'text/html; charset=utf-8');
     headers.set('x-robots-tag', 'index, follow, max-image-preview:large');
     return new Response(html, { status: res.status, headers });
+  },
+  async scheduled(_event, env, ctx) {
+    ctx.waitUntil(runTelegramCron(env));
   },
 };
