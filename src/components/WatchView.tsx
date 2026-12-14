@@ -637,32 +637,41 @@ export const WatchView: React.FC<WatchViewProps> = ({
           aria-label="مسار التنقل"
           className="flex flex-wrap items-center gap-2 text-xs text-zinc-400"
         >
-          <button
-            type="button"
-            onClick={onBackHome}
+          <a
+            href="/"
+            onClick={(e) => {
+              e.preventDefault();
+              onBackHome();
+            }}
             className="inline-flex items-center gap-1 hover:text-white transition-colors cursor-pointer"
           >
             <Home className="w-3.5 h-3.5 text-rose-400" />
             <span>الرئيسية</span>
-          </button>
+          </a>
           <ChevronLeft className="w-3.5 h-3.5 text-zinc-600" />
-          <button
-            type="button"
-            onClick={() => onSelectCategory(categoryMeta.tab)}
+          <a
+            href={`/?tab=${categoryMeta.tab}`}
+            onClick={(e) => {
+              e.preventDefault();
+              onSelectCategory(categoryMeta.tab);
+            }}
             className="hover:text-white transition-colors cursor-pointer"
           >
             {categoryMeta.titleAr}
-          </button>
+          </a>
           <ChevronLeft className="w-3.5 h-3.5 text-zinc-600" />
-          <button
-            type="button"
-            onClick={() => onOpenDetails(item)}
+          <a
+            href={buildWatchPath(item, false)}
+            onClick={(e) => {
+              e.preventDefault();
+              onOpenDetails(item);
+            }}
             className={`transition-colors cursor-pointer ${
               isEpisodeWatchMode ? 'hover:text-white' : 'text-white font-bold'
             }`}
           >
             {combined}
-          </button>
+          </a>
           {isEpisodeWatchMode && activeEpisode && (
             <>
               {seasons.length > 1 && activeRouteSeason && (
@@ -681,14 +690,17 @@ export const WatchView: React.FC<WatchViewProps> = ({
           )}
         </nav>
 
-        <button
-          type="button"
-          onClick={onBackHome}
+        <a
+          href="/"
+          onClick={(e) => {
+            e.preventDefault();
+            onBackHome();
+          }}
           className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#14141d] hover:bg-zinc-800 border border-zinc-800 text-xs font-semibold text-zinc-300 hover:text-white transition-colors cursor-pointer"
         >
           <ArrowRight className="w-3.5 h-3.5" />
           <span>العودة للرئيسية</span>
-        </button>
+        </a>
       </div>
 
       {/* Exact B3 Mode A: Series Episode Watch Page */}
@@ -1163,13 +1175,16 @@ export const WatchView: React.FC<WatchViewProps> = ({
             <h2 className="text-lg sm:text-xl font-black text-white">
               أعمال أجنبية مشابهة قد تعجبك
             </h2>
-            <button
-              type="button"
-              onClick={() => onSelectCategory(categoryMeta.tab)}
+            <a
+              href={`/?tab=${categoryMeta.tab}`}
+              onClick={(e) => {
+                e.preventDefault();
+                onSelectCategory(categoryMeta.tab);
+              }}
               className="text-xs text-rose-300 hover:text-white font-semibold transition-colors cursor-pointer"
             >
               عرض المزيد في {categoryMeta.titleAr}
-            </button>
+            </a>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
             {similarItems.map((rel) => (

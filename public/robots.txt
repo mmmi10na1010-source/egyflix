@@ -1,10 +1,16 @@
 User-agent: *
 Allow: /
+Allow: /assets/
+Allow: /src/assets/
 
 User-agent: Googlebot
 Allow: /
+Allow: /assets/
+Allow: /src/assets/
 
 User-agent: Bingbot
 Allow: /
+Allow: /assets/
+Allow: /src/assets/
 
 Sitemap: https://egyflix.mmmi10na1010.workers.dev/sitemap.xml

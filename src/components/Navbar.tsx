@@ -87,11 +87,15 @@ export const Navbar: React.FC<NavbarProps> = ({
         <nav className="hidden lg:flex items-center gap-2 xl:gap-3 text-xs font-semibold">
           {navItems.map((item) => {
             const isActive = activeTab === item.id;
+            const href = item.id === 'home' ? '/' : `/?tab=${item.id}`;
             return (
-              <button
+              <a
                 key={item.id}
-                type="button"
-                onClick={() => handleSelect(item.id)}
+                href={href}
+                onClick={(e) => {
+                  e.preventDefault();
+                  handleSelect(item.id);
+                }}
                 className={`transition-colors whitespace-nowrap py-1 relative cursor-pointer ${
                   isActive ? 'text-white font-bold' : 'text-zinc-400 hover:text-zinc-100'
                 }`}
@@ -100,7 +104,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 {isActive && (
                   <span className="absolute -bottom-1 inset-x-0 h-0.5 bg-gradient-to-l from-[#dc2626] to-[#881337] rounded-full" />
                 )}
-              </button>
+              </a>
             );
           })}
 
@@ -222,10 +226,13 @@ export const Navbar: React.FC<NavbarProps> = ({
       {mobileMenuOpen && (
         <div className="lg:hidden bg-[#0c0c12] border-b border-zinc-800 px-4 py-3 space-y-1.5">
           {navItems.map((item) => (
-            <button
+            <a
               key={item.id}
-              type="button"
-              onClick={() => handleSelect(item.id)}
+              href={item.id === 'home' ? '/' : `/?tab=${item.id}`}
+              onClick={(e) => {
+                e.preventDefault();
+                handleSelect(item.id);
+              }}
               className={`block w-full text-right px-3 py-2 rounded-lg text-sm font-medium cursor-pointer ${
                 activeTab === item.id
                   ? 'bg-red-950/60 text-red-300 border border-red-800/50'
@@ -233,7 +240,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               }`}
             >
               {item.label}
-            </button>
+            </a>
           ))}
 
           <div className="pt-2 mt-2 border-t border-zinc-800/80 grid grid-cols-3 gap-2">

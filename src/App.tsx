@@ -54,7 +54,7 @@ const VALID_TABS: NavTab[] = [
 ];
 
 interface ViewRoute {
-  mode: 'home' | 'watch';
+  mode: 'home' | 'watch' | 'notfound';
   tab: NavTab;
   itemId: string | null;
   seasonNumber: number | null;
@@ -96,9 +96,27 @@ function parseRouteFromLocation(): { route: ViewRoute; search: string } {
   const pathname = window.location.pathname || '/';
   const params = new URLSearchParams(window.location.search);
   const search = params.get('search') || '';
-  const tabParam = params.get('tab') as NavTab | null;
+  const watchParam = params.get('watch');
+  const epParam = params.get('ep');
+  const sParam = params.get('s');
+  const tabParam = params.get('tab');
+
+  if (watchParam) {
+    return {
+      route: {
+        mode: 'watch',
+        tab: 'home',
+        itemId: decodeURIComponent(watchParam),
+        seasonNumber: sParam ? Number(sParam) : null,
+        episodeNumber: epParam ? Number(epParam) : null,
+        autoplay: Boolean(epParam),
+      },
+      search: '',
+    };
+  }
+
   const tab: NavTab =
-    tabParam && VALID_TABS.includes(tabParam) ? tabParam : 'home';
+    tabParam && VALID_TABS.includes(tabParam as NavTab) ? (tabParam as NavTab) : 'home';
 
   const watchMatch = pathname.match(
     /^\/watch\/([^/]+)(?:\/(?:(play)|s\/(\d+)\/ep\/(\d+)|ep\/(\d+)))?\/?$/
@@ -119,6 +137,22 @@ function parseRouteFromLocation(): { route: ViewRoute; search: string } {
         seasonNumber: seasonNum,
         episodeNumber: epNum,
         autoplay: isPlay || epNum !== null,
+      },
+      search: '',
+    };
+  }
+
+  const isHomePath = pathname === '/' || pathname === '/index.html';
+  const isInvalidTab = Boolean(tabParam && !VALID_TABS.includes(tabParam as NavTab));
+  if (!isHomePath || isInvalidTab) {
+    return {
+      route: {
+        mode: 'notfound',
+        tab: 'home',
+        itemId: null,
+        seasonNumber: null,
+        episodeNumber: null,
+        autoplay: false,
       },
       search: '',
     };
@@ -219,6 +253,7 @@ export default function App() {
   const [visibleGridCount, setVisibleGridCount] = useState(36);
   const [adminOpen, setAdminOpen] = useState(false);
   const [splashOpen, setSplashOpen] = useState(false);
+  const [cloudSyncDone, setCloudSyncDone] = useState(false);
 
   // Real-time Firebase Firestore synchronization across all devices & browsers
   useEffect(() => {
@@ -243,7 +278,8 @@ export default function App() {
             // ignore cache error
           }
         })
-        .catch(() => {});
+        .catch(() => {})
+        .finally(() => setCloudSyncDone(true));
 
       void fetchSiteAdSettingsOnce()
         .then((freshAds) => {
@@ -459,17 +495,30 @@ export default function App() {
     [pushUrl]
   );
 
-  const activeWatchItem = useMemo(
-    () =>
-      route.mode === 'watch' && route.itemId
-        ? items.find((i) => i.id === route.itemId) || null
-        : null,
-    [route.mode, route.itemId, items]
-  );
+  const activeWatchItem = useMemo(() => {
+    if (route.mode !== 'watch' || !route.itemId) return null;
+    const found = items.find((i) => i.id === route.itemId);
+    if (!found) return null;
+    if (route.episodeNumber !== null) {
+      if (found.type !== 'series' || !found.seasons?.length) return null;
+      const seasonObj =
+        typeof route.seasonNumber === 'number'
+          ? found.seasons.find((s) => s.seasonNumber === route.seasonNumber)
+          : found.seasons[0];
+      if (!seasonObj) return null;
+      const epExists = seasonObj.episodes.some((e) => e.episodeNumber === route.episodeNumber);
+      if (!epExists) return null;
+    }
+    return found;
+  }, [route.mode, route.itemId, route.seasonNumber, route.episodeNumber, items]);
+
+  const isWatchNotFound =
+    route.mode === 'notfound' ||
+    (route.mode === 'watch' && cloudSyncDone && !activeWatchItem);
 
   useEffect(() => {
     updateSeoMetadata({
-      mode: route.mode,
+      mode: isWatchNotFound ? 'notfound' : route.mode === 'watch' && !activeWatchItem ? 'home' : route.mode,
       tab: route.tab,
       searchQuery,
       item: activeWatchItem ?? undefined,
@@ -478,6 +527,7 @@ export default function App() {
       autoplay: route.autoplay,
     });
   }, [
+    isWatchNotFound,
     route.mode,
     route.tab,
     route.seasonNumber,
@@ -599,7 +649,36 @@ export default function App() {
       />
 
       <main className="flex-1">
-        {route.mode === 'watch' && activeWatchItem ? (
+        {isWatchNotFound ? (
+          <section className="max-w-xl mx-auto px-4 py-24 text-center space-y-5">
+            <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-[#1a0a10] border border-[#881337]/60 text-rose-400 font-mono text-2xl font-black">
+              404
+            </div>
+            <h1 className="text-2xl sm:text-3xl font-black text-white">
+              الصفحة غير موجودة
+            </h1>
+            <p className="text-sm text-zinc-400 leading-relaxed">
+              عذراً، الفيلم أو المسلسل أو الحلقة المطلوبة غير متوفرة أو تم نقلها. يمكنك تصفح أحدث الأعمال المتاحة من الصفحة الرئيسية.
+            </p>
+            <div className="pt-2">
+              <a
+                href="/"
+                onClick={(e) => {
+                  e.preventDefault();
+                  navigateTab('home');
+                }}
+                className="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl bg-gradient-to-r from-[#b91c1c] to-[#881337] hover:from-[#dc2626] hover:to-[#9F1239] text-white text-sm font-black shadow-lg transition-transform active:scale-95"
+              >
+                العودة إلى الرئيسية
+              </a>
+            </div>
+          </section>
+        ) : route.mode === 'watch' && !activeWatchItem ? (
+          <div className="max-w-7xl mx-auto px-4 py-28 flex flex-col items-center justify-center gap-3 text-zinc-400">
+            <div className="w-9 h-9 border-4 border-[#881337]/30 border-t-[#dc2626] rounded-full animate-spin" />
+            <p className="text-xs font-bold">جاري تحميل بيانات العمل...</p>
+          </div>
+        ) : route.mode === 'watch' && activeWatchItem ? (
           <WatchView
             item={activeWatchItem}
             allItems={items}

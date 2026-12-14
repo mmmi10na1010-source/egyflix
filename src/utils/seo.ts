@@ -3,7 +3,7 @@ import { MediaItem, NavTab } from '../types/media';
 
 const SITE_NAME = 'EGYFLIX ايجي فليكس';
 const DEFAULT_DESCRIPTION =
-  'EGYFLIX ايجي فليكس — Watch & download foreign movies, series, and Animation dubbed & subbed in HD & 4K | مشاهدة وتحميل أحدث الأفلام والمسلسلات والأنيميشن الأجنبي مترجم ومدبلج للعربية.';
+  'EGYFLIX ايجي فليكس — Watch & download foreign movies, series, and Animation dubbed & subbed in HD & 4K | مشاهدة أحدث الأفلام والمسلسلات والأنيميشن الأجنبي مترجم ومدبلج للعربية.';
 
 export function splitDualTitle(item: Pick<MediaItem, 'title' | 'originalTitle'>): {
   english: string;
@@ -58,6 +58,25 @@ export function buildWatchPath(
   return autoplay ? `/watch/${safeId}/play` : `/watch/${safeId}`;
 }
 
+export function buildCanonicalWatchPath(
+  item: MediaItem,
+  seasonNumber: number | null = null,
+  episodeNumber: number | null = null
+): string {
+  return buildWatchPath(item, false, seasonNumber, episodeNumber);
+}
+
+function toIsoDuration(raw?: string): string | undefined {
+  if (!raw) return undefined;
+  const s = String(raw);
+  const hoursMatch = s.match(/(\d+)\s*(?:س|h|hr|hrs)/i);
+  const minsMatch = s.match(/(\d+)\s*(?:د|m|min|mins|دقيقة)/i);
+  const hrs = hoursMatch ? Number(hoursMatch[1]) : 0;
+  const mins = minsMatch ? Number(minsMatch[1]) : 0;
+  if (!hrs && !mins) return undefined;
+  return `PT${hrs ? `${hrs}H` : ''}${mins ? `${mins}M` : ''}`;
+}
+
 function upsertMeta(attr: 'name' | 'property', key: string, content: string) {
   let el = document.querySelector(`meta[${attr}="${key}"]`) as HTMLMetaElement | null;
   if (!el) {
@@ -93,7 +112,7 @@ function upsertJsonLd(data: unknown) {
 }
 
 export function updateSeoMetadata(input: {
-  mode: 'home' | 'watch';
+  mode: 'home' | 'watch' | 'notfound';
   tab: NavTab;
   searchQuery: string;
   item?: MediaItem | null;
@@ -163,17 +182,46 @@ export function updateSeoMetadata(input: {
     'افلام 2026',
   ];
   let ogType = 'website';
-  let image = `${origin}/og-cover.jpg`;
+  let image = '';
   let canonicalUrl = origin + (input.tab === 'home' ? '/' : `/?tab=${input.tab}`);
+  let robotsDirective =
+    'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
   let prevUrl: string | null = null;
   let nextUrl: string | null = null;
 
-  if (input.searchQuery.trim() && input.mode === 'home') {
+  if (input.mode === 'notfound') {
+    title = `الصفحة غير موجودة (404) | ${SITE_NAME}`;
+    description = 'عذراً، الصفحة أو العمل المطلوب غير متوفر أو تم حذفه.';
+    canonicalUrl = `${origin}/`;
+    robotsDirective = 'noindex, nofollow';
+    upsertJsonLd({
+      '@context': 'https://schema.org',
+      '@type': 'WebPage',
+      name: title,
+      url: window.location.href,
+    });
+  } else if (input.searchQuery.trim() && input.mode === 'home') {
     const q = input.searchQuery.trim();
     title = `Search "${q}" — نتائج البحث عن ${q} | ${SITE_NAME}`;
     description = `Search results for ${q} — نتائج البحث عن ${q} في أفلام ومسلسلات وأنيميشن ايجي فليكس EGYFLIX.`;
-    canonicalUrl = `${origin}/?search=${encodeURIComponent(q)}`;
+    canonicalUrl = `${origin}/`;
+    robotsDirective = 'noindex, follow';
     keywords.unshift(q, `Watch ${q}`, `مشاهدة ${q}`, `تحميل ${q}`);
+    upsertJsonLd({
+      '@context': 'https://schema.org',
+      '@type': 'SearchResultsPage',
+      name: title,
+      url: `${origin}/?search=${encodeURIComponent(q)}`,
+    });
+  } else if (input.mode === 'home' && input.tab === 'mylist') {
+    canonicalUrl = `${origin}/`;
+    robotsDirective = 'noindex, follow';
+    upsertJsonLd({
+      '@context': 'https://schema.org',
+      '@type': 'WebPage',
+      name: title,
+      url: `${origin}/?tab=mylist`,
+    });
   } else if (input.mode === 'watch' && input.item) {
     const item = input.item;
     const isSeries = item.type === 'series';
@@ -191,21 +239,31 @@ export function updateSeoMetadata(input: {
           seasonObj.episodes[0]
         : null;
 
-    image = item.posterUrl || image;
+    if (item.posterUrl) {
+      image = item.posterUrl.startsWith('http')
+        ? item.posterUrl
+        : `${origin}${item.posterUrl.startsWith('/') ? '' : '/'}${item.posterUrl}`;
+    }
+
     canonicalUrl =
       origin +
-      buildWatchPath(
+      buildCanonicalWatchPath(
         item,
-        input.autoplay,
         seasonObj?.seasonNumber ?? null,
         epObj?.episodeNumber ?? null
       );
 
+    // Prevent indexing alias /watch/<id>/play duplicate URLs
+    if (window.location.pathname.endsWith('/play')) {
+      robotsDirective = 'noindex, follow';
+    }
+
     if (isSeries && epObj && seasonObj) {
-      const seasonLabel = (item.seasons?.length || 0) > 1 ? `S${seasonObj.seasonNumber} · ${seasonObj.title} ` : '';
+      const seasonLabel =
+        (item.seasons?.length || 0) > 1 ? `S${seasonObj.seasonNumber} · ${seasonObj.title} ` : '';
       const animPrefix = isAnimation ? 'Animation Series · أنيميشن ' : '';
       title = `${english}${arabic ? ` — ${arabic}` : ''} ${seasonLabel}Ep ${epObj.episodeNumber} الحلقة ${epObj.episodeNumber} | ${SITE_NAME}`;
-      description = `Watch ${animPrefix}${english}${arabic ? ` (${arabic})` : ''} ${seasonLabel}Episode ${epObj.episodeNumber} (الحلقة ${epObj.episodeNumber}) subbed/dubbed in ${item.quality}. ${item.synopsis}`;
+      description = `Watch ${animPrefix}${english}${arabic ? ` (${arabic})` : ''} ${seasonLabel}Episode ${epObj.episodeNumber} (الحلقة ${epObj.episodeNumber}) subbed/dubbed in ${item.quality}. ${epObj.description || item.synopsis}`;
       ogType = 'video.episode';
 
       const sortedEps = [...seasonObj.episodes].sort(
@@ -215,9 +273,8 @@ export function updateSeoMetadata(input: {
       if (idx > 0) {
         prevUrl =
           origin +
-          buildWatchPath(
+          buildCanonicalWatchPath(
             item,
-            true,
             seasonObj.seasonNumber,
             sortedEps[idx - 1].episodeNumber
           );
@@ -225,9 +282,8 @@ export function updateSeoMetadata(input: {
       if (idx >= 0 && idx < sortedEps.length - 1) {
         nextUrl =
           origin +
-          buildWatchPath(
+          buildCanonicalWatchPath(
             item,
-            true,
             seasonObj.seasonNumber,
             sortedEps[idx + 1].episodeNumber
           );
@@ -282,7 +338,7 @@ export function updateSeoMetadata(input: {
         '@type': 'ListItem',
         position: categoryMeta ? 3 : 2,
         name: combined,
-        item: `${origin}/watch/${item.id}`,
+        item: `${origin}/watch/${encodeURIComponent(item.id)}`,
       },
       ...(isSeries && epObj
         ? [
@@ -298,23 +354,34 @@ export function updateSeoMetadata(input: {
 
     const mediaSchema: Record<string, unknown> = {
       '@type': isSeries ? (epObj ? 'TVEpisode' : 'TVSeries') : 'Movie',
-      name: english,
+      name: isSeries && epObj ? `${english} - Episode ${epObj.episodeNumber}` : english,
       alternateName: arabic ? [arabic, combined] : combined,
       description,
-      image: item.posterUrl,
+      ...(image ? { image } : {}),
       datePublished: `${item.year}-01-01`,
       genre: isAnimation ? [...item.genres, 'Animation', 'Cartoon'] : item.genres,
       inLanguage: ['en', 'ar'],
       url: canonicalUrl,
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: item.rating.toFixed(1),
-        bestRating: '10',
-        worstRating: '1',
-        ratingCount: Math.max(120, Math.round(item.views / 120)),
-      },
-      actor: item.cast.map((name) => ({ '@type': 'Person', name })),
+      ...(item.cast?.length
+        ? { actor: item.cast.map((name) => ({ '@type': 'Person', name })) }
+        : {}),
+      ...(item.country
+        ? { countryOfOrigin: { '@type': 'Country', name: item.country } }
+        : {}),
     };
+
+    const isoDur = toIsoDuration(epObj?.duration || item.duration);
+    if (isoDur && (!isSeries || epObj)) {
+      mediaSchema.duration = isoDur;
+    }
+
+    if (isSeries && !epObj && Array.isArray(item.seasons)) {
+      mediaSchema.numberOfSeasons = item.seasons.length;
+      mediaSchema.numberOfEpisodes = item.seasons.reduce(
+        (sum, s) => sum + (s.episodes?.length || 0),
+        0
+      );
+    }
 
     if (isSeries && epObj && seasonObj) {
       mediaSchema.episodeNumber = epObj.episodeNumber;
@@ -327,7 +394,7 @@ export function updateSeoMetadata(input: {
         '@type': 'TVSeries',
         name: english,
         alternateName: arabic || english,
-        url: `${origin}/watch/${item.id}`,
+        url: `${origin}/watch/${encodeURIComponent(item.id)}`,
       };
     }
 
@@ -339,48 +406,80 @@ export function updateSeoMetadata(input: {
           itemListElement: breadcrumbItems,
         },
         mediaSchema,
+      ],
+    });
+  } else if (input.mode === 'home' && input.tab !== 'home') {
+    const activeCat = CATEGORIES.find((c) => c.tab === input.tab);
+    upsertJsonLd({
+      '@context': 'https://schema.org',
+      '@graph': [
         {
-          '@type': 'VideoObject',
-          name: `${combined}${isSeries && epObj ? ` — Ep ${epObj.episodeNumber} الحلقة ${epObj.episodeNumber}` : ''}`,
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'الرئيسية', item: `${origin}/` },
+            {
+              '@type': 'ListItem',
+              position: 2,
+              name: activeCat?.titleAr || title,
+              item: canonicalUrl,
+            },
+          ],
+        },
+        {
+          '@type': 'CollectionPage',
+          name: title,
           description,
-          thumbnailUrl: item.posterUrl ? [item.posterUrl] : [],
-          uploadDate: `${item.updatedAt}T00:00:00Z`,
-          embedUrl: canonicalUrl,
+          url: canonicalUrl,
+          inLanguage: ['ar', 'en'],
         },
       ],
     });
   } else {
     upsertJsonLd({
       '@context': 'https://schema.org',
-      '@type': 'WebSite',
-      name: SITE_NAME,
-      alternateName: 'ايجي فليكس EGYFLIX',
-      url: `${origin}/`,
-      description,
-      inLanguage: ['ar', 'en'],
-      potentialAction: {
-        '@type': 'SearchAction',
-        target: `${origin}/?search={search_term_string}`,
-        'query-input': 'required name=search_term_string',
-      },
+      '@graph': [
+        {
+          '@type': 'WebSite',
+          '@id': `${origin}/#website`,
+          name: SITE_NAME,
+          alternateName: 'ايجي فليكس EGYFLIX',
+          url: `${origin}/`,
+          description,
+          inLanguage: ['ar', 'en'],
+          potentialAction: {
+            '@type': 'SearchAction',
+            target: `${origin}/?search={search_term_string}`,
+            'query-input': 'required name=search_term_string',
+          },
+        },
+        {
+          '@type': 'Organization',
+          '@id': `${origin}/#organization`,
+          name: SITE_NAME,
+          url: `${origin}/`,
+        },
+      ],
     });
   }
 
   document.title = title;
   upsertMeta('name', 'description', description);
   upsertMeta('name', 'keywords', Array.from(new Set(keywords)).join(', '));
-  upsertMeta('name', 'robots', 'index, follow, max-image-preview:large');
+  upsertMeta('name', 'robots', robotsDirective);
+  upsertMeta('name', 'googlebot', robotsDirective);
   upsertMeta('property', 'og:site_name', SITE_NAME);
   upsertMeta('property', 'og:locale', 'ar_AR');
   upsertMeta('property', 'og:type', ogType);
   upsertMeta('property', 'og:title', title);
   upsertMeta('property', 'og:description', description);
   upsertMeta('property', 'og:url', canonicalUrl);
-  upsertMeta('property', 'og:image', image);
+  if (image) {
+    upsertMeta('property', 'og:image', image);
+    upsertMeta('name', 'twitter:image', image);
+  }
   upsertMeta('name', 'twitter:card', 'summary_large_image');
   upsertMeta('name', 'twitter:title', title);
   upsertMeta('name', 'twitter:description', description);
-  upsertMeta('name', 'twitter:image', image);
   upsertLink('canonical', canonicalUrl);
   upsertLink('prev', prevUrl);
   upsertLink('next', nextUrl);

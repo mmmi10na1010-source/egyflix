@@ -76,16 +76,12 @@ export const CategoryStrip: React.FC<CategoryStripProps> = ({ onSelectCategory }
     <section className="max-w-7xl mx-auto px-4 md:px-8 py-5 space-y-3.5">
       <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3.5">
         {CATEGORIES.map((cat) => (
-          <div
+          <a
             key={cat.id}
-            role="button"
-            tabIndex={0}
-            onClick={() => onSelectCategory(cat.tab)}
-            onKeyDown={(e) => {
-              if (e.key === 'Enter' || e.key === ' ') {
-                e.preventDefault();
-                onSelectCategory(cat.tab);
-              }
+            href={`/?tab=${cat.tab}`}
+            onClick={(e) => {
+              e.preventDefault();
+              onSelectCategory(cat.tab);
             }}
             className="group relative cursor-pointer rounded-xl p-3.5 bg-gradient-to-b from-[#14141b] to-[#0c0c11] border border-zinc-800/90 hover:border-[#9F1239]/80 shadow-md hover:shadow-lg transition-all duration-200 hover:-translate-y-0.5 flex items-center gap-3 h-20"
           >
@@ -100,7 +96,7 @@ export const CategoryStrip: React.FC<CategoryStripProps> = ({ onSelectCategory }
                 {cat.subtitleAr}
               </span>
             </div>
-          </div>
+          </a>
         ))}
       </div>
 
