@@ -1145,24 +1145,25 @@ async function runTelegramCron(env) {
   const botToken = env?.TELEGRAM_BOT_TOKEN;
   const chatId = env?.TELEGRAM_CHAT_ID || '@egyflixx7';
   if (!botToken) return;
-
-  const slot = Math.floor(Date.now() / (3 * 3600 * 1000));
-
+  const slot = Math.floor(Date.now() / (3600 * 1000));
+  const perSiteBatch = 3;
   try {
     const egyflixCatalog = await fetchLiveSeoCatalog();
     if (egyflixCatalog.length > 0) {
-      const picked = egyflixCatalog[slot % egyflixCatalog.length];
-      await tgPostItem(botToken, chatId, '🎬 EGYFLIX ايجي فليكس', 'أفلام ومسلسلات وأنيميشن أجنبي', {
-        title: `${picked.title} (${picked.year})`,
-        link: `https://egyflix.mmmi10na1010.workers.dev/watch/${encodeURIComponent(picked.id)}`,
-        description: picked.synopsis || '',
-        posterUrl: picked.posterUrl || '',
-      });
+      for (let i = 0; i < Math.min(perSiteBatch, egyflixCatalog.length); i++) {
+        const picked = egyflixCatalog[(slot * perSiteBatch + i) % egyflixCatalog.length];
+        await tgPostItem(botToken, chatId, '🎬 EGYFLIX ايجي فليكس', 'أفلام ومسلسلات وأنيميشن أجنبي', {
+          title: `${picked.title} (${picked.year})`,
+          link: `https://egyflix.mmmi10na1010.workers.dev/watch/${encodeURIComponent(picked.id)}`,
+          description: picked.synopsis || '',
+          posterUrl: picked.posterUrl || '',
+        });
+        await new Promise((r) => setTimeout(r, 600));
+      }
     }
   } catch (e) {
     console.error('Telegram cron egyflix error:', e);
   }
-
   const rssSites = [
     {
       badge: '🇹🇷 EGY TURK ايجي تورك',
@@ -1180,15 +1181,17 @@ async function runTelegramCron(env) {
       rssUrl: 'https://kube-movie.mmmi10na1010.workers.dev/rss.xml',
     },
   ];
-
   for (const s of rssSites) {
     try {
       const res = await fetch(s.rssUrl);
       if (!res.ok) continue;
       const items = tgParseRss(await res.text());
       if (items.length === 0) continue;
-      const picked = items[slot % items.length];
-      await tgPostItem(botToken, chatId, s.badge, s.subtitle, picked);
+      for (let i = 0; i < Math.min(perSiteBatch, items.length); i++) {
+        const picked = items[(slot * perSiteBatch + i) % items.length];
+        await tgPostItem(botToken, chatId, s.badge, s.subtitle, picked);
+        await new Promise((r) => setTimeout(r, 600));
+      }
     } catch (e) {
       console.error('Telegram cron error:', s.rssUrl, e);
     }

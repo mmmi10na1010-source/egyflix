@@ -910,6 +910,14 @@ export default function App() {
             >
               ايجي أنمي EgyAnime
             </a>
+            <a
+              href="https://t.me/egyflixx7"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-3 py-1.5 rounded-lg bg-sky-500/15 border border-sky-500/40 text-sky-300 hover:bg-sky-500/25 hover:text-white transition-colors font-semibold"
+            >
+              قناة التليجرام الرسمية
+            </a>
           </div>
         </div>
 
