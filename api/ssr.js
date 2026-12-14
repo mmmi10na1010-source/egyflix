@@ -26,6 +26,9 @@ function getShellHtml() {
   if (cachedShellHtml) return cachedShellHtml;
   const loaded = readFirstExisting([
     path.join(__dirname, '_shell.html'),
+    path.join(__dirname, '..', 'dist', '_shell.html'),
+    path.join(__dirname, '..', 'dist', 'index.html'),
+    path.join(__dirname, '..', 'index.html'),
     path.join(process.cwd(), 'dist', '_shell.html'),
     path.join(process.cwd(), 'dist', 'index.html'),
     path.join(process.cwd(), 'index.html')
@@ -41,6 +44,7 @@ function getSeoCatalog() {
   if (cachedSeoCatalog) return cachedSeoCatalog;
   const raw = readFirstExisting([
     path.join(__dirname, '_seoManifest.json'),
+    path.join(__dirname, '..', 'src', 'data', 'seoManifest.json'),
     path.join(process.cwd(), 'src', 'data', 'seoManifest.json')
   ]);
   try {
@@ -55,6 +59,7 @@ function getFirebaseConfig() {
   if (cachedFirebaseConfig) return cachedFirebaseConfig;
   const raw = readFirstExisting([
     path.join(__dirname, '_firebase-config.json'),
+    path.join(__dirname, '..', 'firebase-applet-config.json'),
     path.join(process.cwd(), 'firebase-applet-config.json')
   ]);
   try {
@@ -1480,13 +1485,44 @@ const workerAdapter = {
       return assetRes;
     }
 
-    const indexRes = await env.ASSETS.fetch(new Request(`${origin}/index.html`, request));
-    const baseHtml = await indexRes.text();
+    if (url.pathname === '/index.html') {
+      const target = new URL('/', origin);
+      if (url.search) target.search = url.search;
+      return Response.redirect(target.toString(), 301);
+    }
+
+    let indexRes = await env.ASSETS.fetch(
+      new Request(`${origin}/`, { method: 'GET', headers: { accept: 'text/html' } })
+    );
+    if (indexRes.status >= 300 && indexRes.status < 400) {
+      const loc = indexRes.headers.get('location');
+      if (loc) {
+        indexRes = await env.ASSETS.fetch(
+          new Request(new URL(loc, origin).toString(), {
+            method: 'GET',
+            headers: { accept: 'text/html' },
+          })
+        );
+      }
+    }
+    let baseHtml = indexRes.ok ? await indexRes.text() : '';
+    if (!baseHtml || !baseHtml.includes('</head>')) {
+      const fallbackRes = await env.ASSETS.fetch(
+        new Request(`${origin}/index.html`, {
+          method: 'GET',
+          headers: { accept: 'text/html' },
+        })
+      );
+      if (fallbackRes.ok) {
+        baseHtml = await fallbackRes.text();
+      }
+    }
+
     const liveCatalog = await fetchLiveSeoCatalog();
     const seo = resolveRouteSeo(url, liveCatalog);
     const html = injectHtmlSeo(baseHtml, origin, seo, liveCatalog);
 
-    const headers = new Headers(indexRes.headers);
+    const headers = new Headers();
     headers.set('content-type', 'text/html; charset=utf-8');
     headers.set('x-robots-tag', seo.robots);
     headers.set(
@@ -1544,7 +1580,7 @@ export default async function handler(req, res) {
       ASSETS: {
         async fetch(assetReq) {
           const assetUrl = new URL(typeof assetReq === 'string' ? assetReq : assetReq.url, origin);
-          if (assetUrl.pathname === '/index.html') {
+          if (assetUrl.pathname === '/' || assetUrl.pathname === '/index.html') {
             return new Response(getShellHtml(), {
               status: 200,
               headers: { 'content-type': 'text/html; charset=utf-8' }

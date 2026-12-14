@@ -1412,13 +1412,44 @@ export default {
       return assetRes;
     }
 
-    const indexRes = await env.ASSETS.fetch(new Request(`${origin}/index.html`, request));
-    const baseHtml = await indexRes.text();
+    if (url.pathname === '/index.html') {
+      const target = new URL('/', origin);
+      if (url.search) target.search = url.search;
+      return Response.redirect(target.toString(), 301);
+    }
+
+    let indexRes = await env.ASSETS.fetch(
+      new Request(`${origin}/`, { method: 'GET', headers: { accept: 'text/html' } })
+    );
+    if (indexRes.status >= 300 && indexRes.status < 400) {
+      const loc = indexRes.headers.get('location');
+      if (loc) {
+        indexRes = await env.ASSETS.fetch(
+          new Request(new URL(loc, origin).toString(), {
+            method: 'GET',
+            headers: { accept: 'text/html' },
+          })
+        );
+      }
+    }
+    let baseHtml = indexRes.ok ? await indexRes.text() : '';
+    if (!baseHtml || !baseHtml.includes('</head>')) {
+      const fallbackRes = await env.ASSETS.fetch(
+        new Request(`${origin}/index.html`, {
+          method: 'GET',
+          headers: { accept: 'text/html' },
+        })
+      );
+      if (fallbackRes.ok) {
+        baseHtml = await fallbackRes.text();
+      }
+    }
+
     const liveCatalog = await fetchLiveSeoCatalog();
     const seo = resolveRouteSeo(url, liveCatalog);
     const html = injectHtmlSeo(baseHtml, origin, seo, liveCatalog);
 
-    const headers = new Headers(indexRes.headers);
+    const headers = new Headers();
     headers.set('content-type', 'text/html; charset=utf-8');
     headers.set('x-robots-tag', seo.robots);
     headers.set(
