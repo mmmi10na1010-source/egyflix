@@ -618,7 +618,7 @@ function resolveRouteSeo(url, catalog) {
   let description = DEFAULT_DESC;
   let canonical = `${origin}/`;
   let ogType = 'website';
-  let image = '';
+  let image = `${origin}/egyflix-logo.jpg`;
   let prevUrl = null;
   let nextUrl = null;
   let matchedItem = null;
@@ -825,10 +825,12 @@ function resolveRouteSeo(url, catalog) {
             '@id': `${origin}/#organization`,
             name: SITE_NAME,
             url: `${origin}/`,
+            logo: `${origin}/egyflix-logo.jpg`,
             sameAs: [
               'https://kube-movie.mmmi10na1010.workers.dev/',
               'https://egy-turk.mmmi10na1010.workers.dev/',
               'https://egy-anime.mmmi10na1010.workers.dev/',
+              'https://t.me/egyflixx7',
             ],
           },
           {
