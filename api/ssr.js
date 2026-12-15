@@ -898,7 +898,7 @@ function resolveRouteSeo(url, catalog) {
             name: SITE_NAME,
             url: `${origin}/`,
             sameAs: [
-              'https://kube-movie.mmmi10na1010.workers.dev/',
+              'https://kubee.mmmi10na1010.workers.dev/',
               'https://egy-turk.mmmi10na1010.workers.dev/',
               'https://egy-anime.mmmi10na1010.workers.dev/',
             ],
@@ -1249,7 +1249,7 @@ async function runTelegramCron(env) {
     {
       badge: '🔥 KuBe Movie كيوبي موفي',
       subtitle: 'أفلام ومسلسلات عربية وأجنبية',
-      rssUrl: 'https://kube-movie.mmmi10na1010.workers.dev/rss.xml',
+      rssUrl: 'https://kubee.mmmi10na1010.workers.dev/rss.xml',
     },
   ];
 

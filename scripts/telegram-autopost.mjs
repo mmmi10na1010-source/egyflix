@@ -33,7 +33,7 @@ const SITES = [
     key: 'kube-movie',
     badge: '🔥 KuBe Movie كيوبي موفي',
     subtitle: 'أفلام ومسلسلات عربية وأجنبية',
-    rssUrl: 'https://kube-movie.mmmi10na1010.workers.dev/rss.xml'
+    rssUrl: 'https://kubee.mmmi10na1010.workers.dev/rss.xml'
   }
 ];
 

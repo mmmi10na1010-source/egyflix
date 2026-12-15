@@ -6,7 +6,7 @@ import { CategoryId, NavTab } from '../types/media';
 const SISTER_PORTALS = [
   {
     id: 'kubemovie',
-    url: 'https://kube-movie.mmmi10na1010.workers.dev/',
+    url: 'https://kubee.mmmi10na1010.workers.dev/',
     first: 'KuBe',
     second: 'Movie',
     secondClass: 'text-[#D4A373]',

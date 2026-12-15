@@ -890,7 +890,7 @@ export default function App() {
 
           <div className="flex flex-wrap items-center justify-center gap-3 text-zinc-300">
             <a
-              href="https://kube-movie.mmmi10na1010.workers.dev/"
+              href="https://kubee.mmmi10na1010.workers.dev/"
               rel="noopener"
               className="px-3 py-1.5 rounded-lg bg-[#14141c] border border-zinc-800 hover:border-rose-500/70 hover:text-white transition-colors"
             >

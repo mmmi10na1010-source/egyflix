@@ -8,7 +8,7 @@ export const B3_EGYTURK_URL = 'https://egy-turk.mmmi10na1010.workers.dev/';
 const SISTER_SITES = [
   {
     id: 'kubemovie',
-    url: 'https://kube-movie.mmmi10na1010.workers.dev/',
+    url: 'https://kubee.mmmi10na1010.workers.dev/',
     first: 'KuBe',
     second: 'Movie',
     secondClass: 'text-[#D4A373]',
